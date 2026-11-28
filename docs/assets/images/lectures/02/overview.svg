@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 570" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第2回の全体像：探索・推論と知識表現</title>
+  <desc id="d">第2回の24語を3つの時代に分けた図。1 第1次AIブーム（1950年代後半〜1960年代）の探索・推論：探索木、幅優先探索と深さ優先探索、ハノイの塔、ブルートフォース、STRIPSとSHRDLU、Mini-Max法とαβ法、モンテカルロ法。壁はトイ・プロブレム。2 第2次AIブーム（1980年代）の知識表現：イライザ、DENDRALとマイシン、インタビューシステム、意味ネットワークとis-a・has-a・part-ofの関係、オントロジーとCycプロジェクト。壁は知識獲得のボトルネック。3 2000年代以降の知識とデータ：セマンティックWeb、データマイニングとウェブマイニング、Question-Answeringとワトソン、東ロボくん。1から2、2から3へ矢印で進む。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="570" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第2回の地図：探索・推論と知識表現</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">24語を3つの時代で覚える</text>
+
+  <!-- card 1 -->
+  <g filter="url(#shadow)"><rect x="40" y="96" width="340" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="340" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="70" cy="134" r="16" fill="#2E9BEA"/>
+  <text x="70" y="140" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="132" font-size="18" font-weight="800" fill="#1F2A5C">第1次ブーム：探索・推論</text>
+  <text x="96" y="152" font-size="14" fill="#6B7280">1950年代後半〜1960年代</text>
+  <circle cx="66" cy="180" r="4" fill="#2E9BEA"/>
+  <text x="78" y="185" font-size="15" font-weight="700" fill="#1F2A5C">探索木・幅優先／深さ優先</text>
+  <circle cx="66" cy="206" r="4" fill="#2E9BEA"/>
+  <text x="78" y="211" font-size="15" font-weight="700" fill="#1F2A5C">ハノイの塔</text>
+  <text x="364" y="211" font-size="14" fill="#6B7280" text-anchor="end">探索で解く代表例</text>
+  <circle cx="66" cy="232" r="4" fill="#2E9BEA"/>
+  <text x="78" y="237" font-size="15" font-weight="700" fill="#1F2A5C">ブルートフォース</text>
+  <text x="364" y="237" font-size="14" fill="#6B7280" text-anchor="end">総当たり</text>
+  <circle cx="66" cy="258" r="4" fill="#2E9BEA"/>
+  <text x="78" y="263" font-size="15" font-weight="700" fill="#1F2A5C">STRIPS・SHRDLU</text>
+  <text x="364" y="263" font-size="14" fill="#6B7280" text-anchor="end">計画・積み木</text>
+  <circle cx="66" cy="284" r="4" fill="#2E9BEA"/>
+  <text x="78" y="289" font-size="15" font-weight="700" fill="#1F2A5C">Mini-Max法・αβ法</text>
+  <text x="364" y="289" font-size="14" fill="#6B7280" text-anchor="end">ゲームの先読み</text>
+  <circle cx="66" cy="310" r="4" fill="#2E9BEA"/>
+  <text x="78" y="315" font-size="15" font-weight="700" fill="#1F2A5C">モンテカルロ法</text>
+  <text x="364" y="315" font-size="14" fill="#6B7280" text-anchor="end">ランダムに試す</text>
+
+  <!-- card 2 -->
+  <g filter="url(#shadow)"><rect x="420" y="96" width="340" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="96" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="450" cy="134" r="16" fill="#12A594"/>
+  <text x="450" y="140" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="476" y="132" font-size="18" font-weight="800" fill="#1F2A5C">第2次ブーム：知識表現</text>
+  <text x="476" y="152" font-size="14" fill="#6B7280">1980年代が中心</text>
+  <circle cx="446" cy="180" r="4" fill="#12A594"/>
+  <text x="458" y="185" font-size="15" font-weight="700" fill="#1F2A5C">イライザ (ELIZA)</text>
+  <text x="744" y="185" font-size="14" fill="#6B7280" text-anchor="end">会話のふり</text>
+  <circle cx="446" cy="206" r="4" fill="#12A594"/>
+  <text x="458" y="211" font-size="15" font-weight="700" fill="#1F2A5C">DENDRAL・マイシン</text>
+  <text x="744" y="211" font-size="14" fill="#6B7280" text-anchor="end">専門家の代役</text>
+  <circle cx="446" cy="232" r="4" fill="#12A594"/>
+  <text x="458" y="237" font-size="15" font-weight="700" fill="#1F2A5C">インタビューシステム</text>
+  <circle cx="446" cy="258" r="4" fill="#12A594"/>
+  <text x="458" y="263" font-size="15" font-weight="700" fill="#1F2A5C">意味ネットワーク</text>
+  <text x="744" y="263" font-size="14" fill="#6B7280" text-anchor="end">is-a・part-of</text>
+  <circle cx="446" cy="284" r="4" fill="#12A594"/>
+  <text x="458" y="289" font-size="15" font-weight="700" fill="#1F2A5C">オントロジー</text>
+  <text x="744" y="289" font-size="14" fill="#6B7280" text-anchor="end">概念の辞書</text>
+  <circle cx="446" cy="310" r="4" fill="#12A594"/>
+  <text x="458" y="315" font-size="15" font-weight="700" fill="#1F2A5C">Cycプロジェクト</text>
+  <text x="744" y="315" font-size="14" fill="#6B7280" text-anchor="end">常識を全部書く</text>
+
+  <!-- walls -->
+  <rect x="40" y="354" width="340" height="30" rx="10" fill="#E3E6EF"/>
+  <text x="210" y="374" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">壁：トイ・プロブレムしか解けない</text>
+  <rect x="420" y="354" width="340" height="30" rx="10" fill="#E3E6EF"/>
+  <text x="590" y="374" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">壁：知識獲得のボトルネック</text>
+  <line x1="383" y1="220" x2="414" y2="220" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M590 388 L590 396 L400 396 L400 404" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+
+  <!-- card 3 -->
+  <g filter="url(#shadow)"><rect x="40" y="410" width="720" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="410" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="70" cy="446" r="16" fill="#4F5BD5"/>
+  <text x="70" y="452" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="453" font-size="18" font-weight="800" fill="#1F2A5C">知識 × データ：2000年代以降</text>
+  <circle cx="66" cy="483" r="4" fill="#4F5BD5"/>
+  <text x="78" y="488" font-size="15" font-weight="700" fill="#1F2A5C">セマンティックWeb</text>
+  <text x="380" y="488" font-size="14" fill="#6B7280" text-anchor="end">Webに意味を付ける</text>
+  <circle cx="66" cy="513" r="4" fill="#4F5BD5"/>
+  <text x="78" y="518" font-size="15" font-weight="700" fill="#1F2A5C">データ／ウェブマイニング</text>
+  <text x="380" y="518" font-size="14" fill="#6B7280" text-anchor="end">知識を掘る</text>
+  <circle cx="426" cy="483" r="4" fill="#4F5BD5"/>
+  <text x="438" y="488" font-size="15" font-weight="700" fill="#1F2A5C">Question-Answering</text>
+  <text x="744" y="488" font-size="14" fill="#6B7280" text-anchor="end">ワトソン（2011）</text>
+  <circle cx="426" cy="513" r="4" fill="#4F5BD5"/>
+  <text x="438" y="518" font-size="15" font-weight="700" fill="#1F2A5C">東ロボくん</text>
+  <text x="744" y="518" font-size="14" fill="#6B7280" text-anchor="end">東大入試に挑戦（2011〜）</text>
+</svg>

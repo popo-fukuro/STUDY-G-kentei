@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ゲームの手順の数の比較</title>
+  <desc id="d">ゲームの始めから終わりまでに考えられる手順（打ち方の組合せ）の数のおおよその値を、10の何乗かで比べた棒グラフ。オセロは約10の60乗、チェスは約10の120乗、将棋は約10の220乗、囲碁は約10の360乗とされる。囲碁は桁違いに多く、すべてを調べるブルートフォースでは解けない。数え方によって値は変わる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">ゲームで考えられる手順の数（10の何乗か）</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">大きいほど総当たり（ブルートフォース）では調べきれない</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="720" height="284" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="150" y="164" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="end">オセロ</text>
+  <rect x="170" y="140" width="80.0" height="34" rx="10" fill="#4F5BD5"/>
+  <text x="262.0" y="164" font-size="17" font-weight="800" fill="#4F5BD5">約10<tspan font-size="12" dy="-8">60</tspan></text>
+  <text x="150" y="220" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="end">チェス</text>
+  <rect x="170" y="196" width="160.0" height="34" rx="10" fill="#4F5BD5"/>
+  <text x="342.0" y="220" font-size="17" font-weight="800" fill="#4F5BD5">約10<tspan font-size="12" dy="-8">120</tspan></text>
+  <text x="150" y="276" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="end">将棋</text>
+  <rect x="170" y="252" width="293.3333333333333" height="34" rx="10" fill="#4F5BD5"/>
+  <text x="475.3333333333333" y="276" font-size="17" font-weight="800" fill="#4F5BD5">約10<tspan font-size="12" dy="-8">220</tspan></text>
+  <text x="150" y="332" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="end">囲碁</text>
+  <rect x="170" y="308" width="480.0" height="34" rx="10" fill="#F5A524"/>
+  <text x="662.0" y="332" font-size="17" font-weight="800" fill="#F5A524">約10<tspan font-size="12" dy="-8">360</tspan></text>
+  <text x="400" y="364" font-size="14" fill="#6B7280" text-anchor="middle">※よく引用される概数。数え方によって値は変わる</text>
+</svg>
