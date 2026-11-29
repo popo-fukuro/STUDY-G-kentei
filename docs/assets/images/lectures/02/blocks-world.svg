@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 516" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">SHRDLUとSTRIPS：積み木の世界</title>
+  <desc id="d">左はSHRDLU。積み木の世界で、人が英語で「青いブロックを緑の箱に入れて」と指示すると実行し、「箱の中には何がある？」と聞くと「青いブロック」と答える。右はSTRIPS。行動を、前提条件、追加リスト、削除リストの3つで書く。例として「XをYの上に移す」の前提条件はXの上とYの上が空いていること、追加はXがYの上にあること、削除はYの上が空いていることなど。初期状態からゴールの状態までの行動の並びを探索して計画を立てる。どちらも小さな積み木の世界でしか動かず、トイ・プロブレムの代表例になった。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="516" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">SHRDLUとSTRIPS：積み木の世界で考える</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">どちらもルールの決まった小さな世界でだけ動いた</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="350" height="344" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="350" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="60" y="132" font-size="19" font-weight="800" fill="#1F2A5C">SHRDLU</text>
+  <text x="150" y="132" font-size="14" fill="#6B7280">ウィノグラード・1970年ごろ</text>
+  <rect x="60" y="148" width="290" height="34" rx="12" fill="#E6F3FD"/>
+  <text x="74" y="172" font-size="15" fill="#2B2F3A">人：青いブロックを緑の箱に入れて</text>
+  <rect x="140" y="188" width="230" height="34" rx="12" fill="#F3F4F8"/>
+  <text x="154" y="212" font-size="15" fill="#2B2F3A">SHRDLU：OK</text>
+  <rect x="60" y="228" width="290" height="34" rx="12" fill="#E6F3FD"/>
+  <text x="74" y="252" font-size="15" fill="#2B2F3A">人：箱の中には何がある？</text>
+  <rect x="140" y="268" width="230" height="34" rx="12" fill="#F3F4F8"/>
+  <text x="154" y="292" font-size="15" fill="#2B2F3A">SHRDLU：青いブロック</text>
+  <rect x="60" y="414" width="310" height="6" rx="3" fill="#C9CEE4"/>
+  <rect x="80" y="362" width="52" height="52" rx="6" fill="#4F5BD5"/>
+  <path d="M170 414 L198 360 L226 414 Z" fill="#F5A524"/>
+  <path d="M262 350 L262 414 L346 414 L346 350" fill="none" stroke="#12A594" stroke-width="6" stroke-linejoin="round"/>
+  <text x="304" y="344" font-size="14" font-weight="700" fill="#12A594" text-anchor="middle">緑の箱</text>
+  <line x1="136" y1="330" x2="252" y2="330" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="410" y="96" width="350" height="344" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="96" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="132" font-size="19" font-weight="800" fill="#1F2A5C">STRIPS</text>
+  <text x="520" y="132" font-size="14" fill="#6B7280">1971年・行動を3つで書く</text>
+  <rect x="430" y="148" width="310" height="36" rx="10" fill="#EEF0FF"/>
+  <text x="585" y="172" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">行動：XをYの上に移す</text>
+  <rect x="430" y="190" width="6" height="48" rx="3" fill="#4F5BD5"/>
+  <text x="446" y="206" font-size="15" font-weight="800" fill="#4F5BD5">前提条件</text>
+  <text x="446" y="228" font-size="15" fill="#2B2F3A">・Xの上が空いている</text>
+  <text x="446" y="250" font-size="15" fill="#2B2F3A">・Yの上が空いている</text>
+  <rect x="430" y="270" width="6" height="26" rx="3" fill="#12A594"/>
+  <text x="446" y="286" font-size="15" font-weight="800" fill="#12A594">追加リスト</text>
+  <text x="446" y="308" font-size="15" fill="#2B2F3A">・XはYの上にある</text>
+  <rect x="430" y="328" width="6" height="48" rx="3" fill="#F2645A"/>
+  <text x="446" y="344" font-size="15" font-weight="800" fill="#F2645A">削除リスト</text>
+  <text x="446" y="366" font-size="15" fill="#2B2F3A">・Yの上が空いている</text>
+  <text x="446" y="388" font-size="15" fill="#2B2F3A">・Xは元の場所の上にある</text>
+  <text x="585" y="424" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">行動を組み合わせ、ゴールまでの手順を探す</text>
+  <rect x="40" y="456" width="720" height="44" rx="12" fill="#E3E6EF"/>
+  <text x="400" y="484" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">積み木の世界でしか動かない ＝ トイ・プロブレムの代表例</text>
+</svg>

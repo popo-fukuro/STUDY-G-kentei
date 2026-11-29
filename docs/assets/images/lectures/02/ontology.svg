@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ヘビーウェイト・オントロジーとライトウェイト・オントロジー</title>
+  <desc id="d">オントロジーは、概念とその関係を明示的に定めたもの。作り方で2つに分けられる。ヘビーウェイト・オントロジーは、人が時間をかけて、哲学的にも正しいかを考えながら厳密に作る。きれいに整理できるが作るのに手間がかかる。例はCycプロジェクト。ライトウェイト・オントロジーは、大量のデータからコンピュータが自動で概念の関係を取り出す。完全に正しくなくても役に立てばよいと考える。例はワトソンやウェブマイニング。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">オントロジー：2つの作り方</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">オントロジー＝概念とその関係を、きちんと定めた「概念の辞書」</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="350" height="354" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="215" y="134" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">ヘビーウェイト</text>
+  <text x="215" y="158" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">人が厳密に作る</text>
+  <line x1="215" y1="192" x2="155" y2="248" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="215" y1="192" x2="275" y2="248" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="155" y1="248" x2="125" y2="300" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="155" y1="248" x2="185" y2="300" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="275" y1="248" x2="245" y2="300" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="275" y1="248" x2="305" y2="300" stroke="#C9CEE4" stroke-width="3"/>
+  <rect x="193" y="179" width="44" height="26" rx="8" fill="#4F5BD5"/>
+  <rect x="133" y="235" width="44" height="26" rx="8" fill="#4F5BD5"/>
+  <rect x="253" y="235" width="44" height="26" rx="8" fill="#4F5BD5"/>
+  <rect x="103" y="287" width="44" height="26" rx="8" fill="#4F5BD5"/>
+  <rect x="163" y="287" width="44" height="26" rx="8" fill="#4F5BD5"/>
+  <rect x="223" y="287" width="44" height="26" rx="8" fill="#4F5BD5"/>
+  <rect x="283" y="287" width="44" height="26" rx="8" fill="#4F5BD5"/>
+  <text x="60" y="352" font-size="15" fill="#2B2F3A">・哲学的に正しいかを重視</text>
+  <text x="60" y="378" font-size="15" fill="#2B2F3A">・きれいだが作るのが大変</text>
+  <rect x="60" y="394" width="310" height="38" rx="10" fill="#EEF0FF"/>
+  <text x="215" y="419" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">例：Cycプロジェクト</text>
+  <g filter="url(#shadow)"><rect x="410" y="96" width="350" height="354" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="96" width="350" height="8" rx="4" fill="#12A594"/>
+  <text x="585" y="134" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">ライトウェイト</text>
+  <text x="585" y="158" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">データから自動で作る</text>
+  <line x1="500" y1="200" x2="575" y2="186" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="575" y1="186" x2="660" y2="210" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="500" y1="200" x2="530" y2="262" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="575" y1="186" x2="610" y2="250" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="530" y1="262" x2="610" y2="250" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="610" y1="250" x2="660" y2="210" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="610" y1="250" x2="690" y2="290" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="530" y1="262" x2="480" y2="310" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="610" y1="250" x2="585" y2="312" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="585" y1="312" x2="690" y2="290" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="480" y1="310" x2="585" y2="312" stroke="#C9CEE4" stroke-width="2"/>
+  <line x1="575" y1="186" x2="530" y2="262" stroke="#C9CEE4" stroke-width="2"/>
+  <circle cx="500" cy="200" r="12" fill="#12A594"/>
+  <circle cx="575" cy="186" r="12" fill="#12A594"/>
+  <circle cx="660" cy="210" r="12" fill="#12A594"/>
+  <circle cx="530" cy="262" r="12" fill="#12A594"/>
+  <circle cx="610" cy="250" r="12" fill="#12A594"/>
+  <circle cx="690" cy="290" r="12" fill="#12A594"/>
+  <circle cx="480" cy="310" r="12" fill="#12A594"/>
+  <circle cx="585" cy="312" r="12" fill="#12A594"/>
+  <text x="430" y="352" font-size="15" fill="#2B2F3A">・完全でなくても使えればよい</text>
+  <text x="430" y="378" font-size="15" fill="#2B2F3A">・大量のデータに強い</text>
+  <rect x="430" y="394" width="310" height="38" rx="10" fill="#E3F6F3"/>
+  <text x="585" y="419" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">例：ワトソン、ウェブマイニング</text>
+</svg>

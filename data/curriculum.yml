@@ -39,8 +39,8 @@ lectures:
     items: [T03, T04]
     minutes: 90
     focus: ブームごとの代表技術と限界、エキスパートシステムの名前と分野
-    status: planned
-    page: null
+    status: published
+    page: lectures/02-search-and-knowledge.md
   - number: 3
     part: P1
     title: 機械学習とディープラーニングの登場（第3次AIブーム〜生成AI）

@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">18</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">4%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">42</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">8%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:4%"><span></span></div>
+<div class="g-progress" style="--p:8%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -33,7 +33,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 大項目 | 項目 | 語数 | 学習済み | 網羅率 |
 |---|:-:|:-:|:-:|:-:|
 | 人工知能とは（技術分野） | 2 | 18 | 18 | 100% |
-| 人工知能をめぐる動向（技術分野） | 4 | 36 | 0 | 0% |
+| 人工知能をめぐる動向（技術分野） | 4 | 36 | 24 | 67% |
 | 機械学習の概要（技術分野） | 4 | 62 | 0 | 0% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 0 | 0% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 0 | 0% |
@@ -74,30 +74,30 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 
 | 項目 | キーワード | 担当 | 講義 | Q&Aノート |
 |---|---|:-:|:-:|---|
-| `T03` 探索・推論 | αβ法 | 第2回 | ⬜ |  |
-|  | Mini-Max法 | 第2回 | ⬜ |  |
-|  | SHRDLU | 第2回 | ⬜ |  |
-|  | STRIPS | 第2回 | ⬜ |  |
-|  | 探索木 | 第2回 | ⬜ |  |
-|  | ハノイの塔 | 第2回 | ⬜ |  |
-|  | 幅優先探索 | 第2回 | ⬜ |  |
-|  | 深さ優先探索 | 第2回 | ⬜ |  |
-|  | ブルートフォース | 第2回 | ⬜ |  |
-|  | モンテカルロ法 | 第2回 | ⬜ |  |
-| `T04` 知識表現とエキスパートシステム | Cycプロジェクト | 第2回 | ⬜ |  |
-|  | DENDRAL | 第2回 | ⬜ |  |
-|  | is-aの関係・has-aの関係・part-ofの関係 | 第2回 | ⬜ |  |
-|  | Question-Answering | 第2回 | ⬜ |  |
-|  | 意味ネットワーク | 第2回 | ⬜ |  |
-|  | イライザ (ELIZA) | 第2回 | ⬜ |  |
-|  | インタビューシステム | 第2回 | ⬜ |  |
-|  | ウェブマイニング | 第2回 | ⬜ |  |
-|  | オントロジー | 第2回 | ⬜ |  |
-|  | セマンティックWeb | 第2回 | ⬜ |  |
-|  | データマイニング | 第2回 | ⬜ |  |
-|  | 東ロボくん | 第2回 | ⬜ |  |
-|  | マイシン (MYCIN) | 第2回 | ⬜ |  |
-|  | ワトソン | 第2回 | ⬜ |  |
+| `T03` 探索・推論 | αβ法 | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | Mini-Max法 | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | SHRDLU | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | STRIPS | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | 探索木 | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | ハノイの塔 | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | 幅優先探索 | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | 深さ優先探索 | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | ブルートフォース | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | モンテカルロ法 | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+| `T04` 知識表現とエキスパートシステム | Cycプロジェクト | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | DENDRAL | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | is-aの関係・has-aの関係・part-ofの関係 | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | Question-Answering | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | 意味ネットワーク | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | イライザ (ELIZA) | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | インタビューシステム | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | ウェブマイニング | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | オントロジー | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | セマンティックWeb | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | データマイニング | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | 東ロボくん | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | マイシン (MYCIN) | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
+|  | ワトソン | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
 | `T05` 機械学習 | 次元の呪い | 第3回 | ⬜ |  |
 |  | スパムフィルタ | 第3回 | ⬜ |  |
 |  | ビッグデータ | 第3回 | ⬜ |  |

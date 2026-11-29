@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">幅優先探索と深さ優先探索の違い</title>
+  <desc id="d">同じ探索木（S、その下にAとB、Aの下にCとD、Bの下にEとF）を2つの方法で調べる図。ゴールはBとDの2つ。幅優先探索は同じ深さを順に調べるので、S、A、Bの順に調べて3番目で深さ1のゴールBを見つける。最短の解が見つかるが、同じ深さの節をすべて覚えておくのでメモリを多く使う。深さ優先探索は1本の枝を奥まで進むので、S、A、C、Dの順に調べて4番目で深さ2のゴールDを見つける。メモリは少なくて済むが、最短の解とは限らない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">幅優先探索と深さ優先探索</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">数字＝調べた順番　緑＝見つけたゴール　緑の枠＝もう1つのゴール</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="350" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="215" y="136" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">幅優先探索</text>
+  <line x1="215" y1="170" x2="135" y2="255" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="215" y1="170" x2="295" y2="255" stroke="#12A594" stroke-width="5"/>
+  <line x1="135" y1="255" x2="95" y2="340" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="135" y1="255" x2="175" y2="340" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="295" y1="255" x2="255" y2="340" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="295" y1="255" x2="335" y2="340" stroke="#C9CEE4" stroke-width="3"/>
+  <circle cx="215" cy="170" r="22" fill="#4F5BD5"/>
+  <text x="215" y="176" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+  <circle cx="235" cy="150" r="12" fill="#F5A524"/>
+  <text x="235" y="155" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <circle cx="135" cy="255" r="22" fill="#4F5BD5"/>
+  <text x="135" y="261" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">A</text>
+  <circle cx="155" cy="235" r="12" fill="#F5A524"/>
+  <text x="155" y="240" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <circle cx="295" cy="255" r="22" fill="#12A594"/>
+  <text x="295" y="261" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">B</text>
+  <circle cx="315" cy="235" r="12" fill="#F5A524"/>
+  <text x="315" y="240" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <circle cx="95" cy="340" r="22" fill="#F3F4F8" stroke="#C9CEE4" stroke-width="2"/>
+  <text x="95" y="346" font-size="17" font-weight="700" fill="#9AA2CC" text-anchor="middle">C</text>
+  <circle cx="175" cy="340" r="22" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <text x="175" y="346" font-size="17" font-weight="800" fill="#12A594" text-anchor="middle">D</text>
+  <circle cx="255" cy="340" r="22" fill="#F3F4F8" stroke="#C9CEE4" stroke-width="2"/>
+  <text x="255" y="346" font-size="17" font-weight="700" fill="#9AA2CC" text-anchor="middle">E</text>
+  <circle cx="335" cy="340" r="22" fill="#F3F4F8" stroke="#C9CEE4" stroke-width="2"/>
+  <text x="335" y="346" font-size="17" font-weight="700" fill="#9AA2CC" text-anchor="middle">F</text>
+  <rect x="60" y="384" width="310" height="92" rx="12" fill="#EEF0FF"/>
+  <text x="76" y="408" font-size="15" font-weight="700" fill="#1F2A5C">近い節から横へ順に調べる</text>
+  <text x="76" y="434" font-size="15" font-weight="700" fill="#12A594">3番目で B（深さ1）＝最短の解</text>
+  <text x="76" y="460" font-size="15" fill="#2B2F3A">同じ深さを全部覚える＝メモリ大</text>
+  <g filter="url(#shadow)"><rect x="410" y="96" width="350" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="96" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="585" y="136" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">深さ優先探索</text>
+  <line x1="585" y1="170" x2="505" y2="255" stroke="#12A594" stroke-width="5"/>
+  <line x1="585" y1="170" x2="665" y2="255" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="505" y1="255" x2="465" y2="340" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="505" y1="255" x2="545" y2="340" stroke="#12A594" stroke-width="5"/>
+  <line x1="665" y1="255" x2="625" y2="340" stroke="#C9CEE4" stroke-width="3"/>
+  <line x1="665" y1="255" x2="705" y2="340" stroke="#C9CEE4" stroke-width="3"/>
+  <circle cx="585" cy="170" r="22" fill="#4F5BD5"/>
+  <text x="585" y="176" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+  <circle cx="605" cy="150" r="12" fill="#F5A524"/>
+  <text x="605" y="155" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <circle cx="505" cy="255" r="22" fill="#4F5BD5"/>
+  <text x="505" y="261" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">A</text>
+  <circle cx="525" cy="235" r="12" fill="#F5A524"/>
+  <text x="525" y="240" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <circle cx="665" cy="255" r="22" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <text x="665" y="261" font-size="17" font-weight="800" fill="#12A594" text-anchor="middle">B</text>
+  <circle cx="465" cy="340" r="22" fill="#4F5BD5"/>
+  <text x="465" y="346" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">C</text>
+  <circle cx="485" cy="320" r="12" fill="#F5A524"/>
+  <text x="485" y="325" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <circle cx="545" cy="340" r="22" fill="#12A594"/>
+  <text x="545" y="346" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">D</text>
+  <circle cx="565" cy="320" r="12" fill="#F5A524"/>
+  <text x="565" y="325" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <circle cx="625" cy="340" r="22" fill="#F3F4F8" stroke="#C9CEE4" stroke-width="2"/>
+  <text x="625" y="346" font-size="17" font-weight="700" fill="#9AA2CC" text-anchor="middle">E</text>
+  <circle cx="705" cy="340" r="22" fill="#F3F4F8" stroke="#C9CEE4" stroke-width="2"/>
+  <text x="705" y="346" font-size="17" font-weight="700" fill="#9AA2CC" text-anchor="middle">F</text>
+  <rect x="430" y="384" width="310" height="92" rx="12" fill="#EEF0FF"/>
+  <text x="446" y="408" font-size="15" font-weight="700" fill="#1F2A5C">1本の枝を奥まで、だめなら戻る</text>
+  <text x="446" y="434" font-size="15" font-weight="700" fill="#F2645A">4番目で D（深さ2）＝最短でない</text>
+  <text x="446" y="460" font-size="15" fill="#2B2F3A">今の道だけ覚える＝メモリ小</text>
+</svg>
