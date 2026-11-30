@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">54</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">11%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">74</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">15%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:11%"><span></span></div>
+<div class="g-progress" style="--p:15%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -34,7 +34,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |---|:-:|:-:|:-:|:-:|
 | 人工知能とは（技術分野） | 2 | 18 | 18 | 100% |
 | 人工知能をめぐる動向（技術分野） | 4 | 36 | 36 | 100% |
-| 機械学習の概要（技術分野） | 4 | 62 | 0 | 0% |
+| 機械学習の概要（技術分野） | 4 | 62 | 20 | 32% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 0 | 0% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 0 | 0% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 0 | 0% |
@@ -115,26 +115,26 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 
 | 項目 | キーワード | 担当 | 講義 | Q&Aノート |
 |---|---|:-:|:-:|---|
-| `T07` 教師あり学習 | アンサンブル学習 | 第4回 | ⬜ |  |
-|  | カーネル | 第4回 | ⬜ |  |
-|  | カーネルトリック | 第4回 | ⬜ |  |
-|  | 回帰問題 | 第4回 | ⬜ |  |
-|  | 決定木 | 第4回 | ⬜ |  |
-|  | 勾配ブースティング | 第4回 | ⬜ |  |
-|  | サポートベクターマシン (SVM) | 第4回 | ⬜ |  |
-|  | 線形回帰 | 第4回 | ⬜ |  |
-|  | 自己回帰モデル (ARモデル) | 第4回 | ⬜ |  |
-|  | 単回帰分析 | 第4回 | ⬜ |  |
-|  | 重回帰分析 | 第4回 | ⬜ |  |
-|  | 多クラス分類 | 第4回 | ⬜ |  |
-|  | バギング | 第4回 | ⬜ |  |
-|  | ブースティング | 第4回 | ⬜ |  |
-|  | ブートストラップサンプリング | 第4回 | ⬜ |  |
-|  | 分類問題 | 第4回 | ⬜ |  |
-|  | ベクトル自己回帰モデル (VARモデル) | 第4回 | ⬜ |  |
-|  | マージン最大化 | 第4回 | ⬜ |  |
-|  | ランダムフォレスト | 第4回 | ⬜ |  |
-|  | ロジスティック回帰 | 第4回 | ⬜ |  |
+| `T07` 教師あり学習 | アンサンブル学習 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | カーネル | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | カーネルトリック | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | 回帰問題 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | 決定木 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | 勾配ブースティング | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | サポートベクターマシン (SVM) | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | 線形回帰 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | 自己回帰モデル (ARモデル) | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | 単回帰分析 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | 重回帰分析 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | 多クラス分類 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | バギング | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | ブースティング | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | ブートストラップサンプリング | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | 分類問題 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | ベクトル自己回帰モデル (VARモデル) | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | マージン最大化 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | ランダムフォレスト | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
+|  | ロジスティック回帰 | [第4回](../lectures/04-supervised-learning.md) | ✅ |  |
 | `T08` 教師なし学習 | k-means法 | 第5回 | ⬜ |  |
 |  | t-SNE | 第5回 | ⬜ |  |
 |  | ウォード法 | 第5回 | ⬜ |  |

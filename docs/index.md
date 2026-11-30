@@ -25,10 +25,10 @@ hide:
 <!-- progress:start -->
 <!-- この部分は scripts/build_tables.py が自動生成する。手で編集しない。 -->
 <div class="g-progress-card" markdown>
-<div class="g-progress-card__row"><span>講義</span><strong>3 / 28 回</strong></div>
-<div class="g-progress" style="--p:11%"><span></span></div>
-<div class="g-progress-card__row"><span>キーワード網羅</span><strong>54 / 495 語（11%）</strong></div>
-<div class="g-progress" style="--p:11%"><span></span></div>
+<div class="g-progress-card__row"><span>講義</span><strong>4 / 28 回</strong></div>
+<div class="g-progress" style="--p:14%"><span></span></div>
+<div class="g-progress-card__row"><span>キーワード網羅</span><strong>74 / 495 語（15%）</strong></div>
+<div class="g-progress" style="--p:15%"><span></span></div>
 <div class="g-progress-card__row"><span>Q&Aノート</span><strong>0 ページ</strong></div>
 </div>
 <!-- progress:end -->
@@ -82,6 +82,7 @@ hide:
 ## 最近の更新
 
 <!-- 新しいものを一番上に追加する -->
+- 2026-11-30　講義 [第4回 教師あり学習（回帰・分類・アンサンブル）](lectures/04-supervised-learning.md)を公開（T07の20語）
 - 2026-11-30　講義 [第3回 機械学習とディープラーニングの登場（第3次AIブーム〜生成AI）](lectures/03-machine-learning-and-deep-learning.md)を公開（T05・T06の12語）
 - 2026-11-28　講義 [第2回 探索・推論と知識表現（第1次・第2次AIブーム）](lectures/02-search-and-knowledge.md)を公開（T03・T04の24語）
 - 2026-11-25　講義 [第1回 人工知能とは？ 定義と「AIの難問」](lectures/01-what-is-ai.md)を公開（T01・T02の18語）
