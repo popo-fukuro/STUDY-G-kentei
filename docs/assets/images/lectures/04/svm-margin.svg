@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 510" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">SVMのマージン最大化</title>
+  <desc id="d">2つのクラス（丸と四角）の点の間に境界線（実線）を引き、その両側に、境界にいちばん近い点を通る点線を引いた図。境界にいちばん近い点（円で囲んだ点）がサポートベクター、境界とサポートベクターの距離がマージン。SVMはマージンが最大になる境界を選ぶ（マージン最大化）。余裕が大きいほど新しいデータでも間違えにくい。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="510" rx="24" fill="url(#bg)"/>
+<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">SVM：いちばん「余裕」のある境界を選ぶ</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="450" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="450" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="138" font-size="18" font-weight="800" fill="#1F2A5C">境界をどこに引くか</text>
+  <line x1="80" y1="420" x2="360" y2="140" stroke="#4F5BD5" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <line x1="220" y1="420" x2="470" y2="170" stroke="#4F5BD5" stroke-width="2.5" stroke-dasharray="8 6"/>
+  <line x1="150" y1="420" x2="430" y2="140" stroke="#1F2A5C" stroke-width="3.5"/>
+  <circle cx="150" cy="220" r="8" fill="#12A594"/>
+  <circle cx="110" cy="300" r="8" fill="#12A594"/>
+  <circle cx="190" cy="180" r="8" fill="#12A594"/>
+  <circle cx="130" cy="370" r="8" fill="#12A594"/>
+  <circle cx="230" cy="200" r="8" fill="#12A594"/>
+  <circle cx="100" cy="220" r="8" fill="#12A594"/>
+  <circle cx="240" cy="260" r="8" fill="#12A594"/>
+  <circle cx="300" cy="200" r="8" fill="#12A594"/>
+  <rect x="422" y="322" width="16" height="16" rx="3" fill="#F2645A"/>
+  <rect x="362" y="372" width="16" height="16" rx="3" fill="#F2645A"/>
+  <rect x="442" y="262" width="16" height="16" rx="3" fill="#F2645A"/>
+  <rect x="292" y="354" width="16" height="16" rx="3" fill="#F2645A"/>
+  <rect x="452" y="202" width="16" height="16" rx="3" fill="#F2645A"/>
+  <rect x="332" y="292" width="16" height="16" rx="3" fill="#F2645A"/>
+  <rect x="402" y="222" width="16" height="16" rx="3" fill="#F2645A"/>
+  <circle cx="240" cy="260" r="15" fill="none" stroke="#1F2A5C" stroke-width="2.5"/>
+  <circle cx="300" cy="200" r="15" fill="none" stroke="#1F2A5C" stroke-width="2.5"/>
+  <circle cx="340" cy="300" r="15" fill="none" stroke="#1F2A5C" stroke-width="2.5"/>
+  <circle cx="410" cy="230" r="15" fill="none" stroke="#1F2A5C" stroke-width="2.5"/>
+  <line x1="186" y1="314" x2="252" y2="380" stroke="#1F2A5C" stroke-width="2.5" marker-end="url(#arrow)" marker-start="url(#arrow)"/>
+  <text x="258" y="412" font-size="15" font-weight="800" fill="#1F2A5C">マージン</text>
+  <g filter="url(#shadow)"><rect x="510" y="96" width="250" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="510" y="96" width="250" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="530" y="138" font-size="18" font-weight="800" fill="#1F2A5C">用語</text>
+  <text x="530" y="172" font-size="15" font-weight="800" fill="#4F5BD5">境界（実線）</text>
+  <text x="530" y="194" font-size="14" fill="#2B2F3A">2つのクラスを分ける線</text>
+  <text x="530" y="230" font-size="15" font-weight="800" fill="#4F5BD5">サポートベクター</text>
+  <text x="530" y="252" font-size="14" fill="#2B2F3A">境界にいちばん近い点</text>
+  <text x="530" y="272" font-size="14" fill="#2B2F3A">（○で囲んだ点）</text>
+  <text x="530" y="308" font-size="15" font-weight="800" fill="#4F5BD5">マージン</text>
+  <text x="530" y="330" font-size="14" fill="#2B2F3A">境界とサポートベクター</text>
+  <text x="530" y="350" font-size="14" fill="#2B2F3A">との距離</text>
+  <text x="530" y="386" font-size="15" font-weight="800" fill="#4F5BD5">マージン最大化</text>
+  <text x="530" y="408" font-size="14" fill="#2B2F3A">マージンが最大になる</text>
+  <text x="530" y="428" font-size="14" fill="#2B2F3A">境界を選ぶ</text>
+  <rect x="40" y="450" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="478" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">余裕（マージン）が大きいほど、新しいデータでも間違えにくい</text>
+</svg>

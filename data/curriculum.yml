@@ -55,8 +55,8 @@ lectures:
     items: [T07]
     minutes: 90
     focus: 線形回帰〜ロジスティック回帰、SVM、決定木とバギング/ブースティング
-    status: planned
-    page: null
+    status: published
+    page: lectures/04-supervised-learning.md
   - number: 5
     part: P2
     title: 教師なし学習（クラスタリング・次元削減・推薦）

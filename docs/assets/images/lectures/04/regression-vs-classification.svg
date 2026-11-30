@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">回帰問題と分類問題の違い</title>
+  <desc id="d">左は回帰問題。部屋の広さと家賃の点の集まりに直線を当てはめ、家賃8.2万円のように数値を予測する。右は分類問題。メールの「無料」の回数とリンクの数で、通常メール（丸）と迷惑メール（四角）を境界線で分け、どちらのクラスかを予測する。答えが数値なら回帰、グループなら分類。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">回帰問題と分類問題：答えの形で見分ける</text>
+<text x="40" y="74" font-size="15" fill="#6B7280">どちらも教師あり学習（正解つきのデータから学ぶ）</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="350" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="350" height="8" rx="4" fill="#12A594"/>
+  <text x="60" y="136" font-size="18" font-weight="800" fill="#1F2A5C">回帰問題</text>
+  <text x="60" y="156" font-size="14" fill="#6B7280">答えが数値</text>
+  <line x1="80" y1="312" x2="360" y2="312" stroke="#E3E6EF" stroke-width="2"/>
+  <line x1="80" y1="312" x2="80" y2="172" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="360" y="332" font-size="14" fill="#6B7280" text-anchor="end">部屋の広さ →</text>
+  <text x="88" y="186" font-size="14" fill="#6B7280">家賃 ↑</text>
+  <circle cx="110" cy="288" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <circle cx="140" cy="273" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <circle cx="165" cy="280" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <circle cx="190" cy="250" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <circle cx="215" cy="243" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <circle cx="240" cy="228" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <circle cx="265" cy="210" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <circle cx="290" cy="216" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <circle cx="315" cy="188" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <circle cx="340" cy="178" r="6" fill="#12A594" fill-opacity="0.75"/>
+  <line x1="95" y1="296" x2="355" y2="170" stroke="#1F2A5C" stroke-width="3"/>
+  <rect x="200" y="344" width="170" height="36" rx="12" fill="#E3F7F4"/>
+  <text x="285.0" y="367.6" font-size="16" font-weight="800" fill="#12A594" text-anchor="middle">→ 8.2万円</text>
+  <g filter="url(#shadow)"><rect x="410" y="96" width="350" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="96" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="136" font-size="18" font-weight="800" fill="#1F2A5C">分類問題</text>
+  <text x="430" y="156" font-size="14" fill="#6B7280">答えがクラス（種類）</text>
+  <line x1="450" y1="312" x2="730" y2="312" stroke="#E3E6EF" stroke-width="2"/>
+  <line x1="450" y1="312" x2="450" y2="172" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="730" y="332" font-size="14" fill="#6B7280" text-anchor="end">「無料」の回数 →</text>
+  <text x="458" y="186" font-size="14" fill="#6B7280">リンクの数 ↑</text>
+  <circle cx="480" cy="288" r="7" fill="#4F5BD5" fill-opacity="0.8"/>
+  <circle cx="505" cy="268" r="7" fill="#4F5BD5" fill-opacity="0.8"/>
+  <circle cx="530" cy="293" r="7" fill="#4F5BD5" fill-opacity="0.8"/>
+  <circle cx="490" cy="243" r="7" fill="#4F5BD5" fill-opacity="0.8"/>
+  <circle cx="545" cy="258" r="7" fill="#4F5BD5" fill-opacity="0.8"/>
+  <circle cx="520" cy="228" r="7" fill="#4F5BD5" fill-opacity="0.8"/>
+  <circle cx="570" cy="283" r="7" fill="#4F5BD5" fill-opacity="0.8"/>
+  <rect x="633" y="203" width="14" height="14" rx="3" fill="#F2645A" fill-opacity="0.85"/>
+  <rect x="663" y="228" width="14" height="14" rx="3" fill="#F2645A" fill-opacity="0.85"/>
+  <rect x="683" y="188" width="14" height="14" rx="3" fill="#F2645A" fill-opacity="0.85"/>
+  <rect x="613" y="178" width="14" height="14" rx="3" fill="#F2645A" fill-opacity="0.85"/>
+  <rect x="698" y="243" width="14" height="14" rx="3" fill="#F2645A" fill-opacity="0.85"/>
+  <rect x="653" y="263" width="14" height="14" rx="3" fill="#F2645A" fill-opacity="0.85"/>
+  <rect x="693" y="293" width="14" height="14" rx="3" fill="#F2645A" fill-opacity="0.85"/>
+  <line x1="570" y1="180" x2="650" y2="306" stroke="#1F2A5C" stroke-width="3" stroke-dasharray="8 6"/>
+  <rect x="470" y="344" width="130" height="36" rx="12" fill="#EEF0FF"/>
+  <text x="535.0" y="367.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">● 通常</text>
+  <rect x="612" y="344" width="130" height="36" rx="12" fill="#FFEDEB"/>
+  <text x="677.0" y="367.25" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">■ 迷惑</text>
+  <rect x="40" y="410" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="438" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">答えが「数値」なら回帰、「どのグループか」なら分類。どちらも正解つきデータで学ぶ</text>
+</svg>

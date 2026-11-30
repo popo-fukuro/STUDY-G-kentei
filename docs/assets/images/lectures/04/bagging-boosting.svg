@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 562" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">バギングとブースティングの違い</title>
+  <desc id="d">左はバギング。学習データからブートストラップサンプリングで標本1〜3を作り、それぞれで木1〜3を並列に学習し、多数決や平均でまとめる。例はランダムフォレスト。右はブースティング。モデル1、モデル2、モデル3を順番に学習し、前のモデルが間違えたデータを重視して次を学ぶ。最後に重み付きで足し合わせる。例はAdaBoostや勾配ブースティング。バギングは並列でばらつき（バリアンス）を減らし、ブースティングは逐次でかたより（バイアス）を減らす。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="562" rx="24" fill="url(#bg)"/>
+<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">アンサンブル学習の2大方式</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="350" height="362" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="350" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="134" r="16" fill="#12A594"/>
+  <text x="70" y="140" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="132" font-size="18" font-weight="800" fill="#1F2A5C">バギング</text>
+  <text x="96" y="152" font-size="14" fill="#6B7280">並列に学んで、まとめる</text>
+  <rect x="140" y="172" width="150" height="40" rx="12" fill="#E3F7F4"/>
+  <text x="215.0" y="197.25" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">学習データ</text>
+  <line x1="215" y1="214" x2="115" y2="244" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="70" y="248" width="90" height="36" rx="12" fill="#E3F7F4"/>
+  <text x="115.0" y="270.9" font-size="14" font-weight="700" fill="#12A594" text-anchor="middle">標本1</text>
+  <line x1="115" y1="286" x2="115" y2="310" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="70" y="314" width="90" height="40" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="115" y="340" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">木1</text>
+  <line x1="115" y1="356" x2="175" y2="380" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="215" y1="214" x2="210" y2="244" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="165" y="248" width="90" height="36" rx="12" fill="#E3F7F4"/>
+  <text x="210.0" y="270.9" font-size="14" font-weight="700" fill="#12A594" text-anchor="middle">標本2</text>
+  <line x1="210" y1="286" x2="210" y2="310" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="165" y="314" width="90" height="40" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="210" y="340" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">木2</text>
+  <line x1="210" y1="356" x2="215" y2="380" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="215" y1="214" x2="305" y2="244" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="260" y="248" width="90" height="36" rx="12" fill="#E3F7F4"/>
+  <text x="305.0" y="270.9" font-size="14" font-weight="700" fill="#12A594" text-anchor="middle">標本3</text>
+  <line x1="305" y1="286" x2="305" y2="310" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="260" y="314" width="90" height="40" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="305" y="340" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">木3</text>
+  <line x1="305" y1="356" x2="255" y2="380" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="120" y="384" width="190" height="40" rx="12" fill="#12A594"/>
+  <text x="215.0" y="409.25" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">多数決・平均</text>
+  <text x="215" y="446" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">例：ランダムフォレスト</text>
+  <g filter="url(#shadow)"><rect x="410" y="96" width="350" height="362" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="96" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="440" cy="134" r="16" fill="#4F5BD5"/>
+  <text x="440" y="140" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="466" y="132" font-size="18" font-weight="800" fill="#1F2A5C">ブースティング</text>
+  <text x="466" y="152" font-size="14" fill="#6B7280">順番に学んで、間違いを補う</text>
+  <rect x="440" y="172" width="110" height="40" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="495" y="198" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">モデル1</text>
+  <line x1="495" y1="214" x2="495" y2="236" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="570" y="224" font-size="14" font-weight="700" fill="#F2645A">間違えたデータを重視</text>
+  <rect x="440" y="242" width="110" height="40" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="495" y="268" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">モデル2</text>
+  <line x1="495" y1="284" x2="495" y2="306" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="570" y="294" font-size="14" font-weight="700" fill="#F2645A">間違えたデータを重視</text>
+  <rect x="440" y="312" width="110" height="40" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="495" y="338" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">モデル3</text>
+  <path d="M495 354 L495 380" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="430" y="384" width="230" height="40" rx="12" fill="#4F5BD5"/>
+  <text x="545.0" y="409.25" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">重み付きで足し合わせ</text>
+  <text x="585" y="446" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">例：AdaBoost・勾配ブースティング</text>
+  <rect x="40" y="472" width="720" height="74" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="502" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">バギング＝並列・ばらつき（バリアンス）を減らす</text>
+  <text x="400" y="528" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">ブースティング＝逐次・かたより（バイアス）を減らす</text>
+</svg>

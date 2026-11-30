@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">自己回帰モデル（AR）とベクトル自己回帰モデル（VAR）</title>
+  <desc id="d">左は自己回帰モデル。1本の時系列で、今の値（t）を先月（t−1）と先々月（t−2）の自分自身の値の重み付きの和と定数とノイズで表す。右はベクトル自己回帰モデル。広告費と売上のように複数の時系列を同時に扱い、それぞれの今の値を、自分と相手の両方の過去の値で表す。矢印は過去から今への影響。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">時系列の回帰：過去の値から今を予測する</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="350" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="350" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="134" r="16" fill="#12A594"/>
+  <text x="70" y="140" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="132" font-size="18" font-weight="800" fill="#1F2A5C">自己回帰モデル (AR)</text>
+  <text x="96" y="152" font-size="14" fill="#6B7280">1つの系列が、自分の過去から</text>
+  <line x1="70" y1="330" x2="370" y2="330" stroke="#E3E6EF" stroke-width="2"/>
+  <polyline points="80,300 125,270 170,290 215,250 260,262 320,228" fill="none" stroke="#12A594" stroke-width="3"/>
+  <circle cx="80" cy="300" r="6" fill="#12A594"/>
+  <circle cx="125" cy="270" r="6" fill="#12A594"/>
+  <circle cx="170" cy="290" r="6" fill="#12A594"/>
+  <circle cx="215" cy="250" r="9" fill="#F5A524"/>
+  <circle cx="260" cy="262" r="9" fill="#F5A524"/>
+  <circle cx="320" cy="228" r="9" fill="#1F2A5C"/>
+  <path d="M215 240 Q270 180 312 220" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M260 252 Q290 222 310 226" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="215" y="354" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">t−2</text>
+  <text x="260" y="354" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">t−1</text>
+  <text x="320" y="354" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">t（今）</text>
+  <rect x="60" y="370" width="310" height="40" rx="10" fill="#E3F7F4"/>
+  <text x="215" y="396" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">今月 ＝ φ₁×先月 ＋ φ₂×先々月 ＋ c ＋ ノイズ</text>
+  <g filter="url(#shadow)"><rect x="410" y="96" width="350" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="96" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="440" cy="134" r="16" fill="#4F5BD5"/>
+  <text x="440" y="140" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="466" y="132" font-size="18" font-weight="800" fill="#1F2A5C">ベクトル自己回帰 (VAR)</text>
+  <text x="466" y="152" font-size="14" fill="#6B7280">複数の系列が、お互いの過去から</text>
+  <line x1="440" y1="330" x2="740" y2="330" stroke="#E3E6EF" stroke-width="2"/>
+  <polyline points="450,190 495,175 540,200 585,182" fill="none" stroke="#12A594" stroke-width="3"/>
+  <polyline points="450,290 495,300 540,270 585,280" fill="none" stroke="#4F5BD5" stroke-width="3"/>
+  <circle cx="450" cy="190" r="6" fill="#12A594"/>
+  <circle cx="450" cy="290" r="6" fill="#4F5BD5"/>
+  <circle cx="495" cy="175" r="6" fill="#12A594"/>
+  <circle cx="495" cy="300" r="6" fill="#4F5BD5"/>
+  <circle cx="540" cy="200" r="6" fill="#12A594"/>
+  <circle cx="540" cy="270" r="6" fill="#4F5BD5"/>
+  <circle cx="585" cy="182" r="9" fill="#F5A524"/>
+  <circle cx="585" cy="280" r="9" fill="#F5A524"/>
+  <circle cx="665" cy="170" r="9" fill="#1F2A5C"/>
+  <circle cx="665" cy="252" r="9" fill="#1F2A5C"/>
+  <line x1="597" y1="181" x2="651" y2="172" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="597" y1="279" x2="651" y2="254" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="594" y1="192" x2="655" y2="242" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="594" y1="270" x2="655" y2="180" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="684" y="176" font-size="14" font-weight="800" fill="#12A594">広告費</text>
+  <text x="684" y="258" font-size="14" font-weight="800" fill="#4F5BD5">売上</text>
+  <text x="585" y="354" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">t−1</text>
+  <text x="665" y="354" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">t（今）</text>
+  <rect x="430" y="370" width="310" height="40" rx="10" fill="#EEF0FF"/>
+  <text x="585" y="396" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">今の値を、全部の系列の過去の値で表す</text>
+  <rect x="40" y="440" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="468" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">どちらも時系列データの回帰。AR＝系列1本、VAR＝系列を束ねたベクトル</text>
+</svg>

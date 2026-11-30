@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第4回の全体像：教師あり学習</title>
+  <desc id="d">第4回の20語を3つのまとまりに分けた図。教師あり学習は入力と正解の組から学ぶ。1 回帰問題（数値を予測）：線形回帰、単回帰分析、重回帰分析、時系列の自己回帰モデル（AR）とベクトル自己回帰モデル（VAR）。2 分類問題（クラスを予測）：ロジスティック回帰、SVM（マージン最大化）、カーネル、カーネルトリック、多クラス分類。3 決定木とアンサンブル学習（回帰にも分類にも使える）：決定木を組み合わせるアンサンブル学習には、バギング（ランダムフォレスト）とブースティング（勾配ブースティング）がある。バギングの材料はブートストラップサンプリング。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="680" rx="24" fill="url(#bg)"/>
+<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第4回の地図：教師あり学習</text>
+  <rect x="160" y="92" width="480" height="48" rx="24" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="122" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">教師あり学習：入力と正解（ラベル）の組から学ぶ</text>
+  <path d="M400 140 L400 152 L210 152 L210 168" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M400 152 L590 152 L590 168" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="40" y="174" width="340" height="262" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="174" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="212" r="16" fill="#12A594"/>
+  <text x="70" y="218" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="210" font-size="18" font-weight="800" fill="#1F2A5C">回帰問題</text>
+  <text x="96" y="230" font-size="14" fill="#6B7280">数値を予測する（売上・気温）</text>
+  <circle cx="66" cy="251" r="4" fill="#12A594"/>
+  <text x="78" y="256" font-size="15" font-weight="700" fill="#1F2A5C">線形回帰</text>
+  <text x="364" y="256" font-size="14" fill="#6B7280" text-anchor="end">直線で予測</text>
+  <circle cx="66" cy="283" r="4" fill="#12A594"/>
+  <text x="78" y="288" font-size="15" font-weight="700" fill="#1F2A5C">単回帰分析</text>
+  <text x="364" y="288" font-size="14" fill="#6B7280" text-anchor="end">説明変数が1つ</text>
+  <circle cx="66" cy="315" r="4" fill="#12A594"/>
+  <text x="78" y="320" font-size="15" font-weight="700" fill="#1F2A5C">重回帰分析</text>
+  <text x="364" y="320" font-size="14" fill="#6B7280" text-anchor="end">説明変数が2つ以上</text>
+  <rect x="60" y="340" width="300" height="80" rx="12" fill="#E3F7F4"/>
+  <text x="76" y="364" font-size="14" font-weight="800" fill="#12A594">時系列の予測</text>
+  <text x="76" y="386" font-size="15" font-weight="700" fill="#1F2A5C">自己回帰モデル (AR)</text>
+  <text x="76" y="408" font-size="15" font-weight="700" fill="#1F2A5C">ベクトル自己回帰モデル (VAR)</text>
+  <g filter="url(#shadow)"><rect x="420" y="174" width="340" height="262" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="174" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="450" cy="212" r="16" fill="#4F5BD5"/>
+  <text x="450" y="218" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="476" y="210" font-size="18" font-weight="800" fill="#1F2A5C">分類問題</text>
+  <text x="476" y="230" font-size="14" fill="#6B7280">クラス（種類）を予測する</text>
+  <circle cx="446" cy="251" r="4" fill="#4F5BD5"/>
+  <text x="458" y="256" font-size="15" font-weight="700" fill="#1F2A5C">ロジスティック回帰</text>
+  <text x="744" y="256" font-size="14" fill="#6B7280" text-anchor="end">確率で分類</text>
+  <circle cx="446" cy="283" r="4" fill="#4F5BD5"/>
+  <text x="458" y="288" font-size="15" font-weight="700" fill="#1F2A5C">SVM</text>
+  <text x="744" y="288" font-size="14" fill="#6B7280" text-anchor="end">マージン最大化</text>
+  <circle cx="446" cy="315" r="4" fill="#4F5BD5"/>
+  <text x="458" y="320" font-size="15" font-weight="700" fill="#1F2A5C">カーネル</text>
+  <text x="744" y="320" font-size="14" fill="#6B7280" text-anchor="end">高次元の内積</text>
+  <circle cx="446" cy="347" r="4" fill="#4F5BD5"/>
+  <text x="458" y="352" font-size="15" font-weight="700" fill="#1F2A5C">カーネルトリック</text>
+  <text x="744" y="352" font-size="14" fill="#6B7280" text-anchor="end">写像を計算しない</text>
+  <rect x="440" y="372" width="300" height="48" rx="12" fill="#EEF0FF"/>
+  <text x="456" y="402" font-size="15" font-weight="700" fill="#1F2A5C">多クラス分類（3つ以上のクラス）</text>
+  <g filter="url(#shadow)"><rect x="40" y="460" width="720" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="460" width="720" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="70" cy="498" r="16" fill="#F5A524"/>
+  <text x="70" y="504" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="496" font-size="18" font-weight="800" fill="#1F2A5C">決定木とアンサンブル学習</text>
+  <text x="96" y="516" font-size="14" fill="#6B7280">回帰にも分類にも使える</text>
+  <rect x="70" y="540" width="150" height="50" rx="12" fill="#FFF5E0"/>
+  <text x="145.0" y="570.95" font-size="17" font-weight="800" fill="#F5A524" text-anchor="middle">決定木</text>
+  <line x1="222" y1="565" x2="246" y2="565" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="250" y="540" width="150" height="50" rx="12" fill="#FFF5E0"/>
+  <text x="325.0" y="570.25" font-size="15" font-weight="800" fill="#F5A524" text-anchor="middle">アンサンブル学習</text>
+  <path d="M402 555 L420 555 L420 534 L440 534" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M402 575 L420 575 L420 604 L440 604" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="446" y="512" width="294" height="44" rx="12" fill="#E3F7F4"/>
+  <text x="460" y="540" font-size="15" font-weight="800" fill="#12A594">バギング</text>
+  <text x="728" y="540" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="end">→ ランダムフォレスト</text>
+  <rect x="446" y="582" width="294" height="44" rx="12" fill="#EEF0FF"/>
+  <text x="460" y="610" font-size="15" font-weight="800" fill="#4F5BD5">ブースティング</text>
+  <text x="728" y="610" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="end">→ 勾配ブースティング</text>
+  <text x="70" y="630" font-size="14" fill="#6B7280">バギングの材料：ブートストラップサンプリング</text>
+</svg>
