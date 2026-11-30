@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AIブームの移り変わり</title>
+  <desc id="d">1950年代から2020年代までのAIへの期待の高さを波で表した図。第1次AIブーム（1950年代後半〜1960年代、探索・推論）のあと1970年代に冬の時代。第2次AIブーム（1980年代、知識表現・エキスパートシステム）のあと1990年代に再び冬。第3次AIブームは2000年代の機械学習とビッグデータから始まり、2012年のILSVRCでのディープラーニングの圧勝で本格化し、2016年のアルファ碁、2022年のChatGPTに代表される生成AIへと続く。期待の高さは概念的なもので、数値ではない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">AIブームの波：3回のブームと2回の冬</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">高さは「世の中の期待」のイメージ（数値ではない）</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="720" height="350" rx="16" fill="#FFFFFF"/></g>
+  <line x1="80" y1="380" x2="740" y2="380" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="80" y="406" font-size="14" fill="#6B7280" text-anchor="middle">1950</text>
+  <text x="162" y="406" font-size="14" fill="#6B7280" text-anchor="middle">1960</text>
+  <text x="245" y="406" font-size="14" fill="#6B7280" text-anchor="middle">1970</text>
+  <text x="328" y="406" font-size="14" fill="#6B7280" text-anchor="middle">1980</text>
+  <text x="410" y="406" font-size="14" fill="#6B7280" text-anchor="middle">1990</text>
+  <text x="492" y="406" font-size="14" fill="#6B7280" text-anchor="middle">2000</text>
+  <text x="575" y="406" font-size="14" fill="#6B7280" text-anchor="middle">2010</text>
+  <text x="658" y="406" font-size="14" fill="#6B7280" text-anchor="middle">2020</text>
+  <text x="740" y="406" font-size="14" fill="#6B7280" text-anchor="middle">2030</text>
+  <path d="M80 360 C130 360, 130 200, 179 200 C228 200, 228 345, 278 345 C328 345, 328 185, 377 185 C426 185, 426 350, 476 350 C509 350, 509 300, 542 300 C567 300, 567 210, 592 210 C608 210, 608 170, 624 170 C649 170, 649 140, 674 140 C690 140, 690 120, 707 120 L707 380 L80 380 Z" fill="#EEF0FF"/>
+  <path d="M80 360 C130 360, 130 200, 179 200 C228 200, 228 345, 278 345 C328 345, 328 185, 377 185 C426 185, 426 350, 476 350 C509 350, 509 300, 542 300 C567 300, 567 210, 592 210 C608 210, 608 170, 624 170 C649 170, 649 140, 674 140 C690 140, 690 120, 707 120" fill="none" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="114.0" y="156" width="130" height="28" rx="14" fill="#2E9BEA"/>
+  <text x="179.0" y="175" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">第1次ブーム</text>
+  <text x="179.0" y="230" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">探索・推論</text>
+  <rect x="312.0" y="141" width="130" height="28" rx="14" fill="#12A594"/>
+  <text x="377.0" y="160" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">第2次ブーム</text>
+  <text x="377.0" y="215" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">知識表現</text>
+  <text x="278.0" y="330" font-size="16" font-weight="800" fill="#6B7280" text-anchor="middle">冬</text>
+  <text x="476.0" y="335" font-size="16" font-weight="800" fill="#6B7280" text-anchor="middle">冬</text>
+  <rect x="524.75" y="118" width="130" height="28" rx="14" fill="#4F5BD5"/>
+  <text x="589.75" y="137" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">第3次ブーム</text>
+  <circle cx="592" cy="210" r="7" fill="#FFFFFF" stroke="#F5A524" stroke-width="4"/>
+  <circle cx="624" cy="170" r="7" fill="#FFFFFF" stroke="#F5A524" stroke-width="4"/>
+  <circle cx="674" cy="140" r="7" fill="#FFFFFF" stroke="#F5A524" stroke-width="4"/>
+  <text x="603.5" y="238" font-size="14" font-weight="700" fill="#1F2A5C">2012 ILSVRC</text>
+  <text x="636.5" y="198" font-size="14" font-weight="700" fill="#1F2A5C">2016 AlphaGo</text>
+  <text x="668.0" y="112" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="end">2022 ChatGPT</text>
+  <text x="509.0" y="262" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">機械学習</text>
+  <text x="509.0" y="280" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">ビッグデータ</text>
+</svg>

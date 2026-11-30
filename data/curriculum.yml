@@ -47,8 +47,8 @@ lectures:
     items: [T05, T06]
     minutes: 60
     focus: ILSVRC 2012・AlphaGo・ネオコグニトロンなど人名・年号・モデル名
-    status: planned
-    page: null
+    status: published
+    page: lectures/03-machine-learning-and-deep-learning.md
   - number: 4
     part: P2
     title: 教師あり学習（回帰・分類・アンサンブル）

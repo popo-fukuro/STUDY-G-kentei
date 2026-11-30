@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第3回の全体像：機械学習とディープラーニングの登場</title>
+  <desc id="d">第3回の12語を3つのまとまりに分けた図。1 データから学ぶ機械学習（1990年代〜2000年代）：ビッグデータ、統計的自然言語処理、スパムフィルタ、レコメンデーションエンジン、壁としての次元の呪い。2 ディープラーニングの源流：人間の神経回路、ネオコグニトロン（1979〜1980年、福島邦彦）、LeNet（1989〜1998年、ルカン）。3 第3次AIブームの爆発：ImageNetとILSVRC（2012年のAlexNetの圧勝）、アルファ碁（2016年）、生成AI（2022年のChatGPT以降）。1と2が合流して3になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第3回の地図：機械学習とディープラーニングの登場</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">12語を「データ」「脳のまね」「爆発」の3つで覚える</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="340" height="262" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="340" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="70" cy="134" r="16" fill="#2E9BEA"/>
+  <text x="70" y="140" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="132" font-size="18" font-weight="800" fill="#1F2A5C">データから学ぶ機械学習</text>
+  <text x="96" y="152" font-size="14" fill="#6B7280">1990年代〜2000年代</text>
+  <circle cx="66" cy="185" r="4" fill="#2E9BEA"/>
+  <text x="78" y="190" font-size="15" font-weight="700" fill="#1F2A5C">ビッグデータ</text>
+  <text x="364" y="190" font-size="14" fill="#6B7280" text-anchor="end">学ぶ材料が爆発</text>
+  <circle cx="66" cy="215" r="4" fill="#2E9BEA"/>
+  <text x="78" y="220" font-size="15" font-weight="700" fill="#1F2A5C">統計的自然言語処理</text>
+  <text x="364" y="220" font-size="14" fill="#6B7280" text-anchor="end">言葉を確率で</text>
+  <circle cx="66" cy="245" r="4" fill="#2E9BEA"/>
+  <text x="78" y="250" font-size="15" font-weight="700" fill="#1F2A5C">スパムフィルタ</text>
+  <text x="364" y="250" font-size="14" fill="#6B7280" text-anchor="end">迷惑メールを判定</text>
+  <circle cx="66" cy="275" r="4" fill="#2E9BEA"/>
+  <text x="78" y="280" font-size="15" font-weight="700" fill="#1F2A5C">次元の呪い</text>
+  <text x="364" y="280" font-size="14" fill="#6B7280" text-anchor="end">特徴が多いと苦しい</text>
+  <circle cx="66" cy="305" r="4" fill="#2E9BEA"/>
+  <text x="78" y="310" font-size="15" font-weight="700" fill="#1F2A5C">レコメンデーションエンジン</text>
+  <text x="78" y="340" font-size="14" fill="#6B7280">（おすすめを出す仕組み）</text>
+  <g filter="url(#shadow)"><rect x="420" y="96" width="340" height="262" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="96" width="340" height="8" rx="4" fill="#8B5CF6"/>
+  <circle cx="450" cy="134" r="16" fill="#8B5CF6"/>
+  <text x="450" y="140" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="476" y="132" font-size="18" font-weight="800" fill="#1F2A5C">ディープラーニングの源流</text>
+  <text x="476" y="152" font-size="14" fill="#6B7280">脳の仕組みをまねる</text>
+  <circle cx="446" cy="185" r="4" fill="#8B5CF6"/>
+  <text x="458" y="190" font-size="15" font-weight="700" fill="#1F2A5C">人間の神経回路</text>
+  <text x="744" y="190" font-size="14" fill="#6B7280" text-anchor="end">ニューロンとシナプス</text>
+  <circle cx="446" cy="219" r="4" fill="#8B5CF6"/>
+  <text x="458" y="224" font-size="15" font-weight="700" fill="#1F2A5C">ネオコグニトロン</text>
+  <text x="744" y="224" font-size="14" fill="#6B7280" text-anchor="end">1979〜 福島邦彦</text>
+  <circle cx="446" cy="253" r="4" fill="#8B5CF6"/>
+  <text x="458" y="258" font-size="15" font-weight="700" fill="#1F2A5C">LeNet</text>
+  <text x="744" y="258" font-size="14" fill="#6B7280" text-anchor="end">1989〜 ルカン</text>
+  <rect x="440" y="290" width="300" height="52" rx="12" fill="#F3EEFF"/>
+  <text x="590" y="312" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">S細胞・C細胞の交互の層</text>
+  <text x="590" y="332" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">→ 今のCNN（畳み込み）の原型</text>
+  <path d="M210 362 L210 382 L590 382 L590 362" stroke="#9AA2CC" stroke-width="3" fill="none"/>
+  <line x1="400" y1="382" x2="400" y2="400" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="40" y="406" width="720" height="176" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="406" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="70" cy="444" r="16" fill="#4F5BD5"/>
+  <text x="70" y="450" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="442" font-size="18" font-weight="800" fill="#1F2A5C">第3次AIブームの爆発</text>
+  <text x="96" y="462" font-size="14" fill="#6B7280">2010年代〜：データ × 計算力 × 深い層</text>
+  <rect x="70" y="484" width="210" height="80" rx="12" fill="#EEF0FF"/>
+  <text x="175" y="516" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">ImageNet・ILSVRC</text>
+  <text x="175" y="544" font-size="14" fill="#6B7280" text-anchor="middle">2012 AlexNetが圧勝</text>
+  <rect x="300" y="484" width="210" height="80" rx="12" fill="#EEF0FF"/>
+  <text x="405" y="516" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">アルファ碁 (AlphaGo)</text>
+  <text x="405" y="544" font-size="14" fill="#6B7280" text-anchor="middle">2016 イ・セドルに勝利</text>
+  <rect x="530" y="484" width="210" height="80" rx="12" fill="#EEF0FF"/>
+  <text x="635" y="516" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">生成AI</text>
+  <text x="635" y="544" font-size="14" fill="#6B7280" text-anchor="middle">2022 ChatGPT以降</text>
+</svg>

@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">識別するAIと生成するAI、生成AIの代表的な仕組み</title>
+  <desc id="d">上は識別系と生成系の比較。識別するAIは、画像を入力して「猫」というラベルを答える。生成するAIは、「猫の絵を描いて」という指示から新しい画像や文章を作る。下は生成AIの代表的な仕組みの年表。2013年VAE（変分オートエンコーダ）、2014年GAN（敵対的生成ネットワーク）、2017年Transformer、2020年ごろ拡散モデル、2022年に画像生成AIのStable DiffusionやChatGPTが公開され、一般に広まった。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">生成AI：「見分ける」から「作り出す」へ</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">学習したデータの特徴をもとに、新しい文章・画像・音声などを作るAI</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="350" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="350" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="60" y="132" font-size="17" font-weight="800" fill="#1F2A5C">識別するAI（従来）</text>
+  <rect x="60" y="160" width="90" height="70" rx="10" fill="#E6F3FD"/>
+  <text x="105" y="202" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">画像</text>
+  <line x1="156" y1="195" x2="214" y2="195" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="220.0" y="181" width="100" height="28" rx="14" fill="#2E9BEA"/>
+  <text x="270" y="200" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">「猫」</text>
+  <text x="60" y="262" font-size="14" fill="#6B7280">入力 → 答え（ラベル・数値）</text>
+  <g filter="url(#shadow)"><rect x="410" y="96" width="350" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="96" width="350" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="430" y="132" font-size="17" font-weight="800" fill="#1F2A5C">生成するAI</text>
+  <rect x="430" y="160" width="130" height="70" rx="10" fill="#F3EEFF"/>
+  <text x="495" y="190" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">「猫の絵を</text>
+  <text x="495" y="212" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">描いて」</text>
+  <line x1="566" y1="195" x2="610" y2="195" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="616" y="160" width="120" height="70" rx="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="676" y="202" font-size="14" font-weight="800" fill="#8B5CF6" text-anchor="middle">新しい画像</text>
+  <text x="430" y="262" font-size="14" fill="#6B7280">指示（プロンプト）→ 新しい作品</text>
+  <g filter="url(#shadow)"><rect x="40" y="302" width="720" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="302" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="64" y="336" font-size="17" font-weight="800" fill="#1F2A5C">生成AIを支える仕組み（くわしくは第12・13・15・18回）</text>
+  <line x1="80" y1="390" x2="730" y2="390" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <circle cx="120" cy="390" r="9" fill="#4F5BD5"/>
+  <text x="120" y="374" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2013</text>
+  <text x="120" y="420" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">VAE</text>
+  <circle cx="240" cy="390" r="9" fill="#4F5BD5"/>
+  <text x="240" y="374" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2014</text>
+  <text x="240" y="420" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">GAN</text>
+  <circle cx="370" cy="390" r="9" fill="#4F5BD5"/>
+  <text x="370" y="374" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2017</text>
+  <text x="370" y="420" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">Transformer</text>
+  <circle cx="500" cy="390" r="9" fill="#4F5BD5"/>
+  <text x="500" y="374" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2020</text>
+  <text x="500" y="420" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">拡散モデル</text>
+  <circle cx="640" cy="390" r="9" fill="#F5A524"/>
+  <text x="640" y="374" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2022</text>
+  <text x="640" y="420" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">ChatGPT・</text>
+  <text x="640" y="442" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">Stable Diffusion</text>
+  <text x="120" y="442" font-size="14" fill="#6B7280" text-anchor="middle">変分オートエンコーダ</text>
+  <text x="240" y="464" font-size="14" fill="#6B7280" text-anchor="middle">敵対的生成ネットワーク</text>
+  <text x="370" y="442" font-size="14" fill="#6B7280" text-anchor="middle">大規模言語モデルの土台</text>
+  <text x="500" y="464" font-size="14" fill="#6B7280" text-anchor="middle">DDPM・画像生成の主流</text>
+  <text x="640" y="486" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle">一般の人に広まる</text>
+</svg>

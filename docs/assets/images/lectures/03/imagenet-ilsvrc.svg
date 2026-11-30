@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ImageNetとILSVRCの関係</title>
+  <desc id="d">ImageNetは、英語の概念辞書WordNetの階層に合わせて画像を集めた大規模な画像データセット。約2万2千のカテゴリと1400万枚以上の画像があり、ラベル付けにはクラウドソーシング（Amazon Mechanical Turk）が使われた。スタンフォード大学（当初はプリンストン大学）のフェイフェイ・リーらが2009年に発表した。ILSVRCは、ImageNetから1000カテゴリ・約120万枚の学習用画像を選んで行う画像認識の競技会で、2010年から2017年まで毎年開かれた。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">ImageNet（データ）と ILSVRC（競技会）</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">「データセット」と「コンテスト」を区別するのが最大のポイント</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="400" height="316" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="400" height="8" rx="4" fill="#12A594"/>
+  <text x="64" y="134" font-size="18" font-weight="800" fill="#1F2A5C">ImageNet：画像データセット</text>
+  <line x1="240" y1="180" x2="150" y2="210" stroke="#9AA2CC" stroke-width="3"/>
+  <line x1="240" y1="180" x2="330" y2="210" stroke="#9AA2CC" stroke-width="3"/>
+  <line x1="150" y1="234" x2="100" y2="264" stroke="#9AA2CC" stroke-width="3"/>
+  <line x1="150" y1="234" x2="200" y2="264" stroke="#9AA2CC" stroke-width="3"/>
+  <rect x="200" y="154" width="80" height="28" rx="14" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="240" y="173" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">動物</text>
+  <rect x="110" y="208" width="80" height="28" rx="14" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="150" y="227" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">哺乳類</text>
+  <rect x="290" y="208" width="80" height="28" rx="14" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="330" y="227" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">鳥類</text>
+  <rect x="60" y="262" width="80" height="28" rx="14" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="100" y="281" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬</text>
+  <rect x="160" y="262" width="80" height="28" rx="14" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="200" y="281" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">猫</text>
+  <rect x="252" y="262" width="32" height="28" rx="4" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <rect x="292" y="262" width="32" height="28" rx="4" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <rect x="332" y="262" width="32" height="28" rx="4" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <rect x="372" y="262" width="32" height="28" rx="4" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="330" y="310" font-size="14" fill="#6B7280" text-anchor="middle">各カテゴリに大量の写真</text>
+  <text x="64" y="344" font-size="15" font-weight="800" fill="#12A594">約2万2千カテゴリ・1,400万枚以上</text>
+  <text x="64" y="368" font-size="14" fill="#6B7280">WordNetの階層を利用、人手でラベル付け</text>
+  <text x="64" y="392" font-size="14" fill="#6B7280">2009年発表（フェイフェイ・リーら）</text>
+  <line x1="444" y1="254" x2="470" y2="254" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="476" y="96" width="284" height="316" rx="16" fill="#FFFFFF"/></g>
+  <rect x="476" y="96" width="284" height="8" rx="4" fill="#F5A524"/>
+  <text x="496" y="134" font-size="18" font-weight="800" fill="#1F2A5C">ILSVRC：競技会</text>
+  <text x="496" y="160" font-size="14" fill="#6B7280">ImageNetの一部を使う</text>
+  <rect x="496" y="182" width="244" height="52" rx="12" fill="#FFF5E0"/>
+  <text x="516" y="215" font-size="18" font-weight="800" fill="#1F2A5C">1,000</text>
+  <text x="724" y="215" font-size="14" fill="#6B7280" text-anchor="end">カテゴリ</text>
+  <rect x="496" y="246" width="244" height="52" rx="12" fill="#FFF5E0"/>
+  <text x="516" y="279" font-size="18" font-weight="800" fill="#1F2A5C">約120万枚</text>
+  <text x="724" y="279" font-size="14" fill="#6B7280" text-anchor="end">学習用の画像</text>
+  <rect x="496" y="310" width="244" height="52" rx="12" fill="#FFF5E0"/>
+  <text x="516" y="343" font-size="18" font-weight="800" fill="#1F2A5C">2010〜2017</text>
+  <text x="724" y="343" font-size="14" fill="#6B7280" text-anchor="end">毎年開催</text>
+  <text x="496" y="392" font-size="14" font-weight="700" fill="#1F2A5C">評価：top-5誤り率など</text>
+</svg>
