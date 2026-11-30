@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ILSVRCの分類部門の優勝チームのtop-5誤り率の推移</title>
+  <desc id="d">棒グラフ。2010年28.2%、2011年25.8%（どちらも従来の手法）。2012年はディープラーニングのAlexNet（チーム名SuperVision）が15.3%で優勝し、2位の26.2%を10ポイント以上引き離した。2014年GoogLeNet 6.7%、2015年ResNet 3.57%で人間の誤り率の目安約5%を下回った。最後の開催の2017年はSENetが2.25%。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">ILSVRC：2012年を境に誤り率が急降下</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">分類部門の優勝チームのtop-5誤り率（低いほど良い）</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="720" height="380" rx="16" fill="#FFFFFF"/></g>
+  <line x1="110" y1="420" x2="740" y2="420" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="100" y="425.0" font-size="14" fill="#6B7280" text-anchor="end">0%</text>
+  <line x1="110" y1="323" x2="740" y2="323" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="100" y="328.33333333333337" font-size="14" fill="#6B7280" text-anchor="end">10%</text>
+  <line x1="110" y1="227" x2="740" y2="227" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="100" y="231.66666666666669" font-size="14" fill="#6B7280" text-anchor="end">20%</text>
+  <line x1="110" y1="130" x2="740" y2="130" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="100" y="135.0" font-size="14" fill="#6B7280" text-anchor="end">30%</text>
+  <rect x="134" y="147.4" width="64" height="272.6" rx="8" fill="#C3C8DA"/>
+  <text x="166.0" y="139.40000000000003" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">28.2%</text>
+  <text x="166.0" y="442" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">2010</text>
+  <text x="166.0" y="462" font-size="14" fill="#6B7280" text-anchor="middle">従来手法</text>
+  <rect x="237" y="170.6" width="64" height="249.4" rx="8" fill="#C3C8DA"/>
+  <text x="269.0" y="162.6" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">25.8%</text>
+  <text x="269.0" y="442" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">2011</text>
+  <text x="269.0" y="462" font-size="14" fill="#6B7280" text-anchor="middle">従来手法</text>
+  <rect x="340" y="272.1" width="64" height="147.9" rx="8" fill="#F5A524"/>
+  <text x="372.0" y="264.1" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">15.3%</text>
+  <text x="372.0" y="442" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">2012</text>
+  <text x="372.0" y="462" font-size="14" fill="#6B7280" text-anchor="middle">AlexNet</text>
+  <rect x="443" y="355.2" width="64" height="64.8" rx="8" fill="#4F5BD5"/>
+  <text x="475.0" y="347.23333333333335" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">6.7%</text>
+  <text x="475.0" y="442" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">2014</text>
+  <text x="475.0" y="462" font-size="14" fill="#6B7280" text-anchor="middle">GoogLeNet</text>
+  <rect x="546" y="385.5" width="64" height="34.5" rx="8" fill="#4F5BD5"/>
+  <text x="578.0" y="361.6666666666667" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">3.57%</text>
+  <text x="578.0" y="442" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">2015</text>
+  <text x="578.0" y="462" font-size="14" fill="#6B7280" text-anchor="middle">ResNet</text>
+  <rect x="649" y="398.2" width="64" height="21.8" rx="8" fill="#4F5BD5"/>
+  <text x="681.0" y="361.6666666666667" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2.25%</text>
+  <text x="681.0" y="442" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">2017</text>
+  <text x="681.0" y="462" font-size="14" fill="#6B7280" text-anchor="middle">SENet</text>
+  <line x1="110" y1="372" x2="740" y2="372" stroke="#F2645A" stroke-width="3" stroke-dasharray="8 6"/>
+  <line x1="560" y1="200" x2="600" y2="200" stroke="#F2645A" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="610" y="205" font-size="14" font-weight="800" fill="#F2645A">人間の目安 約5%</text>
+  <line x1="334" y1="167" x2="410" y2="167" stroke="#1F2A5C" stroke-width="2" stroke-dasharray="4 4"/>
+  <text x="416" y="171.73333333333335" font-size="14" font-weight="700" fill="#1F2A5C">2位は26.2%</text>
+</svg>

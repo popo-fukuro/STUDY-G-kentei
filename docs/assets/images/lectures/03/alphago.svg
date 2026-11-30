@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">アルファ碁の仕組みと歩み</title>
+  <desc id="d">上はアルファ碁の仕組み。盤面を入力し、次の一手の候補をしぼるポリシーネットワークと、盤面の勝ちやすさを評価するバリューネットワークという2つのディープニューラルネットワークを、モンテカルロ木探索と組み合わせて手を選ぶ。最初は人間の棋譜で教師あり学習をし、自分自身との対局で強化学習をした。下は歩み。2015年10月にヨーロッパ王者ファン・フイに5勝0敗、2016年3月にイ・セドルに4勝1敗、2017年5月に柯潔に3勝0敗（AlphaGo Master）。2017年10月に人間の棋譜を使わず自己対局だけで学ぶAlphaGo Zeroを発表し、その後チェス・将棋にも対応したAlphaZeroへ発展した。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">アルファ碁 (AlphaGo)：深層学習 × 探索 × 強化学習</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">Google DeepMind（デミス・ハサビスらが創業。論文の筆頭著者はデビッド・シルバー）</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="720" height="210" rx="16" fill="#FFFFFF"/></g>
+  <rect x="60" y="150" width="110" height="110" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <line x1="82" y1="150" x2="82" y2="260" stroke="#F5A524" stroke-width="1"/>
+  <line x1="60" y1="172" x2="170" y2="172" stroke="#F5A524" stroke-width="1"/>
+  <line x1="104" y1="150" x2="104" y2="260" stroke="#F5A524" stroke-width="1"/>
+  <line x1="60" y1="194" x2="170" y2="194" stroke="#F5A524" stroke-width="1"/>
+  <line x1="126" y1="150" x2="126" y2="260" stroke="#F5A524" stroke-width="1"/>
+  <line x1="60" y1="216" x2="170" y2="216" stroke="#F5A524" stroke-width="1"/>
+  <line x1="148" y1="150" x2="148" y2="260" stroke="#F5A524" stroke-width="1"/>
+  <line x1="60" y1="238" x2="170" y2="238" stroke="#F5A524" stroke-width="1"/>
+  <circle cx="82" cy="172" r="8" fill="#1F2A5C" stroke="#1F2A5C" stroke-width="1.5"/>
+  <circle cx="104" cy="194" r="8" fill="#FFFFFF" stroke="#1F2A5C" stroke-width="1.5"/>
+  <circle cx="126" cy="194" r="8" fill="#1F2A5C" stroke="#1F2A5C" stroke-width="1.5"/>
+  <circle cx="104" cy="216" r="8" fill="#1F2A5C" stroke="#1F2A5C" stroke-width="1.5"/>
+  <circle cx="148" cy="238" r="8" fill="#FFFFFF" stroke="#1F2A5C" stroke-width="1.5"/>
+  <text x="115" y="286" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">盤面</text>
+  <line x1="174" y1="175" x2="214" y2="160" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="174" y1="235" x2="214" y2="250" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="220" y="128" width="230" height="60" rx="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="335" y="154" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ポリシーネットワーク</text>
+  <text x="335" y="176" font-size="14" fill="#6B7280" text-anchor="middle">次の一手の候補をしぼる</text>
+  <rect x="220" y="222" width="230" height="60" rx="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="335" y="248" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">バリューネットワーク</text>
+  <text x="335" y="270" font-size="14" fill="#6B7280" text-anchor="middle">盤面の勝ちやすさを評価</text>
+  <line x1="454" y1="158" x2="496" y2="190" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="454" y1="252" x2="496" y2="220" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="500" y="160" width="160" height="90" rx="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="580" y="194" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">モンテカルロ</text>
+  <text x="580" y="216" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">木探索</text>
+  <text x="580" y="238" font-size="14" fill="#6B7280" text-anchor="middle">（第2回）</text>
+  <line x1="664" y1="205" x2="700" y2="205" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="700.0" y="191" width="48" height="28" rx="14" fill="#4F5BD5"/>
+  <text x="724" y="210" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">一手</text>
+  <g filter="url(#shadow)"><rect x="40" y="322" width="720" height="180" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="322" width="720" height="8" rx="4" fill="#F5A524"/>
+  <text x="64" y="356" font-size="17" font-weight="800" fill="#1F2A5C">歩み（年・相手・結果はセットで）</text>
+  <line x1="90" y1="400" x2="720" y2="400" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <circle cx="120" cy="400" r="9" fill="#F5A524"/>
+  <text x="120" y="384" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2015.10</text>
+  <text x="120" y="430" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">ファン・フイ</text>
+  <text x="120" y="452" font-size="14" fill="#6B7280" text-anchor="middle">5勝0敗</text>
+  <circle cx="275" cy="400" r="9" fill="#F2645A"/>
+  <text x="275" y="384" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2016.3</text>
+  <text x="275" y="430" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">イ・セドル</text>
+  <text x="275" y="452" font-size="14" fill="#6B7280" text-anchor="middle">4勝1敗</text>
+  <circle cx="430" cy="400" r="9" fill="#F5A524"/>
+  <text x="430" y="384" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2017.5</text>
+  <text x="430" y="430" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">柯潔（Master）</text>
+  <text x="430" y="452" font-size="14" fill="#6B7280" text-anchor="middle">3勝0敗</text>
+  <circle cx="600" cy="400" r="9" fill="#4F5BD5"/>
+  <text x="600" y="384" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2017.10</text>
+  <text x="600" y="430" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">AlphaGo Zero</text>
+  <text x="600" y="452" font-size="14" fill="#6B7280" text-anchor="middle">自己対局だけ</text>
+  <text x="64" y="486" font-size="14" fill="#6B7280">→ その後、チェス・将棋もこなす AlphaZero へ</text>
+</svg>

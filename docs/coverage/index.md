@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">42</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">8%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">54</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">11%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:8%"><span></span></div>
+<div class="g-progress" style="--p:11%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -33,7 +33,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 大項目 | 項目 | 語数 | 学習済み | 網羅率 |
 |---|:-:|:-:|:-:|:-:|
 | 人工知能とは（技術分野） | 2 | 18 | 18 | 100% |
-| 人工知能をめぐる動向（技術分野） | 4 | 36 | 24 | 67% |
+| 人工知能をめぐる動向（技術分野） | 4 | 36 | 36 | 100% |
 | 機械学習の概要（技術分野） | 4 | 62 | 0 | 0% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 0 | 0% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 0 | 0% |
@@ -98,18 +98,18 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | 東ロボくん | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
 |  | マイシン (MYCIN) | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
 |  | ワトソン | [第2回](../lectures/02-search-and-knowledge.md) | ✅ |  |
-| `T05` 機械学習 | 次元の呪い | 第3回 | ⬜ |  |
-|  | スパムフィルタ | 第3回 | ⬜ |  |
-|  | ビッグデータ | 第3回 | ⬜ |  |
-|  | レコメンデーションエンジン | 第3回 | ⬜ |  |
-|  | 統計的自然言語処理 | 第3回 | ⬜ |  |
-| `T06` ディープラーニング | ImageNet | 第3回 | ⬜ |  |
-|  | ILSVRC | 第3回 | ⬜ |  |
-|  | LeNet | 第3回 | ⬜ |  |
-|  | アルファ碁 (AlphaGo) | 第3回 | ⬜ |  |
-|  | 人間の神経回路 | 第3回 | ⬜ |  |
-|  | ネオコグニトロン | 第3回 | ⬜ |  |
-|  | 生成AI | 第3回 | ⬜ |  |
+| `T05` 機械学習 | 次元の呪い | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | スパムフィルタ | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | ビッグデータ | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | レコメンデーションエンジン | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | 統計的自然言語処理 | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+| `T06` ディープラーニング | ImageNet | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | ILSVRC | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | LeNet | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | アルファ碁 (AlphaGo) | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | 人間の神経回路 | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | ネオコグニトロン | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
+|  | 生成AI | [第3回](../lectures/03-machine-learning-and-deep-learning.md) | ✅ |  |
 
 ### 機械学習の概要
 

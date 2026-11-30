@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">レコメンデーションエンジンの考え方</title>
+  <desc id="d">利用者と商品の表で、おすすめを決める例。Aさんは本1・本2・本3を買った。Bさんは本1・本2を買った。好みが似ているので、Aさんが買っていてBさんがまだ買っていない本3をBさんにすすめる（協調フィルタリング）。もう1つの方法は、商品の中身（ジャンルや作者）が似たものをすすめるコンテンツベースフィルタリング。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">レコメンデーションエンジン：「あなたへのおすすめ」の正体</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">購買や閲覧の記録から、その人が好みそうなものを予測して出す</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="430" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="430" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="64" y="134" font-size="17" font-weight="800" fill="#1F2A5C">購買の記録（○＝買った）</text>
+  <text x="187.0" y="178" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">本1</text>
+  <text x="261.0" y="178" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">本2</text>
+  <text x="335.0" y="178" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">本3</text>
+  <text x="409.0" y="178" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">本4</text>
+  <rect x="60" y="196" width="390" height="48" rx="10" fill="#E3F7F4"/>
+  <text x="76" y="226" font-size="15" font-weight="800" fill="#1F2A5C">Aさん</text>
+  <circle cx="187.0" cy="220" r="12" fill="none" stroke="#4F5BD5" stroke-width="3"/>
+  <circle cx="261.0" cy="220" r="12" fill="none" stroke="#4F5BD5" stroke-width="3"/>
+  <circle cx="335.0" cy="220" r="12" fill="none" stroke="#4F5BD5" stroke-width="3"/>
+  <rect x="60" y="252" width="390" height="48" rx="10" fill="#E3F7F4"/>
+  <text x="76" y="282" font-size="15" font-weight="800" fill="#1F2A5C">Bさん</text>
+  <circle cx="187.0" cy="276" r="12" fill="none" stroke="#4F5BD5" stroke-width="3"/>
+  <circle cx="261.0" cy="276" r="12" fill="none" stroke="#4F5BD5" stroke-width="3"/>
+  <circle cx="335.0" cy="276" r="16" fill="#F5A524"/>
+  <text x="335.0" y="282" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">?</text>
+  <rect x="60" y="308" width="390" height="48" rx="10" fill="#FFFFFF"/>
+  <text x="76" y="338" font-size="15" font-weight="800" fill="#1F2A5C">Cさん</text>
+  <circle cx="409.0" cy="332" r="12" fill="none" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="64" y="390" font-size="15" font-weight="800" fill="#12A594">AさんとBさんは好みが似ている</text>
+  <text x="64" y="412" font-size="15" font-weight="700" fill="#1F2A5C">→ Aさんが買った本3をBさんにすすめる</text>
+  <g filter="url(#shadow)"><rect x="490" y="96" width="270" height="158" rx="16" fill="#FFFFFF"/></g>
+  <rect x="490" y="96" width="270" height="8" rx="4" fill="#12A594"/>
+  <text x="510" y="132" font-size="17" font-weight="800" fill="#1F2A5C">協調フィルタリング</text>
+  <text x="510" y="160" font-size="14" font-weight="700" fill="#1F2A5C">似た利用者・似た買われ方</text>
+  <text x="510" y="182" font-size="14" font-weight="700" fill="#1F2A5C">から推す（左の図）</text>
+  <text x="510" y="210" font-size="14" fill="#6B7280">例：この商品を買った人は</text>
+  <text x="510" y="232" font-size="14" fill="#6B7280">こんな商品も買っています</text>
+  <g filter="url(#shadow)"><rect x="490" y="268" width="270" height="158" rx="16" fill="#FFFFFF"/></g>
+  <rect x="490" y="268" width="270" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="510" y="304" font-size="17" font-weight="800" fill="#1F2A5C">コンテンツベース</text>
+  <text x="510" y="332" font-size="14" font-weight="700" fill="#1F2A5C">商品の中身（ジャンル・</text>
+  <text x="510" y="354" font-size="14" font-weight="700" fill="#1F2A5C">作者など）が似たものを推す</text>
+  <text x="510" y="382" font-size="14" fill="#6B7280">例：SF小説を読んだ人に</text>
+  <text x="510" y="404" font-size="14" fill="#6B7280">別のSF小説</text>
+  <text x="400" y="452" font-size="14" fill="#6B7280" text-anchor="middle">くわしい手法（協調フィルタリング・コールドスタート問題）は第5回</text>
+</svg>

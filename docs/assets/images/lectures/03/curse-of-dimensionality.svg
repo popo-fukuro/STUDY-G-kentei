@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">次元の呪い：次元が増えるとマス目が爆発する</title>
+  <desc id="d">1目盛りを10に区切ってデータを集める例。1次元（特徴が1つ）なら10マス、2次元なら10×10で100マス、3次元なら1000マス。d次元では10のd乗マスになり、100次元では10の100乗マスになる。マス目を埋めるのに必要なデータは指数関数的に増え、データはすかすかになる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">次元の呪い：特徴を1つ増やすと、必要なデータは10倍</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">1つの目盛りを10等分して、全部のマス目にデータを置きたいとする</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="220" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="220" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="150" y="132" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">1次元</text>
+  <text x="150" y="154" font-size="14" fill="#6B7280" text-anchor="middle">特徴1つ（例：身長）</text>
+  <rect x="60" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <rect x="78" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <rect x="96" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <rect x="114" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <rect x="132" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <rect x="150" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <rect x="168" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <rect x="186" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <rect x="204" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <rect x="222" y="220" width="16" height="16" rx="3" fill="#2E9BEA" opacity="0.85"/>
+  <text x="150" y="316" font-size="20" font-weight="800" fill="#2E9BEA" text-anchor="middle">10 マス</text>
+  <g filter="url(#shadow)"><rect x="290" y="96" width="220" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="290" y="96" width="220" height="8" rx="4" fill="#12A594"/>
+  <text x="400" y="132" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">2次元</text>
+  <text x="400" y="154" font-size="14" fill="#6B7280" text-anchor="middle">＋体重</text>
+  <rect x="340" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="340" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="340" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="340" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="340" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="340" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="340" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="340" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="340" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="340" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="352" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="364" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="376" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="388" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="400" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="412" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="424" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="436" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="170" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="182" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="194" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="206" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="218" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="230" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="242" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="254" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="266" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <rect x="448" y="278" width="10" height="10" rx="2" fill="#12A594" opacity="0.8"/>
+  <text x="400" y="316" font-size="20" font-weight="800" fill="#12A594" text-anchor="middle">100 マス</text>
+  <g filter="url(#shadow)"><rect x="540" y="96" width="220" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="540" y="96" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="650" y="132" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">3次元</text>
+  <text x="650" y="154" font-size="14" fill="#6B7280" text-anchor="middle">＋年齢</text>
+  <polygon points="650,183 702,209.0 650,235 598,209.0" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <polygon points="598,209.0 650,235 650,287 598,261.0" fill="#C9CEF5" stroke="#4F5BD5" stroke-width="2"/>
+  <polygon points="650,235 702,209.0 702,261.0 650,287" fill="#DDE0FA" stroke="#4F5BD5" stroke-width="2"/>
+  <line x1="611.0" y1="215.5" x2="611.0" y2="267.5" stroke="#4F5BD5" stroke-width="1" opacity="0.5"/>
+  <line x1="663.0" y1="228.5" x2="663.0" y2="280.5" stroke="#4F5BD5" stroke-width="1" opacity="0.5"/>
+  <line x1="624.0" y1="222.0" x2="624.0" y2="274.0" stroke="#4F5BD5" stroke-width="1" opacity="0.5"/>
+  <line x1="676.0" y1="222.0" x2="676.0" y2="274.0" stroke="#4F5BD5" stroke-width="1" opacity="0.5"/>
+  <line x1="637.0" y1="228.5" x2="637.0" y2="280.5" stroke="#4F5BD5" stroke-width="1" opacity="0.5"/>
+  <line x1="689.0" y1="215.5" x2="689.0" y2="267.5" stroke="#4F5BD5" stroke-width="1" opacity="0.5"/>
+  <text x="650" y="316" font-size="20" font-weight="800" fill="#4F5BD5" text-anchor="middle">1,000 マス</text>
+  <line x1="262" y1="230" x2="286" y2="230" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <line x1="512" y1="230" x2="536" y2="230" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="40" y="366" width="720" height="84" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="366" width="720" height="8" rx="4" fill="#F5A524"/>
+  <text x="64" y="404" font-size="18" font-weight="800" fill="#1F2A5C">d 次元なら 10<tspan dy="-8" font-size="13">d</tspan><tspan dy="8"> マス。100次元なら 10</tspan><tspan dy="-8" font-size="13">100</tspan><tspan dy="8"> マス</tspan></text>
+  <text x="64" y="430" font-size="15" fill="#2B2F3A">→ データがすかすかになり、似たデータを見つけにくくなる＝学習が難しくなる</text>
+</svg>
