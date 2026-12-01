@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 668" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第5回の全体像：教師なし学習</title>
+  <desc id="d">第5回の14語を3つのまとまりに分けた図。教師なし学習は正解のないデータから構造を見つける。1 クラスタリング（似たもの同士をグループに分ける）：k-means法（k個に分ける、非階層型）、ウォード法（近い順にまとめる、階層型）、デンドログラム（まとめ方の樹形図）。2 次元削減（たくさんの特徴量を少しにまとめる）：主成分分析（PCA）、特異値分解（SVD）、多次元尺度構成法（MDS）は線形、t-SNEは非線形で可視化向き。3 応用：トピックモデルの代表が潜在的ディリクレ配分法（LDA）で、文書を話題の混ぜ合わせとみなす。推薦システムには協調フィルタリングとコンテンツベースフィルタリングがあり、課題としてコールドスタート問題がある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="668" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第5回の地図：教師なし学習</text>
+  <rect x="150" y="88" width="500" height="48" rx="24" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="118" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">教師なし学習：正解のないデータから構造を見つける</text>
+  <path d="M400 136 L400 150 L210 150 L210 164" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M400 150 L590 150 L590 164" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="40" y="170" width="340" height="232" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="170" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="208" r="16" fill="#12A594"/>
+  <text x="70" y="213.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="206" font-size="18" font-weight="800" fill="#1F2A5C">クラスタリング</text>
+  <text x="96" y="226" font-size="14" fill="#6B7280">似たもの同士をグループに分ける</text>
+  <circle cx="66" cy="251" r="4" fill="#12A594"/>
+  <text x="78" y="256" font-size="15" font-weight="700" fill="#1F2A5C">k-means法</text>
+  <text x="364" y="256" font-size="14" fill="#6B7280" text-anchor="end">k個に分ける</text>
+  <circle cx="66" cy="283" r="4" fill="#12A594"/>
+  <text x="78" y="288" font-size="15" font-weight="700" fill="#1F2A5C">ウォード法</text>
+  <text x="364" y="288" font-size="14" fill="#6B7280" text-anchor="end">近い順にまとめる</text>
+  <circle cx="66" cy="315" r="4" fill="#12A594"/>
+  <text x="78" y="320" font-size="15" font-weight="700" fill="#1F2A5C">デンドログラム</text>
+  <text x="364" y="320" font-size="14" fill="#6B7280" text-anchor="end">まとめ方の樹形図</text>
+  <rect x="60" y="342" width="300" height="44" rx="12" fill="#E3F7F4"/>
+  <text x="210" y="370" font-size="14" font-weight="700" fill="#12A594" text-anchor="middle">非階層型 ／ 階層型 の2タイプ</text>
+  <g filter="url(#shadow)"><rect x="420" y="170" width="340" height="232" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="170" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="450" cy="208" r="16" fill="#4F5BD5"/>
+  <text x="450" y="213.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="476" y="206" font-size="18" font-weight="800" fill="#1F2A5C">次元削減</text>
+  <text x="476" y="226" font-size="14" fill="#6B7280">たくさんの特徴量を少しにまとめる</text>
+  <circle cx="446" cy="251" r="4" fill="#4F5BD5"/>
+  <text x="458" y="256" font-size="15" font-weight="700" fill="#1F2A5C">主成分分析 (PCA)</text>
+  <text x="744" y="256" font-size="14" fill="#6B7280" text-anchor="end">分散が大きい方向</text>
+  <circle cx="446" cy="283" r="4" fill="#4F5BD5"/>
+  <text x="458" y="288" font-size="15" font-weight="700" fill="#1F2A5C">特異値分解 (SVD)</text>
+  <text x="744" y="288" font-size="14" fill="#6B7280" text-anchor="end">行列を3つに分解</text>
+  <circle cx="446" cy="315" r="4" fill="#4F5BD5"/>
+  <text x="458" y="320" font-size="15" font-weight="700" fill="#1F2A5C">多次元尺度構成法 (MDS)</text>
+  <text x="744" y="320" font-size="14" fill="#6B7280" text-anchor="end">距離を保つ</text>
+  <circle cx="446" cy="347" r="4" fill="#4F5BD5"/>
+  <text x="458" y="352" font-size="15" font-weight="700" fill="#1F2A5C">t-SNE</text>
+  <text x="744" y="352" font-size="14" fill="#6B7280" text-anchor="end">近所を保って可視化</text>
+  <text x="458" y="384" font-size="14" font-weight="700" fill="#4F5BD5">線形：PCA・SVD・MDS ／ 非線形：t-SNE</text>
+  <g filter="url(#shadow)"><rect x="40" y="424" width="720" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="424" width="720" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="70" cy="462" r="16" fill="#F5A524"/>
+  <text x="70" y="467.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="460" font-size="18" font-weight="800" fill="#1F2A5C">教師なし学習の応用：文書の話題と推薦</text>
+  <text x="96" y="480" font-size="14" fill="#6B7280">正解ラベルなしで、データの裏にある構造を使う</text>
+  <rect x="64" y="500" width="300" height="120" rx="12" fill="#FFF5E0"/>
+  <text x="80" y="528" font-size="15" font-weight="800" fill="#F5A524">トピックモデル</text>
+  <text x="80" y="556" font-size="15" font-weight="700" fill="#1F2A5C">潜在的ディリクレ配分法 (LDA)</text>
+  <text x="80" y="582" font-size="14" fill="#2B2F3A">文書＝話題（トピック）の</text>
+  <text x="80" y="604" font-size="14" fill="#2B2F3A">混ぜ合わせとみなす</text>
+  <rect x="388" y="500" width="348" height="120" rx="12" fill="#FFF5E0"/>
+  <text x="404" y="528" font-size="15" font-weight="800" fill="#F5A524">推薦システム（レコメンデーション）</text>
+  <text x="404" y="554" font-size="15" font-weight="700" fill="#1F2A5C">協調フィルタリング</text>
+  <text x="404" y="578" font-size="15" font-weight="700" fill="#1F2A5C">コンテンツベースフィルタリング</text>
+  <text x="404" y="604" font-size="15" font-weight="700" fill="#2B2F3A">課題：コールドスタート問題</text>
+</svg>

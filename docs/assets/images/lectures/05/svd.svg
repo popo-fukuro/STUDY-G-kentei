@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 516" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">特異値分解（SVD）</title>
+  <desc id="d">上は、元の行列A（例：利用者×商品）が、U（行の特徴）、Σ（特異値を大きい順に対角に並べた行列）、Vの転置（列の特徴）の3つの行列の積に分解される様子。Σの中の丸の大きさが特異値の大きさを表す。下は、大きい特異値だけを残して小さい成分を0にする低ランク近似の説明。少ない数字で元の行列をほぼ再現でき、データの圧縮・ノイズの除去、推薦（評価行列の穴埋め）、LSA（単語×文書の行列）に使われる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="516" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">特異値分解：どんな行列も3つの行列の積に分ける</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="720" height="236" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <rect x="70" y="120" width="140" height="110" rx="8" fill="#EEF0FF"/>
+  <line x1="98.0" y1="120" x2="98.0" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="126.0" y1="120" x2="126.0" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="154.0" y1="120" x2="154.0" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="182.0" y1="120" x2="182.0" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="70" y1="147.5" x2="210" y2="147.5" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="70" y1="175.0" x2="210" y2="175.0" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="70" y1="202.5" x2="210" y2="202.5" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="140" y="184" font-size="26" font-weight="800" fill="#4F5BD5" text-anchor="middle">A</text>
+  <text x="232" y="184" font-size="28" font-weight="800" fill="#1F2A5C" text-anchor="middle">=</text>
+  <rect x="256" y="120" width="110" height="110" rx="8" fill="#E3F7F4"/>
+  <line x1="283.5" y1="120" x2="283.5" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="311.0" y1="120" x2="311.0" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="338.5" y1="120" x2="338.5" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="256" y1="147.5" x2="366" y2="147.5" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="256" y1="175.0" x2="366" y2="175.0" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="256" y1="202.5" x2="366" y2="202.5" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="311" y="184" font-size="26" font-weight="800" fill="#12A594" text-anchor="middle">U</text>
+  <text x="382" y="184" font-size="24" font-weight="800" fill="#1F2A5C" text-anchor="middle">×</text>
+  <rect x="398" y="120" width="110" height="110" rx="8" fill="#FFF5E0"/>
+  <circle cx="412.0" cy="134.0" r="12" fill="#F5A524"/>
+  <circle cx="439.5" cy="161.5" r="9" fill="#F5A524"/>
+  <circle cx="467.0" cy="189.0" r="6" fill="#F5A524"/>
+  <circle cx="494.5" cy="216.5" r="3" fill="#F5A524"/>
+  <text x="524" y="184" font-size="24" font-weight="800" fill="#1F2A5C" text-anchor="middle">×</text>
+  <rect x="540" y="120" width="140" height="110" rx="8" fill="#E3F7F4"/>
+  <line x1="568.0" y1="120" x2="568.0" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="596.0" y1="120" x2="596.0" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="624.0" y1="120" x2="624.0" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="652.0" y1="120" x2="652.0" y2="230" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="540" y1="147.5" x2="680" y2="147.5" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="540" y1="175.0" x2="680" y2="175.0" stroke="#FFFFFF" stroke-width="2"/>
+  <line x1="540" y1="202.5" x2="680" y2="202.5" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="610" y="184" font-size="26" font-weight="800" fill="#12A594" text-anchor="middle">Vᵀ</text>
+  <text x="140" y="258" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">元の行列</text>
+  <text x="140" y="282" font-size="14" fill="#6B7280" text-anchor="middle">例：利用者×商品</text>
+  <text x="311" y="258" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">U</text>
+  <text x="311" y="282" font-size="14" fill="#6B7280" text-anchor="middle">行の特徴</text>
+  <text x="453" y="258" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Σ（特異値）</text>
+  <text x="453" y="282" font-size="14" fill="#6B7280" text-anchor="middle">大きい順に並ぶ</text>
+  <text x="610" y="258" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Vᵀ</text>
+  <text x="610" y="282" font-size="14" fill="#6B7280" text-anchor="middle">列の特徴</text>
+  <text x="453" y="306" font-size="14" fill="#6B7280" text-anchor="middle">（●の大きさ）</text>
+  <g filter="url(#shadow)"><rect x="40" y="346" width="720" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="346" width="720" height="8" rx="4" fill="#F5A524"/>
+  <text x="60" y="384" font-size="18" font-weight="800" fill="#1F2A5C">大きい特異値だけ残す＝低ランク近似</text>
+  <text x="60" y="410" font-size="14" fill="#2B2F3A">Σ の小さい成分を0にすると、少ない数字で元の行列をほぼ再現できる</text>
+  <rect x="64" y="430" width="216" height="44" rx="12" fill="#FFF5E0"/>
+  <text x="172" y="458" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">データの圧縮・ノイズの除去</text>
+  <rect x="292" y="430" width="216" height="44" rx="12" fill="#FFF5E0"/>
+  <text x="400" y="458" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">推薦（評価行列の穴埋め）</text>
+  <rect x="520" y="430" width="216" height="44" rx="12" fill="#FFF5E0"/>
+  <text x="628" y="458" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">LSA（単語×文書の行列）</text>
+</svg>

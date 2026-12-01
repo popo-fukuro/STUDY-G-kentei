@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 486" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">多次元尺度構成法（MDS）</title>
+  <desc id="d">左は札幌・東京・大阪・福岡の4都市の直線距離の表（おおよその値、km）。札幌と東京は830、札幌と大阪は1060、札幌と福岡は1420、東京と大阪は400、東京と福岡は890、大阪と福岡は480。右は、この距離の表だけから、距離をなるべく保つように4つの点を2次元に配置した結果で、日本地図に近い並びが復元される。ただし向き（回転や裏返し）は決まらない。MDSは、似ていなさ（距離）の表から、近いものは近く、遠いものは遠くに点を置く手法。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="486" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">多次元尺度構成法：距離の表から地図を描く</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="380" height="320" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="380" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="128" font-size="17" font-weight="800" fill="#1F2A5C">都市間の直線距離（km・概数）</text>
+  <rect x="132" y="146" width="64" height="40" rx="8" fill="#EEF0FF"/>
+  <text x="164.0" y="173" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">札幌</text>
+  <rect x="200" y="146" width="64" height="40" rx="8" fill="#EEF0FF"/>
+  <text x="232.0" y="173" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">東京</text>
+  <rect x="268" y="146" width="64" height="40" rx="8" fill="#EEF0FF"/>
+  <text x="300.0" y="173" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">大阪</text>
+  <rect x="336" y="146" width="64" height="40" rx="8" fill="#EEF0FF"/>
+  <text x="368.0" y="173" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">福岡</text>
+  <rect x="60" y="190" width="64" height="40" rx="8" fill="#EEF0FF"/>
+  <text x="92.0" y="217" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">札幌</text>
+  <rect x="132" y="190" width="64" height="40" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="164.0" y="217" font-size="14" fill="#6B7280" text-anchor="middle">—</text>
+  <rect x="200" y="190" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="232.0" y="217" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">830</text>
+  <rect x="268" y="190" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="300.0" y="217" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">1060</text>
+  <rect x="336" y="190" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="368.0" y="217" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">1420</text>
+  <rect x="60" y="234" width="64" height="40" rx="8" fill="#EEF0FF"/>
+  <text x="92.0" y="261" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">東京</text>
+  <rect x="132" y="234" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="164.0" y="261" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">830</text>
+  <rect x="200" y="234" width="64" height="40" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="232.0" y="261" font-size="14" fill="#6B7280" text-anchor="middle">—</text>
+  <rect x="268" y="234" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="300.0" y="261" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">400</text>
+  <rect x="336" y="234" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="368.0" y="261" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">890</text>
+  <rect x="60" y="278" width="64" height="40" rx="8" fill="#EEF0FF"/>
+  <text x="92.0" y="305" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">大阪</text>
+  <rect x="132" y="278" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="164.0" y="305" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">1060</text>
+  <rect x="200" y="278" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="232.0" y="305" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">400</text>
+  <rect x="268" y="278" width="64" height="40" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="300.0" y="305" font-size="14" fill="#6B7280" text-anchor="middle">—</text>
+  <rect x="336" y="278" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="368.0" y="305" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">480</text>
+  <rect x="60" y="322" width="64" height="40" rx="8" fill="#EEF0FF"/>
+  <text x="92.0" y="349" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">福岡</text>
+  <rect x="132" y="322" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="164.0" y="349" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">1420</text>
+  <rect x="200" y="322" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="232.0" y="349" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">890</text>
+  <rect x="268" y="322" width="64" height="40" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="300.0" y="349" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">480</text>
+  <rect x="336" y="322" width="64" height="40" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="368.0" y="349" font-size="14" fill="#6B7280" text-anchor="middle">—</text>
+  <text x="60" y="394" font-size="14" font-weight="700" fill="#6B7280">わかっているのは「距離」だけ</text>
+  <line x1="424" y1="240" x2="448" y2="240" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="452" y="90" width="308" height="320" rx="16" fill="#FFFFFF"/></g>
+  <rect x="452" y="90" width="308" height="8" rx="4" fill="#12A594"/>
+  <text x="472" y="128" font-size="17" font-weight="800" fill="#1F2A5C">距離を保つように配置</text>
+  <line x1="671.8" y1="155.0" x2="645.5" y2="310.9" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="645.5" y1="310.9" x2="574.4" y2="331.5" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <line x1="574.4" y1="331.5" x2="490.0" y2="355.0" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <circle cx="671.8" cy="155.0" r="9" fill="#12A594"/>
+  <text x="657.8" y="160.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="end">札幌</text>
+  <circle cx="645.5" cy="310.9" r="9" fill="#12A594"/>
+  <text x="631.5" y="315.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="end">東京</text>
+  <circle cx="574.4" cy="331.5" r="9" fill="#12A594"/>
+  <text x="574.4" y="359.5" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">大阪</text>
+  <circle cx="490.0" cy="355.0" r="9" fill="#12A594"/>
+  <text x="490.0" y="339.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">福岡</text>
+  <text x="606" y="394" font-size="13" font-weight="700" fill="#6B7280" text-anchor="middle">向き（回転・裏返し）は決まらない</text>
+  <rect x="40" y="426" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="454" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">似ていなさ（距離）の表だけから、近いものは近く・遠いものは遠くに点を置く</text>
+</svg>

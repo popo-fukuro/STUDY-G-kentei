@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 466" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">主成分分析（PCA）</title>
+  <desc id="d">左は身長と体重の散布図の例。点は右上がりの細長い形に広がっている。ばらつき（分散）が最大の方向に第1主成分の軸を、それと直交する方向に第2主成分の軸をとる。右は、点を第1主成分の軸に写して1次元にまとめた様子（体格の大きさを表す軸）。寄与率の例として、第1主成分が90%、第2主成分が10%で、第1主成分だけで情報の約9割を説明できる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="466" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">主成分分析：ばらつきが最大の方向に新しい軸をとる</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="420" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="420" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="128" font-size="17" font-weight="800" fill="#1F2A5C">身長と体重のデータ（例）</text>
+  <line x1="70" y1="370" x2="440" y2="370" stroke="#E3E6EF" stroke-width="2"/>
+  <line x1="70" y1="370" x2="70" y2="140" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="436" y="362" font-size="13" font-weight="700" fill="#6B7280" text-anchor="end">身長</text>
+  <text x="78" y="156" font-size="13" font-weight="700" fill="#6B7280">体重</text>
+  <circle cx="149.7" cy="308.3" r="6" fill="#6B7280"/>
+  <circle cx="181.1" cy="322.6" r="6" fill="#6B7280"/>
+  <circle cx="179.4" cy="279.7" r="6" fill="#6B7280"/>
+  <circle cx="210.7" cy="293.9" r="6" fill="#6B7280"/>
+  <circle cx="208.7" cy="260.4" r="6" fill="#6B7280"/>
+  <circle cx="242.7" cy="289.3" r="6" fill="#6B7280"/>
+  <circle cx="242.7" cy="259.3" r="6" fill="#6B7280"/>
+  <circle cx="265.7" cy="269.1" r="6" fill="#6B7280"/>
+  <circle cx="262.7" cy="233.9" r="6" fill="#6B7280"/>
+  <circle cx="287.6" cy="247.2" r="6" fill="#6B7280"/>
+  <circle cx="290.6" cy="222.4" r="6" fill="#6B7280"/>
+  <circle cx="321.6" cy="246.1" r="6" fill="#6B7280"/>
+  <circle cx="323.9" cy="210.1" r="6" fill="#6B7280"/>
+  <circle cx="350.3" cy="215.7" r="6" fill="#6B7280"/>
+  <circle cx="211.0" cy="314.5" r="6" fill="#6B7280"/>
+  <circle cx="307.3" cy="201.2" r="6" fill="#6B7280"/>
+  <line x1="120.1" y1="337.0" x2="388.6" y2="182.0" stroke="#4F5BD5" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <line x1="250" y1="262" x2="220.0" y2="210.0" stroke="#12A594" stroke-width="3.5" marker-end="url(#arrow)"/>
+  <text x="446" y="166" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="end">第1主成分</text>
+  <text x="214" y="196" font-size="15" font-weight="800" fill="#12A594" text-anchor="end">第2主成分</text>
+  <g filter="url(#shadow)"><rect x="480" y="90" width="280" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="480" y="90" width="280" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="500" y="128" font-size="17" font-weight="800" fill="#1F2A5C">1本の軸にまとめる</text>
+  <line x1="500" y1="176" x2="740" y2="176" stroke="#4F5BD5" stroke-width="3"/>
+  <circle cx="515.5" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="534.5" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="553.5" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="572.5" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="586.8" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="601.0" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="615.2" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="629.5" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="643.8" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="658.0" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="672.2" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="686.5" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="705.5" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="724.5" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="563.0" cy="176" r="5" fill="#6B7280"/>
+  <circle cx="696.0" cy="176" r="5" fill="#6B7280"/>
+  <text x="620" y="210" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">2次元 → 1次元（体格の大きさ）</text>
+  <text x="500" y="252" font-size="15" font-weight="800" fill="#1F2A5C">寄与率（例）</text>
+  <rect x="500" y="266" width="196" height="24" rx="6" fill="#4F5BD5"/>
+  <text x="510" y="283" font-size="13" font-weight="800" fill="#FFFFFF">第1主成分</text>
+  <text x="740" y="284" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="end">90%</text>
+  <rect x="500" y="302" width="22" height="24" rx="6" fill="#12A594"/>
+  <text x="530" y="319" font-size="13" font-weight="800" fill="#12A594">第2主成分</text>
+  <text x="740" y="320" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="end">10%</text>
+  <text x="500" y="362" font-size="14" font-weight="700" fill="#2B2F3A">第1だけで情報の約9割を説明</text>
+  <rect x="40" y="406" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="434" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">ばらつき（分散）が最大の方向を第1主成分、それと直交する方向で次に大きいのを第2主成分</text>
+</svg>

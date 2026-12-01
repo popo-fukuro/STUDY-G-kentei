@@ -114,6 +114,7 @@ nav:
           - 第3回 機械学習とディープラーニングの登場: lectures/03-machine-learning-and-deep-learning.md
       - 機械学習:
           - 第4回 教師あり学習: lectures/04-supervised-learning.md
+          - 第5回 教師なし学習: lectures/05-unsupervised-learning.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md
