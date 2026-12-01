@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 436" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">次元削減の考え方</title>
+  <desc id="d">上は、100個の特徴量（列）をもつデータを、情報をなるべく残したまま2個の特徴量に要約する様子。目的は、可視化（2次元のグラフに描く）、データの圧縮・ノイズの除去、次元の呪いをやわらげること。下は手法の2つのタイプ。線形な手法は主成分分析（PCA）、特異値分解（SVD）、多次元尺度構成法（MDS）。非線形な手法はt-SNE（ほかにUMAPなど）で、曲がった構造や近所の関係を保ち、主に可視化に使う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="436" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">次元削減：特徴量を少ない数に要約する</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="720" height="180" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="128" font-size="17" font-weight="800" fill="#1F2A5C">100個の特徴量 → 2個の特徴量</text>
+  <rect x="64" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="90" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="116" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="142" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="168" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="194" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="220" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="246" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="272" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="298" y="148" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="64" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="90" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="116" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="142" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="168" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="194" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="220" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="246" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="272" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="298" y="168" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="64" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="90" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="116" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="142" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="168" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="194" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="220" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="246" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="272" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="298" y="188" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="64" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="90" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="116" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="142" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="168" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="194" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="220" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="246" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="272" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="298" y="208" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="64" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="90" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="116" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="142" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="168" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="194" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="220" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="246" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="272" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <rect x="298" y="228" width="24" height="18" rx="3" fill="#EEF0FF"/>
+  <text x="194" y="260" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">特徴量100個（列）</text>
+  <line x1="340" y1="196" x2="400" y2="196" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="414" y="148" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <rect x="440" y="148" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <rect x="414" y="168" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <rect x="440" y="168" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <rect x="414" y="188" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <rect x="440" y="188" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <rect x="414" y="208" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <rect x="440" y="208" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <rect x="414" y="228" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <rect x="440" y="228" width="24" height="18" rx="3" fill="#4F5BD5"/>
+  <text x="439" y="260" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">2個</text>
+  <circle cx="500" cy="166" r="4" fill="#4F5BD5"/>
+  <text x="512" y="171" font-size="14" font-weight="700" fill="#2B2F3A">可視化（2次元のグラフに描く）</text>
+  <circle cx="500" cy="198" r="4" fill="#4F5BD5"/>
+  <text x="512" y="203" font-size="14" font-weight="700" fill="#2B2F3A">データの圧縮・ノイズの除去</text>
+  <circle cx="500" cy="230" r="4" fill="#4F5BD5"/>
+  <text x="512" y="235" font-size="14" font-weight="700" fill="#2B2F3A">次元の呪いをやわらげる（第3回）</text>
+  <g filter="url(#shadow)"><rect x="40" y="290" width="350" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="290" width="350" height="8" rx="4" fill="#12A594"/>
+  <text x="60" y="328" font-size="17" font-weight="800" fill="#1F2A5C">線形な手法</text>
+  <text x="60" y="356" font-size="14" font-weight="700" fill="#2B2F3A">主成分分析 (PCA)・特異値分解 (SVD)・</text>
+  <text x="60" y="378" font-size="14" font-weight="700" fill="#2B2F3A">多次元尺度構成法 (MDS)</text>
+  <text x="60" y="398" font-size="13" fill="#6B7280">軸を回して取り出す・計算が安定</text>
+  <g filter="url(#shadow)"><rect x="410" y="290" width="350" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="290" width="350" height="8" rx="4" fill="#F5A524"/>
+  <text x="430" y="328" font-size="17" font-weight="800" fill="#1F2A5C">非線形な手法</text>
+  <text x="430" y="356" font-size="14" font-weight="700" fill="#2B2F3A">t-SNE（ほかに UMAP など）</text>
+  <text x="430" y="378" font-size="14" font-weight="700" fill="#2B2F3A">曲がった構造や近所の関係を保つ</text>
+  <text x="430" y="398" font-size="13" fill="#6B7280">主に可視化に使う</text>
+</svg>

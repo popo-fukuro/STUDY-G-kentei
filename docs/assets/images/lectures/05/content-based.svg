@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 436" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">コンテンツベースフィルタリング</title>
+  <desc id="d">左はAさんの好みのプロフィールで、高く評価した映画の特徴から、SF、宇宙、アクションという特徴を作る。右は候補の映画の特徴と比べる様子。映画X（SF・宇宙・冒険）はよく似ているのですすめる。映画Y（恋愛・学園）は似ていない。映画Z（SF・時代劇）は少し似ている。コンテンツベースフィルタリングは商品の中身（ジャンル・作者・キーワード）を使い、他の利用者の記録はいらない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="436" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">コンテンツベースフィルタリング：中身が似たものをすすめる</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="300" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="300" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="60" y="128" font-size="17" font-weight="800" fill="#1F2A5C">Aさんの好み</text>
+  <text x="60" y="156" font-size="14" fill="#6B7280">高く評価した映画の特徴から作る</text>
+  <rect x="60" y="176" width="160" height="40" rx="20" fill="#E6F3FD"/>
+  <text x="140" y="202" font-size="15" font-weight="800" fill="#2E9BEA" text-anchor="middle">SF</text>
+  <rect x="60" y="228" width="160" height="40" rx="20" fill="#E6F3FD"/>
+  <text x="140" y="254" font-size="15" font-weight="800" fill="#2E9BEA" text-anchor="middle">宇宙</text>
+  <rect x="60" y="280" width="160" height="40" rx="20" fill="#E6F3FD"/>
+  <text x="140" y="306" font-size="15" font-weight="800" fill="#2E9BEA" text-anchor="middle">アクション</text>
+  <line x1="344" y1="225" x2="376" y2="225" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="380" y="90" width="380" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="380" y="90" width="380" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="400" y="128" font-size="17" font-weight="800" fill="#1F2A5C">候補の映画の特徴と比べる</text>
+  <rect x="400" y="148" width="340" height="54" rx="12" fill="#F7F8FC"/>
+  <text x="416" y="181" font-size="15" font-weight="800" fill="#1F2A5C">映画X</text>
+  <text x="476" y="181" font-size="14" font-weight="700" fill="#2B2F3A">SF・宇宙・冒険</text>
+  <text x="728" y="181" font-size="14" font-weight="800" fill="#12A594" text-anchor="end">◎ すすめる</text>
+  <rect x="400" y="214" width="340" height="54" rx="12" fill="#F7F8FC"/>
+  <text x="416" y="247" font-size="15" font-weight="800" fill="#1F2A5C">映画Y</text>
+  <text x="476" y="247" font-size="14" font-weight="700" fill="#2B2F3A">恋愛・学園</text>
+  <text x="728" y="247" font-size="14" font-weight="800" fill="#F2645A" text-anchor="end">× 似ていない</text>
+  <rect x="400" y="280" width="340" height="54" rx="12" fill="#F7F8FC"/>
+  <text x="416" y="313" font-size="15" font-weight="800" fill="#1F2A5C">映画Z</text>
+  <text x="476" y="313" font-size="14" font-weight="700" fill="#2B2F3A">SF・時代劇</text>
+  <text x="728" y="313" font-size="14" font-weight="800" fill="#2E9BEA" text-anchor="end">○ 少し似ている</text>
+  <rect x="40" y="376" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="404" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">使うのは商品の中身（ジャンル・作者・キーワード）。他の利用者の記録はいらない</text>
+</svg>

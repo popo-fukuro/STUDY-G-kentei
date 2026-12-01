@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 506" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">トピックモデルと潜在的ディリクレ配分法（LDA）</title>
+  <desc id="d">左はトピックの例。トピックは単語の出やすさの分布で、トピック1は野球・試合・優勝・選手（人が見てスポーツと名づける）、トピック2は株価・円安・企業・金利（経済）、トピック3は宇宙・実験・研究・細胞（科学）。右は文書ごとのトピックの混ぜ具合。文書A（球団の経営の記事）はトピック1が70%とトピック2が30%、文書B（宇宙ビジネスの記事）はトピック2と3が50%ずつ、文書C（スポーツ科学の記事）はトピック1が40%とトピック3が60%。1つの文書が複数のトピックをもってよい。LDAは文書ごとの混ぜ具合とトピックごとの単語を同時に推定し、トピックの名前は人がつける。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="506" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">トピックモデル：文書は話題（トピック）の混ぜ合わせ</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="300" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="300" height="8" rx="4" fill="#F5A524"/>
+  <text x="60" y="128" font-size="17" font-weight="800" fill="#1F2A5C">トピック＝単語の出やすさ</text>
+  <rect x="60" y="146" width="260" height="80" rx="12" fill="#E3F7F4"/>
+  <text x="76" y="176" font-size="15" font-weight="800" fill="#12A594">トピック1</text>
+  <text x="304" y="176" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">スポーツ？</text>
+  <text x="76" y="204" font-size="14" font-weight="700" fill="#2B2F3A">野球・試合・優勝・選手</text>
+  <rect x="60" y="238" width="260" height="80" rx="12" fill="#EEF0FF"/>
+  <text x="76" y="268" font-size="15" font-weight="800" fill="#4F5BD5">トピック2</text>
+  <text x="304" y="268" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">経済？</text>
+  <text x="76" y="296" font-size="14" font-weight="700" fill="#2B2F3A">株価・円安・企業・金利</text>
+  <rect x="60" y="330" width="260" height="80" rx="12" fill="#FFF5E0"/>
+  <text x="76" y="360" font-size="15" font-weight="800" fill="#F5A524">トピック3</text>
+  <text x="304" y="360" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">科学？</text>
+  <text x="76" y="388" font-size="14" font-weight="700" fill="#2B2F3A">宇宙・実験・研究・細胞</text>
+  <g filter="url(#shadow)"><rect x="360" y="90" width="400" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="360" y="90" width="400" height="8" rx="4" fill="#F5A524"/>
+  <text x="380" y="128" font-size="17" font-weight="800" fill="#1F2A5C">文書ごとの混ぜ具合</text>
+  <text x="380" y="162" font-size="15" font-weight="800" fill="#1F2A5C">文書A：球団の経営の記事</text>
+  <rect x="380.0" y="174" width="252.0" height="30" fill="#12A594"/>
+  <text x="506.0" y="195" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">70%</text>
+  <rect x="632.0" y="174" width="108.0" height="30" fill="#4F5BD5"/>
+  <text x="686.0" y="195" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">30%</text>
+  <text x="380" y="242" font-size="15" font-weight="800" fill="#1F2A5C">文書B：宇宙ビジネスの記事</text>
+  <rect x="380.0" y="254" width="180.0" height="30" fill="#4F5BD5"/>
+  <text x="470.0" y="275" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">50%</text>
+  <rect x="560.0" y="254" width="180.0" height="30" fill="#F5A524"/>
+  <text x="650.0" y="275" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">50%</text>
+  <text x="380" y="322" font-size="15" font-weight="800" fill="#1F2A5C">文書C：スポーツ科学の記事</text>
+  <rect x="380.0" y="334" width="144.0" height="30" fill="#12A594"/>
+  <text x="452.0" y="355" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">40%</text>
+  <rect x="524.0" y="334" width="216.0" height="30" fill="#F5A524"/>
+  <text x="632.0" y="355" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">60%</text>
+  <text x="380" y="408" font-size="14" font-weight="700" fill="#6B7280">1つの文書が複数のトピックをもってよい</text>
+  <rect x="40" y="446" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="474" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">LDAは「文書ごとの混ぜ具合」と「トピックごとの単語」を同時に推定。名前は人がつける</text>
+</svg>

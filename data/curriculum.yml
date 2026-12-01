@@ -63,8 +63,8 @@ lectures:
     items: [T08]
     minutes: 60
     focus: k-means/ウォード法、PCA/t-SNE、協調フィルタリングとコールドスタート
-    status: planned
-    page: null
+    status: published
+    page: lectures/05-unsupervised-learning.md
   - number: 6
     part: P2
     title: 強化学習

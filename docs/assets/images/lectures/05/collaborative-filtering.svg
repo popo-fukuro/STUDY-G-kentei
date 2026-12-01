@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 456" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">協調フィルタリング</title>
+  <desc id="d">左は利用者と映画の評価表（5段階）。Aさんは映画1から3に5、4、1をつけ、映画4は未評価（はてな）。Bさんは5、5、1、5、Cさんは1、2、5、1。AさんとBさんは評価のつけ方が似ているので、Bさんが5をつけた映画4をAさんにもすすめる。右は2つのやり方。ユーザーベースは似た人が好きなものを、アイテムベースは一緒に好まれる商品をすすめる。使うのは評価や購買の記録だけで、商品の中身は見ない。例は「この商品を買った人はこんな商品も買っています」。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="456" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">協調フィルタリング：好みの似た人の評価を借りる</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="420" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="420" height="8" rx="4" fill="#12A594"/>
+  <text x="60" y="128" font-size="17" font-weight="800" fill="#1F2A5C">利用者×映画の評価（5段階）</text>
+  <rect x="140" y="146" width="72" height="38" rx="8" fill="#E3F7F4"/>
+  <text x="176.0" y="171" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">映画1</text>
+  <rect x="216" y="146" width="72" height="38" rx="8" fill="#E3F7F4"/>
+  <text x="252.0" y="171" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">映画2</text>
+  <rect x="292" y="146" width="72" height="38" rx="8" fill="#E3F7F4"/>
+  <text x="328.0" y="171" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">映画3</text>
+  <rect x="368" y="146" width="72" height="38" rx="8" fill="#E3F7F4"/>
+  <text x="404.0" y="171" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">映画4</text>
+  <rect x="64" y="188" width="72" height="38" rx="8" fill="#E3F7F4"/>
+  <text x="100.0" y="213" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">Aさん</text>
+  <rect x="140" y="188" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="176.0" y="214" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">5</text>
+  <rect x="216" y="188" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="252.0" y="214" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">4</text>
+  <rect x="292" y="188" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="328.0" y="214" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="368" y="188" width="72" height="38" rx="8" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="404.0" y="214" font-size="16" font-weight="800" fill="#F5A524" text-anchor="middle">?</text>
+  <rect x="64" y="230" width="72" height="38" rx="8" fill="#E3F7F4"/>
+  <text x="100.0" y="255" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">Bさん</text>
+  <rect x="140" y="230" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="176.0" y="256" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">5</text>
+  <rect x="216" y="230" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="252.0" y="256" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">5</text>
+  <rect x="292" y="230" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="328.0" y="256" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="368" y="230" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="404.0" y="256" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">5</text>
+  <rect x="64" y="272" width="72" height="38" rx="8" fill="#F7F8FC"/>
+  <text x="100.0" y="297" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">Cさん</text>
+  <rect x="140" y="272" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="176.0" y="298" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="216" y="272" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="252.0" y="298" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="292" y="272" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="328.0" y="298" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">5</text>
+  <rect x="368" y="272" width="72" height="38" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="404.0" y="298" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <path d="M434.0 250 C 454.0 230 454.0 218 434.0 210" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="64" y="338" font-size="14" font-weight="700" fill="#2B2F3A">AさんとBさんは評価のつけ方が似ている</text>
+  <text x="64" y="362" font-size="14" font-weight="700" fill="#12A594">→ Bさんが5をつけた映画4は、Aさんにもおすすめ</text>
+  <g filter="url(#shadow)"><rect x="480" y="90" width="280" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="480" y="90" width="280" height="8" rx="4" fill="#12A594"/>
+  <text x="500" y="128" font-size="17" font-weight="800" fill="#1F2A5C">2つのやり方</text>
+  <rect x="500" y="146" width="240" height="70" rx="12" fill="#E3F7F4"/>
+  <text x="516" y="174" font-size="15" font-weight="800" fill="#12A594">ユーザーベース</text>
+  <text x="516" y="200" font-size="14" font-weight="700" fill="#2B2F3A">似た人が好きなものを</text>
+  <rect x="500" y="228" width="240" height="70" rx="12" fill="#EEF0FF"/>
+  <text x="516" y="256" font-size="15" font-weight="800" fill="#4F5BD5">アイテムベース</text>
+  <text x="516" y="282" font-size="14" font-weight="700" fill="#2B2F3A">一緒に好まれる商品を</text>
+  <text x="500" y="334" font-size="14" font-weight="700" fill="#6B7280">使うのは評価・購買の記録だけ</text>
+  <text x="500" y="356" font-size="14" font-weight="700" fill="#6B7280">（商品の中身は見ない）</text>
+  <rect x="40" y="396" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="424" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">例：「この商品を買った人はこんな商品も買っています」</text>
+</svg>

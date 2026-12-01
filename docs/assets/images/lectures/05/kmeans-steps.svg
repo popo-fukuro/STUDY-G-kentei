@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 690" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">k-means法の手順</title>
+  <desc id="d">k-means法の4つの手順を、k=2の例で示した図。1 中心（×印）を2つ適当に置く。2 各点をいちばん近い中心のグループに割り当てる。3 各グループの点の重心（平均の位置）に中心を動かす。4 割り当てと中心の移動を繰り返し、中心が動かなくなったら終了。kは人間が先に決め、最初の中心の置き方で結果が変わることがある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="690" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">k-means法：「割り当て」と「中心の移動」を繰り返す</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="340" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="132" r="15" fill="#12A594"/>
+  <text x="70" y="137.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="94" y="138" font-size="16" font-weight="800" fill="#1F2A5C">k個の中心を適当に置く</text>
+  <circle cx="120" cy="220" r="7" fill="#6B7280"/>
+  <circle cx="150" cy="210" r="7" fill="#6B7280"/>
+  <circle cx="140" cy="250" r="7" fill="#6B7280"/>
+  <circle cx="170" cy="240" r="7" fill="#6B7280"/>
+  <circle cx="130" cy="280" r="7" fill="#6B7280"/>
+  <circle cx="280" cy="260" r="7" fill="#6B7280"/>
+  <circle cx="310" cy="250" r="7" fill="#6B7280"/>
+  <circle cx="300" cy="290" r="7" fill="#6B7280"/>
+  <circle cx="330" cy="280" r="7" fill="#6B7280"/>
+  <circle cx="270" cy="300" r="7" fill="#6B7280"/>
+  <path d="M201 211 L219 229 M201 229 L219 211" stroke="#12A594" stroke-width="4" stroke-linecap="round"/>
+  <path d="M231 291 L249 309 M231 309 L249 291" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <g filter="url(#shadow)"><rect x="420" y="90" width="340" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="90" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="450" cy="132" r="15" fill="#12A594"/>
+  <text x="450" y="137.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="474" y="138" font-size="16" font-weight="800" fill="#1F2A5C">いちばん近い中心のグループへ</text>
+  <line x1="500" y1="220" x2="590" y2="220" stroke="#12A594" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="530" y1="210" x2="590" y2="220" stroke="#12A594" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="520" y1="250" x2="590" y2="220" stroke="#12A594" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="550" y1="240" x2="590" y2="220" stroke="#12A594" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="510" y1="280" x2="590" y2="220" stroke="#12A594" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="660" y1="260" x2="620" y2="300" stroke="#4F5BD5" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="690" y1="250" x2="620" y2="300" stroke="#4F5BD5" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="680" y1="290" x2="620" y2="300" stroke="#4F5BD5" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="710" y1="280" x2="620" y2="300" stroke="#4F5BD5" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <line x1="650" y1="300" x2="620" y2="300" stroke="#4F5BD5" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <circle cx="500" cy="220" r="7" fill="#12A594"/>
+  <circle cx="530" cy="210" r="7" fill="#12A594"/>
+  <circle cx="520" cy="250" r="7" fill="#12A594"/>
+  <circle cx="550" cy="240" r="7" fill="#12A594"/>
+  <circle cx="510" cy="280" r="7" fill="#12A594"/>
+  <circle cx="660" cy="260" r="7" fill="#4F5BD5"/>
+  <circle cx="690" cy="250" r="7" fill="#4F5BD5"/>
+  <circle cx="680" cy="290" r="7" fill="#4F5BD5"/>
+  <circle cx="710" cy="280" r="7" fill="#4F5BD5"/>
+  <circle cx="650" cy="300" r="7" fill="#4F5BD5"/>
+  <path d="M581 211 L599 229 M581 229 L599 211" stroke="#12A594" stroke-width="4" stroke-linecap="round"/>
+  <path d="M611 291 L629 309 M611 309 L629 291" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <g filter="url(#shadow)"><rect x="40" y="360" width="340" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="360" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="402" r="15" fill="#12A594"/>
+  <text x="70" y="407.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="94" y="408" font-size="16" font-weight="800" fill="#1F2A5C">グループの重心へ中心を動かす</text>
+  <circle cx="120" cy="490" r="7" fill="#12A594"/>
+  <circle cx="150" cy="480" r="7" fill="#12A594"/>
+  <circle cx="140" cy="520" r="7" fill="#12A594"/>
+  <circle cx="170" cy="510" r="7" fill="#12A594"/>
+  <circle cx="130" cy="550" r="7" fill="#12A594"/>
+  <circle cx="280" cy="530" r="7" fill="#4F5BD5"/>
+  <circle cx="310" cy="520" r="7" fill="#4F5BD5"/>
+  <circle cx="300" cy="560" r="7" fill="#4F5BD5"/>
+  <circle cx="330" cy="550" r="7" fill="#4F5BD5"/>
+  <circle cx="270" cy="570" r="7" fill="#4F5BD5"/>
+  <path d="M203 483 L217 497 M203 497 L217 483" stroke="#12A594" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+  <line x1="210" y1="490" x2="150.0" y2="504.0" stroke="#9AA2CC" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M233 563 L247 577 M233 577 L247 563" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" opacity="0.35"/>
+  <line x1="240" y1="570" x2="290.0" y2="552.0" stroke="#9AA2CC" stroke-width="2.5" marker-end="url(#arrow)"/>
+  <path d="M133.0 501.0 L151.0 519.0 M133.0 519.0 L151.0 501.0" stroke="#12A594" stroke-width="4" stroke-linecap="round"/>
+  <path d="M289.0 537.0 L307.0 555.0 M289.0 555.0 L307.0 537.0" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <g filter="url(#shadow)"><rect x="420" y="360" width="340" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="360" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="450" cy="402" r="15" fill="#12A594"/>
+  <text x="450" y="407.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="474" y="408" font-size="16" font-weight="800" fill="#1F2A5C">動かなくなるまで②③を繰り返す</text>
+  <circle cx="500" cy="490" r="7" fill="#12A594"/>
+  <circle cx="530" cy="480" r="7" fill="#12A594"/>
+  <circle cx="520" cy="520" r="7" fill="#12A594"/>
+  <circle cx="550" cy="510" r="7" fill="#12A594"/>
+  <circle cx="510" cy="550" r="7" fill="#12A594"/>
+  <circle cx="660" cy="530" r="7" fill="#4F5BD5"/>
+  <circle cx="690" cy="520" r="7" fill="#4F5BD5"/>
+  <circle cx="680" cy="560" r="7" fill="#4F5BD5"/>
+  <circle cx="710" cy="550" r="7" fill="#4F5BD5"/>
+  <circle cx="650" cy="570" r="7" fill="#4F5BD5"/>
+  <ellipse cx="525" cy="515" rx="58" ry="58" fill="none" stroke="#12A594" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <ellipse cx="680" cy="546" rx="52" ry="42" fill="none" stroke="#4F5BD5" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <text x="740" y="458" font-size="14" font-weight="800" fill="#12A594" text-anchor="end">変化なし→終了</text>
+  <path d="M513.0 501.0 L531.0 519.0 M513.0 519.0 L531.0 501.0" stroke="#12A594" stroke-width="4" stroke-linecap="round"/>
+  <path d="M669.0 537.0 L687.0 555.0 M669.0 555.0 L687.0 537.0" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="40" y="630" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="658" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">k（グループの数）は人間が先に決める。最初の中心の置き方で結果が変わる</text>
+</svg>
