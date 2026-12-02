@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 474" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ε-greedy方策の仕組み</title>
+  <desc id="d">左は毎回の行動の選び方でε=0.1の例。確率1−ε（90%）で活用し、Q値が最大の行動を選ぶ（貪欲＝greedy）。確率ε（10%）で探索し、全部の行動からランダムに1つ選ぶ。右はεを学習の進みに合わせて1から小さな値へだんだん減らすグラフで、はじめは探索、慣れたら活用する。下の帯は、ε=0なら活用だけ（貪欲法）、ε=1なら毎回ランダム、εは人が決めるハイパーパラメータという説明。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="474" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">ε-greedy方策：ときどき、わざとランダムに</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="400" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="400" height="8" rx="4" fill="#12A594"/>
+  <text x="60" y="128" font-size="17" font-weight="800" fill="#1F2A5C">毎回の行動の選び方（ε = 0.1）</text>
+  <rect x="150" y="150" width="180" height="44" rx="22" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="240" y="178" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">行動を選ぶ</text>
+  <path d="M210 194 L130 250" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M270 194 L350 250" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="166" y="216" font-size="15" font-weight="800" fill="#12A594" text-anchor="end">1 − ε（90%）</text>
+  <text x="314" y="216" font-size="15" font-weight="800" fill="#F5A524">ε（10%）</text>
+  <rect x="56" y="258" width="176" height="112" rx="12" fill="#E3F7F4"/>
+  <text x="144" y="286" font-size="16" font-weight="800" fill="#12A594" text-anchor="middle">活用</text>
+  <text x="144" y="312" font-size="14" fill="#2B2F3A" text-anchor="middle">Q値が最大の</text>
+  <text x="144" y="334" font-size="14" fill="#2B2F3A" text-anchor="middle">行動を選ぶ</text>
+  <text x="144" y="356" font-size="14" fill="#6B7280" text-anchor="middle">（貪欲＝greedy）</text>
+  <rect x="248" y="258" width="176" height="112" rx="12" fill="#FFF5E0"/>
+  <text x="336" y="286" font-size="16" font-weight="800" fill="#F5A524" text-anchor="middle">探索</text>
+  <text x="336" y="312" font-size="14" fill="#2B2F3A" text-anchor="middle">全部の行動から</text>
+  <text x="336" y="334" font-size="14" fill="#2B2F3A" text-anchor="middle">ランダムに1つ</text>
+  <text x="336" y="356" font-size="14" fill="#6B7280" text-anchor="middle">（新しい発見）</text>
+  <g filter="url(#shadow)"><rect x="460" y="90" width="300" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="460" y="90" width="300" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="480" y="128" font-size="17" font-weight="800" fill="#1F2A5C">εをだんだん小さく</text>
+  <text x="480" y="150" font-size="14" fill="#6B7280">はじめは探索、慣れたら活用</text>
+  <line x1="510" y1="330" x2="730" y2="330" stroke="#E3E6EF" stroke-width="2"/>
+  <line x1="510" y1="330" x2="510" y2="180" stroke="#E3E6EF" stroke-width="2"/>
+  <path d="M510.0 180.0 L515.5 195.2 L521.0 208.7 L526.5 220.8 L532.0 231.6 L537.5 241.3 L543.0 249.9 L548.5 257.7 L554.0 264.6 L559.5 270.7 L565.0 276.2 L570.5 281.2 L576.0 285.6 L581.5 289.5 L587.0 293.0 L592.5 296.1 L598.0 298.9 L603.5 301.5 L609.0 303.7 L614.5 305.7 L620.0 307.5 L625.5 309.1 L631.0 310.5 L636.5 311.8 L642.0 312.9 L647.5 313.9 L653.0 314.9 L658.5 315.7 L664.0 316.4 L669.5 317.0 L675.0 317.6 L680.5 318.1 L686.0 318.6 L691.5 319.0 L697.0 319.4 L702.5 319.7 L708.0 320.0 L713.5 320.3 L719.0 320.5 L724.5 320.7 L730.0 320.9" stroke="#4F5BD5" stroke-width="4" fill="none" stroke-linecap="round"/>
+  <text x="502" y="185" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">1</text>
+  <text x="502" y="335" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">0</text>
+  <text x="524" y="186" font-size="15" font-weight="800" fill="#4F5BD5">ε</text>
+  <text x="730" y="354" font-size="14" fill="#6B7280" text-anchor="end">学習の進み →</text>
+  <text x="630" y="286" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">小さな値で残す</text>
+  <rect x="40" y="410" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="437" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">ε = 0 なら活用だけ（貪欲法）、ε = 1 なら毎回ランダム。εは人が決めるハイパーパラメータ</text>
+</svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 590" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">REINFORCEの手順</title>
+  <desc id="d">1 最後までやってみる：今の方策で1回分（エピソード）を実行。2 結果を集計する：各時点から後の収益Gを計算。3 確率を調整する：Gが大きい行動ほど選ぶ確率を上げる。例：ある状態で右を選んだら最後に大きな報酬があった場合、右を選ぶ確率が50%から70%に、左が50%から30%に変わる。最後まで待って実際の収益で学ぶ（モンテカルロ法）ため結果のばらつき（分散）が大きい。対策は収益から平均的な値（ベースライン）を引くことで、Actor-Criticにつながる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="590" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">REINFORCE：よかった行動を、もっと選びやすく</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="224" height="168" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="224" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="130" r="16" fill="#12A594"/>
+  <text x="70" y="135.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="94" y="136" font-size="16" font-weight="800" fill="#1F2A5C">最後までやってみる</text>
+  <text x="60" y="182" font-size="15" font-weight="700" fill="#2B2F3A">今の方策で1回分</text>
+  <text x="60" y="208" font-size="15" font-weight="700" fill="#2B2F3A">（エピソード）を実行</text>
+  <path d="M268 174 L284 174" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="288" y="90" width="224" height="168" rx="16" fill="#FFFFFF"/></g>
+  <rect x="288" y="90" width="224" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="318" cy="130" r="16" fill="#4F5BD5"/>
+  <text x="318" y="135.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="342" y="136" font-size="16" font-weight="800" fill="#1F2A5C">結果を集計する</text>
+  <text x="308" y="182" font-size="15" font-weight="700" fill="#2B2F3A">各時点から後の</text>
+  <text x="308" y="208" font-size="15" font-weight="700" fill="#2B2F3A">収益 G を計算</text>
+  <path d="M516 174 L532 174" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="536" y="90" width="224" height="168" rx="16" fill="#FFFFFF"/></g>
+  <rect x="536" y="90" width="224" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="566" cy="130" r="16" fill="#F5A524"/>
+  <text x="566" y="135.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="590" y="136" font-size="16" font-weight="800" fill="#1F2A5C">確率を調整する</text>
+  <text x="556" y="182" font-size="15" font-weight="700" fill="#2B2F3A">G が大きい行動ほど</text>
+  <text x="556" y="208" font-size="15" font-weight="700" fill="#2B2F3A">選ぶ確率を上げる</text>
+  <g filter="url(#shadow)"><rect x="40" y="278" width="720" height="196" rx="16" fill="#FFFFFF"/></g>
+  <text x="60" y="314" font-size="16" font-weight="800" fill="#1F2A5C">例：ある状態で「右」を選んだら、最後に大きな報酬（G が大きい）</text>
+  <text x="80" y="352" font-size="15" font-weight="800" fill="#6B7280">更新前</text>
+  <text x="80" y="390" font-size="15" font-weight="800" fill="#1F2A5C">右</text>
+  <rect x="110" y="372" width="200" height="26" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="110" y="372" width="100" height="26" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="320" y="391" font-size="15" font-weight="800" fill="#12A594">50%</text>
+  <text x="80" y="430" font-size="15" font-weight="800" fill="#1F2A5C">左</text>
+  <rect x="110" y="412" width="200" height="26" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="110" y="412" width="100" height="26" rx="8" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="320" y="431" font-size="15" font-weight="800" fill="#F2645A">50%</text>
+  <path d="M376 404 L420 404" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="450" y="352" font-size="15" font-weight="800" fill="#6B7280">更新後</text>
+  <text x="450" y="390" font-size="15" font-weight="800" fill="#1F2A5C">右</text>
+  <rect x="480" y="372" width="200" height="26" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="480" y="372" width="140" height="26" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="690" y="391" font-size="15" font-weight="800" fill="#12A594">70%</text>
+  <text x="450" y="430" font-size="15" font-weight="800" fill="#1F2A5C">左</text>
+  <rect x="480" y="412" width="200" height="26" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="480" y="412" width="60" height="26" rx="8" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="690" y="431" font-size="15" font-weight="800" fill="#F2645A">30%</text>
+  <rect x="40" y="494" width="720" height="76" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="525" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">最後まで待って実際の収益で学ぶ（モンテカルロ法）→ 結果のばらつき（分散）が大きい</text>
+  <text x="400" y="549" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">対策：収益から平均的な値（ベースライン）を引く → Actor-Criticへ</text>
+</svg>

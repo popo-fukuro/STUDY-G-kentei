@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">88</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">18%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">100</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">20%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:18%"><span></span></div>
+<div class="g-progress" style="--p:20%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -34,7 +34,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |---|:-:|:-:|:-:|:-:|
 | 人工知能とは（技術分野） | 2 | 18 | 18 | 100% |
 | 人工知能をめぐる動向（技術分野） | 4 | 36 | 36 | 100% |
-| 機械学習の概要（技術分野） | 4 | 62 | 34 | 55% |
+| 機械学習の概要（技術分野） | 4 | 62 | 46 | 74% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 0 | 0% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 0 | 0% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 0 | 0% |
@@ -149,18 +149,18 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | デンドログラム (樹形図) | [第5回](../lectures/05-unsupervised-learning.md) | ✅ |  |
 |  | 特異値分解 (SVD) | [第5回](../lectures/05-unsupervised-learning.md) | ✅ |  |
 |  | トピックモデル | [第5回](../lectures/05-unsupervised-learning.md) | ✅ |  |
-| `T09` 強化学習 | Actor-Critic | 第6回 | ⬜ |  |
-|  | ε-greedy方策 | 第6回 | ⬜ |  |
-|  | REINFORCE | 第6回 | ⬜ |  |
-|  | Q学習 | 第6回 | ⬜ |  |
-|  | UCB方策 | 第6回 | ⬜ |  |
-|  | 行動価値関数 | 第6回 | ⬜ |  |
-|  | 状態価値関数 | 第6回 | ⬜ |  |
-|  | バンディットアルゴリズム | 第6回 | ⬜ |  |
-|  | 方策勾配法 | 第6回 | ⬜ |  |
-|  | マルコフ決定過程 | 第6回 | ⬜ |  |
-|  | 割引率 | 第6回 | ⬜ |  |
-|  | SARSA | 第6回 | ⬜ |  |
+| `T09` 強化学習 | Actor-Critic | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | ε-greedy方策 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | REINFORCE | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | Q学習 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | UCB方策 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | 行動価値関数 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | 状態価値関数 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | バンディットアルゴリズム | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | 方策勾配法 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | マルコフ決定過程 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | 割引率 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
+|  | SARSA | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
 | `T10` モデルの選択・評価 | k-分割交差検証 | 第7回 | ⬜ |  |
 |  | 平均二乗誤差 (MSE) | 第7回 | ⬜ |  |
 |  | 二乗平均平方根誤差 (RMSE) | 第7回 | ⬜ |  |

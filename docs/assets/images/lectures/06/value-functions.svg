@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 552" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">状態価値関数と行動価値関数</title>
+  <desc id="d">左は3行4列のマス目で、右上がゴール（入ると+10、γ=0.9）。各マスの状態価値V(s)は、上の段が左から8.1、9.0、10.0、ゴール、中の段が7.3、8.1、9.0、10.0、下の段が6.6、7.3、8.1、9.0で、ゴールに近いマスほど価値が高い。右は中の段の右から2番目の★のマス（V=9.0）での行動価値Q(s,a)で、上が9.0、右が9.0、下が7.3、左が7.3。V(s)はQの最大値9.0になる。下の帯は、V(s)はその状態から先にもらえる報酬の合計の見込み、Q(s,a)はその状態で行動aをしてから先にもらえる報酬の合計の見込みという説明。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="552" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">状態価値と行動価値：マスのよさと行動のよさ</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="400" height="346" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="400" height="8" rx="4" fill="#12A594"/>
+  <text x="60" y="128" font-size="18" font-weight="800" fill="#1F2A5C">状態価値 V(s)：マスのよさ</text>
+  <rect x="72" y="150" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="72" y="150" width="78" height="62" rx="10" fill="#12A594" fill-opacity="0.6"/>
+  <text x="111" y="188" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">8.1</text>
+  <rect x="156" y="150" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="156" y="150" width="78" height="62" rx="10" fill="#12A594" fill-opacity="0.79"/>
+  <text x="195" y="188" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">9.0</text>
+  <rect x="240" y="150" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="240" y="150" width="78" height="62" rx="10" fill="#12A594" fill-opacity="1.0"/>
+  <text x="279" y="188" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">10.0</text>
+  <rect x="324" y="150" width="78" height="62" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="363" y="178" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle">ゴール</text>
+  <text x="363" y="198" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle">+10</text>
+  <rect x="72" y="218" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="72" y="218" width="78" height="62" rx="10" fill="#12A594" fill-opacity="0.43"/>
+  <text x="111" y="256" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">7.3</text>
+  <rect x="156" y="218" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="156" y="218" width="78" height="62" rx="10" fill="#12A594" fill-opacity="0.6"/>
+  <text x="195" y="256" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">8.1</text>
+  <rect x="240" y="218" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="240" y="218" width="78" height="62" rx="10" fill="#12A594" fill-opacity="0.79"/>
+  <text x="279" y="256" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">9.0</text>
+  <rect x="237" y="215" width="84" height="68" rx="12" fill="none" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="306" y="236" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">★</text>
+  <rect x="324" y="218" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="324" y="218" width="78" height="62" rx="10" fill="#12A594" fill-opacity="1.0"/>
+  <text x="363" y="256" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">10.0</text>
+  <rect x="72" y="286" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="72" y="286" width="78" height="62" rx="10" fill="#12A594" fill-opacity="0.28"/>
+  <text x="111" y="324" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">6.6</text>
+  <rect x="156" y="286" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="156" y="286" width="78" height="62" rx="10" fill="#12A594" fill-opacity="0.43"/>
+  <text x="195" y="324" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">7.3</text>
+  <rect x="240" y="286" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="240" y="286" width="78" height="62" rx="10" fill="#12A594" fill-opacity="0.6"/>
+  <text x="279" y="324" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">8.1</text>
+  <rect x="324" y="286" width="78" height="62" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="324" y="286" width="78" height="62" rx="10" fill="#12A594" fill-opacity="0.79"/>
+  <text x="363" y="324" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">9.0</text>
+  <text x="60" y="380" font-size="14" fill="#6B7280">ゴールに入ると +10、γ = 0.9</text>
+  <text x="60" y="404" font-size="14" font-weight="700" fill="#12A594">ゴールに近いマスほど価値が高い</text>
+  <g filter="url(#shadow)"><rect x="460" y="90" width="300" height="346" rx="16" fill="#FFFFFF"/></g>
+  <rect x="460" y="90" width="300" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="480" y="128" font-size="18" font-weight="800" fill="#1F2A5C">行動価値 Q(s,a)</text>
+  <text x="480" y="150" font-size="14" fill="#6B7280">★のマスで、どの行動がよいか</text>
+  <rect x="566" y="236" width="88" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="610" y="266" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">★</text>
+  <text x="610" y="290" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">V = 9.0</text>
+  <path d="M610 230 L610 200" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="610" y="187" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">上：Q = 9.0</text>
+  <path d="M660 270 L684 270" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="694" y="256" font-size="15" font-weight="800" fill="#12A594">右</text>
+  <text x="694" y="280" font-size="15" font-weight="800" fill="#12A594">9.0</text>
+  <path d="M610 310 L610 340" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="610" y="370" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">下：Q = 7.3</text>
+  <path d="M560 270 L536 270" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="526" y="256" font-size="15" font-weight="800" fill="#6B7280" text-anchor="end">左</text>
+  <text x="526" y="280" font-size="15" font-weight="800" fill="#6B7280" text-anchor="end">7.3</text>
+  <text x="610" y="412" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">V(s) は Q の最大値（9.0）</text>
+  <rect x="40" y="456" width="720" height="76" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="487" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">V(s)：その状態から先にもらえる報酬の合計の見込み</text>
+  <text x="400" y="511" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">Q(s,a)：その状態で行動 a をしてから先にもらえる報酬の合計の見込み</text>
+</svg>

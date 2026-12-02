@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 774" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第6回の全体像：強化学習</title>
+  <desc id="d">第6回の12語を4つのまとまりに分けた図。強化学習は試行錯誤で報酬の合計が最大になる行動を学ぶ。1 問題の枠組み：マルコフ決定過程（状態・行動・報酬・遷移で問題を表す）、割引率γ（未来の報酬ほど小さく数える）。2 よさを数字で測る：状態価値関数V(s)（その状態にいることのよさ）、行動価値関数Q(s,a)（その状態でその行動をとるよさ）。3 探索と活用のバランス：バンディットアルゴリズム（状態のない一番単純な形）、ε-greedy方策（確率εでランダムに試す）、UCB方策（試した回数が少ないほど加点）。4 学び方の3つの流派：価値ベースのQ学習とSARSA（Q値を学んで選ぶ）、方策ベースの方策勾配法とREINFORCE（方策を直接学ぶ）、両方を使うActor-Critic。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="774" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第6回の地図：強化学習</text>
+  <rect x="130" y="82" width="540" height="48" rx="24" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="112" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">強化学習：試行錯誤で「報酬の合計」が最大になる行動を学ぶ</text>
+  <path d="M400 130 L400 148 L210 148 L210 162" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M400 148 L590 148 L590 162" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="40" y="170" width="340" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="170" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="208" r="16" fill="#12A594"/>
+  <text x="70" y="213.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="206" font-size="18" font-weight="800" fill="#1F2A5C">問題の枠組み</text>
+  <text x="96" y="226" font-size="14" fill="#6B7280">何をどう学ぶかを決める</text>
+  <circle cx="66" cy="259" r="4" fill="#12A594"/>
+  <text x="78" y="264" font-size="16" font-weight="800" fill="#1F2A5C">マルコフ決定過程</text>
+  <text x="78" y="287" font-size="14" fill="#2B2F3A">状態・行動・報酬・遷移で問題を表す</text>
+  <circle cx="66" cy="313" r="4" fill="#12A594"/>
+  <text x="78" y="318" font-size="16" font-weight="800" fill="#1F2A5C">割引率 γ</text>
+  <text x="78" y="341" font-size="14" fill="#2B2F3A">未来の報酬ほど小さく数える</text>
+  <g filter="url(#shadow)"><rect x="420" y="170" width="340" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="170" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="450" cy="208" r="16" fill="#4F5BD5"/>
+  <text x="450" y="213.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="476" y="206" font-size="18" font-weight="800" fill="#1F2A5C">よさを数字で測る</text>
+  <text x="476" y="226" font-size="14" fill="#6B7280">報酬の合計の「見込み」</text>
+  <circle cx="446" cy="259" r="4" fill="#4F5BD5"/>
+  <text x="458" y="264" font-size="16" font-weight="800" fill="#1F2A5C">状態価値関数 V(s)</text>
+  <text x="458" y="287" font-size="14" fill="#2B2F3A">その状態にいることのよさ</text>
+  <circle cx="446" cy="313" r="4" fill="#4F5BD5"/>
+  <text x="458" y="318" font-size="16" font-weight="800" fill="#1F2A5C">行動価値関数 Q(s,a)</text>
+  <text x="458" y="341" font-size="14" fill="#2B2F3A">その状態でその行動をとるよさ</text>
+  <g filter="url(#shadow)"><rect x="40" y="390" width="720" height="144" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="390" width="720" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="70" cy="428" r="16" fill="#F5A524"/>
+  <text x="70" y="433.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="426" font-size="18" font-weight="800" fill="#1F2A5C">探索と活用のバランス</text>
+  <text x="96" y="446" font-size="14" fill="#6B7280">知っている最善を使うか、まだ知らないことを試すか</text>
+  <rect x="64" y="460" width="216" height="60" rx="12" fill="#FFF5E0"/>
+  <text x="172" y="484" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">バンディットアルゴリズム</text>
+  <text x="172" y="508" font-size="14" fill="#2B2F3A" text-anchor="middle">状態のない一番単純な形</text>
+  <rect x="292" y="460" width="216" height="60" rx="12" fill="#FFF5E0"/>
+  <text x="400" y="484" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ε-greedy方策</text>
+  <text x="400" y="508" font-size="14" fill="#2B2F3A" text-anchor="middle">確率εでランダムに試す</text>
+  <rect x="520" y="460" width="216" height="60" rx="12" fill="#FFF5E0"/>
+  <text x="628" y="484" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">UCB方策</text>
+  <text x="628" y="508" font-size="14" fill="#2B2F3A" text-anchor="middle">試した回数が少ないほど加点</text>
+  <g filter="url(#shadow)"><rect x="40" y="554" width="720" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="554" width="720" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="592" r="16" fill="#12A594"/>
+  <text x="70" y="597.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="96" y="590" font-size="18" font-weight="800" fill="#1F2A5C">学び方の3つの流派</text>
+  <text x="96" y="610" font-size="14" fill="#6B7280">何を学ぶか：価値か、方策（行動の選び方）か、その両方か</text>
+  <rect x="64" y="626" width="216" height="108" rx="12" fill="#E3F7F4"/>
+  <text x="172" y="652" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">価値ベース</text>
+  <text x="172" y="680" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">Q学習</text>
+  <text x="172" y="704" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">SARSA</text>
+  <text x="172" y="726" font-size="14" fill="#6B7280" text-anchor="middle">Q値を学んで選ぶ</text>
+  <rect x="292" y="626" width="216" height="108" rx="12" fill="#EEF0FF"/>
+  <text x="400" y="652" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">方策ベース</text>
+  <text x="400" y="680" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">方策勾配法</text>
+  <text x="400" y="704" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">REINFORCE</text>
+  <text x="400" y="726" font-size="14" fill="#6B7280" text-anchor="middle">方策を直接学ぶ</text>
+  <rect x="520" y="626" width="216" height="108" rx="12" fill="#FFF5E0"/>
+  <text x="628" y="652" font-size="15" font-weight="800" fill="#F5A524" text-anchor="middle">両方を使う</text>
+  <text x="628" y="680" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">Actor-Critic</text>
+  <text x="628" y="712" font-size="14" fill="#6B7280" text-anchor="middle">方策＋価値</text>
+</svg>

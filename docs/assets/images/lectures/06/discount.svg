@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 518" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">割引率γによる報酬の重みの違い</title>
+  <desc id="d">左はγ=0.9の場合で、今の報酬の重みを1とすると、1ステップ後は0.9、2ステップ後は0.81、3ステップ後は0.73、4ステップ後は0.66、5ステップ後は0.59と、ゆっくり小さくなる。右はγ=0.5の場合で、0.5、0.25、0.125、0.063、0.031と急に小さくなり、目先の報酬を重視する。下の帯は、収益＝1回目の報酬＋γ×2回目＋γの2乗×3回目＋…という式と、γは0以上1以下で終わりのない問題では1未満、1に近いほど遠い未来まで考えるという説明。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="518" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">割引率 γ：先の報酬ほど軽く数える</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="340" height="312" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="340" height="8" rx="4" fill="#12A594"/>
+  <text x="60" y="128" font-size="18" font-weight="800" fill="#1F2A5C">γ = 0.9</text>
+  <text x="60" y="150" font-size="14" fill="#6B7280">先の報酬もかなり大事にする</text>
+  <rect x="80" y="190.0" width="34" height="140.0" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="97" y="182.0" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">1</text>
+  <text x="97" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">今</text>
+  <rect x="128" y="204.0" width="34" height="126.0" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="145" y="196.0" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.9</text>
+  <text x="145" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">1</text>
+  <rect x="176" y="216.6" width="34" height="113.4" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="193" y="208.6" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.81</text>
+  <text x="193" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">2</text>
+  <rect x="224" y="227.9" width="34" height="102.1" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="241" y="219.9" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.73</text>
+  <text x="241" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">3</text>
+  <rect x="272" y="238.1" width="34" height="91.9" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="289" y="230.1" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.66</text>
+  <text x="289" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">4</text>
+  <rect x="320" y="247.3" width="34" height="82.7" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="337" y="239.3" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.59</text>
+  <text x="337" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">5</text>
+  <line x1="70" y1="330" x2="360" y2="330" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="210" y="380" font-size="14" fill="#6B7280" text-anchor="middle">何ステップ後の報酬か</text>
+  <g filter="url(#shadow)"><rect x="420" y="90" width="340" height="312" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="90" width="340" height="8" rx="4" fill="#F2645A"/>
+  <text x="440" y="128" font-size="18" font-weight="800" fill="#1F2A5C">γ = 0.5</text>
+  <text x="440" y="150" font-size="14" fill="#6B7280">目先の報酬を重視する</text>
+  <rect x="460" y="190.0" width="34" height="140.0" rx="6" fill="#F2645A" stroke="#F2645A" stroke-width="2"/>
+  <text x="477" y="182.0" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">1</text>
+  <text x="477" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">今</text>
+  <rect x="508" y="260.0" width="34" height="70.0" rx="6" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="525" y="252.0" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.5</text>
+  <text x="525" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">1</text>
+  <rect x="556" y="295.0" width="34" height="35.0" rx="6" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="573" y="287.0" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.25</text>
+  <text x="573" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">2</text>
+  <rect x="604" y="312.5" width="34" height="17.5" rx="6" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="621" y="304.5" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.125</text>
+  <text x="621" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">3</text>
+  <rect x="652" y="321.2" width="34" height="8.8" rx="6" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="669" y="313.2" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.063</text>
+  <text x="669" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">4</text>
+  <rect x="700" y="325.6" width="34" height="4.4" rx="6" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="717" y="317.6" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.031</text>
+  <text x="717" y="352" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">5</text>
+  <line x1="450" y1="330" x2="740" y2="330" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="590" y="380" font-size="14" fill="#6B7280" text-anchor="middle">何ステップ後の報酬か</text>
+  <rect x="40" y="422" width="720" height="76" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="453" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">収益（割引した報酬の合計）＝ 1回目の報酬 ＋ γ×2回目 ＋ γ²×3回目 ＋ …</text>
+  <text x="400" y="477" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">γ は0以上1以下（終わりのない問題では1未満）。1に近いほど遠い未来まで考える</text>
+</svg>

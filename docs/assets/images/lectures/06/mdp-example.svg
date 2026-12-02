@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 516" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">マルコフ決定過程の例：宝さがし</title>
+  <desc id="d">入口から進むと分かれ道に着く（報酬0）。分かれ道では2つの行動を選べる。近道を選ぶと70%の確率で宝に着いて報酬+10、30%の確率でわなに落ちて報酬−10。遠回りを選ぶと100%草原に着いて報酬−1、草原から進むと宝に着いて報酬+10。宝とわなはゴール（終わりの状態）。同じ近道でも行き先は確率で決まり、行動のよしあしはその先の報酬の合計の見込みで比べる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="516" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">マルコフ決定過程の例：宝さがし</text>
+  <path d="M138 236 L218 236" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M306 206 L436 140" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M524 140 L648 208" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M318 236 L636 236" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M306 268 L640 352" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="178" y="222" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">進む</text>
+  <text x="178" y="262" font-size="14" fill="#6B7280" text-anchor="middle">r = 0</text>
+  <text x="352" y="150" font-size="15" font-weight="800" fill="#12A594" text-anchor="end">遠回り（100%）</text>
+  <text x="352" y="172" font-size="14" fill="#6B7280" text-anchor="end">r = −1</text>
+  <text x="604" y="150" font-size="15" font-weight="800" fill="#1F2A5C">進む</text>
+  <text x="604" y="172" font-size="14" fill="#6B7280">r = +10</text>
+  <text x="478" y="224" font-size="15" font-weight="800" fill="#F5A524" text-anchor="middle">近道（70%）</text>
+  <text x="478" y="258" font-size="14" fill="#6B7280" text-anchor="middle">r = +10</text>
+  <text x="454" y="334" font-size="15" font-weight="800" fill="#F2645A" text-anchor="end">近道（30%）</text>
+  <text x="454" y="356" font-size="14" fill="#6B7280" text-anchor="end">r = −10</text>
+  <circle cx="92" cy="236" r="46" fill="#FFFFFF" stroke="#12A594" stroke-width="3" filter="url(#shadow)"/>
+  <text x="92" y="242" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">入口</text>
+  <circle cx="264" cy="236" r="46" fill="#FFFFFF" stroke="#12A594" stroke-width="3" filter="url(#shadow)"/>
+  <text x="264" y="242" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">分かれ道</text>
+  <circle cx="480" cy="118" r="46" fill="#FFFFFF" stroke="#12A594" stroke-width="3" filter="url(#shadow)"/>
+  <text x="480" y="124" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">草原</text>
+  <circle cx="690" cy="236" r="46" fill="#FFFFFF" stroke="#F5A524" stroke-width="3" filter="url(#shadow)"/>
+  <circle cx="690" cy="236" r="39" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="690" y="236" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">宝</text>
+  <text x="690" y="258" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">ゴール</text>
+  <circle cx="690" cy="374" r="46" fill="#FFFFFF" stroke="#F2645A" stroke-width="3" filter="url(#shadow)"/>
+  <circle cx="690" cy="374" r="39" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="690" y="374" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">わな</text>
+  <text x="690" y="396" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">ゴール</text>
+  <rect x="40" y="440" width="720" height="68" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="467" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">同じ「近道」でも行き先は確率で決まる（遷移確率）</text>
+  <text x="400" y="491" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">行動のよしあしは、その先の報酬の合計の見込み（期待値）で比べる</text>
+</svg>

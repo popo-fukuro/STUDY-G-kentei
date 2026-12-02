@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 478" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">エージェントと環境のやりとりと、マルコフ決定過程の部品</title>
+  <desc id="d">左はエージェントと環境のループ。エージェントが行動aを選ぶと、環境から次の状態sと報酬rが返ってくる。これをくり返して報酬の合計を最大にする。右はマルコフ決定過程の5つの部品で、S 状態、A 行動、P 遷移確率、R 報酬、γ 割引率。下の帯はマルコフ性の説明で、次の状態は今の状態と行動だけで決まり、それまでの経緯は要らない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="478" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">強化学習の基本：エージェントと環境のやりとり</text>
+  <g filter="url(#shadow)"><rect x="110" y="96" width="230" height="92" rx="16" fill="#FFFFFF"/></g>
+  <rect x="110" y="96" width="230" height="8" rx="4" fill="#12A594"/>
+  <text x="225" y="138" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">エージェント</text>
+  <text x="225" y="164" font-size="14" fill="#6B7280" text-anchor="middle">学ぶ主体（行動を選ぶ）</text>
+  <g filter="url(#shadow)"><rect x="110" y="300" width="230" height="92" rx="16" fill="#FFFFFF"/></g>
+  <rect x="110" y="300" width="230" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="225" y="342" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">環境</text>
+  <text x="225" y="368" font-size="14" fill="#6B7280" text-anchor="middle">ゲーム盤・世界</text>
+  <path d="M340 142 L378 142 L378 346 L350 346" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M110 346 L70 346 L70 142 L100 142" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <text x="392" y="236" font-size="15" font-weight="800" fill="#12A594">行動</text>
+  <text x="392" y="258" font-size="15" font-weight="800" fill="#12A594">a</text>
+  <text x="84" y="228" font-size="15" font-weight="800" fill="#4F5BD5">状態 s</text>
+  <text x="84" y="252" font-size="15" font-weight="800" fill="#F5A524">報酬 r</text>
+  <text x="225" y="236" font-size="14" fill="#6B7280" text-anchor="middle">くり返して</text>
+  <text x="225" y="258" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">報酬の合計を最大に</text>
+  <g filter="url(#shadow)"><rect x="440" y="90" width="320" height="304" rx="16" fill="#FFFFFF"/></g>
+  <rect x="440" y="90" width="320" height="8" rx="4" fill="#12A594"/>
+  <text x="460" y="128" font-size="18" font-weight="800" fill="#1F2A5C">マルコフ決定過程の部品</text>
+  <circle cx="476" cy="168" r="16" fill="#12A594"/>
+  <text x="476" y="173.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">S</text>
+  <text x="504" y="174" font-size="15" font-weight="700" fill="#1F2A5C">状態：今どんな状況か</text>
+  <circle cx="476" cy="216" r="16" fill="#12A594"/>
+  <text x="476" y="221.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">A</text>
+  <text x="504" y="222" font-size="15" font-weight="700" fill="#1F2A5C">行動：選べる動き</text>
+  <circle cx="476" cy="264" r="16" fill="#12A594"/>
+  <text x="476" y="269.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">P</text>
+  <text x="504" y="270" font-size="15" font-weight="700" fill="#1F2A5C">遷移確率：次の状態の確率</text>
+  <circle cx="476" cy="312" r="16" fill="#12A594"/>
+  <text x="476" y="317.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">R</text>
+  <text x="504" y="318" font-size="15" font-weight="700" fill="#1F2A5C">報酬：行動の直後の点数</text>
+  <circle cx="476" cy="360" r="16" fill="#12A594"/>
+  <text x="476" y="365.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">γ</text>
+  <text x="504" y="366" font-size="15" font-weight="700" fill="#1F2A5C">割引率：未来の報酬の割引</text>
+  <rect x="40" y="414" width="720" height="44" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="441" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">マルコフ性：次の状態は「今の状態と行動」だけで決まる（それまでの経緯は要らない）</text>
+</svg>

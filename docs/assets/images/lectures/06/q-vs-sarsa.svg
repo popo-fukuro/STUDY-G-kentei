@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 572" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Q学習とSARSAの違い</title>
+  <desc id="d">上の左はQ学習（方策オフ型）。目標＝r＋γ×max Q(s′,·)で、次は一番よい行動をとると仮定して更新する。上の右はSARSA（方策オン型）。目標＝r＋γ×Q(s′,a′)で、次に実際に選んだ行動a′の値で更新する。下はがけのそばを歩く例（行動はε-greedy）。スタートSとゴールGの間の下の段ががけで、落ちると−100。Q学習はがけぎりぎりの最短の道を学び、SARSAはがけから離れた安全な道を学ぶ。SARSAは自分もときどきランダムに動くことまで考えて危ない道を避ける。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="572" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">Q学習とSARSA：次の一手の見積もり方が違う</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="340" height="168" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="128" font-size="20" font-weight="800" fill="#1F2A5C">Q学習</text>
+  <rect x="260" y="108" width="100" height="28" rx="14" fill="#EEF0FF"/>
+  <text x="310" y="127" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">方策オフ型</text>
+  <rect x="60" y="146" width="300" height="40" rx="10" fill="#EEF0FF"/>
+  <text x="210" y="172" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">目標 ＝ r ＋ γ × max Q(s′, ·)</text>
+  <text x="60" y="214" font-size="15" font-weight="700" fill="#2B2F3A">次は「一番よい行動」を</text>
+  <text x="60" y="238" font-size="15" font-weight="700" fill="#2B2F3A">とると仮定して更新</text>
+  <g filter="url(#shadow)"><rect x="420" y="90" width="340" height="168" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="90" width="340" height="8" rx="4" fill="#12A594"/>
+  <text x="440" y="128" font-size="20" font-weight="800" fill="#1F2A5C">SARSA</text>
+  <rect x="640" y="108" width="100" height="28" rx="14" fill="#E3F7F4"/>
+  <text x="690" y="127" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">方策オン型</text>
+  <rect x="440" y="146" width="300" height="40" rx="10" fill="#E3F7F4"/>
+  <text x="590" y="172" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">目標 ＝ r ＋ γ × Q(s′, a′)</text>
+  <text x="440" y="214" font-size="15" font-weight="700" fill="#2B2F3A">次に「実際に選んだ行動 a′」</text>
+  <text x="440" y="238" font-size="15" font-weight="700" fill="#2B2F3A">の値で更新</text>
+  <g filter="url(#shadow)"><rect x="40" y="278" width="720" height="270" rx="16" fill="#FFFFFF"/></g>
+  <text x="60" y="312" font-size="17" font-weight="800" fill="#1F2A5C">がけのそばを歩く例（行動は ε-greedy）</text>
+  <rect x="153" y="331" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="215" y="331" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="277" y="331" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="339" y="331" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="401" y="331" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="463" y="331" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="525" y="331" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="587" y="331" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="153" y="371" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="215" y="371" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="277" y="371" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="339" y="371" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="401" y="371" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="463" y="371" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="525" y="371" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="587" y="371" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="153" y="411" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="215" y="411" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="277" y="411" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="339" y="411" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="401" y="411" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="463" y="411" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="525" y="411" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="587" y="411" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="153" y="451" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="215" y="451" width="60" height="38" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <rect x="277" y="451" width="60" height="38" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <rect x="339" y="451" width="60" height="38" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <rect x="401" y="451" width="60" height="38" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <rect x="463" y="451" width="60" height="38" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <rect x="525" y="451" width="60" height="38" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <rect x="587" y="451" width="60" height="38" rx="4" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="400" y="476" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">がけ（落ちると −100）</text>
+  <text x="183.0" y="476" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">S</text>
+  <text x="617.0" y="476" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">G</text>
+  <path d="M193.0 450 L193.0 430.0 L607.0 430.0 L607.0 456" stroke="#4F5BD5" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M173.0 450 L173.0 350.0 L627.0 350.0 L627.0 456" stroke="#12A594" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <rect x="60" y="500" width="20" height="6" rx="3" fill="#4F5BD5"/>
+  <text x="88" y="508" font-size="14" font-weight="700" fill="#4F5BD5">Q学習：がけぎりぎりの最短の道</text>
+  <rect x="420" y="500" width="20" height="6" rx="3" fill="#12A594"/>
+  <text x="448" y="508" font-size="14" font-weight="700" fill="#12A594">SARSA：がけから離れた安全な道</text>
+  <text x="400" y="534" font-size="14" fill="#6B7280" text-anchor="middle">SARSAは「自分もときどきランダムに動く」ことまで考えて、危ない道を避ける</text>
+</svg>
