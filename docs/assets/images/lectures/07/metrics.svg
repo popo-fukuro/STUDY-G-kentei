@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">正解率・適合率・再現率・F値の計算</title>
+  <desc id="d">混同行列（TP60、FN40、FP20、TN880）から4つの指標を計算した図。小さな表の色の付いたマスが分子、枠で囲んだマスが分母。正解率は当たった数（TP＋TN）÷全体で940÷1000＝0.94。適合率は陽性と予測したうち本当に陽性の割合でTP÷（TP＋FP）＝60÷80＝0.75。再現率は本当の陽性のうち見つけられた割合でTP÷（TP＋FN）＝60÷100＝0.60。F値は適合率と再現率の調和平均で、2×0.75×0.60÷（0.75＋0.60）≒0.67。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">4つの指標を混同行列から計算する</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">濃い色のマス＝分子、枠で囲んだマス＝分母。TP60・FN40・FP20・TN880</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="348" height="246" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="348" height="8" rx="4" fill="#12A594"/>
+  <text x="60" y="136" font-size="20" font-weight="800" fill="#1F2A5C">正解率</text>
+  <text x="60" y="160" font-size="14" fill="#6B7280">全体のうち当たった割合</text>
+  <rect x="60" y="180" width="58" height="46" rx="8" fill="#12A594"/>
+  <text x="89" y="200" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">TP</text>
+  <text x="89" y="218" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">60</text>
+  <rect x="122" y="180" width="58" height="46" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <text x="151" y="200" font-size="13" font-weight="800" fill="#1F2A5C" text-anchor="middle">FN</text>
+  <text x="151" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">40</text>
+  <rect x="60" y="230" width="58" height="46" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <text x="89" y="250" font-size="13" font-weight="800" fill="#1F2A5C" text-anchor="middle">FP</text>
+  <text x="89" y="268" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">20</text>
+  <rect x="122" y="230" width="58" height="46" rx="8" fill="#12A594"/>
+  <text x="151" y="250" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">TN</text>
+  <text x="151" y="268" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">880</text>
+  <text x="208" y="212" font-size="15" font-weight="800" fill="#1F2A5C">(TP＋TN) ÷ 全体</text>
+  <text x="208" y="242" font-size="15" fill="#2B2F3A">940 ÷ 1000 ＝ 0.94</text>
+  <rect x="60" y="292" width="308" height="34" rx="17" fill="#E3F7F4"/>
+  <text x="214" y="315" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">不均衡なデータではあてにならない</text>
+  <g filter="url(#shadow)"><rect x="412" y="96" width="348" height="246" rx="16" fill="#FFFFFF"/></g>
+  <rect x="412" y="96" width="348" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="432" y="136" font-size="20" font-weight="800" fill="#1F2A5C">適合率</text>
+  <text x="432" y="160" font-size="14" fill="#6B7280">陽性と言ったうち本当に陽性</text>
+  <rect x="432" y="180" width="58" height="46" rx="8" fill="#4F5BD5"/>
+  <text x="461" y="200" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">TP</text>
+  <text x="461" y="218" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">60</text>
+  <rect x="494" y="180" width="58" height="46" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="523" y="200" font-size="13" font-weight="800" fill="#6B7280" text-anchor="middle">FN</text>
+  <text x="523" y="218" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">40</text>
+  <rect x="432" y="230" width="58" height="46" rx="8" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2.5"/>
+  <text x="461" y="250" font-size="13" font-weight="800" fill="#1F2A5C" text-anchor="middle">FP</text>
+  <text x="461" y="268" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">20</text>
+  <rect x="494" y="230" width="58" height="46" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="523" y="250" font-size="13" font-weight="800" fill="#6B7280" text-anchor="middle">TN</text>
+  <text x="523" y="268" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">880</text>
+  <text x="580" y="212" font-size="15" font-weight="800" fill="#1F2A5C">TP ÷ (TP＋FP)</text>
+  <text x="580" y="242" font-size="15" fill="#2B2F3A">60 ÷ 80 ＝ 0.75</text>
+  <rect x="432" y="292" width="308" height="34" rx="17" fill="#EEF0FF"/>
+  <text x="586" y="315" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">誤検出（FP）を減らしたいとき重視</text>
+  <g filter="url(#shadow)"><rect x="40" y="362" width="348" height="246" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="362" width="348" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="402" font-size="20" font-weight="800" fill="#1F2A5C">再現率</text>
+  <text x="60" y="426" font-size="14" fill="#6B7280">本当の陽性のうち見つけた割合</text>
+  <rect x="60" y="446" width="58" height="46" rx="8" fill="#4F5BD5"/>
+  <text x="89" y="466" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">TP</text>
+  <text x="89" y="484" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">60</text>
+  <rect x="122" y="446" width="58" height="46" rx="8" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2.5"/>
+  <text x="151" y="466" font-size="13" font-weight="800" fill="#1F2A5C" text-anchor="middle">FN</text>
+  <text x="151" y="484" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">40</text>
+  <rect x="60" y="496" width="58" height="46" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="89" y="516" font-size="13" font-weight="800" fill="#6B7280" text-anchor="middle">FP</text>
+  <text x="89" y="534" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">20</text>
+  <rect x="122" y="496" width="58" height="46" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="151" y="516" font-size="13" font-weight="800" fill="#6B7280" text-anchor="middle">TN</text>
+  <text x="151" y="534" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">880</text>
+  <text x="208" y="478" font-size="15" font-weight="800" fill="#1F2A5C">TP ÷ (TP＋FN)</text>
+  <text x="208" y="508" font-size="15" fill="#2B2F3A">60 ÷ 100 ＝ 0.60</text>
+  <rect x="60" y="558" width="308" height="34" rx="17" fill="#EEF0FF"/>
+  <text x="214" y="581" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">見逃し（FN）を減らしたいとき重視</text>
+  <g filter="url(#shadow)"><rect x="412" y="362" width="348" height="246" rx="16" fill="#FFFFFF"/></g>
+  <rect x="412" y="362" width="348" height="8" rx="4" fill="#F5A524"/>
+  <text x="432" y="402" font-size="20" font-weight="800" fill="#1F2A5C">F値</text>
+  <text x="432" y="426" font-size="14" fill="#6B7280">適合率と再現率の調和平均</text>
+  <rect x="432" y="446" width="308" height="56" rx="12" fill="#FFF5E0"/>
+  <text x="586" y="470" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2 × 適合率 × 再現率</text>
+  <line x1="496" y1="478" x2="676" y2="478" stroke="#1F2A5C" stroke-width="1.5"/>
+  <text x="586" y="496" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">適合率 ＋ 再現率</text>
+  <text x="432" y="532" font-size="15" fill="#2B2F3A">2×0.75×0.60 ÷ 1.35 ≒ 0.67</text>
+  <rect x="432" y="558" width="308" height="34" rx="17" fill="#FFF5E0"/>
+  <text x="586" y="581" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">片方だけ高くても低くなる</text>
+</svg>

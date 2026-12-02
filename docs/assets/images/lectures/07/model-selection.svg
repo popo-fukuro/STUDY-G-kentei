@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AICでモデルを選ぶ</title>
+  <desc id="d">3つのモデル（パラメータ2個の単純なモデル、4個の中くらいのモデル、10個の複雑なモデル）を、AIC＝当てはまりの悪さ（−2×対数尤度）＋罰（2×パラメータ数）で比べた積み上げ棒グラフ。単純なモデルは当てはまりの悪さ230＋罰4＝234、中くらいは200＋8＝208、複雑なモデルは194＋20＝214。複雑にすると当てはまりはよくなるが罰が増えるので、合計が最小の中くらいのモデルを選ぶ。BICは罰がパラメータ数×log（データ数）で、データ数が8以上ならAICより罰が重く、より単純なモデルを選びやすい。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">AIC：当てはまりの悪さ＋複雑さの罰 が小さいモデルを選ぶ</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">オッカムの剃刀（同じくらいなら単純なほう）を数式にしたもの</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="440" height="444" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="440" height="8" rx="4" fill="#4F5BD5"/>
+  <line x1="70" y1="470" x2="460" y2="470" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="100" y="270" width="76" height="200" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="100" y="254" width="76" height="16" rx="6" fill="#F2645A"/>
+  <text x="138" y="375" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">230</text>
+  <text x="138" y="267" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">+4</text>
+  <text x="138" y="240" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">AIC 234</text>
+  <text x="138" y="494" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">単純</text>
+  <text x="138" y="514" font-size="13" fill="#6B7280" text-anchor="middle">パラメータ2個</text>
+  <rect x="212" y="314" width="100" height="216" rx="14" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <rect x="224" y="390" width="76" height="80" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="224" y="358" width="76" height="32" rx="6" fill="#F2645A"/>
+  <text x="262" y="435" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">200</text>
+  <text x="262" y="379" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">+8</text>
+  <text x="262" y="344" font-size="16" font-weight="800" fill="#12A594" text-anchor="middle">AIC 208</text>
+  <text x="262" y="494" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">中くらい</text>
+  <text x="262" y="514" font-size="13" fill="#6B7280" text-anchor="middle">パラメータ4個</text>
+  <rect x="348" y="414" width="76" height="56" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="348" y="334" width="76" height="80" rx="6" fill="#F2645A"/>
+  <text x="386" y="447" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">194</text>
+  <text x="386" y="379" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">+20</text>
+  <text x="386" y="320" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">AIC 214</text>
+  <text x="386" y="494" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">複雑</text>
+  <text x="386" y="514" font-size="13" fill="#6B7280" text-anchor="middle">パラメータ10個</text>
+  <rect x="60" y="120" width="14" height="14" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="82" y="132" font-size="14" fill="#2B2F3A">当てはまりの悪さ（−2×対数尤度）</text>
+  <rect x="60" y="146" width="14" height="14" rx="3" fill="#F2645A"/>
+  <text x="82" y="158" font-size="14" fill="#2B2F3A">罰＝2×パラメータ数</text>
+  <text x="60" y="184" font-size="13" fill="#6B7280">※ 縦軸は180から。合計が最小の「中くらい」を選ぶ</text>
+  <g filter="url(#shadow)"><rect x="500" y="96" width="260" height="444" rx="16" fill="#FFFFFF"/></g>
+  <rect x="500" y="96" width="260" height="8" rx="4" fill="#12A594"/>
+  <text x="520" y="134" font-size="17" font-weight="800" fill="#1F2A5C">AIC（赤池 1973）</text>
+  <rect x="520" y="148" width="220" height="44" rx="12" fill="#E3F7F4"/>
+  <text x="630" y="176" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">−2 ln L ＋ 2k</text>
+  <text x="520" y="238" font-size="17" font-weight="800" fill="#1F2A5C">BIC（シュワルツ 1978）</text>
+  <rect x="520" y="252" width="220" height="44" rx="12" fill="#E3F7F4"/>
+  <text x="630" y="280" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">−2 ln L ＋ k ln n</text>
+  <text x="520" y="336" font-size="14" fill="#2B2F3A">L：最大尤度（当てはまり）</text>
+  <text x="520" y="362" font-size="14" fill="#2B2F3A">k：パラメータの数</text>
+  <text x="520" y="388" font-size="14" fill="#2B2F3A">n：データの数</text>
+  <text x="520" y="414" font-size="14" font-weight="800" fill="#12A594">どちらも小さいほどよい</text>
+  <text x="520" y="440" font-size="14" font-weight="800" fill="#2B2F3A">n≧8でBICの罰のほうが重い</text>
+  <text x="520" y="466" font-size="14" font-weight="800" fill="#2B2F3A">→ BICは単純なモデルを</text>
+  <text x="520" y="492" font-size="14" font-weight="800" fill="#2B2F3A">　 選びやすい</text>
+</svg>

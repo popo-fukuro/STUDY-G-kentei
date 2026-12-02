@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">100</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">20%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">116</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">23%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:20%"><span></span></div>
+<div class="g-progress" style="--p:23%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -34,7 +34,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |---|:-:|:-:|:-:|:-:|
 | 人工知能とは（技術分野） | 2 | 18 | 18 | 100% |
 | 人工知能をめぐる動向（技術分野） | 4 | 36 | 36 | 100% |
-| 機械学習の概要（技術分野） | 4 | 62 | 46 | 74% |
+| 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 0 | 0% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 0 | 0% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 0 | 0% |
@@ -161,22 +161,22 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | マルコフ決定過程 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
 |  | 割引率 | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
 |  | SARSA | [第6回](../lectures/06-reinforcement-learning.md) | ✅ |  |
-| `T10` モデルの選択・評価 | k-分割交差検証 | 第7回 | ⬜ |  |
-|  | 平均二乗誤差 (MSE) | 第7回 | ⬜ |  |
-|  | 二乗平均平方根誤差 (RMSE) | 第7回 | ⬜ |  |
-|  | 平均絶対値誤差 (MAE) | 第7回 | ⬜ |  |
-|  | ROC曲線・AUC | 第7回 | ⬜ |  |
-|  | 赤池情報量規準 (AIC) | 第7回 | ⬜ |  |
-|  | オッカムの剃刀 | 第7回 | ⬜ |  |
-|  | 過学習 | 第7回 | ⬜ |  |
-|  | 交差検証 | 第7回 | ⬜ |  |
-|  | 偽陽性・偽陰性 | 第7回 | ⬜ |  |
-|  | 真陽性・真陰性 | 第7回 | ⬜ |  |
-|  | 混同行列 | 第7回 | ⬜ |  |
-|  | 正解率・適合率・再現率・F値 | 第7回 | ⬜ |  |
-|  | 汎化性能 | 第7回 | ⬜ |  |
-|  | ベイズ情報量規準 (BIC) | 第7回 | ⬜ |  |
-|  | ホールドアウト検証 | 第7回 | ⬜ |  |
+| `T10` モデルの選択・評価 | k-分割交差検証 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 平均二乗誤差 (MSE) | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 二乗平均平方根誤差 (RMSE) | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 平均絶対値誤差 (MAE) | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | ROC曲線・AUC | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 赤池情報量規準 (AIC) | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | オッカムの剃刀 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 過学習 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 交差検証 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 偽陽性・偽陰性 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 真陽性・真陰性 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 混同行列 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 正解率・適合率・再現率・F値 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | 汎化性能 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | ベイズ情報量規準 (BIC) | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
+|  | ホールドアウト検証 | [第7回](../lectures/07-model-evaluation.md) | ✅ |  |
 
 ### ディープラーニングの概要
 

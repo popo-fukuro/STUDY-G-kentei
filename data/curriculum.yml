@@ -79,8 +79,8 @@ lectures:
     items: [T10]
     minutes: 90
     focus: 混同行列から適合率・再現率・F値を計算、交差検証、AIC/BIC
-    status: planned
-    page: null
+    status: published
+    page: lectures/07-model-evaluation.md
   - number: 8
     part: P3
     title: ニューラルネットワークと活性化関数
