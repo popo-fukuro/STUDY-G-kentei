@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 538" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">強化学習の3つの流派</title>
+  <desc id="d">1 価値ベース：価値（Q値）を学び、一番大きい行動を選ぶ。代表はQ学習・SARSA。行動の種類が少ないと得意で、連続的な行動は苦手。2 方策ベース：方策π(a|s)を直接学び、行動の確率を出す。代表は方策勾配法・REINFORCE。連続的な行動もOKだが、学習のばらつきが大きい。3 Actor-Critic：方策（Actor）と価値（Critic）の両方を学ぶ。A3Cなど（第17回）。価値で方策の更新を補助し、ばらつきを抑えられる。方策は状態を見て行動を選ぶルール。価値ベースは価値から方策を作り、方策ベースは方策そのものを学ぶ。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="538" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">価値ベース・方策ベース・Actor-Critic</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="230" height="332" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="230" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="128" r="16" fill="#12A594"/>
+  <text x="70" y="133.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="94" y="134" font-size="18" font-weight="800" fill="#1F2A5C">価値ベース</text>
+  <rect x="56" y="156" width="198" height="72" rx="12" fill="#E3F7F4"/>
+  <text x="155" y="186" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">価値（Q値）を学ぶ</text>
+  <text x="155" y="210" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">→ 一番大きい行動を選ぶ</text>
+  <text x="60" y="258" font-size="14" font-weight="800" fill="#12A594">代表</text>
+  <text x="60" y="282" font-size="15" font-weight="800" fill="#1F2A5C">Q学習・SARSA</text>
+  <text x="60" y="320" font-size="14" font-weight="800" fill="#12A594">特徴</text>
+  <circle cx="66" cy="340" r="4" fill="#12A594"/>
+  <text x="76" y="345" font-size="14" fill="#2B2F3A">行動の種類が少ないと得意</text>
+  <circle cx="66" cy="368" r="4" fill="#12A594"/>
+  <text x="76" y="373" font-size="14" fill="#2B2F3A">連続的な行動は苦手</text>
+  <g filter="url(#shadow)"><rect x="285" y="90" width="230" height="332" rx="16" fill="#FFFFFF"/></g>
+  <rect x="285" y="90" width="230" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="315" cy="128" r="16" fill="#4F5BD5"/>
+  <text x="315" y="133.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="339" y="134" font-size="18" font-weight="800" fill="#1F2A5C">方策ベース</text>
+  <rect x="301" y="156" width="198" height="72" rx="12" fill="#EEF0FF"/>
+  <text x="400" y="186" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">方策 π(a|s) を直接学ぶ</text>
+  <text x="400" y="210" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">→ 行動の確率を出す</text>
+  <text x="305" y="258" font-size="14" font-weight="800" fill="#4F5BD5">代表</text>
+  <text x="305" y="282" font-size="15" font-weight="800" fill="#1F2A5C">方策勾配法・REINFORCE</text>
+  <text x="305" y="320" font-size="14" font-weight="800" fill="#4F5BD5">特徴</text>
+  <circle cx="311" cy="340" r="4" fill="#4F5BD5"/>
+  <text x="321" y="345" font-size="14" fill="#2B2F3A">連続的な行動もOK</text>
+  <circle cx="311" cy="368" r="4" fill="#4F5BD5"/>
+  <text x="321" y="373" font-size="14" fill="#2B2F3A">学習のばらつきが大きい</text>
+  <g filter="url(#shadow)"><rect x="530" y="90" width="230" height="332" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="90" width="230" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="560" cy="128" r="16" fill="#F5A524"/>
+  <text x="560" y="133.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="584" y="134" font-size="18" font-weight="800" fill="#1F2A5C">Actor-Critic</text>
+  <rect x="546" y="156" width="198" height="72" rx="12" fill="#FFF5E0"/>
+  <text x="645" y="186" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">方策（Actor）と</text>
+  <text x="645" y="210" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">価値（Critic）の両方</text>
+  <text x="550" y="258" font-size="14" font-weight="800" fill="#F5A524">代表</text>
+  <text x="550" y="282" font-size="15" font-weight="800" fill="#1F2A5C">A3C など（第17回）</text>
+  <text x="550" y="320" font-size="14" font-weight="800" fill="#F5A524">特徴</text>
+  <circle cx="556" cy="340" r="4" fill="#F5A524"/>
+  <text x="566" y="345" font-size="14" fill="#2B2F3A">価値で方策の更新を補助</text>
+  <circle cx="556" cy="368" r="4" fill="#F5A524"/>
+  <text x="566" y="373" font-size="14" fill="#2B2F3A">ばらつきを抑えられる</text>
+  <rect x="40" y="442" width="720" height="76" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="473" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">方策＝状態を見て行動を選ぶルール</text>
+  <text x="400" y="497" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">価値ベースは「価値から方策を作る」、方策ベースは「方策そのものを学ぶ」</text>
+</svg>

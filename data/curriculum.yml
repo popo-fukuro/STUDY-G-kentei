@@ -71,8 +71,8 @@ lectures:
     items: [T09]
     minutes: 90
     focus: マルコフ決定過程、価値関数、Q学習とSARSA、バンディット
-    status: planned
-    page: null
+    status: published
+    page: lectures/06-reinforcement-learning.md
   - number: 7
     part: P2
     title: モデルの選択・評価

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 536" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">UCB方策の仕組み</title>
+  <desc id="d">これまで合計14回引いたスロットの例。Aは10回引いて平均0.40、ボーナス0.73、合計1.13。Bは3回引いて平均0.67、ボーナス1.33、合計1.99。Cは1回引いて平均0.00、ボーナス2.30、合計2.30で、合計が一番大きいCを選ぶ。UCBはこれまでの平均に、試した回数が少ないほど大きいボーナスを足した値で、ボーナスの例（UCB1）はルート（2×ln 全体の回数÷その腕の回数）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="536" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">UCB方策：自信のなさにボーナスを足す</text>
+  <g filter="url(#shadow)"><rect x="40" y="90" width="720" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="90" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="128" font-size="17" font-weight="800" fill="#1F2A5C">スロットの例（これまで合計14回引いた）</text>
+  <rect x="470" y="108" width="22" height="18" rx="4" fill="#4F5BD5"/>
+  <text x="500" y="123" font-size="14" font-weight="700" fill="#2B2F3A">平均</text>
+  <rect x="560" y="108" width="22" height="18" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="590" y="123" font-size="14" font-weight="700" fill="#2B2F3A">ボーナス</text>
+  <rect x="150" y="334.0" width="70" height="36.0" rx="4" fill="#4F5BD5"/>
+  <rect x="150" y="268.6" width="70" height="65.4" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="185" y="258.6" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1.13</text>
+  <text x="185" y="394" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">A（10回）</text>
+  <text x="260" y="306.3" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">+0.73</text>
+  <text x="260" y="357.0" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">0.40</text>
+  <rect x="350" y="310.0" width="70" height="60.0" rx="4" fill="#4F5BD5"/>
+  <rect x="350" y="190.6" width="70" height="119.4" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="385" y="180.6" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1.99</text>
+  <text x="385" y="394" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">B（3回）</text>
+  <text x="460" y="255.3" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">+1.33</text>
+  <text x="460" y="345.0" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">0.67</text>
+  <rect x="550" y="163.2" width="70" height="206.8" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="585" y="153.2" font-size="15" font-weight="800" fill="#F5A524" text-anchor="middle">2.30　選ぶ！</text>
+  <text x="585" y="394" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">C（1回）</text>
+  <text x="660" y="271.6" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">+2.30</text>
+  <text x="660" y="368.0" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">0.00</text>
+  <line x1="120" y1="370" x2="700" y2="370" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="40" y="440" width="720" height="76" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="400" y="471" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">UCB ＝ これまでの平均 ＋ ボーナス（試した回数が少ないほど大きい）</text>
+  <text x="400" y="495" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">ボーナスの例（UCB1）：√( 2 × ln 全体の回数 ÷ その腕の回数 )</text>
+</svg>
