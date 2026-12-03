@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 846" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第7回の全体像：モデルの選択・評価</title>
+  <desc id="d">第7回の16語を4つのまとまりに分けた図。目的は、初めて見るデータでもよく当たるモデルを選ぶこと。1 目指すものと敵：汎化性能（初めて見るデータへの強さ）、過学習（学習データに合わせすぎて新しいデータで外す）。2 データの分け方：ホールドアウト検証（1回だけ分けて評価）、交差検証とk-分割交差検証（k個に分けて役割を交代しながらk回評価し平均）。3 評価指標：回帰ではMSE・RMSE・MAE。分類では混同行列（真陽性・真陰性・偽陽性・偽陰性）、正解率・適合率・再現率・F値、ROC曲線・AUC。4 モデルの選び方：オッカムの剃刀（同じくらい説明できるなら単純なほうを選ぶ）、AICとBIC（当てはまりの悪さに複雑さの罰を足した値が小さいモデルを選ぶ）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="846" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第7回の地図：モデルの選択・評価</text>
+  <rect x="110" y="82" width="580" height="48" rx="24" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="112" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">目的：初めて見るデータでもよく当たるモデルを選ぶ</text>
+  <path d="M400 130 L400 148 L210 148 L210 162" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <path d="M400 148 L590 148 L590 162" stroke="#9AA2CC" stroke-width="3" fill="none" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="40" y="170" width="340" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="170" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="208" r="16" fill="#12A594"/>
+  <text x="70" y="213.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="206" font-size="18" font-weight="800" fill="#1F2A5C">目指すものと敵</text>
+  <text x="96" y="226" font-size="14" fill="#6B7280">何のために評価するのか</text>
+  <circle cx="66" cy="259" r="4" fill="#12A594"/>
+  <text x="78" y="264" font-size="16" font-weight="800" fill="#1F2A5C">汎化性能</text>
+  <text x="78" y="287" font-size="14" fill="#2B2F3A">初めて見るデータへの強さ</text>
+  <circle cx="66" cy="313" r="4" fill="#12A594"/>
+  <text x="78" y="318" font-size="16" font-weight="800" fill="#1F2A5C">過学習</text>
+  <text x="78" y="341" font-size="14" fill="#2B2F3A">学習データに合わせすぎて外す</text>
+  <g filter="url(#shadow)"><rect x="420" y="170" width="340" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="170" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="450" cy="208" r="16" fill="#4F5BD5"/>
+  <text x="450" y="213.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="476" y="206" font-size="18" font-weight="800" fill="#1F2A5C">データの分け方</text>
+  <text x="476" y="226" font-size="14" fill="#6B7280">答え合わせ用を取っておく</text>
+  <circle cx="446" cy="259" r="4" fill="#4F5BD5"/>
+  <text x="458" y="264" font-size="16" font-weight="800" fill="#1F2A5C">ホールドアウト検証</text>
+  <text x="458" y="287" font-size="14" fill="#2B2F3A">1回だけ分けて評価する</text>
+  <circle cx="446" cy="313" r="4" fill="#4F5BD5"/>
+  <text x="458" y="318" font-size="16" font-weight="800" fill="#1F2A5C">交差検証・k-分割交差検証</text>
+  <text x="458" y="341" font-size="14" fill="#2B2F3A">役割を交代してk回評価し平均</text>
+  <g filter="url(#shadow)"><rect x="40" y="390" width="720" height="236" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="390" width="720" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="70" cy="428" r="16" fill="#F5A524"/>
+  <text x="70" y="433.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="426" font-size="18" font-weight="800" fill="#1F2A5C">評価指標：当たり具合を数字にする</text>
+  <text x="96" y="446" font-size="14" fill="#6B7280">数値を当てる回帰と、種類を当てる分類で物差しが違う</text>
+  <rect x="64" y="462" width="216" height="148" rx="12" fill="#FFF5E0"/>
+  <text x="172" y="488" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">回帰</text>
+  <text x="172" y="518" font-size="14" fill="#2B2F3A" text-anchor="middle">MSE（平均二乗誤差）</text>
+  <text x="172" y="548" font-size="14" fill="#2B2F3A" text-anchor="middle">RMSE（その平方根）</text>
+  <text x="172" y="578" font-size="14" fill="#2B2F3A" text-anchor="middle">MAE（平均絶対値誤差）</text>
+  <rect x="292" y="462" width="444" height="148" rx="12" fill="#FFF5E0"/>
+  <text x="514" y="488" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">分類</text>
+  <text x="514" y="516" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">混同行列</text>
+  <text x="514" y="542" font-size="14" fill="#2B2F3A" text-anchor="middle">真陽性・真陰性・偽陽性・偽陰性</text>
+  <text x="514" y="568" font-size="14" fill="#2B2F3A" text-anchor="middle">正解率・適合率・再現率・F値</text>
+  <text x="514" y="594" font-size="14" fill="#2B2F3A" text-anchor="middle">ROC曲線・AUC</text>
+  <g filter="url(#shadow)"><rect x="40" y="646" width="720" height="176" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="646" width="720" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="684" r="16" fill="#12A594"/>
+  <text x="70" y="689.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="96" y="682" font-size="18" font-weight="800" fill="#1F2A5C">モデルの選び方：単純さも評価に入れる</text>
+  <text x="96" y="702" font-size="14" fill="#6B7280">よく当たるだけでなく、余計に複雑でないか</text>
+  <rect x="64" y="718" width="216" height="84" rx="12" fill="#E3F7F4"/>
+  <text x="172" y="752" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">オッカムの剃刀</text>
+  <text x="172" y="780" font-size="14" fill="#2B2F3A" text-anchor="middle">同じくらいなら単純なほう</text>
+  <rect x="292" y="718" width="216" height="84" rx="12" fill="#E3F7F4"/>
+  <text x="400" y="752" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">AIC</text>
+  <text x="400" y="780" font-size="14" fill="#2B2F3A" text-anchor="middle">赤池弘次 1973</text>
+  <rect x="520" y="718" width="216" height="84" rx="12" fill="#E3F7F4"/>
+  <text x="628" y="752" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">BIC</text>
+  <text x="628" y="780" font-size="14" fill="#2B2F3A" text-anchor="middle">シュワルツ 1978</text>
+</svg>

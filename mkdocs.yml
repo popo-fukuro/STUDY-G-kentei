@@ -116,6 +116,7 @@ nav:
           - 第4回 教師あり学習: lectures/04-supervised-learning.md
           - 第5回 教師なし学習: lectures/05-unsupervised-learning.md
           - 第6回 強化学習: lectures/06-reinforcement-learning.md
+          - 第7回 モデルの選択・評価: lectures/07-model-evaluation.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

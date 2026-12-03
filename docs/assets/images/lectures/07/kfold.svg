@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">k-分割交差検証（k=5）</title>
+  <desc id="d">学習用のデータを5つのグループに分け、1回目は1番目のグループを検証用、残り4つを学習用にする。2回目は2番目、3回目は3番目というように、検証用のグループを交代しながら5回くり返す。5回の評価スコアは0.82、0.85、0.80、0.84、0.84で、その平均0.83をこのモデルの評価とする。すべてのデータが1回ずつ検証に使われるので、分け方の運に左右されにくい。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">k-分割交差検証（k＝5のとき）</text>
+  <text x="40" y="74" font-size="15" fill="#6B7280">検証用のグループを交代しながら5回学習・評価し、平均をとる</text>
+  <g filter="url(#shadow)"><rect x="40" y="96" width="720" height="404" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="96" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="70" y="156" font-size="15" font-weight="800" fill="#1F2A5C">1回目</text>
+  <rect x="153" y="128" width="84" height="42" rx="10" fill="#F5A524"/>
+  <text x="195" y="155" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">検証</text>
+  <rect x="243" y="128" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="285" y="155" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="333" y="128" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="375" y="155" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="423" y="128" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="465" y="155" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="513" y="128" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="555" y="155" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <line x1="608" y1="149" x2="640" y2="149" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="692" y="155" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.82</text>
+  <text x="70" y="214" font-size="15" font-weight="800" fill="#1F2A5C">2回目</text>
+  <rect x="153" y="186" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="195" y="213" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="243" y="186" width="84" height="42" rx="10" fill="#F5A524"/>
+  <text x="285" y="213" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">検証</text>
+  <rect x="333" y="186" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="375" y="213" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="423" y="186" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="465" y="213" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="513" y="186" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="555" y="213" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <line x1="608" y1="207" x2="640" y2="207" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="692" y="213" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.85</text>
+  <text x="70" y="272" font-size="15" font-weight="800" fill="#1F2A5C">3回目</text>
+  <rect x="153" y="244" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="195" y="271" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="243" y="244" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="285" y="271" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="333" y="244" width="84" height="42" rx="10" fill="#F5A524"/>
+  <text x="375" y="271" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">検証</text>
+  <rect x="423" y="244" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="465" y="271" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="513" y="244" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="555" y="271" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <line x1="608" y1="265" x2="640" y2="265" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="692" y="271" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.80</text>
+  <text x="70" y="330" font-size="15" font-weight="800" fill="#1F2A5C">4回目</text>
+  <rect x="153" y="302" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="195" y="329" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="243" y="302" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="285" y="329" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="333" y="302" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="375" y="329" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="423" y="302" width="84" height="42" rx="10" fill="#F5A524"/>
+  <text x="465" y="329" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">検証</text>
+  <rect x="513" y="302" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="555" y="329" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <line x1="608" y1="323" x2="640" y2="323" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="692" y="329" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.84</text>
+  <text x="70" y="388" font-size="15" font-weight="800" fill="#1F2A5C">5回目</text>
+  <rect x="153" y="360" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="195" y="387" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="243" y="360" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="285" y="387" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="333" y="360" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="375" y="387" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="423" y="360" width="84" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="465" y="387" font-size="14" fill="#12A594" text-anchor="middle">学習</text>
+  <rect x="513" y="360" width="84" height="42" rx="10" fill="#F5A524"/>
+  <text x="555" y="387" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">検証</text>
+  <line x1="608" y1="381" x2="640" y2="381" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="692" y="387" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.84</text>
+  <rect x="150" y="422" width="590" height="58" rx="14" fill="#EEF0FF"/>
+  <text x="445" y="449" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">評価 ＝ 5回の平均 ＝ (0.82+0.85+0.80+0.84+0.84)÷5 ＝ 0.83</text>
+  <text x="445" y="471" font-size="14" fill="#6B7280" text-anchor="middle">全部のデータが1回ずつ検証に使われる</text>
+  <text x="70" y="456" font-size="15" font-weight="800" fill="#1F2A5C">まとめ</text>
+</svg>
