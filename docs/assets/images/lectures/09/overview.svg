@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 760" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第9回の全体像：誤差関数・正則化・誤差逆伝播法</title>
+  <desc id="d">第9回の16語の関係をまとめた図。上の段は学習の流れで、1 予測する（順伝播）、2 ずれを測る（誤差関数）、3 直す量を求める（誤差逆伝播法）、4 重みを直す（第10回）。カード1 誤差関数：回帰は平均二乗誤差関数、分類は交差エントロピー、確率の分布どうしのずれはKL情報量（カルバック・ライブラー情報量）、似ているかを距離で学ぶにはContrastive LossとTriplet Loss。カード2 正則化：重みの大きさに罰則を足すL0・L1・L2正則化、線形回帰にL1を足したラッソ回帰とL2を足したリッジ回帰、ニューロンをランダムに休ませるドロップアウト。罰則の強さは人が決めるハイパーパラメータ。カード3 誤差逆伝播法：道具は連鎖律、解く問題は信用割当問題、敵は勾配消失問題と勾配爆発問題。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="760" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第9回の地図：ずれを測り、やりすぎを防ぎ、直す量を配る</text>
+  <rect x="40" y="76" width="164" height="76" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="122" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">① 予測する</text>
+  <text x="122" y="132" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">順伝播</text>
+  <line x1="206" y1="114" x2="222" y2="114" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="226" y="76" width="164" height="76" rx="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="308" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">② ずれを測る</text>
+  <text x="308" y="132" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">誤差関数</text>
+  <line x1="392" y1="114" x2="408" y2="114" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="412" y="76" width="164" height="76" rx="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="494" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">③ 直す量を求める</text>
+  <text x="494" y="132" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">誤差逆伝播法</text>
+  <line x1="578" y1="114" x2="594" y2="114" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="598" y="76" width="164" height="76" rx="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="680" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">④ 重みを直す</text>
+  <text x="680" y="132" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">第10回</text>
+  <text x="400" y="178" font-size="14" fill="#6B7280" text-anchor="middle">②の誤差関数に正則化の罰則を足して、学習しすぎ（過学習）を防ぐ</text>
+  <g filter="url(#shadow)"><rect x="40" y="198" width="350" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="198" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="70" cy="236" r="16" fill="#4F5BD5"/>
+  <text x="70" y="241.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="234" font-size="18" font-weight="800" fill="#1F2A5C">誤差関数</text>
+  <text x="96" y="254" font-size="14" fill="#6B7280">予測と正解のずれのものさし</text>
+  <rect x="60" y="274" width="310" height="54" rx="10" fill="#EEF0FF"/>
+  <text x="74" y="295" font-size="14" fill="#6B7280">数値を予測する（回帰）</text>
+  <text x="74" y="317" font-size="16" font-weight="800" fill="#1F2A5C">平均二乗誤差関数</text>
+  <rect x="60" y="336" width="310" height="54" rx="10" fill="#EEF0FF"/>
+  <text x="74" y="357" font-size="14" fill="#6B7280">クラスを当てる（分類）</text>
+  <text x="74" y="379" font-size="16" font-weight="800" fill="#1F2A5C">交差エントロピー</text>
+  <rect x="60" y="398" width="310" height="54" rx="10" fill="#EEF0FF"/>
+  <text x="74" y="419" font-size="14" fill="#6B7280">確率の分布どうしのずれ</text>
+  <text x="74" y="441" font-size="16" font-weight="800" fill="#1F2A5C">KL情報量</text>
+  <rect x="60" y="460" width="310" height="54" rx="10" fill="#EEF0FF"/>
+  <text x="74" y="481" font-size="14" fill="#6B7280">似ているかを距離で学ぶ</text>
+  <text x="74" y="503" font-size="16" font-weight="800" fill="#1F2A5C">Contrastive・Triplet Loss</text>
+  <g filter="url(#shadow)"><rect x="410" y="198" width="350" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="198" width="350" height="8" rx="4" fill="#12A594"/>
+  <circle cx="440" cy="236" r="16" fill="#12A594"/>
+  <text x="440" y="241.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="466" y="234" font-size="18" font-weight="800" fill="#1F2A5C">正則化</text>
+  <text x="466" y="254" font-size="14" fill="#6B7280">学習しすぎを防ぐ工夫</text>
+  <rect x="430" y="274" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="444" y="295" font-size="14" fill="#6B7280">重みの大きさに罰則を足す</text>
+  <text x="444" y="317" font-size="16" font-weight="800" fill="#1F2A5C">L0・L1・L2正則化</text>
+  <rect x="430" y="336" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="444" y="357" font-size="14" fill="#6B7280">線形回帰＋L1／＋L2</text>
+  <text x="444" y="379" font-size="16" font-weight="800" fill="#1F2A5C">ラッソ回帰・リッジ回帰</text>
+  <rect x="430" y="398" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="444" y="419" font-size="14" fill="#6B7280">ニューロンをランダムに休ませる</text>
+  <text x="444" y="441" font-size="16" font-weight="800" fill="#1F2A5C">ドロップアウト</text>
+  <rect x="430" y="460" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="444" y="481" font-size="14" fill="#6B7280">罰則の強さ λ は人が決める</text>
+  <text x="444" y="503" font-size="16" font-weight="800" fill="#1F2A5C">ハイパーパラメータ</text>
+  <g filter="url(#shadow)"><rect x="40" y="558" width="720" height="176" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="558" width="720" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="70" cy="596" r="16" fill="#F2645A"/>
+  <text x="70" y="601.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="594" font-size="18" font-weight="800" fill="#1F2A5C">誤差逆伝播法</text>
+  <text x="96" y="614" font-size="14" fill="#6B7280">出力のずれを、全部の重みへ「直す量（勾配）」として配る</text>
+  <rect x="60" y="632" width="216" height="84" rx="10" fill="#FFEDEB"/>
+  <text x="168" y="656" font-size="14" fill="#6B7280" text-anchor="middle">道具</text>
+  <text x="168" y="680" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">連鎖律</text>
+  <text x="168" y="702" font-size="14" fill="#2B2F3A" text-anchor="middle">微分のかけ算でつなぐ</text>
+  <rect x="292" y="632" width="216" height="84" rx="10" fill="#FFEDEB"/>
+  <text x="400" y="656" font-size="14" fill="#6B7280" text-anchor="middle">解く問題</text>
+  <text x="400" y="680" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">信用割当問題</text>
+  <text x="400" y="702" font-size="14" fill="#2B2F3A" text-anchor="middle">どの重みのせいか</text>
+  <rect x="524" y="632" width="216" height="84" rx="10" fill="#FFEDEB"/>
+  <text x="632" y="656" font-size="14" fill="#6B7280" text-anchor="middle">敵</text>
+  <text x="632" y="680" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">勾配消失・勾配爆発</text>
+  <text x="632" y="702" font-size="14" fill="#2B2F3A" text-anchor="middle">かけ算で消える／ふくらむ</text>
+</svg>

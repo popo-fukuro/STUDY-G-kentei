@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">信用割当問題と誤差逆伝播法</title>
+  <desc id="d">左は問題：ネットワークの出力が外れたが、誤差は出力でしかわからないので、何百万個もある重みのうち、どれをどれだけ直すべきかがわからない（線の上に疑問符）。右は誤差逆伝播法の答え：連鎖律で全部の重みの勾配を一度に計算する。線の太さが勾配の大きさ、つまりその重みが誤差にどれだけ影響したか（責任の量）を表している。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">信用割当問題：誤差は「どの重みの、どれだけのせい」か</text>
+  <g filter="url(#shadow)"><rect x="40" y="76" width="350" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="76" width="350" height="8" rx="4" fill="#F5A524"/>
+  <text x="60" y="114" font-size="18" font-weight="800" fill="#1F2A5C">問題</text>
+  <text x="60" y="136" font-size="14" fill="#6B7280">誤差は出力でしかわからない</text>
+  <line x1="100" y1="226" x2="215" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="226" x2="215" y2="258" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="226" x2="215" y2="322" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="226" x2="215" y2="386" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="290" x2="215" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="290" x2="215" y2="258" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="290" x2="215" y2="322" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="290" x2="215" y2="386" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="354" x2="215" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="354" x2="215" y2="258" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="354" x2="215" y2="322" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="354" x2="215" y2="386" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="215" y1="194" x2="330" y2="258" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="215" y1="194" x2="330" y2="322" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="215" y1="258" x2="330" y2="258" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="215" y1="258" x2="330" y2="322" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="215" y1="322" x2="330" y2="258" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="215" y1="322" x2="330" y2="322" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="215" y1="386" x2="330" y2="258" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="215" y1="386" x2="330" y2="322" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="100" cy="226" r="15" fill="#4F5BD5"/>
+  <circle cx="100" cy="290" r="15" fill="#4F5BD5"/>
+  <circle cx="100" cy="354" r="15" fill="#4F5BD5"/>
+  <circle cx="215" cy="194" r="15" fill="#4F5BD5"/>
+  <circle cx="215" cy="258" r="15" fill="#4F5BD5"/>
+  <circle cx="215" cy="322" r="15" fill="#4F5BD5"/>
+  <circle cx="215" cy="386" r="15" fill="#4F5BD5"/>
+  <circle cx="330" cy="258" r="15" fill="#1F2A5C"/>
+  <circle cx="330" cy="322" r="15" fill="#1F2A5C"/>
+  <circle cx="158" cy="200" r="14" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="158" y="206" font-size="16" font-weight="800" fill="#F5A524" text-anchor="middle">?</text>
+  <circle cx="272" cy="236" r="14" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="272" y="242" font-size="16" font-weight="800" fill="#F5A524" text-anchor="middle">?</text>
+  <circle cx="158" cy="330" r="14" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="158" y="336" font-size="16" font-weight="800" fill="#F5A524" text-anchor="middle">?</text>
+  <circle cx="272" cy="330" r="14" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="272" y="336" font-size="16" font-weight="800" fill="#F5A524" text-anchor="middle">?</text>
+  <text x="60" y="426" font-size="14" fill="#2B2F3A">出力が外れた。でも直すべき重みは</text>
+  <text x="60" y="450" font-size="14" fill="#2B2F3A">どれで、どれだけ？（重みは何百万個も）</text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="350" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="76" width="350" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="114" font-size="18" font-weight="800" fill="#1F2A5C">誤差逆伝播法の答え</text>
+  <text x="430" y="136" font-size="14" fill="#6B7280">連鎖律で全部の重みの勾配を一度に計算</text>
+  <line x1="470" y1="226" x2="585" y2="194" stroke="#F2645A" stroke-width="1" stroke-opacity="0.75"/>
+  <line x1="470" y1="226" x2="585" y2="258" stroke="#F2645A" stroke-width="4" stroke-opacity="0.75"/>
+  <line x1="470" y1="226" x2="585" y2="322" stroke="#F2645A" stroke-width="1.5" stroke-opacity="0.75"/>
+  <line x1="470" y1="226" x2="585" y2="386" stroke="#F2645A" stroke-width="2" stroke-opacity="0.75"/>
+  <line x1="470" y1="290" x2="585" y2="194" stroke="#F2645A" stroke-width="3" stroke-opacity="0.75"/>
+  <line x1="470" y1="290" x2="585" y2="258" stroke="#F2645A" stroke-width="1" stroke-opacity="0.75"/>
+  <line x1="470" y1="290" x2="585" y2="322" stroke="#F2645A" stroke-width="5" stroke-opacity="0.75"/>
+  <line x1="470" y1="290" x2="585" y2="386" stroke="#F2645A" stroke-width="1.5" stroke-opacity="0.75"/>
+  <line x1="470" y1="354" x2="585" y2="194" stroke="#F2645A" stroke-width="1.5" stroke-opacity="0.75"/>
+  <line x1="470" y1="354" x2="585" y2="258" stroke="#F2645A" stroke-width="2" stroke-opacity="0.75"/>
+  <line x1="470" y1="354" x2="585" y2="322" stroke="#F2645A" stroke-width="1" stroke-opacity="0.75"/>
+  <line x1="470" y1="354" x2="585" y2="386" stroke="#F2645A" stroke-width="6" stroke-opacity="0.75"/>
+  <line x1="585" y1="194" x2="700" y2="258" stroke="#F2645A" stroke-width="6" stroke-opacity="0.75"/>
+  <line x1="585" y1="194" x2="700" y2="322" stroke="#F2645A" stroke-width="3.5" stroke-opacity="0.75"/>
+  <line x1="585" y1="258" x2="700" y2="258" stroke="#F2645A" stroke-width="2.5" stroke-opacity="0.75"/>
+  <line x1="585" y1="258" x2="700" y2="322" stroke="#F2645A" stroke-width="1.75" stroke-opacity="0.75"/>
+  <line x1="585" y1="322" x2="700" y2="258" stroke="#F2645A" stroke-width="4" stroke-opacity="0.75"/>
+  <line x1="585" y1="322" x2="700" y2="322" stroke="#F2645A" stroke-width="2.5" stroke-opacity="0.75"/>
+  <line x1="585" y1="386" x2="700" y2="258" stroke="#F2645A" stroke-width="2" stroke-opacity="0.75"/>
+  <line x1="585" y1="386" x2="700" y2="322" stroke="#F2645A" stroke-width="1.5" stroke-opacity="0.75"/>
+  <circle cx="470" cy="226" r="15" fill="#4F5BD5"/>
+  <circle cx="470" cy="290" r="15" fill="#4F5BD5"/>
+  <circle cx="470" cy="354" r="15" fill="#4F5BD5"/>
+  <circle cx="585" cy="194" r="15" fill="#4F5BD5"/>
+  <circle cx="585" cy="258" r="15" fill="#4F5BD5"/>
+  <circle cx="585" cy="322" r="15" fill="#4F5BD5"/>
+  <circle cx="585" cy="386" r="15" fill="#4F5BD5"/>
+  <circle cx="700" cy="258" r="15" fill="#1F2A5C"/>
+  <circle cx="700" cy="322" r="15" fill="#1F2A5C"/>
+  <text x="430" y="426" font-size="14" fill="#2B2F3A">勾配の大きさ＝その重みの「責任の量」</text>
+  <text x="430" y="450" font-size="14" fill="#2B2F3A">（線が太いほど誤差への影響が大きい）</text>
+</svg>

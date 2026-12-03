@@ -95,8 +95,8 @@ lectures:
     items: [T13, T14, T15]
     minutes: 90
     focus: タスクと誤差関数の対応、L1とL2の違い、連鎖律と勾配消失
-    status: planned
-    page: null
+    status: published
+    page: lectures/09-loss-regularization-backprop.md
   - number: 10
     part: P3
     title: 最適化手法（勾配降下法とその仲間）

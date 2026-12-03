@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">128</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">26%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">144</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">29%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:26%"><span></span></div>
+<div class="g-progress" style="--p:29%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -35,7 +35,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 人工知能とは（技術分野） | 2 | 18 | 18 | 100% |
 | 人工知能をめぐる動向（技術分野） | 4 | 36 | 36 | 100% |
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
-| ディープラーニングの概要（技術分野） | 6 | 52 | 12 | 23% |
+| ディープラーニングの概要（技術分野） | 6 | 52 | 28 | 54% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 0 | 0% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 0 | 0% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
@@ -194,22 +194,22 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | シグモイド関数 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
 |  | ソフトマックス関数 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
 |  | 勾配消失問題 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
-| `T13` 誤差関数 | Contrastive Loss | 第9回 | ⬜ |  |
-|  | Triplet Loss | 第9回 | ⬜ |  |
-|  | カルバック・ライブラー情報量 (KL) | 第9回 | ⬜ |  |
-|  | 交差エントロピー | 第9回 | ⬜ |  |
-|  | 平均二乗誤差関数 | 第9回 | ⬜ |  |
-| `T14` 正則化 | L0正則化 | 第9回 | ⬜ |  |
-|  | L1正則化 | 第9回 | ⬜ |  |
-|  | L2正則化 | 第9回 | ⬜ |  |
-|  | 正則化 | 第9回 | ⬜ |  |
-|  | ドロップアウト | 第9回 | ⬜ |  |
-|  | ラッソ回帰 | 第9回 | ⬜ |  |
-|  | リッジ回帰 | 第9回 | ⬜ |  |
-| `T15` 誤差逆伝播法 | 勾配消失問題 | 第9回 | ⬜ |  |
-|  | 勾配爆発問題 | 第9回 | ⬜ |  |
-|  | 信用割当問題 | 第9回 | ⬜ |  |
-|  | 連鎖律 | 第9回 | ⬜ |  |
+| `T13` 誤差関数 | Contrastive Loss | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | Triplet Loss | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | カルバック・ライブラー情報量 (KL) | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | 交差エントロピー | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | 平均二乗誤差関数 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+| `T14` 正則化 | L0正則化 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | L1正則化 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | L2正則化 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | 正則化 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | ドロップアウト | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | ラッソ回帰 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | リッジ回帰 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+| `T15` 誤差逆伝播法 | 勾配消失問題 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | 勾配爆発問題 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | 信用割当問題 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
+|  | 連鎖律 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
 | `T16` 最適化手法 | AdaBound | 第10回 | ⬜ |  |
 |  | AdaDelta | 第10回 | ⬜ |  |
 |  | AdaGrad | 第10回 | ⬜ |  |
