@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">116</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">23%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">128</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">26%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:23%"><span></span></div>
+<div class="g-progress" style="--p:26%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -35,7 +35,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 人工知能とは（技術分野） | 2 | 18 | 18 | 100% |
 | 人工知能をめぐる動向（技術分野） | 4 | 36 | 36 | 100% |
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
-| ディープラーニングの概要（技術分野） | 6 | 52 | 0 | 0% |
+| ディープラーニングの概要（技術分野） | 6 | 52 | 12 | 23% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 0 | 0% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 0 | 0% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
@@ -182,18 +182,18 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 
 | 項目 | キーワード | 担当 | 講義 | Q&Aノート |
 |---|---|:-:|:-:|---|
-| `T11` ニューラルネットワークとディープラーニング | CPU | 第8回 | ⬜ |  |
-|  | GPU | 第8回 | ⬜ |  |
-|  | TPU | 第8回 | ⬜ |  |
-|  | 隠れ層・入力層・出力層 | 第8回 | ⬜ |  |
-|  | 多層パーセプトロン | 第8回 | ⬜ |  |
-|  | 単純パーセプトロン | 第8回 | ⬜ |  |
-| `T12` 活性化関数 | Leaky ReLU関数 | 第8回 | ⬜ |  |
-|  | ReLU関数 | 第8回 | ⬜ |  |
-|  | tanh関数 | 第8回 | ⬜ |  |
-|  | シグモイド関数 | 第8回 | ⬜ |  |
-|  | ソフトマックス関数 | 第8回 | ⬜ |  |
-|  | 勾配消失問題 | 第8回 | ⬜ |  |
+| `T11` ニューラルネットワークとディープラーニング | CPU | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | GPU | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | TPU | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | 隠れ層・入力層・出力層 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | 多層パーセプトロン | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | 単純パーセプトロン | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+| `T12` 活性化関数 | Leaky ReLU関数 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | ReLU関数 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | tanh関数 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | シグモイド関数 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | ソフトマックス関数 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
+|  | 勾配消失問題 | [第8回](../lectures/08-neural-networks-and-activation.md) | ✅ |  |
 | `T13` 誤差関数 | Contrastive Loss | 第9回 | ⬜ |  |
 |  | Triplet Loss | 第9回 | ⬜ |  |
 |  | カルバック・ライブラー情報量 (KL) | 第9回 | ⬜ |  |

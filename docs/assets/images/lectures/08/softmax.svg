@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 464" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ソフトマックス関数の計算</title>
+  <desc id="d">ソフトマックス関数の計算の流れ。① 出力層の値（スコア）が犬2.0、猫1.0、鳥0.0。② eの何乗かにすると、7.39、2.72、1.00ですべて正になる。合計は11.11。③ 合計で割ると0.67、0.24、0.09になり、合計が1（100%）の確率として読める。大きい順は変わらない。犬の確率が67%で一番高い。多クラス分類の出力層で使う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="464" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">ソフトマックス関数：スコアを「合計1の確率」に変える</text>
+  <g filter="url(#shadow)"><rect x="40" y="80" width="224" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="80" width="224" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="118" font-size="17" font-weight="800" fill="#1F2A5C">① 出力層の値</text>
+  <text x="60" y="142" font-size="14" fill="#6B7280">スコア（何でもよい数）</text>
+  <text x="74" y="202" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">犬</text>
+  <rect x="96" y="178" width="140" height="38" rx="10" fill="#EEF0FF"/>
+  <text x="166" y="203" font-size="17" font-weight="800" fill="#4F5BD5" text-anchor="middle">2.0</text>
+  <text x="74" y="264" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">猫</text>
+  <rect x="96" y="240" width="140" height="38" rx="10" fill="#EEF0FF"/>
+  <text x="166" y="265" font-size="17" font-weight="800" fill="#4F5BD5" text-anchor="middle">1.0</text>
+  <text x="74" y="326" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">鳥</text>
+  <rect x="96" y="302" width="140" height="38" rx="10" fill="#EEF0FF"/>
+  <text x="166" y="327" font-size="17" font-weight="800" fill="#4F5BD5" text-anchor="middle">0.0</text>
+  <text x="152" y="386" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">大きい順は ③ でも変わらない</text>
+  <line x1="266" y1="245" x2="286" y2="245" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="288" y="80" width="224" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="288" y="80" width="224" height="8" rx="4" fill="#12A594"/>
+  <text x="308" y="118" font-size="17" font-weight="800" fill="#1F2A5C">② e の何乗かにする</text>
+  <text x="308" y="142" font-size="14" fill="#6B7280">すべて正の数になる</text>
+  <text x="322" y="202" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">犬</text>
+  <rect x="344" y="178" width="140" height="38" rx="10" fill="#E3F7F4"/>
+  <text x="414" y="203" font-size="17" font-weight="800" fill="#12A594" text-anchor="middle">7.39</text>
+  <text x="322" y="264" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">猫</text>
+  <rect x="344" y="240" width="140" height="38" rx="10" fill="#E3F7F4"/>
+  <text x="414" y="265" font-size="17" font-weight="800" fill="#12A594" text-anchor="middle">2.72</text>
+  <text x="322" y="326" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">鳥</text>
+  <rect x="344" y="302" width="140" height="38" rx="10" fill="#E3F7F4"/>
+  <text x="414" y="327" font-size="17" font-weight="800" fill="#12A594" text-anchor="middle">1.00</text>
+  <text x="400" y="386" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">合計 11.11</text>
+  <line x1="514" y1="245" x2="534" y2="245" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <g filter="url(#shadow)"><rect x="536" y="80" width="224" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="536" y="80" width="224" height="8" rx="4" fill="#F5A524"/>
+  <text x="556" y="118" font-size="17" font-weight="800" fill="#1F2A5C">③ 合計で割る</text>
+  <text x="556" y="142" font-size="14" fill="#6B7280">合計が 1（100%）になる</text>
+  <text x="570" y="202" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">犬</text>
+  <rect x="592" y="182" width="100" height="30" rx="8" fill="#F7F8FC"/>
+  <rect x="592" y="182" width="66.5241" height="30" rx="8" fill="#F5A524"/>
+  <text x="740" y="203" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="end">0.67</text>
+  <text x="570" y="264" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">猫</text>
+  <rect x="592" y="244" width="100" height="30" rx="8" fill="#F7F8FC"/>
+  <rect x="592" y="244" width="24.4728" height="30" rx="8" fill="#F5A524"/>
+  <text x="740" y="265" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="end">0.24</text>
+  <text x="570" y="326" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="middle">鳥</text>
+  <rect x="592" y="306" width="100" height="30" rx="8" fill="#F7F8FC"/>
+  <rect x="592" y="306" width="9.00306" height="30" rx="8" fill="#F5A524"/>
+  <text x="740" y="327" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="end">0.09</text>
+  <text x="648" y="386" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">合計 1.00</text>
+  <text x="40" y="440" font-size="14" fill="#2B2F3A">結果：「犬」の確率が 67% で一番高い。多クラス分類の出力層で使い、交差エントロピーとセットで学習する。</text>
+</svg>

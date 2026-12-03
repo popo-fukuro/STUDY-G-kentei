@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 596" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">勾配消失問題の仕組み</title>
+  <desc id="d">勾配消失問題の図。誤差の信号は出力層から入力層へ、層ごとに活性化関数の微分をかけながら伝わる。上の段はシグモイド関数で、1層通るたびに最大でも0.25倍になるので、出力層で1だった信号が5層目0.25、4層目0.0625、3層目0.0156、2層目0.0039、1層目0.00098と小さくなる。下の段はReLU関数で、正の側なら微分が1なので、どの層でも1のまま伝わる。シグモイドでは5層さかのぼると信号は約1000分の1になり、入力に近い層の重みがほとんど更新されない。これが勾配消失問題。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="596" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">勾配消失問題：信号が層をさかのぼるほど小さくなる</text>
+  <text x="40" y="84" font-size="14" fill="#6B7280">誤差の信号は出力層から入力層へ、層ごとに活性化関数の微分をかけながら伝わる（第9回）</text>
+  <g filter="url(#shadow)"><rect x="40" y="104" width="720" height="210" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="104" width="720" height="8" rx="4" fill="#F2645A"/>
+  <text x="60" y="144" font-size="18" font-weight="800" fill="#1F2A5C">シグモイド関数</text>
+  <text x="220" y="144" font-size="14" font-weight="800" fill="#F2645A">1層通るたびに最大でも × 0.25</text>
+  <rect x="640" y="164" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="640" y="164" width="72" height="100" rx="8" fill="#F2645A"/>
+  <text x="676" y="288" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <text x="676" y="306" font-size="14" fill="#6B7280" text-anchor="middle">出力層</text>
+  <line x1="636" y1="214" x2="606" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="528" y="164" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="528" y="239" width="72" height="25" rx="8" fill="#F2645A"/>
+  <text x="564" y="288" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">0.25</text>
+  <text x="564" y="306" font-size="14" fill="#6B7280" text-anchor="middle">5層目</text>
+  <line x1="524" y1="214" x2="494" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="416" y="164" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="416" y="257.75" width="72" height="6.25" rx="2" fill="#F2645A"/>
+  <text x="452" y="288" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">0.0625</text>
+  <text x="452" y="306" font-size="14" fill="#6B7280" text-anchor="middle">4層目</text>
+  <line x1="412" y1="214" x2="382" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="304" y="164" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="304" y="262.44" width="72" height="1.56" rx="2" fill="#F2645A"/>
+  <text x="340" y="288" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">0.0156</text>
+  <text x="340" y="306" font-size="14" fill="#6B7280" text-anchor="middle">3層目</text>
+  <line x1="300" y1="214" x2="270" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="192" y="164" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <line x1="196" y1="263" x2="260" y2="263" stroke="#F2645A" stroke-width="2"/>
+  <text x="228" y="288" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">0.0039</text>
+  <text x="228" y="306" font-size="14" fill="#6B7280" text-anchor="middle">2層目</text>
+  <line x1="188" y1="214" x2="158" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="80" y="164" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <line x1="84" y1="263" x2="148" y2="263" stroke="#F2645A" stroke-width="2"/>
+  <text x="116" y="288" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">0.00098</text>
+  <text x="116" y="306" font-size="14" fill="#6B7280" text-anchor="middle">1層目</text>
+  <g filter="url(#shadow)"><rect x="40" y="334" width="720" height="210" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="334" width="720" height="8" rx="4" fill="#12A594"/>
+  <text x="60" y="374" font-size="18" font-weight="800" fill="#1F2A5C">ReLU関数</text>
+  <text x="220" y="374" font-size="14" font-weight="800" fill="#12A594">正の側なら × 1 のまま</text>
+  <rect x="640" y="394" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="640" y="394" width="72" height="100" rx="8" fill="#12A594"/>
+  <text x="676" y="518" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <text x="676" y="536" font-size="14" fill="#6B7280" text-anchor="middle">出力層</text>
+  <line x1="636" y1="444" x2="606" y2="444" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="528" y="394" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="528" y="394" width="72" height="100" rx="8" fill="#12A594"/>
+  <text x="564" y="518" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <text x="564" y="536" font-size="14" fill="#6B7280" text-anchor="middle">5層目</text>
+  <line x1="524" y1="444" x2="494" y2="444" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="416" y="394" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="416" y="394" width="72" height="100" rx="8" fill="#12A594"/>
+  <text x="452" y="518" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <text x="452" y="536" font-size="14" fill="#6B7280" text-anchor="middle">4層目</text>
+  <line x1="412" y1="444" x2="382" y2="444" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="304" y="394" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="304" y="394" width="72" height="100" rx="8" fill="#12A594"/>
+  <text x="340" y="518" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <text x="340" y="536" font-size="14" fill="#6B7280" text-anchor="middle">3層目</text>
+  <line x1="300" y1="444" x2="270" y2="444" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="192" y="394" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="192" y="394" width="72" height="100" rx="8" fill="#12A594"/>
+  <text x="228" y="518" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <text x="228" y="536" font-size="14" fill="#6B7280" text-anchor="middle">2層目</text>
+  <line x1="188" y1="444" x2="158" y2="444" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="80" y="394" width="72" height="100" rx="8" fill="#F7F8FC"/>
+  <rect x="80" y="394" width="72" height="100" rx="8" fill="#12A594"/>
+  <text x="116" y="518" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">1</text>
+  <text x="116" y="536" font-size="14" fill="#6B7280" text-anchor="middle">1層目</text>
+  <text x="40" y="572" font-size="14" fill="#2B2F3A">シグモイドでは5層さかのぼると信号は約1000分の1。入力に近い層の重みがほぼ更新されない。</text>
+</svg>

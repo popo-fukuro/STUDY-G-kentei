@@ -25,10 +25,10 @@ hide:
 <!-- progress:start -->
 <!-- この部分は scripts/build_tables.py が自動生成する。手で編集しない。 -->
 <div class="g-progress-card" markdown>
-<div class="g-progress-card__row"><span>講義</span><strong>7 / 28 回</strong></div>
-<div class="g-progress" style="--p:25%"><span></span></div>
-<div class="g-progress-card__row"><span>キーワード網羅</span><strong>116 / 495 語（23%）</strong></div>
-<div class="g-progress" style="--p:23%"><span></span></div>
+<div class="g-progress-card__row"><span>講義</span><strong>8 / 28 回</strong></div>
+<div class="g-progress" style="--p:29%"><span></span></div>
+<div class="g-progress-card__row"><span>キーワード網羅</span><strong>128 / 495 語（26%）</strong></div>
+<div class="g-progress" style="--p:26%"><span></span></div>
 <div class="g-progress-card__row"><span>Q&Aノート</span><strong>0 ページ</strong></div>
 </div>
 <!-- progress:end -->
@@ -82,6 +82,7 @@ hide:
 ## 最近の更新
 
 <!-- 新しいものを一番上に追加する -->
+- 2026-12-03　講義 [第8回 ニューラルネットワークと活性化関数](lectures/08-neural-networks-and-activation.md)を公開（T11・T12の12語）
 - 2026-12-02　講義 [第7回 モデルの選択・評価](lectures/07-model-evaluation.md)を公開（T10の16語）
 - 2026-12-02　講義 [第6回 強化学習](lectures/06-reinforcement-learning.md)を公開（T09の12語）
 - 2026-12-01　講義 [第5回 教師なし学習（クラスタリング・次元削減・推薦）](lectures/05-unsupervised-learning.md)を公開（T08の14語）

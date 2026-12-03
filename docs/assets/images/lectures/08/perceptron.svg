@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">単純パーセプトロンの仕組み</title>
+  <desc id="d">単純パーセプトロンの仕組み。入力x1とx2にそれぞれ重みw1とw2をかけ、バイアスbを足した重み付きの和を求め、ステップ関数に通して、和が0以上なら1、そうでなければ0を出力する。例としてANDを表す重み w1=1、w2=1、b=−1.5 のとき、入力(0,0)の和は−1.5で出力0、(0,1)と(1,0)の和は−0.5で出力0、(1,1)の和は0.5で出力1になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="580" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">単純パーセプトロン：1個のニューロンで0か1を決める</text>
+  <g filter="url(#shadow)"><rect x="40" y="80" width="720" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="80" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="118" font-size="18" font-weight="800" fill="#1F2A5C">計算のしかた：重みをかけて足し、しきい値を超えたら 1</text>
+  <circle cx="110" cy="170" r="26" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="110" y="176" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">x₁</text>
+  <line x1="138" y1="170" x2="300" y2="207.5" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="210" y="156" font-size="16" font-weight="800" fill="#F5A524" text-anchor="middle">w₁</text>
+  <circle cx="110" cy="270" r="26" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="110" y="276" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">x₂</text>
+  <line x1="138" y1="270" x2="300" y2="232.5" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="210" y="296" font-size="16" font-weight="800" fill="#F5A524" text-anchor="middle">w₂</text>
+  <text x="110" y="316" font-size="14" fill="#6B7280" text-anchor="middle">入力</text>
+  <circle cx="340" cy="220" r="40" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="340" y="230" font-size="28" font-weight="800" fill="#4F5BD5" text-anchor="middle">Σ</text>
+  <text x="340" y="286" font-size="14" fill="#6B7280" text-anchor="middle">重み付きの和</text>
+  <text x="340" y="306" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">w₁x₁＋w₂x₂＋b</text>
+  <line x1="382" y1="220" x2="448" y2="220" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <rect x="456" y="160" width="150" height="120" rx="12" fill="#FFF5E0"/>
+  <polyline points="476.0,250.0 531.0,250.0 531.0,180.0 586.0,180.0" fill="none" stroke="#F5A524" stroke-width="4" stroke-linejoin="round"/>
+  <line x1="476" y1="250" x2="590" y2="250" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="531" y="270" font-size="14" fill="#6B7280" text-anchor="middle">0</text>
+  <text x="531" y="306" font-size="14" fill="#6B7280" text-anchor="middle">ステップ関数</text>
+  <line x1="610" y1="220" x2="664" y2="220" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <circle cx="704" cy="220" r="30" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="704" y="227" font-size="20" font-weight="800" fill="#4F5BD5" text-anchor="middle">y</text>
+  <text x="704" y="286" font-size="14" fill="#6B7280" text-anchor="middle">出力</text>
+  <text x="704" y="306" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">0 か 1</text>
+  <g filter="url(#shadow)"><rect x="40" y="350" width="720" height="210" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="350" width="720" height="8" rx="4" fill="#F5A524"/>
+  <text x="60" y="388" font-size="18" font-weight="800" fill="#1F2A5C">例：AND（両方 1 のときだけ 1）を表す重み</text>
+  <text x="60" y="412" font-size="14" fill="#2B2F3A">w₁ = 1、w₂ = 1、b = −1.5（和が 0 以上なら 1）</text>
+  <rect x="60" y="430" width="160" height="110" rx="12" fill="#F7F8FC"/>
+  <text x="140" y="462" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x₁=0, x₂=0</text>
+  <text x="140" y="490" font-size="14" fill="#2B2F3A" text-anchor="middle">和 = −1.5</text>
+  <text x="140" y="520" font-size="16" font-weight="800" fill="#6B7280" text-anchor="middle">出力 0</text>
+  <rect x="232" y="430" width="160" height="110" rx="12" fill="#F7F8FC"/>
+  <text x="312" y="462" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x₁=0, x₂=1</text>
+  <text x="312" y="490" font-size="14" fill="#2B2F3A" text-anchor="middle">和 = −0.5</text>
+  <text x="312" y="520" font-size="16" font-weight="800" fill="#6B7280" text-anchor="middle">出力 0</text>
+  <rect x="404" y="430" width="160" height="110" rx="12" fill="#F7F8FC"/>
+  <text x="484" y="462" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x₁=1, x₂=0</text>
+  <text x="484" y="490" font-size="14" fill="#2B2F3A" text-anchor="middle">和 = −0.5</text>
+  <text x="484" y="520" font-size="16" font-weight="800" fill="#6B7280" text-anchor="middle">出力 0</text>
+  <rect x="576" y="430" width="160" height="110" rx="12" fill="#E3F7F4"/>
+  <text x="656" y="462" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x₁=1, x₂=1</text>
+  <text x="656" y="490" font-size="14" fill="#2B2F3A" text-anchor="middle">和 = 0.5</text>
+  <text x="656" y="520" font-size="16" font-weight="800" fill="#12A594" text-anchor="middle">出力 1</text>
+</svg>
