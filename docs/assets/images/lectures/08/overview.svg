@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 728" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第8回の全体像：ニューラルネットワークと活性化関数</title>
+  <desc id="d">第8回の12語の関係をまとめた図。1 ネットワークの形：単純パーセプトロン（入力層と出力層だけで、直線でしか分けられない）に隠れ層を足すと多層パーセプトロン（入力層・隠れ層・出力層、曲がった境界も表せる）になる。2 活性化関数：隠れ層ではシグモイド関数・tanh関数から、ReLU関数・Leaky ReLU関数へ移った。出力層ではシグモイド関数とソフトマックス関数を使う。敵は勾配消失問題で、層を深くすると入力に近い層まで学習の信号が届かなくなる。3 計算を支える道具：CPU（少数の賢いコア）、GPU（数千のコアで並列計算）、TPU（Googleが開発した行列計算の専用チップ）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="728" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第8回の地図：ニューラルネットワークと活性化関数</text>
+  <g filter="url(#shadow)"><rect x="40" y="84" width="340" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="84" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="70" cy="122" r="16" fill="#4F5BD5"/>
+  <text x="70" y="127.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="120" font-size="18" font-weight="800" fill="#1F2A5C">ネットワークの形</text>
+  <text x="96" y="140" font-size="14" fill="#6B7280">ニューロンをどう並べるか</text>
+  <rect x="64" y="160" width="292" height="78" rx="12" fill="#EEF0FF"/>
+  <text x="210" y="190" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">単純パーセプトロン</text>
+  <text x="210" y="216" font-size="14" fill="#2B2F3A" text-anchor="middle">入力層と出力層だけ・直線で分ける</text>
+  <line x1="210" y1="240" x2="210" y2="262" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="222" y="256" font-size="14" font-weight="800" fill="#4F5BD5">隠れ層を足す</text>
+  <rect x="64" y="268" width="292" height="96" rx="12" fill="#EEF0FF"/>
+  <text x="210" y="298" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">多層パーセプトロン</text>
+  <text x="210" y="324" font-size="14" fill="#2B2F3A" text-anchor="middle">入力層・隠れ層・出力層</text>
+  <text x="210" y="348" font-size="14" fill="#2B2F3A" text-anchor="middle">曲がった境界も表せる</text>
+  <g filter="url(#shadow)"><rect x="420" y="84" width="340" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="84" width="340" height="8" rx="4" fill="#12A594"/>
+  <circle cx="450" cy="122" r="16" fill="#12A594"/>
+  <text x="450" y="127.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="476" y="120" font-size="18" font-weight="800" fill="#1F2A5C">活性化関数</text>
+  <text x="476" y="140" font-size="14" fill="#6B7280">ニューロンの出力を変形する</text>
+  <rect x="444" y="160" width="292" height="112" rx="12" fill="#E3F7F4"/>
+  <text x="590" y="188" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">隠れ層で使う</text>
+  <text x="590" y="214" font-size="14" fill="#2B2F3A" text-anchor="middle">シグモイド関数・tanh関数</text>
+  <line x1="590" y1="222" x2="590" y2="238" stroke="#9AA2CC" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="590" y="260" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">ReLU関数・Leaky ReLU関数</text>
+  <rect x="444" y="284" width="292" height="80" rx="12" fill="#E3F7F4"/>
+  <text x="590" y="312" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力層で使う</text>
+  <text x="590" y="340" font-size="14" fill="#2B2F3A" text-anchor="middle">シグモイド関数・ソフトマックス関数</text>
+  <g filter="url(#shadow)"><rect x="40" y="404" width="720" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="404" width="720" height="8" rx="4" fill="#F2645A"/>
+  <text x="64" y="444" font-size="18" font-weight="800" fill="#F2645A">敵：勾配消失問題</text>
+  <text x="64" y="474" font-size="14" fill="#2B2F3A">層を深くすると、入力に近い層まで学習の信号（勾配）が届かなくなる。</text>
+  <text x="64" y="496" font-size="14" fill="#2B2F3A">シグモイド関数から ReLU関数への乗り換えが、ディープラーニングを後押しした。</text>
+  <g filter="url(#shadow)"><rect x="40" y="528" width="720" height="180" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="528" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="70" cy="566" r="16" fill="#4F5BD5"/>
+  <text x="70" y="571.76" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="564" font-size="18" font-weight="800" fill="#1F2A5C">計算を支える道具（ハードウェア）</text>
+  <text x="96" y="584" font-size="14" fill="#6B7280">大量の掛け算と足し算を、どれだけ速くこなせるか</text>
+  <rect x="64" y="600" width="216" height="88" rx="12" fill="#EEF0FF"/>
+  <text x="172" y="628" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">CPU</text>
+  <text x="172" y="652" font-size="14" fill="#2B2F3A" text-anchor="middle">少数の賢いコア</text>
+  <text x="172" y="674" font-size="14" fill="#2B2F3A" text-anchor="middle">何でもこなす司令塔</text>
+  <rect x="292" y="600" width="216" height="88" rx="12" fill="#EEF0FF"/>
+  <text x="400" y="628" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">GPU</text>
+  <text x="400" y="652" font-size="14" fill="#2B2F3A" text-anchor="middle">数千のコアで並列</text>
+  <text x="400" y="674" font-size="14" fill="#2B2F3A" text-anchor="middle">画像処理用からAIへ</text>
+  <rect x="520" y="600" width="216" height="88" rx="12" fill="#EEF0FF"/>
+  <text x="628" y="628" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">TPU</text>
+  <text x="628" y="652" font-size="14" fill="#2B2F3A" text-anchor="middle">行列計算の専用チップ</text>
+  <text x="628" y="674" font-size="14" fill="#2B2F3A" text-anchor="middle">Googleが開発</text>
+</svg>

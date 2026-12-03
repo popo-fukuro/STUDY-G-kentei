@@ -87,8 +87,8 @@ lectures:
     items: [T11, T12]
     minutes: 60
     focus: パーセプトロンの限界、シグモイド/ReLU/ソフトマックスの使い分け
-    status: planned
-    page: null
+    status: published
+    page: lectures/08-neural-networks-and-activation.md
   - number: 9
     part: P3
     title: 誤差関数・正則化・誤差逆伝播法

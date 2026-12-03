@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 590" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">CPU・GPU・TPU の違い</title>
+  <desc id="d">CPU・GPU・TPUの違いの図。CPU（中央処理装置）は少数の高性能なコアで、複雑な処理を順に速くこなすパソコンの司令塔。GPU（画像処理装置）は数千の単純なコアで同じ計算を一斉に行う（並列計算）。もとは画像処理用で、AIの計算に転用された。TPUはGoogleが開発した行列の掛け算専用の回路を持つチップで、計算の精度を下げて省電力にしている。2016年に公表された。ディープラーニングの計算の大半は行列の掛け算で、同じ形の掛け算と足し算を何億回もくり返すので、並列にこなせるほど速い。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="590" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">CPU・GPU・TPU：コアの数と得意な計算が違う</text>
+  <g filter="url(#shadow)"><rect x="40" y="80" width="224" height="370" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="80" width="224" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="152" y="122" font-size="22" font-weight="800" fill="#4F5BD5" text-anchor="middle">CPU</text>
+  <text x="152" y="146" font-size="14" fill="#6B7280" text-anchor="middle">中央処理装置</text>
+  <rect x="72" y="164" width="160" height="130" rx="10" fill="#EEF0FF"/>
+  <rect x="88" y="176" width="60" height="48" rx="8" fill="#4F5BD5"/>
+  <rect x="88" y="232" width="60" height="48" rx="8" fill="#4F5BD5"/>
+  <rect x="156" y="176" width="60" height="48" rx="8" fill="#4F5BD5"/>
+  <rect x="156" y="232" width="60" height="48" rx="8" fill="#4F5BD5"/>
+  <circle cx="66" cy="325" r="4" fill="#4F5BD5"/>
+  <text x="78" y="330" font-size="14" fill="#2B2F3A">少数の高性能なコア</text>
+  <circle cx="66" cy="359" r="4" fill="#4F5BD5"/>
+  <text x="78" y="364" font-size="14" fill="#2B2F3A">複雑な処理を順に速く</text>
+  <circle cx="66" cy="393" r="4" fill="#4F5BD5"/>
+  <text x="78" y="398" font-size="14" fill="#2B2F3A">パソコンの司令塔</text>
+  <g filter="url(#shadow)"><rect x="288" y="80" width="224" height="370" rx="16" fill="#FFFFFF"/></g>
+  <rect x="288" y="80" width="224" height="8" rx="4" fill="#12A594"/>
+  <text x="400" y="122" font-size="22" font-weight="800" fill="#12A594" text-anchor="middle">GPU</text>
+  <text x="400" y="146" font-size="14" fill="#6B7280" text-anchor="middle">画像処理装置</text>
+  <rect x="320" y="164" width="160" height="130" rx="10" fill="#E3F7F4"/>
+  <rect x="329" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="329" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="329" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="329" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="329" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="329" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="329" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="343.6" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="343.6" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="343.6" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="343.6" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="343.6" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="343.6" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="343.6" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="358.2" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="358.2" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="358.2" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="358.2" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="358.2" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="358.2" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="358.2" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="372.8" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="372.8" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="372.8" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="372.8" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="372.8" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="372.8" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="372.8" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="387.4" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="387.4" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="387.4" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="387.4" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="387.4" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="387.4" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="387.4" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="402" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="402" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="402" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="402" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="402" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="402" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="402" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="416.6" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="416.6" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="416.6" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="416.6" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="416.6" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="416.6" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="416.6" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="431.2" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="431.2" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="431.2" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="431.2" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="431.2" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="431.2" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="431.2" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="445.8" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="445.8" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="445.8" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="445.8" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="445.8" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="445.8" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="445.8" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="460.4" y="174" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="460.4" y="190" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="460.4" y="206" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="460.4" y="222" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="460.4" y="238" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="460.4" y="254" width="11" height="12" rx="2" fill="#12A594"/>
+  <rect x="460.4" y="270" width="11" height="12" rx="2" fill="#12A594"/>
+  <circle cx="314" cy="325" r="4" fill="#12A594"/>
+  <text x="326" y="330" font-size="14" fill="#2B2F3A">数千の単純なコア</text>
+  <circle cx="314" cy="359" r="4" fill="#12A594"/>
+  <text x="326" y="364" font-size="14" fill="#2B2F3A">同じ計算を一斉に（並列）</text>
+  <circle cx="314" cy="393" r="4" fill="#12A594"/>
+  <text x="326" y="398" font-size="14" fill="#2B2F3A">画像処理用からAIへ転用</text>
+  <g filter="url(#shadow)"><rect x="536" y="80" width="224" height="370" rx="16" fill="#FFFFFF"/></g>
+  <rect x="536" y="80" width="224" height="8" rx="4" fill="#F5A524"/>
+  <text x="648" y="122" font-size="22" font-weight="800" fill="#F5A524" text-anchor="middle">TPU</text>
+  <text x="648" y="146" font-size="14" fill="#6B7280" text-anchor="middle">Googleの専用チップ</text>
+  <rect x="568" y="164" width="160" height="130" rx="10" fill="#FFF5E0"/>
+  <rect x="590" y="178" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="590" y="200" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="590" y="222" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="590" y="244" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="590" y="266" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="610" y="178" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="610" y="200" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="610" y="222" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="610" y="244" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="610" y="266" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="630" y="178" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="630" y="200" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="630" y="222" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="630" y="244" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="630" y="266" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="650" y="178" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="650" y="200" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="650" y="222" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="650" y="244" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="650" y="266" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="670" y="178" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="670" y="200" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="670" y="222" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="670" y="244" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="670" y="266" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="690" y="178" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="690" y="200" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="690" y="222" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="690" y="244" width="14" height="14" rx="3" fill="#F5A524"/>
+  <rect x="690" y="266" width="14" height="14" rx="3" fill="#F5A524"/>
+  <circle cx="562" cy="325" r="4" fill="#F5A524"/>
+  <text x="574" y="330" font-size="14" fill="#2B2F3A">行列の掛け算専用の回路</text>
+  <circle cx="562" cy="359" r="4" fill="#F5A524"/>
+  <text x="574" y="364" font-size="14" fill="#2B2F3A">精度を下げて省電力</text>
+  <circle cx="562" cy="393" r="4" fill="#F5A524"/>
+  <text x="574" y="398" font-size="14" fill="#2B2F3A">2016年に公表</text>
+  <g filter="url(#shadow)"><rect x="40" y="470" width="720" height="96" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="470" width="8" height="96" rx="4" fill="#4F5BD5"/>
+  <text x="68" y="506" font-size="16" font-weight="800" fill="#1F2A5C">ディープラーニングの計算の大半は「行列の掛け算」</text>
+  <text x="68" y="534" font-size="14" fill="#2B2F3A">同じ形の掛け算と足し算を何億回もくり返すので、並列にこなせるほど速い。</text>
+</svg>

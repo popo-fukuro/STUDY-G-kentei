@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 616" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">入力層・隠れ層・出力層</title>
+  <desc id="d">ニューラルネットワークの層の図。左から入力層（ニューロン3個、データを受け取る）、隠れ層（中間層）が2層（それぞれ4個、特徴を取り出す。外からは見えない）、出力層（2個、確率などの答えを出す）。隣り合う層のニューロンはすべて線でつながっている。隠れ層を2つ以上重ねたものを、ふつう深いニューラルネットワークと呼ぶ。この図の重みの数は3×4＋4×4＋4×2で44個、バイアスは10個。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="616" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">入力層・隠れ層・出力層：データが左から右へ流れる</text>
+  <g filter="url(#shadow)"><rect x="40" y="80" width="720" height="456" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="80" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <line x1="150" y1="218" x2="300" y2="184" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="218" x2="300" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="218" x2="300" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="218" x2="300" y2="388" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="286" x2="300" y2="184" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="286" x2="300" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="286" x2="300" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="286" x2="300" y2="388" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="354" x2="300" y2="184" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="354" x2="300" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="354" x2="300" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="150" y1="354" x2="300" y2="388" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="184" x2="460" y2="184" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="184" x2="460" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="184" x2="460" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="184" x2="460" y2="388" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="252" x2="460" y2="184" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="252" x2="460" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="252" x2="460" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="252" x2="460" y2="388" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="320" x2="460" y2="184" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="320" x2="460" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="320" x2="460" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="320" x2="460" y2="388" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="388" x2="460" y2="184" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="388" x2="460" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="388" x2="460" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="340" y1="388" x2="460" y2="388" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="500" y1="184" x2="650" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="500" y1="184" x2="650" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="500" y1="252" x2="650" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="500" y1="252" x2="650" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="500" y1="320" x2="650" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="500" y1="320" x2="650" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="500" y1="388" x2="650" y2="252" stroke="#C9CEE8" stroke-width="1.5"/>
+  <line x1="500" y1="388" x2="650" y2="320" stroke="#C9CEE8" stroke-width="1.5"/>
+  <circle cx="130" cy="218" r="20" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <circle cx="130" cy="286" r="20" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <circle cx="130" cy="354" r="20" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <circle cx="320" cy="184" r="20" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <circle cx="320" cy="252" r="20" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <circle cx="320" cy="320" r="20" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <circle cx="320" cy="388" r="20" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <circle cx="480" cy="184" r="20" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <circle cx="480" cy="252" r="20" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <circle cx="480" cy="320" r="20" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <circle cx="480" cy="388" r="20" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <circle cx="670" cy="252" r="20" fill="#FFF5E0" stroke="#F5A524" stroke-width="3"/>
+  <circle cx="670" cy="320" r="20" fill="#FFF5E0" stroke="#F5A524" stroke-width="3"/>
+  <rect x="260" y="108" width="280" height="34" rx="17" fill="#E3F7F4"/>
+  <text x="400" y="131" font-size="16" font-weight="800" fill="#12A594" text-anchor="middle">隠れ層（中間層）</text>
+  <text x="130" y="131" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">入力層</text>
+  <text x="670" y="131" font-size="16" font-weight="800" fill="#F5A524" text-anchor="middle">出力層</text>
+  <text x="320" y="436" font-size="14" fill="#6B7280" text-anchor="middle">1層目</text>
+  <text x="480" y="436" font-size="14" fill="#6B7280" text-anchor="middle">2層目</text>
+  <text x="130" y="474" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">データを</text>
+  <text x="130" y="496" font-size="14" fill="#2B2F3A" text-anchor="middle">受け取る</text>
+  <text x="400" y="474" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">特徴を取り出す</text>
+  <text x="400" y="496" font-size="14" fill="#2B2F3A" text-anchor="middle">（外からは見えない）</text>
+  <text x="670" y="474" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle">答えを出す</text>
+  <text x="670" y="496" font-size="14" fill="#2B2F3A" text-anchor="middle">（確率など）</text>
+  <text x="40" y="568" font-size="14" fill="#2B2F3A">隠れ層を2つ以上重ねたものを、ふつう「深い（ディープ）」ニューラルネットワークと呼ぶ。</text>
+  <text x="40" y="592" font-size="14" fill="#6B7280">この図の重みの数：3×4＋4×4＋4×2＝44個（＋バイアス 4＋4＋2＝10個）</text>
+</svg>
