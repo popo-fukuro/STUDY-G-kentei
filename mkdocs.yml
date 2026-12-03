@@ -119,6 +119,7 @@ nav:
           - 第7回 モデルの選択・評価: lectures/07-model-evaluation.md
       - ディープラーニングの基礎:
           - 第8回 ニューラルネットワークと活性化関数: lectures/08-neural-networks-and-activation.md
+          - 第9回 誤差関数・正則化・誤差逆伝播法: lectures/09-loss-regularization-backprop.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

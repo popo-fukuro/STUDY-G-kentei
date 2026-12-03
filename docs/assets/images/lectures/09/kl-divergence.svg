@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 536" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">KL情報量（カルバック・ライブラー情報量）の例</title>
+  <desc id="d">左は、コインの表と裏の確率を比べた棒グラフ。本当の分布Pは表0.5・裏0.5、モデルの予想Qは表0.9・裏0.1。右は計算結果。KL(P‖Q)は約0.51、KL(Q‖P)は約0.37で、向きによって値が違う（非対称）。KL情報量はいつも0以上で、PとQが同じときだけ0になる。入れかえると値が変わるので本当の距離ではない。下の段：交差エントロピーH(P,Q)は、エントロピーH(P)とKL(P‖Q)の和になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="536" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">KL情報量：2つの確率分布がどれだけ違うか</text>
+  <text x="40" y="78" font-size="14" fill="#6B7280">コインの表と裏の確率で比べる。P が本当の分布、Q がモデルの予想</text>
+  <g filter="url(#shadow)"><rect x="40" y="100" width="380" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="100" width="380" height="8" rx="4" fill="#4F5BD5"/>
+  <line x1="80" y1="380" x2="400" y2="380" stroke="#6B7280" stroke-width="2"/>
+  <line x1="80" y1="270" x2="400" y2="270" stroke="#E3E6EF" stroke-width="1"/>
+  <text x="74" y="275" font-size="14" fill="#6B7280" text-anchor="end">0.5</text>
+  <line x1="80" y1="160" x2="400" y2="160" stroke="#E3E6EF" stroke-width="1"/>
+  <text x="74" y="165" font-size="14" fill="#6B7280" text-anchor="end">1</text>
+  <rect x="120" y="270" width="52" height="110" rx="4" fill="#4F5BD5"/>
+  <rect x="180" y="182" width="52" height="198" rx="4" fill="#8B5CF6"/>
+  <text x="146" y="262" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">0.5</text>
+  <text x="206" y="174" font-size="14" font-weight="800" fill="#8B5CF6" text-anchor="middle">0.9</text>
+  <text x="176" y="404" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">表</text>
+  <rect x="270" y="270" width="52" height="110" rx="4" fill="#4F5BD5"/>
+  <rect x="330" y="358" width="52" height="22" rx="4" fill="#8B5CF6"/>
+  <text x="296" y="262" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">0.5</text>
+  <text x="356" y="350" font-size="14" font-weight="800" fill="#8B5CF6" text-anchor="middle">0.1</text>
+  <text x="326" y="404" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">裏</text>
+  <rect x="80" y="124" width="16" height="16" rx="3" fill="#4F5BD5"/>
+  <text x="104" y="138" font-size="14" fill="#2B2F3A">P（本当）</text>
+  <rect x="200" y="124" width="16" height="16" rx="3" fill="#8B5CF6"/>
+  <text x="224" y="138" font-size="14" fill="#2B2F3A">Q（モデル）</text>
+  <g filter="url(#shadow)"><rect x="440" y="100" width="320" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="440" y="100" width="320" height="8" rx="4" fill="#F5A524"/>
+  <text x="460" y="138" font-size="18" font-weight="800" fill="#1F2A5C">向きによって値が違う</text>
+  <rect x="456" y="156" width="288" height="70" rx="10" fill="#EEF0FF"/>
+  <text x="470" y="184" font-size="16" font-weight="800" fill="#1F2A5C">KL(P‖Q)</text>
+  <text x="730" y="184" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="end">≈ 0.51</text>
+  <text x="470" y="210" font-size="14" fill="#2B2F3A">P から見た Q のずれ</text>
+  <rect x="456" y="236" width="288" height="70" rx="10" fill="#F3EEFF"/>
+  <text x="470" y="264" font-size="16" font-weight="800" fill="#1F2A5C">KL(Q‖P)</text>
+  <text x="730" y="264" font-size="18" font-weight="800" fill="#8B5CF6" text-anchor="end">≈ 0.37</text>
+  <text x="470" y="290" font-size="14" fill="#2B2F3A">Q から見た P のずれ</text>
+  <text x="460" y="336" font-size="14" fill="#2B2F3A">・いつも 0 以上</text>
+  <text x="460" y="360" font-size="14" fill="#2B2F3A">・P と Q が同じときだけ 0</text>
+  <text x="460" y="384" font-size="14" fill="#2B2F3A">・入れかえると値が変わる（非対称）</text>
+  <text x="460" y="408" font-size="14" fill="#6B7280">　→ 本当の「距離」ではない</text>
+  <rect x="40" y="456" width="720" height="56" rx="14" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400" y="491" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">交差エントロピー H(P, Q) ＝ エントロピー H(P) ＋ KL(P‖Q)</text>
+</svg>

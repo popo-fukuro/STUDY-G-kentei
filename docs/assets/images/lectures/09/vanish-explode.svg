@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 524" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">勾配消失問題と勾配爆発問題</title>
+  <desc id="d">1層さかのぼるごとに勾配に同じ数をかけ続けたときの、勾配の大きさの変化。縦軸は10倍ごとの目盛り、横軸はさかのぼった層の数（0〜10）。毎回2をかけると10層で1024になる（勾配爆発）。毎回1なら1のまま（理想）。毎回0.5をかけると10層で約0.001になる（勾配消失）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="524" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">勾配消失と勾配爆発：1層ごとのかけ算が積み重なる</text>
+  <text x="40" y="78" font-size="14" fill="#6B7280">1層さかのぼるごとに、勾配に同じ数をかけ続けたとき（縦軸は10倍ごとの目盛り）</text>
+  <g filter="url(#shadow)"><rect x="40" y="100" width="720" height="400" rx="16" fill="#FFFFFF"/></g>
+  <line x1="120" y1="120" x2="600" y2="120" stroke="#E3E6EF" stroke-width="1"/>
+  <text x="110" y="125" font-size="14" fill="#6B7280" text-anchor="end">1000</text>
+  <line x1="120" y1="170" x2="600" y2="170" stroke="#E3E6EF" stroke-width="1"/>
+  <text x="110" y="175" font-size="14" fill="#6B7280" text-anchor="end">100</text>
+  <line x1="120" y1="220" x2="600" y2="220" stroke="#E3E6EF" stroke-width="1"/>
+  <text x="110" y="225" font-size="14" fill="#6B7280" text-anchor="end">10</text>
+  <line x1="120" y1="270" x2="600" y2="270" stroke="#6B7280" stroke-width="2"/>
+  <text x="110" y="275" font-size="14" fill="#6B7280" text-anchor="end">1</text>
+  <line x1="120" y1="320" x2="600" y2="320" stroke="#E3E6EF" stroke-width="1"/>
+  <text x="110" y="325" font-size="14" fill="#6B7280" text-anchor="end">0.1</text>
+  <line x1="120" y1="370" x2="600" y2="370" stroke="#E3E6EF" stroke-width="1"/>
+  <text x="110" y="375" font-size="14" fill="#6B7280" text-anchor="end">0.01</text>
+  <line x1="120" y1="420" x2="600" y2="420" stroke="#E3E6EF" stroke-width="1"/>
+  <text x="110" y="425" font-size="14" fill="#6B7280" text-anchor="end">0.001</text>
+  <text x="120" y="448" font-size="14" fill="#6B7280" text-anchor="middle">0</text>
+  <text x="216" y="448" font-size="14" fill="#6B7280" text-anchor="middle">2</text>
+  <text x="312" y="448" font-size="14" fill="#6B7280" text-anchor="middle">4</text>
+  <text x="408" y="448" font-size="14" fill="#6B7280" text-anchor="middle">6</text>
+  <text x="504" y="448" font-size="14" fill="#6B7280" text-anchor="middle">8</text>
+  <text x="600" y="448" font-size="14" fill="#6B7280" text-anchor="middle">10</text>
+  <text x="360" y="472" font-size="14" fill="#6B7280" text-anchor="middle">さかのぼった層の数</text>
+  <path d="M120.0 270.0 L168.0 254.9 L216.0 239.9 L264.0 224.8 L312.0 209.8 L360.0 194.7 L408.0 179.7 L456.0 164.6 L504.0 149.6 L552.0 134.5 L600.0 119.5" stroke="#F2645A" stroke-width="3" fill="none"/>
+  <circle cx="120" cy="270" r="4" fill="#F2645A"/>
+  <circle cx="168" cy="254.949" r="4" fill="#F2645A"/>
+  <circle cx="216" cy="239.897" r="4" fill="#F2645A"/>
+  <circle cx="264" cy="224.846" r="4" fill="#F2645A"/>
+  <circle cx="312" cy="209.794" r="4" fill="#F2645A"/>
+  <circle cx="360" cy="194.743" r="4" fill="#F2645A"/>
+  <circle cx="408" cy="179.691" r="4" fill="#F2645A"/>
+  <circle cx="456" cy="164.64" r="4" fill="#F2645A"/>
+  <circle cx="504" cy="149.588" r="4" fill="#F2645A"/>
+  <circle cx="552" cy="134.537" r="4" fill="#F2645A"/>
+  <circle cx="600" cy="119.485" r="4" fill="#F2645A"/>
+  <text x="612" y="124.485" font-size="16" font-weight="800" fill="#F2645A">× 2</text>
+  <text x="612" y="144.485" font-size="14" font-weight="700" fill="#F2645A">1024（爆発）</text>
+  <path d="M120.0 270.0 L168.0 270.0 L216.0 270.0 L264.0 270.0 L312.0 270.0 L360.0 270.0 L408.0 270.0 L456.0 270.0 L504.0 270.0 L552.0 270.0 L600.0 270.0" stroke="#12A594" stroke-width="3" fill="none"/>
+  <circle cx="120" cy="270" r="4" fill="#12A594"/>
+  <circle cx="168" cy="270" r="4" fill="#12A594"/>
+  <circle cx="216" cy="270" r="4" fill="#12A594"/>
+  <circle cx="264" cy="270" r="4" fill="#12A594"/>
+  <circle cx="312" cy="270" r="4" fill="#12A594"/>
+  <circle cx="360" cy="270" r="4" fill="#12A594"/>
+  <circle cx="408" cy="270" r="4" fill="#12A594"/>
+  <circle cx="456" cy="270" r="4" fill="#12A594"/>
+  <circle cx="504" cy="270" r="4" fill="#12A594"/>
+  <circle cx="552" cy="270" r="4" fill="#12A594"/>
+  <circle cx="600" cy="270" r="4" fill="#12A594"/>
+  <text x="612" y="275" font-size="16" font-weight="800" fill="#12A594">× 1</text>
+  <text x="612" y="295" font-size="14" font-weight="700" fill="#12A594">1（理想）</text>
+  <path d="M120.0 270.0 L168.0 285.1 L216.0 300.1 L264.0 315.2 L312.0 330.2 L360.0 345.3 L408.0 360.3 L456.0 375.4 L504.0 390.4 L552.0 405.5 L600.0 420.5" stroke="#4F5BD5" stroke-width="3" fill="none"/>
+  <circle cx="120" cy="270" r="4" fill="#4F5BD5"/>
+  <circle cx="168" cy="285.051" r="4" fill="#4F5BD5"/>
+  <circle cx="216" cy="300.103" r="4" fill="#4F5BD5"/>
+  <circle cx="264" cy="315.154" r="4" fill="#4F5BD5"/>
+  <circle cx="312" cy="330.206" r="4" fill="#4F5BD5"/>
+  <circle cx="360" cy="345.257" r="4" fill="#4F5BD5"/>
+  <circle cx="408" cy="360.309" r="4" fill="#4F5BD5"/>
+  <circle cx="456" cy="375.36" r="4" fill="#4F5BD5"/>
+  <circle cx="504" cy="390.412" r="4" fill="#4F5BD5"/>
+  <circle cx="552" cy="405.463" r="4" fill="#4F5BD5"/>
+  <circle cx="600" cy="420.515" r="4" fill="#4F5BD5"/>
+  <text x="612" y="425.515" font-size="16" font-weight="800" fill="#4F5BD5">× 0.5</text>
+  <text x="612" y="445.515" font-size="14" font-weight="700" fill="#4F5BD5">0.001（消失）</text>
+</svg>

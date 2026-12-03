@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 590" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">誤差逆伝播法と連鎖律の計算例</title>
+  <desc id="d">計算グラフの例。x=2 と w=3 をかけて u=6、u に b=−1 を足して y=5、正解 t=4 との差を2乗して誤差 L=1 になる（順伝播）。逆伝播では出力側から勾配を計算する。∂L/∂y = 2(y−t) = 2、足し算は勾配をそのまま通すので ∂L/∂u = 2 と ∂L/∂b = 2、かけ算では相手の値をかけるので ∂L/∂w = 2×x = 4、∂L/∂x = 2×w = 6。下の式：∂L/∂w = ∂L/∂y × ∂y/∂u × ∂u/∂w = 2×1×2 = 4。w を0.01増やすと L は約0.04増えるので、w を少し減らせば誤差が減る。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="590" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">誤差逆伝播法：連鎖律で、出力側から順に勾配をかけ算していく</text>
+  <text x="40" y="78" font-size="14" fill="#6B7280">計算グラフの例：u = w × x、y = u + b、誤差 L = (y − t)²　（x = 2、w = 3、b = −1、正解 t = 4）</text>
+  <g filter="url(#shadow)"><rect x="40" y="100" width="720" height="380" rx="16" fill="#FFFFFF"/></g>
+  <text x="64" y="136" font-size="16" font-weight="800" fill="#4F5BD5">→ 順伝播：値を計算</text>
+  <text x="736" y="136" font-size="16" font-weight="800" fill="#F2645A" text-anchor="end">← 逆伝播：勾配を計算</text>
+  <rect x="66" y="176" width="68" height="48" rx="10" fill="#EEF0FF"/>
+  <text x="100" y="198" font-size="14" fill="#6B7280" text-anchor="middle">x</text>
+  <text x="100" y="217" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">2</text>
+  <rect x="66" y="316" width="68" height="48" rx="10" fill="#EEF0FF"/>
+  <text x="100" y="338" font-size="14" fill="#6B7280" text-anchor="middle">w</text>
+  <text x="100" y="357" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <circle cx="250" cy="270" r="28" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="250" y="276" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">×</text>
+  <circle cx="430" cy="270" r="28" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="430" y="276" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">＋</text>
+  <rect x="396" y="386" width="68" height="48" rx="10" fill="#EEF0FF"/>
+  <text x="430" y="408" font-size="14" fill="#6B7280" text-anchor="middle">b</text>
+  <text x="430" y="427" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">−1</text>
+  <circle cx="610" cy="270" r="28" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="610" y="276" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">二乗</text>
+  <rect x="686" y="242" width="56" height="56" rx="12" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="714" y="266" font-size="14" fill="#6B7280" text-anchor="middle">L</text>
+  <text x="714" y="287" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">1</text>
+  <line x1="134" y1="212" x2="224" y2="256" stroke="#4F5BD5" stroke-width="3" marker-end="url(#arrowi)"/>
+  <line x1="134" y1="328" x2="224" y2="284" stroke="#4F5BD5" stroke-width="3" marker-end="url(#arrowi)"/>
+  <line x1="278" y1="270" x2="398" y2="270" stroke="#4F5BD5" stroke-width="3" marker-end="url(#arrowi)"/>
+  <text x="338" y="256" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">u = 6</text>
+  <line x1="430" y1="386" x2="430" y2="302" stroke="#4F5BD5" stroke-width="3" marker-end="url(#arrowi)"/>
+  <line x1="458" y1="270" x2="578" y2="270" stroke="#4F5BD5" stroke-width="3" marker-end="url(#arrowi)"/>
+  <text x="518" y="256" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">y = 5</text>
+  <line x1="638" y1="270" x2="682" y2="270" stroke="#4F5BD5" stroke-width="3" marker-end="url(#arrowi)"/>
+  <text x="518" y="302" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">∂L/∂y = 2</text>
+  <text x="518" y="324" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">2(y−t)</text>
+  <text x="338" y="302" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">∂L/∂u = 2</text>
+  <text x="338" y="324" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">2 × 1</text>
+  <text x="190" y="182" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">∂L/∂x = 2 × w = 6</text>
+  <text x="176" y="384" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">∂L/∂w = 4</text>
+  <text x="176" y="406" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">2 × x(=2)</text>
+  <text x="520" y="404" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">∂L/∂b = 2</text>
+  <text x="520" y="426" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">2 × 1</text>
+  <rect x="40" y="496" width="720" height="70" rx="14" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400" y="524" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">∂L/∂w ＝ ∂L/∂y × ∂y/∂u × ∂u/∂w ＝ 2 × 1 × 2 ＝ 4</text>
+  <text x="400" y="550" font-size="14" fill="#2B2F3A" text-anchor="middle">w を 0.01 増やすと、L は約 0.04 増える → w を少し減らせば誤差が減る</text>
+</svg>
