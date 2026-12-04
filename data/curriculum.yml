@@ -103,8 +103,8 @@ lectures:
     items: [T16]
     minutes: 90
     focus: SGD〜Adamの系譜、学習率、バッチ/ミニバッチ/オンライン、ハイパーパラメータ探索
-    status: planned
-    page: null
+    status: published
+    page: lectures/10-optimization.md
   - number: 11
     part: P4
     title: CNNの部品（全結合・畳み込み・正規化・プーリング・スキップ結合）
