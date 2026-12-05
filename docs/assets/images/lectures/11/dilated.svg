@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Dilated Convolution（Atrous Convolution）</title>
+  <desc id="d">7×7のマス目に、3×3のフィルタが見る9マスを色で示した3つの図。左：ふつうの畳み込み（間隔1）は3×3の範囲を見る。中：間隔2では1マスおきに9マスを見るので、5×5の範囲をカバーする。右：間隔3では2マスおきに見て、7×7の範囲をカバーする。どれも重みは9個のまま。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">Dilated（Atrous）Convolution：すき間をあけて広く見る</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="230" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="72" width="230" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="155.0" y="110" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">ふつうの畳み込み</text>
+  <rect x="64.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="220.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="64.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="220.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="64.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="184" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="184" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="184" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="220.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="64.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="210" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="210" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="210" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="220.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="64.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="236" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="236" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="236" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="220.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="64.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="220.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="64.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="220.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="113.0" y="181" width="84" height="84" rx="4" fill="none" stroke="#4F5BD5" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="155.0" y="340" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">見る範囲 3×3</text>
+  <text x="155.0" y="362" font-size="14" fill="#6B7280" text-anchor="middle">重みは 9 個のまま</text>
+  <g filter="url(#shadow)"><rect x="285" y="72" width="230" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="285" y="72" width="230" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="400.0" y="110" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">間隔（dilation）2</text>
+  <rect x="309.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="465.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="309.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="158" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="158" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="158" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="465.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="309.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="465.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="309.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="210" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="210" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="210" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="465.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="309.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="465.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="309.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="262" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="262" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="262" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="465.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="309.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="465.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="332.0" y="155" width="136" height="136" rx="4" fill="none" stroke="#8B5CF6" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="400.0" y="340" font-size="16" font-weight="800" fill="#8B5CF6" text-anchor="middle">見る範囲 5×5</text>
+  <text x="400.0" y="362" font-size="14" fill="#6B7280" text-anchor="middle">重みは 9 個のまま</text>
+  <g filter="url(#shadow)"><rect x="530" y="72" width="230" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="72" width="230" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="645.0" y="110" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">間隔（dilation）3</text>
+  <rect x="554.0" y="132" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="580.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="132" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="132" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="132" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="554.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="580.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="158" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="554.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="580.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="184" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="554.0" y="210" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="580.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="210" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="210" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="210" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="554.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="580.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="236" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="554.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="580.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="262" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="554.0" y="288" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="580.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="288" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="288" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="288" width="26" height="26" fill="#8B5CF6" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="551.0" y="129" width="188" height="188" rx="4" fill="none" stroke="#8B5CF6" stroke-width="2.5" stroke-dasharray="6 4"/>
+  <text x="645.0" y="340" font-size="16" font-weight="800" fill="#8B5CF6" text-anchor="middle">見る範囲 7×7</text>
+  <text x="645.0" y="362" font-size="14" fill="#6B7280" text-anchor="middle">重みは 9 個のまま</text>
+  <rect x="40" y="392" width="720" height="62" rx="16" fill="#F3EEFF"/>
+  <text x="60" y="420" font-size="15" font-weight="800" fill="#1F2A5C">Dilated と Atrous は同じもの（atrous＝フランス語で「穴あき」）</text>
+  <text x="60" y="442" font-size="15" font-weight="700" fill="#2B2F3A">計算量を増やさず広い範囲を見られる → セグメンテーション（DeepLab など）で活躍</text>
+</svg>

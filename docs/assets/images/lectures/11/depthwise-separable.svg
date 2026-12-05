@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Depthwise Separable Convolution</title>
+  <desc id="d">上段：ふつうの畳み込みでは、3×3×入力チャンネル数のフィルタを出力チャンネル数だけ用意し、縦横とチャンネル方向を一度に計算する。下段：Depthwise Separable Convolutionは2段に分ける。①Depthwise畳み込みで、チャンネルごとに別々の3×3フィルタを当てる。②Pointwise畳み込みで、1×1のフィルタでチャンネルを混ぜる。下：入力128チャンネル、出力256チャンネル、3×3のとき、重みの数はふつうが294,912個、Depthwise Separableが33,920個で、約9分の1。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">Depthwise Separable：畳み込みを2段に分けて軽くする</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="720" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="72" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="106" font-size="16" font-weight="800" fill="#1F2A5C">ふつうの畳み込み：縦横とチャンネルを一度に</text>
+  <rect x="90" y="130" width="56" height="56" rx="6" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="80" y="140" width="56" height="56" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="70" y="150" width="56" height="56" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="110" y="228" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">入力 M枚</text>
+  <line x1="160" y1="170" x2="205" y2="170" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="234" y="142" width="30" height="30" rx="6" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="228" y="148" width="30" height="30" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="222" y="154" width="30" height="30" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="290" y="142" width="30" height="30" rx="6" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="284" y="148" width="30" height="30" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="278" y="154" width="30" height="30" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="346" y="142" width="30" height="30" rx="6" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="340" y="148" width="30" height="30" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="334" y="154" width="30" height="30" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="374" y="178" font-size="16" font-weight="800" fill="#6B7280">…</text>
+  <text x="320" y="228" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">3×3×M のフィルタ × N枚</text>
+  <line x1="420" y1="170" x2="465" y2="170" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="512" y="120" width="56" height="56" rx="6" fill="#E8EAF4" stroke="#1F2A5C" stroke-width="2"/>
+  <rect x="502" y="130" width="56" height="56" rx="6" fill="#E8EAF4" stroke="#1F2A5C" stroke-width="2"/>
+  <rect x="492" y="140" width="56" height="56" rx="6" fill="#E8EAF4" stroke="#1F2A5C" stroke-width="2"/>
+  <rect x="482" y="150" width="56" height="56" rx="6" fill="#E8EAF4" stroke="#1F2A5C" stroke-width="2"/>
+  <text x="532" y="228" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">出力 N枚</text>
+  <rect x="600" y="120" width="144" height="78" rx="10" fill="#EEF0FF"/>
+  <text x="672" y="150" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">重みの数</text>
+  <text x="672" y="176" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">3×3×M×N</text>
+  <g filter="url(#shadow)"><rect x="40" y="262" width="720" height="218" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="262" width="720" height="8" rx="4" fill="#12A594"/>
+  <text x="60" y="296" font-size="16" font-weight="800" fill="#1F2A5C">Depthwise Separable：2段に分ける</text>
+  <rect x="90" y="330" width="56" height="56" rx="6" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="80" y="340" width="56" height="56" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="70" y="350" width="56" height="56" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="110" y="428" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">入力 M枚</text>
+  <line x1="160" y1="370" x2="190" y2="370" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="200" y="318" width="30" height="30" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <line x1="234" y1="333" x2="250" y2="333" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round"/>
+  <rect x="254" y="318" width="30" height="30" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="200" y="356" width="30" height="30" rx="5" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <line x1="234" y1="371" x2="250" y2="371" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round"/>
+  <rect x="254" y="356" width="30" height="30" rx="5" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="200" y="394" width="30" height="30" rx="5" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <line x1="234" y1="409" x2="250" y2="409" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round"/>
+  <rect x="254" y="394" width="30" height="30" rx="5" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="242" y="466" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">① Depthwise</text>
+  <text x="242" y="446" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">1枚ずつ 3×3</text>
+  <line x1="296" y1="370" x2="326" y2="370" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="348" y="352" width="18" height="18" rx="6" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="344" y="356" width="18" height="18" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="340" y="360" width="18" height="18" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="388" y="352" width="18" height="18" rx="6" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="384" y="356" width="18" height="18" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="380" y="360" width="18" height="18" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="428" y="352" width="18" height="18" rx="6" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="424" y="356" width="18" height="18" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="420" y="360" width="18" height="18" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="462" y="380" font-size="16" font-weight="800" fill="#6B7280">…</text>
+  <text x="392" y="466" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">② Pointwise</text>
+  <text x="392" y="446" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">1×1×M を N枚</text>
+  <line x1="478" y1="370" x2="508" y2="370" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="547" y="325" width="50" height="50" rx="6" fill="#E8EAF4" stroke="#1F2A5C" stroke-width="2"/>
+  <rect x="538" y="334" width="50" height="50" rx="6" fill="#E8EAF4" stroke="#1F2A5C" stroke-width="2"/>
+  <rect x="529" y="343" width="50" height="50" rx="6" fill="#E8EAF4" stroke="#1F2A5C" stroke-width="2"/>
+  <rect x="520" y="352" width="50" height="50" rx="6" fill="#E8EAF4" stroke="#1F2A5C" stroke-width="2"/>
+  <text x="562" y="428" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">出力 N枚</text>
+  <rect x="616" y="320" width="128" height="96" rx="10" fill="#E3F7F4"/>
+  <text x="680" y="348" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">重みの数</text>
+  <text x="680" y="374" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">3×3×M</text>
+  <text x="680" y="398" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">＋ M×N</text>
+  <g filter="url(#shadow)"><rect x="40" y="500" width="720" height="104" rx="16" fill="#FFFFFF"/></g>
+  <text x="60" y="530" font-size="15" font-weight="800" fill="#1F2A5C">例：M＝128、N＝256 のときの重みの数</text>
+  <text x="60" y="562" font-size="14" font-weight="700" fill="#2B2F3A">ふつう</text>
+  <rect x="160" y="548" width="470" height="20" rx="6" fill="#4F5BD5"/>
+  <text x="640" y="564" font-size="14" font-weight="800" fill="#4F5BD5">294,912</text>
+  <text x="60" y="592" font-size="14" font-weight="700" fill="#2B2F3A">分ける</text>
+  <rect x="160" y="578" width="54" height="20" rx="6" fill="#12A594"/>
+  <text x="224" y="594" font-size="14" font-weight="800" fill="#12A594">33,920（約 1/9）</text>
+</svg>

@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">最大値プーリングと平均値プーリング</title>
+  <desc id="d">4×4の特徴マップを2×2の区画4つに分け、区画ごとに1つの値にまとめる。最大値プーリングは区画の中の最大値を取り、6、4、7、9になる。平均値プーリングは区画の平均を取り、3.75、2.25、3.5、5になる。どちらも縦横が半分になり、学習するパラメータはない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">プーリング：区画ごとに1つの値にまとめる</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="720" height="320" rx="16" fill="#FFFFFF"/></g>
+  <text x="174" y="116" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">特徴マップ（4×4）</text>
+  <rect x="70" y="136" width="52" height="52" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="96.0" y="168.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="122" y="136" width="52" height="52" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="148.0" y="168.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">3</text>
+  <rect x="174" y="136" width="52" height="52" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="200.0" y="168.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="226" y="136" width="52" height="52" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="252.0" y="168.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">4</text>
+  <rect x="70" y="188" width="52" height="52" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="96.0" y="220.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">5</text>
+  <rect x="122" y="188" width="52" height="52" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="148.0" y="220.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">6</text>
+  <rect x="174" y="188" width="52" height="52" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="200.0" y="220.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="226" y="188" width="52" height="52" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="252.0" y="220.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="70" y="240" width="52" height="52" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="96.0" y="272.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">7</text>
+  <rect x="122" y="240" width="52" height="52" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="148.0" y="272.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="174" y="240" width="52" height="52" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="200.0" y="272.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">9</text>
+  <rect x="226" y="240" width="52" height="52" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="252.0" y="272.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="70" y="292" width="52" height="52" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="96.0" y="324.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="122" y="292" width="52" height="52" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="148.0" y="324.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">4</text>
+  <rect x="174" y="292" width="52" height="52" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="200.0" y="324.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">3</text>
+  <rect x="226" y="292" width="52" height="52" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="252.0" y="324.48" font-size="18" font-weight="700" fill="#2B2F3A" text-anchor="middle">8</text>
+  <line x1="174" y1="136" x2="174" y2="344" stroke="#1F2A5C" stroke-width="3"/>
+  <line x1="70" y1="240" x2="278" y2="240" stroke="#1F2A5C" stroke-width="3"/>
+  <rect x="70" y="136" width="208" height="208" rx="0" fill="none" stroke="#1F2A5C" stroke-width="3"/>
+  <text x="174" y="372" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">2×2 の区画に分ける</text>
+  <path d="M292 206 C 340 206, 360 186, 400 176" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M292 274 C 340 274, 360 294, 400 304" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <text x="420" y="116" font-size="16" font-weight="800" fill="#12A594">最大値プーリング</text>
+  <rect x="420" y="128" width="46" height="46" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="443.0" y="157.48" font-size="18" font-weight="700" fill="#12A594" text-anchor="middle">6</text>
+  <rect x="466" y="128" width="46" height="46" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="489.0" y="157.48" font-size="18" font-weight="700" fill="#12A594" text-anchor="middle">4</text>
+  <rect x="420" y="174" width="46" height="46" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="443.0" y="203.48" font-size="18" font-weight="700" fill="#12A594" text-anchor="middle">7</text>
+  <rect x="466" y="174" width="46" height="46" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="489.0" y="203.48" font-size="18" font-weight="700" fill="#12A594" text-anchor="middle">9</text>
+  <text x="530" y="152" font-size="14" font-weight="700" fill="#2B2F3A">区画の中で一番大きい値</text>
+  <text x="530" y="176" font-size="14" fill="#6B7280">例：1,3,5,6 → 6</text>
+  <text x="420" y="258" font-size="16" font-weight="800" fill="#F5A524">平均値プーリング</text>
+  <rect x="420" y="270" width="46" height="46" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="443.0" y="298.4" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">3.75</text>
+  <rect x="466" y="270" width="46" height="46" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="489.0" y="298.4" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">2.25</text>
+  <rect x="420" y="316" width="46" height="46" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="443.0" y="344.4" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">3.5</text>
+  <rect x="466" y="316" width="46" height="46" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="489.0" y="344.4" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">5</text>
+  <text x="530" y="294" font-size="14" font-weight="700" fill="#2B2F3A">区画の値の平均</text>
+  <text x="530" y="318" font-size="14" fill="#6B7280">例：(1+3+5+6)÷4 → 3.75</text>
+  <rect x="40" y="406" width="720" height="50" rx="14" fill="#EEF0FF"/>
+  <text x="400" y="438" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">縦横が半分（4×4 → 2×2）／学習するパラメータは 0 個</text>
+</svg>

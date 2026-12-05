@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 610" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ストライドとパディング</title>
+  <desc id="d">左：ストライド1ではフィルタを1マスずつずらすので、5×5の入力に3×3のフィルタで出力は3×3。中：ストライド2では2マスずつずらすので出力は2×2に小さくなる。右：入力のまわりを0で1マス埋める（パディング1）と、7×7になり、3×3のフィルタでも出力は5×5で入力と同じ大きさになる。下：出力サイズ＝（入力＋2×パディング−フィルタ）÷ストライド＋1。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="610" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">ストライド＝ずらす幅、パディング＝まわりを埋める</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="230" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="72" width="230" height="8" rx="4" fill="#12A594"/>
+  <text x="155.0" y="108" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">ストライド 1</text>
+  <text x="155.0" y="130" font-size="14" fill="#6B7280" text-anchor="middle">1マスずつずらす</text>
+  <rect x="90.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="194.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90.0" y="166" width="78" height="78" rx="0" fill="#E3F7F4" stroke="#12A594" stroke-width="3.5" fill-opacity="0.55"/>
+  <rect x="116.0" y="166" width="78" height="78" rx="0" fill="none" stroke="#12A594" stroke-width="3" stroke-dasharray="6 4"/>
+  <path d="M129.0 158 C 129.0 140, 155.0 140, 155.0 156" stroke="#12A594" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowt)"/>
+  <line x1="155.0" y1="304" x2="155.0" y2="326" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="116.0" y="332" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="332" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="332" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="358" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="358" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="358" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116.0" y="384" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142.0" y="384" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168.0" y="384" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="155.0" y="438" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">出力 3×3</text>
+  <g filter="url(#shadow)"><rect x="285" y="72" width="230" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="285" y="72" width="230" height="8" rx="4" fill="#12A594"/>
+  <text x="400.0" y="108" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">ストライド 2</text>
+  <text x="400.0" y="130" font-size="14" fill="#6B7280" text-anchor="middle">2マスずつずらす</text>
+  <rect x="335.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="166" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="192" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="218" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="244" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="361.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="387.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="413.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="439.0" y="270" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="335.0" y="166" width="78" height="78" rx="0" fill="#E3F7F4" stroke="#12A594" stroke-width="3.5" fill-opacity="0.55"/>
+  <rect x="387.0" y="166" width="78" height="78" rx="0" fill="none" stroke="#12A594" stroke-width="3" stroke-dasharray="6 4"/>
+  <path d="M374.0 158 C 374.0 140, 426.0 140, 426.0 156" stroke="#12A594" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowt)"/>
+  <line x1="400.0" y1="304" x2="400.0" y2="326" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="374.0" y="332" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="400.0" y="332" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="374.0" y="358" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="400.0" y="358" width="26" height="26" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="400.0" y="438" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">出力 2×2</text>
+  <g filter="url(#shadow)"><rect x="530" y="72" width="230" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="72" width="230" height="8" rx="4" fill="#F5A524"/>
+  <text x="645.0" y="108" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">パディング 1</text>
+  <text x="645.0" y="130" font-size="14" fill="#6B7280" text-anchor="middle">まわりを0で埋める</text>
+  <rect x="554.0" y="150" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="567.0" y="167.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="580.0" y="150" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="593.0" y="167.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="606.0" y="150" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="619.0" y="167.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="632.0" y="150" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="645.0" y="167.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="658.0" y="150" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="671.0" y="167.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="684.0" y="150" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="697.0" y="167.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="710.0" y="150" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="723.0" y="167.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="554.0" y="176" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="567.0" y="193.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="580.0" y="176" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="176" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="176" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="176" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="176" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="176" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="723.0" y="193.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="554.0" y="202" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="567.0" y="219.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="580.0" y="202" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="202" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="202" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="202" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="202" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="202" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="723.0" y="219.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="554.0" y="228" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="567.0" y="245.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="580.0" y="228" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="228" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="228" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="228" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="228" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="228" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="723.0" y="245.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="554.0" y="254" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="567.0" y="271.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="580.0" y="254" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="254" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="254" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="254" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="254" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="254" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="723.0" y="271.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="554.0" y="280" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="567.0" y="297.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="580.0" y="280" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="606.0" y="280" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="632.0" y="280" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="658.0" y="280" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="684.0" y="280" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="710.0" y="280" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="723.0" y="297.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="554.0" y="306" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="567.0" y="323.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="580.0" y="306" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="593.0" y="323.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="606.0" y="306" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="619.0" y="323.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="632.0" y="306" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="645.0" y="323.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="658.0" y="306" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="671.0" y="323.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="684.0" y="306" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="697.0" y="323.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="710.0" y="306" width="26" height="26" fill="#ECEEF5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="723.0" y="323.68" font-size="13" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="554.0" y="150" width="78" height="78" rx="0" fill="#FFF5E0" stroke="#F5A524" stroke-width="3.5" fill-opacity="0.55"/>
+  <line x1="645.0" y1="338" x2="645.0" y2="352" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="610.0" y="358" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="624.0" y="358" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="638.0" y="358" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="652.0" y="358" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="666.0" y="358" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="610.0" y="372" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="624.0" y="372" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="638.0" y="372" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="652.0" y="372" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="666.0" y="372" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="610.0" y="386" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="624.0" y="386" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="638.0" y="386" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="652.0" y="386" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="666.0" y="386" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="610.0" y="400" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="624.0" y="400" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="638.0" y="400" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="652.0" y="400" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="666.0" y="400" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="610.0" y="414" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="624.0" y="414" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="638.0" y="414" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="652.0" y="414" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="666.0" y="414" width="14" height="14" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="645.0" y="438" font-size="15" font-weight="800" fill="#F5A524" text-anchor="middle">出力 5×5（同じ大きさ）</text>
+  <g filter="url(#shadow)"><rect x="40" y="472" width="720" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="472" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="508" font-size="16" font-weight="800" fill="#1F2A5C">出力サイズの公式</text>
+  <rect x="60" y="522" width="680" height="50" rx="10" fill="#EEF0FF"/>
+  <text x="400" y="554" font-size="17" font-weight="800" fill="#2B2F3A" text-anchor="middle">出力 ＝（入力 ＋ 2×パディング − フィルタ）÷ ストライド ＋ 1</text>
+</svg>

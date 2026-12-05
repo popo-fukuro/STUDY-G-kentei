@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">全結合層の仕組み</title>
+  <desc id="d">左：入力3個と出力2個のニューロンが、すべての組み合わせで線でつながっている全結合層。線の1本1本に重みwがある。右：出力のニューロン1個が行う計算。入力に重みをかけて足し、バイアスbを足す（線形関数）。そのあと活性化関数を通す。パラメータの数は重み3×2＝6個とバイアス2個で8個。下：画像の画素をそのまま全結合層に入れると、224×224×3＝150,528個の入力を1,000個につなぐだけで重みが約1億5千万個になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">全結合層：前の層の全部と、次の層の全部をつなぐ</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="330" height="290" rx="16" fill="#FFFFFF"/></g>
+  <line x1="132" y1="140" x2="278" y2="175" stroke="#F5A524" stroke-width="4" stroke-linecap="round"/>
+  <line x1="132" y1="140" x2="278" y2="245" stroke="#C9CEE3" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="132" y1="210" x2="278" y2="175" stroke="#C9CEE3" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="132" y1="210" x2="278" y2="245" stroke="#C9CEE3" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="132" y1="280" x2="278" y2="175" stroke="#C9CEE3" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="132" y1="280" x2="278" y2="245" stroke="#C9CEE3" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="110" cy="140" r="22" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2.5"/>
+  <text x="110" y="146" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">x1</text>
+  <circle cx="110" cy="210" r="22" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2.5"/>
+  <text x="110" y="216" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">x2</text>
+  <circle cx="110" cy="280" r="22" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2.5"/>
+  <text x="110" y="286" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">x3</text>
+  <circle cx="300" cy="175" r="22" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <text x="300" y="181" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">y1</text>
+  <circle cx="300" cy="245" r="22" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <text x="300" y="251" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">y2</text>
+  <text x="205" y="140" font-size="15" font-weight="800" fill="#F5A524" text-anchor="middle">重み w</text>
+  <text x="110" y="336" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">入力（3個）</text>
+  <text x="300" y="336" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">出力（2個）</text>
+  <text x="205" y="104" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">線は 3×2＝6 本</text>
+  <g filter="url(#shadow)"><rect x="390" y="72" width="370" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="390" y="72" width="370" height="8" rx="4" fill="#F5A524"/>
+  <text x="410" y="112" font-size="18" font-weight="800" fill="#1F2A5C">出力 y1 の計算</text>
+  <circle cx="426" cy="152" r="16" fill="#F5A524"/>
+  <text x="426" y="157.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="452" y="148" font-size="15" font-weight="800" fill="#1F2A5C">重みをかけて足す＋バイアス</text>
+  <rect x="452" y="160" width="290" height="40" rx="10" fill="#FFF5E0"/>
+  <text x="597" y="186" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">u = w1x1 + w2x2 + w3x3 + b</text>
+  <text x="452" y="220" font-size="14" fill="#6B7280">→ これが「線形関数」（直線・平面の式）</text>
+  <circle cx="426" cy="258" r="16" fill="#4F5BD5"/>
+  <text x="426" y="263.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="452" y="254" font-size="15" font-weight="800" fill="#1F2A5C">活性化関数を通す</text>
+  <rect x="452" y="266" width="290" height="40" rx="10" fill="#EEF0FF"/>
+  <text x="597" y="292" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">y1 = f(u)　例：ReLU</text>
+  <text x="410" y="340" font-size="15" font-weight="800" fill="#12A594">パラメータ数＝重み 6 ＋ バイアス 2 ＝ 8 個</text>
+  <g filter="url(#shadow)"><rect x="40" y="382" width="720" height="70" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="382" width="720" height="8" rx="4" fill="#F2645A"/>
+  <text x="60" y="416" font-size="15" font-weight="800" fill="#F2645A">画像を直接入れると…</text>
+  <text x="60" y="438" font-size="15" font-weight="700" fill="#2B2F3A">224×224×3＝150,528 個の入力 → 1,000 個につなぐだけで、重みは約 1.5 億個</text>
+</svg>

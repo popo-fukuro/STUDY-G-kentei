@@ -111,8 +111,8 @@ lectures:
     items: [T17, T18, T19, T20, T21]
     minutes: 90
     focus: 出力サイズの計算、4種類の正規化の違い、ResNetのスキップ結合
-    status: planned
-    page: null
+    status: published
+    page: lectures/11-cnn-building-blocks.md
   - number: 12
     part: P4
     title: RNNとAttention・Transformer

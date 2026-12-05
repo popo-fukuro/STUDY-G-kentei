@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 510" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">畳み込み操作の計算</title>
+  <desc id="d">5×5の入力に3×3のフィルタを重ね、重なったマスどうしをかけ算して全部足すと、特徴マップの1マスの値が出る。左上の位置では1×1＋2×0＋0×1＋0×0＋1×1＋3×0＋2×1＋0×0＋1×1＝5。フィルタを1マスずつ右・下へずらしながら同じ計算をくり返すと、3×3の特徴マップ（5,8,3／4,6,8／8,4,7）ができる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="510" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">畳み込み操作：重ねて、かけて、足す。ずらしてくり返す</text>
+  <g filter="url(#shadow)"><rect x="30" y="72" width="740" height="340" rx="16" fill="#FFFFFF"/></g>
+  <text x="166" y="108" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力（5×5）</text>
+  <rect x="56" y="126" width="44" height="44" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="78.0" y="153.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="100" y="126" width="44" height="44" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="122.0" y="153.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="144" y="126" width="44" height="44" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="166.0" y="153.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="188" y="126" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="210.0" y="153.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="232" y="126" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="254.0" y="153.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="56" y="170" width="44" height="44" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="78.0" y="197.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="100" y="170" width="44" height="44" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="122.0" y="197.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="144" y="170" width="44" height="44" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="166.0" y="197.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">3</text>
+  <rect x="188" y="170" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="210.0" y="197.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="232" y="170" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="254.0" y="197.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="56" y="214" width="44" height="44" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="78.0" y="241.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="100" y="214" width="44" height="44" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="122.0" y="241.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="144" y="214" width="44" height="44" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="166.0" y="241.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="188" y="214" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="210.0" y="241.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="232" y="214" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="254.0" y="241.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="56" y="258" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="78.0" y="285.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="100" y="258" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="122.0" y="285.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">3</text>
+  <rect x="144" y="258" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="166.0" y="285.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="188" y="258" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="210.0" y="285.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="232" y="258" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="254.0" y="285.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="56" y="302" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="78.0" y="329.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="100" y="302" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="122.0" y="329.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="144" y="302" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="166.0" y="329.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="188" y="302" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="210.0" y="329.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="232" y="302" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="254.0" y="329.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">3</text>
+  <rect x="56" y="126" width="132" height="132" rx="0" fill="none" stroke="#F5A524" stroke-width="4"/>
+  <text x="298" y="244.0" font-size="26" font-weight="800" fill="#6B7280" text-anchor="middle">×</text>
+  <text x="388" y="108" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">フィルタ（3×3）</text>
+  <rect x="322" y="170" width="44" height="44" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="344.0" y="197.76" font-size="16" font-weight="700" fill="#4F5BD5" text-anchor="middle">1</text>
+  <rect x="366" y="170" width="44" height="44" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="388.0" y="197.76" font-size="16" font-weight="700" fill="#4F5BD5" text-anchor="middle">0</text>
+  <rect x="410" y="170" width="44" height="44" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="432.0" y="197.76" font-size="16" font-weight="700" fill="#4F5BD5" text-anchor="middle">1</text>
+  <rect x="322" y="214" width="44" height="44" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="344.0" y="241.76" font-size="16" font-weight="700" fill="#4F5BD5" text-anchor="middle">0</text>
+  <rect x="366" y="214" width="44" height="44" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="388.0" y="241.76" font-size="16" font-weight="700" fill="#4F5BD5" text-anchor="middle">1</text>
+  <rect x="410" y="214" width="44" height="44" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="432.0" y="241.76" font-size="16" font-weight="700" fill="#4F5BD5" text-anchor="middle">0</text>
+  <rect x="322" y="258" width="44" height="44" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="344.0" y="285.76" font-size="16" font-weight="700" fill="#4F5BD5" text-anchor="middle">1</text>
+  <rect x="366" y="258" width="44" height="44" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="388.0" y="285.76" font-size="16" font-weight="700" fill="#4F5BD5" text-anchor="middle">0</text>
+  <rect x="410" y="258" width="44" height="44" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="432.0" y="285.76" font-size="16" font-weight="700" fill="#4F5BD5" text-anchor="middle">1</text>
+  <text x="388" y="328" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">＝カーネル</text>
+  <text x="480" y="244.0" font-size="26" font-weight="800" fill="#6B7280" text-anchor="middle">＝</text>
+  <text x="572" y="108" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">特徴マップ（3×3）</text>
+  <rect x="506" y="170" width="44" height="44" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="528.0" y="197.76" font-size="16" font-weight="700" fill="#12A594" text-anchor="middle">5</text>
+  <rect x="550" y="170" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="572.0" y="197.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">8</text>
+  <rect x="594" y="170" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="616.0" y="197.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">3</text>
+  <rect x="506" y="214" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="528.0" y="241.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">4</text>
+  <rect x="550" y="214" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="572.0" y="241.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">6</text>
+  <rect x="594" y="214" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="616.0" y="241.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">8</text>
+  <rect x="506" y="258" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="528.0" y="285.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">8</text>
+  <rect x="550" y="258" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="572.0" y="285.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">4</text>
+  <rect x="594" y="258" width="44" height="44" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="616.0" y="285.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">7</text>
+  <rect x="506" y="170" width="44" height="44" rx="0" fill="none" stroke="#12A594" stroke-width="4"/>
+  <text x="166" y="376" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">オレンジの枠を1マスずつ右・下へずらす</text>
+  <rect x="30" y="426" width="740" height="70" rx="16" fill="#FFF5E0"/>
+  <text x="50" y="454" font-size="15" font-weight="800" fill="#1F2A5C">左上の1マスの計算（同じ位置どうしをかけて、全部足す）</text>
+  <text x="50" y="480" font-size="16" font-weight="700" fill="#2B2F3A">1×1 + 2×0 + 0×1 + 0×0 + 1×1 + 3×0 + 2×1 + 0×0 + 1×1 ＝ 5</text>
+</svg>
