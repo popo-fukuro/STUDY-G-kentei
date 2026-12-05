@@ -25,10 +25,10 @@ hide:
 <!-- progress:start -->
 <!-- この部分は scripts/build_tables.py が自動生成する。手で編集しない。 -->
 <div class="g-progress-card" markdown>
-<div class="g-progress-card__row"><span>講義</span><strong>9 / 28 回</strong></div>
-<div class="g-progress" style="--p:32%"><span></span></div>
-<div class="g-progress-card__row"><span>キーワード網羅</span><strong>144 / 495 語（29%）</strong></div>
-<div class="g-progress" style="--p:29%"><span></span></div>
+<div class="g-progress-card__row"><span>講義</span><strong>10 / 28 回</strong></div>
+<div class="g-progress" style="--p:36%"><span></span></div>
+<div class="g-progress-card__row"><span>キーワード網羅</span><strong>168 / 495 語（34%）</strong></div>
+<div class="g-progress" style="--p:34%"><span></span></div>
 <div class="g-progress-card__row"><span>Q&Aノート</span><strong>0 ページ</strong></div>
 </div>
 <!-- progress:end -->
@@ -82,6 +82,7 @@ hide:
 ## 最近の更新
 
 <!-- 新しいものを一番上に追加する -->
+- 2026-12-04　講義 [第10回 最適化手法（勾配降下法とその仲間）](lectures/10-optimization.md)を公開（T16の24語）
 - 2026-12-03　講義 [第9回 誤差関数・正則化・誤差逆伝播法](lectures/09-loss-regularization-backprop.md)を公開（T13・T14・T15の16語）
 - 2026-12-03　講義 [第8回 ニューラルネットワークと活性化関数](lectures/08-neural-networks-and-activation.md)を公開（T11・T12の12語）
 - 2026-12-02　講義 [第7回 モデルの選択・評価](lectures/07-model-evaluation.md)を公開（T10の16語）

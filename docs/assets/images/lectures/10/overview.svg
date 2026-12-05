@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 946" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第10回の全体像：最適化手法</title>
+  <desc id="d">第10回の24語の関係をまとめた図。カード1 勾配降下法の基本：坂を下る基本が勾配降下法、1歩の大きさが学習率、谷の種類が局所最適解と大域最適解、平らな峠が鞍点。カード2 データの使い方：全部まとめて更新するバッチ学習、小分けにして更新するミニバッチ学習と確率的勾配降下法（SGD）、1件ずつ更新するオンライン学習、回数の数え方のエポックとイテレーション。カード3 最適化手法の発展：向きをならすモーメンタム、歩幅を自動で調整するAdaGradとその改良のRMSpropとAdaDelta、両方を合体したAdam、最後はSGDに近づけるAdaBoundとAMSBound。カード4 学習の止めどき：検証データの誤差が増えたら止める早期終了、誤差がもう一度下がる二重降下現象。カード5 設定値を選ぶ：人が決める設定がハイパーパラメータ、選び方がグリッドサーチとランダムサーチ、万能の手法はないというノーフリーランチの定理。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker>
+    <marker id="arrowk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2B2F3A"/></marker>
+    <marker id="arrows" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="946" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第10回の地図：誤差の坂を、うまく・速く下りる</text>
+  <g filter="url(#shadow)"><rect x="40" y="76" width="350" height="334" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="76" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="70" cy="114" r="16" fill="#4F5BD5"/>
+  <text x="70" y="119.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="112" font-size="18" font-weight="800" fill="#1F2A5C">勾配降下法の基本</text>
+  <text x="96" y="132" font-size="14" fill="#6B7280">誤差が小さくなる向きへ一歩ずつ</text>
+  <rect x="60" y="152" width="310" height="54" rx="10" fill="#EEF0FF"/>
+  <text x="74" y="173" font-size="14" fill="#6B7280">坂を下る基本のやり方</text>
+  <text x="74" y="195" font-size="16" font-weight="800" fill="#1F2A5C">勾配降下法</text>
+  <rect x="60" y="214" width="310" height="54" rx="10" fill="#EEF0FF"/>
+  <text x="74" y="235" font-size="14" fill="#6B7280">1歩の大きさ</text>
+  <text x="74" y="257" font-size="16" font-weight="800" fill="#1F2A5C">学習率</text>
+  <rect x="60" y="276" width="310" height="54" rx="10" fill="#EEF0FF"/>
+  <text x="74" y="297" font-size="14" fill="#6B7280">谷の種類</text>
+  <text x="74" y="319" font-size="16" font-weight="800" fill="#1F2A5C">局所最適解・大域最適解</text>
+  <rect x="60" y="338" width="310" height="54" rx="10" fill="#EEF0FF"/>
+  <text x="74" y="359" font-size="14" fill="#6B7280">平らな峠（傾きが0）</text>
+  <text x="74" y="381" font-size="16" font-weight="800" fill="#1F2A5C">鞍点</text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="350" height="334" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="76" width="350" height="8" rx="4" fill="#12A594"/>
+  <circle cx="440" cy="114" r="16" fill="#12A594"/>
+  <text x="440" y="119.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="466" y="112" font-size="18" font-weight="800" fill="#1F2A5C">データの使い方</text>
+  <text x="466" y="132" font-size="14" fill="#6B7280">何件ごとに重みを直すか</text>
+  <rect x="430" y="152" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="444" y="173" font-size="14" fill="#6B7280">全部まとめて1回</text>
+  <text x="444" y="195" font-size="16" font-weight="800" fill="#1F2A5C">バッチ学習</text>
+  <rect x="430" y="214" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="444" y="235" font-size="14" fill="#6B7280">小分けにして何回も</text>
+  <text x="444" y="257" font-size="16" font-weight="800" fill="#1F2A5C">ミニバッチ学習・SGD</text>
+  <rect x="430" y="276" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="444" y="297" font-size="14" fill="#6B7280">1件ずつそのつど</text>
+  <text x="444" y="319" font-size="16" font-weight="800" fill="#1F2A5C">オンライン学習</text>
+  <rect x="430" y="338" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="444" y="359" font-size="14" fill="#6B7280">回数の数え方</text>
+  <text x="444" y="381" font-size="16" font-weight="800" fill="#1F2A5C">エポック・イテレーション</text>
+  <g filter="url(#shadow)"><rect x="40" y="430" width="720" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="430" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="70" cy="468" r="16" fill="#4F5BD5"/>
+  <text x="70" y="473.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="466" font-size="18" font-weight="800" fill="#1F2A5C">最適化手法の発展</text>
+  <text x="96" y="486" font-size="14" fill="#6B7280">勾配の使い方を工夫して、速く・安定して下りる</text>
+  <rect x="60" y="496" width="190" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="155" y="524" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">モーメンタム</text>
+  <rect x="60" y="556" width="190" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="155" y="584" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">AdaGrad</text>
+  <rect x="290" y="556" width="196" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="388" y="584" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">RMSprop・AdaDelta</text>
+  <rect x="522" y="524" width="84" height="44" rx="10" fill="#4F5BD5"/>
+  <text x="564" y="552" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">Adam</text>
+  <rect x="626" y="514" width="116" height="64" rx="10" fill="#EEF0FF"/>
+  <text x="684" y="541" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">AdaBound</text>
+  <text x="684" y="563" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">AMSBound</text>
+  <path d="M252 518 C 400 518, 440 538, 518 542" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <line x1="252" y1="578" x2="284" y2="578" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <path d="M488 578 C 500 578, 506 564, 518 556" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <line x1="608" y1="546" x2="622" y2="546" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="270" y="510" font-size="14" font-weight="700" fill="#4F5BD5">向きをならす（慣性）</text>
+  <text x="60" y="618" font-size="14" font-weight="700" fill="#4F5BD5">歩幅（学習率）をパラメータごとに自動調整</text>
+  <text x="564" y="514" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">両方を合体</text>
+  <text x="684" y="600" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">最後はSGDへ</text>
+  <g filter="url(#shadow)"><rect x="40" y="650" width="350" height="272" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="650" width="350" height="8" rx="4" fill="#12A594"/>
+  <circle cx="70" cy="688" r="16" fill="#12A594"/>
+  <text x="70" y="693.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="96" y="686" font-size="18" font-weight="800" fill="#1F2A5C">学習の止めどき</text>
+  <text x="96" y="706" font-size="14" fill="#6B7280">長く学習すればよいとは限らない</text>
+  <rect x="60" y="726" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="74" y="747" font-size="14" fill="#6B7280">検証誤差が増えたら止める</text>
+  <text x="74" y="769" font-size="16" font-weight="800" fill="#1F2A5C">早期終了</text>
+  <rect x="60" y="788" width="310" height="54" rx="10" fill="#E3F7F4"/>
+  <text x="74" y="809" font-size="14" fill="#6B7280">誤差がもう一度下がる</text>
+  <text x="74" y="831" font-size="16" font-weight="800" fill="#1F2A5C">二重降下現象</text>
+  <text x="215" y="872" font-size="14" fill="#6B7280" text-anchor="middle">どちらも検証・テストの誤差で見る</text>
+  <g filter="url(#shadow)"><rect x="410" y="650" width="350" height="272" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="650" width="350" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="440" cy="688" r="16" fill="#F5A524"/>
+  <text x="440" y="693.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="466" y="686" font-size="18" font-weight="800" fill="#1F2A5C">設定値を選ぶ</text>
+  <text x="466" y="706" font-size="14" fill="#6B7280">学習の前に人が決める値</text>
+  <rect x="430" y="726" width="310" height="54" rx="10" fill="#FFF5E0"/>
+  <text x="444" y="747" font-size="14" fill="#6B7280">学習では決まらない設定</text>
+  <text x="444" y="769" font-size="16" font-weight="800" fill="#1F2A5C">ハイパーパラメータ</text>
+  <rect x="430" y="788" width="310" height="54" rx="10" fill="#FFF5E0"/>
+  <text x="444" y="809" font-size="14" fill="#6B7280">選び方</text>
+  <text x="444" y="831" font-size="16" font-weight="800" fill="#1F2A5C">グリッドサーチ・ランダムサーチ</text>
+  <rect x="430" y="850" width="310" height="54" rx="10" fill="#FFF5E0"/>
+  <text x="444" y="871" font-size="14" fill="#6B7280">どんな問題にも勝つ手法はない</text>
+  <text x="444" y="893" font-size="16" font-weight="800" fill="#1F2A5C">ノーフリーランチの定理</text>
+</svg>

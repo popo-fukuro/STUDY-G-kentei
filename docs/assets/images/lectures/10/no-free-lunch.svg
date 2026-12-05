@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ノーフリーランチの定理</title>
+  <desc id="d">6種類の問題に対する手法Aと手法Bの性能の棒グラフ。手法Aは問題1から3で高く、問題4から6で低い。手法Bはその逆。あらゆる問題について平均すると、どちらの性能も同じになる。どんな問題にも勝つ万能の手法はないので、問題に合わせて手法を選ぶ必要がある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowv" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker>
+    <marker id="arrowk" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2B2F3A"/></marker>
+    <marker id="arrows" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">ノーフリーランチの定理：万能の手法はない</text>
+  <rect x="30" y="70" width="740" height="260" rx="16" fill="#FFFFFF"/>
+  <line x1="70" y1="290" x2="750" y2="290" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <rect x="90" y="145.5" width="36" height="144.5" rx="4" fill="#4F5BD5"/>
+  <rect x="132" y="239" width="36" height="51" rx="4" fill="#12A594"/>
+  <text x="129" y="314" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">問題1</text>
+  <rect x="200" y="162.5" width="36" height="127.5" rx="4" fill="#4F5BD5"/>
+  <rect x="242" y="247.5" width="36" height="42.5" rx="4" fill="#12A594"/>
+  <text x="239" y="314" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">問題2</text>
+  <rect x="310" y="154" width="36" height="136" rx="4" fill="#4F5BD5"/>
+  <rect x="352" y="256" width="36" height="34" rx="4" fill="#12A594"/>
+  <text x="349" y="314" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">問題3</text>
+  <rect x="420" y="239" width="36" height="51" rx="4" fill="#4F5BD5"/>
+  <rect x="462" y="154" width="36" height="136" rx="4" fill="#12A594"/>
+  <text x="459" y="314" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">問題4</text>
+  <rect x="530" y="256" width="36" height="34" rx="4" fill="#4F5BD5"/>
+  <rect x="572" y="145.5" width="36" height="144.5" rx="4" fill="#12A594"/>
+  <text x="569" y="314" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">問題5</text>
+  <rect x="640" y="247.5" width="36" height="42.5" rx="4" fill="#4F5BD5"/>
+  <rect x="682" y="162.5" width="36" height="127.5" rx="4" fill="#12A594"/>
+  <text x="679" y="314" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">問題6</text>
+  <line x1="76" y1="200.75" x2="744" y2="200.75" stroke="#F5A524" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <rect x="560" y="84" width="194" height="30" rx="8" fill="#FFF5E0"/>
+  <text x="657" y="104" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle">平均するとAもBも同じ</text>
+  <rect x="30" y="344" width="360" height="44" rx="12" fill="#EEF0FF"/>
+  <rect x="46" y="358" width="16" height="16" rx="3" fill="#4F5BD5"/>
+  <text x="72" y="371" font-size="14" font-weight="700" fill="#2B2F3A">手法A：問題1〜3が得意</text>
+  <rect x="410" y="344" width="360" height="44" rx="12" fill="#E3F7F4"/>
+  <rect x="426" y="358" width="16" height="16" rx="3" fill="#12A594"/>
+  <text x="452" y="371" font-size="14" font-weight="700" fill="#2B2F3A">手法B：問題4〜6が得意</text>
+</svg>

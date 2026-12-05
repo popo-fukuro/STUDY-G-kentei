@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">144</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">29%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">168</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">34%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:29%"><span></span></div>
+<div class="g-progress" style="--p:34%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -35,7 +35,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 人工知能とは（技術分野） | 2 | 18 | 18 | 100% |
 | 人工知能をめぐる動向（技術分野） | 4 | 36 | 36 | 100% |
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
-| ディープラーニングの概要（技術分野） | 6 | 52 | 28 | 54% |
+| ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 0 | 0% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 0 | 0% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
@@ -210,30 +210,30 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | 勾配爆発問題 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
 |  | 信用割当問題 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
 |  | 連鎖律 | [第9回](../lectures/09-loss-regularization-backprop.md) | ✅ |  |
-| `T16` 最適化手法 | AdaBound | 第10回 | ⬜ |  |
-|  | AdaDelta | 第10回 | ⬜ |  |
-|  | AdaGrad | 第10回 | ⬜ |  |
-|  | Adam | 第10回 | ⬜ |  |
-|  | AMSBound | 第10回 | ⬜ |  |
-|  | RMSprop | 第10回 | ⬜ |  |
-|  | 鞍点 | 第10回 | ⬜ |  |
-|  | イテレーション | 第10回 | ⬜ |  |
-|  | エポック | 第10回 | ⬜ |  |
-|  | オンライン学習 | 第10回 | ⬜ |  |
-|  | 学習率 | 第10回 | ⬜ |  |
-|  | 確率的勾配降下法 (SGD) | 第10回 | ⬜ |  |
-|  | グリッドサーチ | 第10回 | ⬜ |  |
-|  | 勾配降下法 | 第10回 | ⬜ |  |
-|  | 局所最適解 | 第10回 | ⬜ |  |
-|  | 早期終了 | 第10回 | ⬜ |  |
-|  | 大域最適解 | 第10回 | ⬜ |  |
-|  | 二重降下現象 | 第10回 | ⬜ |  |
-|  | ノーフリーランチの定理 | 第10回 | ⬜ |  |
-|  | ハイパーパラメータ | 第10回 | ⬜ |  |
-|  | バッチ学習 | 第10回 | ⬜ |  |
-|  | ミニバッチ学習 | 第10回 | ⬜ |  |
-|  | モーメンタム | 第10回 | ⬜ |  |
-|  | ランダムサーチ | 第10回 | ⬜ |  |
+| `T16` 最適化手法 | AdaBound | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | AdaDelta | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | AdaGrad | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | Adam | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | AMSBound | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | RMSprop | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | 鞍点 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | イテレーション | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | エポック | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | オンライン学習 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | 学習率 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | 確率的勾配降下法 (SGD) | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | グリッドサーチ | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | 勾配降下法 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | 局所最適解 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | 早期終了 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | 大域最適解 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | 二重降下現象 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | ノーフリーランチの定理 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | ハイパーパラメータ | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | バッチ学習 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | ミニバッチ学習 | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | モーメンタム | [第10回](../lectures/10-optimization.md) | ✅ |  |
+|  | ランダムサーチ | [第10回](../lectures/10-optimization.md) | ✅ |  |
 
 ### ディープラーニングの要素技術
 
