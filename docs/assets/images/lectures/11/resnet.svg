@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ResNetのスキップ結合（残差ブロック）</title>
+  <desc id="d">左：残差ブロック。入力xは重み層、ReLU、重み層を通ってF(x)になる。同時にxはスキップ結合（近道）でそのまま運ばれ、F(x)と足されてF(x)+xとなり、ReLUを通って出力される。層が学ぶのは、入力からの差分（残差）F(x)だけでよい。右：層を深くしたときの訓練誤差のイメージ。ふつうのネットワークは20層より56層のほうが訓練誤差が大きくなる（劣化問題）。ResNetは深くしても誤差が下がる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">ResNet：近道（スキップ結合）で、入力をそのまま足す</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="350" height="470" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="72" width="350" height="8" rx="4" fill="#F2645A"/>
+  <text x="60" y="108" font-size="18" font-weight="800" fill="#1F2A5C">残差ブロック</text>
+  <text x="150" y="150" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力 x</text>
+  <line x1="150" y1="158" x2="150" y2="178" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="80" y="184" width="140" height="42" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="150" y="211" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">重み層</text>
+  <line x1="150" y1="228" x2="150" y2="244" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="80" y="250" width="140" height="42" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="150" y="277" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ReLU</text>
+  <line x1="150" y1="294" x2="150" y2="310" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="80" y="316" width="140" height="42" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="150" y="343" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">重み層</text>
+  <line x1="150" y1="360" x2="150" y2="384" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="162" y="378" font-size="15" font-weight="800" fill="#4F5BD5">F(x)</text>
+  <circle cx="150" cy="404" r="18" fill="#FFFFFF" stroke="#F2645A" stroke-width="3"/>
+  <text x="150" y="412" font-size="24" font-weight="800" fill="#F2645A" text-anchor="middle">+</text>
+  <line x1="150" y1="424" x2="150" y2="444" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="80" y="450" width="140" height="42" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="150" y="477" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ReLU</text>
+  <text x="150" y="522" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力 F(x) + x</text>
+  <line x1="150" y1="494" x2="150" y2="504" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round"/>
+  <path d="M184 146 C 290 146, 300 200, 300 300 C 300 380, 270 404, 174 404" stroke="#F2645A" stroke-width="3.5" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowc)"/>
+  <text x="310" y="250" font-size="15" font-weight="800" fill="#F2645A">近道</text>
+  <text x="310" y="272" font-size="14" font-weight="700" fill="#F2645A">x を</text>
+  <text x="310" y="292" font-size="14" font-weight="700" fill="#F2645A">そのまま</text>
+  <g filter="url(#shadow)"><rect x="410" y="72" width="350" height="470" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="72" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="108" font-size="18" font-weight="800" fill="#1F2A5C">深くしたときの訓練誤差</text>
+  <text x="430" y="130" font-size="14" fill="#6B7280">（考え方を示すイメージ図）</text>
+  <rect x="444" y="330" width="52" height="90" rx="6" fill="#9AA2CC"/>
+  <text x="470" y="444" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">20層</text>
+  <rect x="520" y="270" width="52" height="150" rx="6" fill="#F2645A"/>
+  <text x="546" y="444" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">56層</text>
+  <rect x="610" y="340" width="52" height="80" rx="6" fill="#4F5BD5"/>
+  <text x="636" y="444" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">20層</text>
+  <rect x="686" y="365" width="52" height="55" rx="6" fill="#4F5BD5"/>
+  <text x="712" y="444" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">56層</text>
+  <line x1="436" y1="420" x2="744" y2="420" stroke="#E3E6EF" stroke-width="2" stroke-linecap="round"/>
+  <text x="520" y="470" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">ふつうのネットワーク</text>
+  <text x="686" y="470" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">ResNet</text>
+  <text x="482" y="224" font-size="14" font-weight="800" fill="#F2645A">深いのに悪化</text>
+  <text x="482" y="244" font-size="14" font-weight="700" fill="#F2645A">（劣化問題）</text>
+  <text x="616" y="308" font-size="14" font-weight="800" fill="#4F5BD5">深いほど良い</text>
+  <text x="430" y="510" font-size="14" fill="#6B7280">上の高さ＝訓練誤差（低いほど良い）</text>
+</svg>

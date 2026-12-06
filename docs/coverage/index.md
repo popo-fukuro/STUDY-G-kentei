@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">168</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">34%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">189</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">38%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:34%"><span></span></div>
+<div class="g-progress" style="--p:38%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -36,7 +36,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 人工知能をめぐる動向（技術分野） | 4 | 36 | 36 | 100% |
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
-| ディープラーニングの要素技術（技術分野） | 9 | 60 | 0 | 0% |
+| ディープラーニングの要素技術（技術分野） | 9 | 60 | 21 | 35% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 0 | 0% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
@@ -239,27 +239,27 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 
 | 項目 | キーワード | 担当 | 講義 | Q&Aノート |
 |---|---|:-:|:-:|---|
-| `T17` 全結合層 | 重み | 第11回 | ⬜ |  |
-|  | 線形関数 | 第11回 | ⬜ |  |
-| `T18` 畳み込み層 | Atrous Convolution | 第11回 | ⬜ |  |
-|  | Depthwise Separable Convolution | 第11回 | ⬜ |  |
-|  | Dilated Convolution | 第11回 | ⬜ |  |
-|  | カーネル | 第11回 | ⬜ |  |
-|  | ストライド | 第11回 | ⬜ |  |
-|  | 畳み込み操作 | 第11回 | ⬜ |  |
-|  | 畳み込みニューラルネットワーク (CNN) | 第11回 | ⬜ |  |
-|  | 特徴マップ | 第11回 | ⬜ |  |
-|  | パディング | 第11回 | ⬜ |  |
-|  | フィルタ | 第11回 | ⬜ |  |
-| `T19` 正規化層 | グループ正規化 | 第11回 | ⬜ |  |
-|  | バッチ正規化 | 第11回 | ⬜ |  |
-|  | レイヤー正規化 | 第11回 | ⬜ |  |
-|  | インスタンス正規化 | 第11回 | ⬜ |  |
-| `T20` プーリング層 | グローバルアベレージプーリング (GAP) | 第11回 | ⬜ |  |
-|  | 最大値プーリング | 第11回 | ⬜ |  |
-|  | 不変性の獲得 | 第11回 | ⬜ |  |
-|  | 平均値プーリング | 第11回 | ⬜ |  |
-| `T21` スキップ結合 | ResNet | 第11回 | ⬜ |  |
+| `T17` 全結合層 | 重み | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | 線形関数 | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+| `T18` 畳み込み層 | Atrous Convolution | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | Depthwise Separable Convolution | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | Dilated Convolution | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | カーネル | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | ストライド | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | 畳み込み操作 | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | 畳み込みニューラルネットワーク (CNN) | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | 特徴マップ | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | パディング | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | フィルタ | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+| `T19` 正規化層 | グループ正規化 | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | バッチ正規化 | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | レイヤー正規化 | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | インスタンス正規化 | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+| `T20` プーリング層 | グローバルアベレージプーリング (GAP) | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | 最大値プーリング | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | 不変性の獲得 | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+|  | 平均値プーリング | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
+| `T21` スキップ結合 | ResNet | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
 | `T22` 回帰結合層 | BPTT | 第12回 | ⬜ |  |
 |  | GRU | 第12回 | ⬜ |  |
 |  | LSTM | 第12回 | ⬜ |  |

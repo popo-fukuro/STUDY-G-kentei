@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 940" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第11回の全体像：CNNの部品</title>
+  <desc id="d">第11回の21語の関係をまとめた図。上段はCNNの典型的な流れで、入力画像、畳み込み層、正規化層、活性化関数ReLU、プーリング層を何回もくり返し、最後に全結合層で分類して出力する。畳み込み層と正規化層を飛びこえる近道がスキップ結合。下段は5枚のカード。カード2 畳み込み層：CNN、畳み込み操作、フィルタとカーネル、特徴マップ、ストライド、パディング、Dilated ConvolutionとAtrous Convolution、Depthwise Separable Convolution。カード3 正規化層：バッチ正規化、レイヤー正規化、インスタンス正規化、グループ正規化。カード4 プーリング層：最大値プーリング、平均値プーリング、不変性の獲得、グローバルアベレージプーリング（GAP）。カード1 全結合層：重み、線形関数。カード5 スキップ結合：ResNet。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="940" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">第11回の地図：CNNは5種類の部品の組み合わせ</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="720" height="210" rx="16" fill="#FFFFFF"/></g>
+  <text x="60" y="104" font-size="16" font-weight="800" fill="#1F2A5C">CNNの典型的な流れ（左から右へ）</text>
+  <rect x="60" y="172" width="86" height="52" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="103.0" y="196" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力</text>
+  <text x="103.0" y="215" font-size="14" fill="#6B7280" text-anchor="middle">画像</text>
+  <line x1="148" y1="198" x2="162" y2="198" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="165" y="172" width="86" height="52" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="208.0" y="196" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">畳み込み</text>
+  <text x="208.0" y="215" font-size="13" font-weight="700" fill="#4F5BD5" text-anchor="middle">T18</text>
+  <line x1="253" y1="198" x2="267" y2="198" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="270" y="172" width="86" height="52" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="313.0" y="196" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">正規化</text>
+  <text x="313.0" y="215" font-size="13" font-weight="700" fill="#4F5BD5" text-anchor="middle">T19</text>
+  <line x1="358" y1="198" x2="372" y2="198" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="375" y="172" width="86" height="52" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="418.0" y="196" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ReLU</text>
+  <text x="418.0" y="215" font-size="14" fill="#6B7280" text-anchor="middle">活性化</text>
+  <line x1="463" y1="198" x2="477" y2="198" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="480" y="172" width="86" height="52" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="523.0" y="196" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">プーリング</text>
+  <text x="523.0" y="215" font-size="13" font-weight="700" fill="#12A594" text-anchor="middle">T20</text>
+  <line x1="568" y1="198" x2="582" y2="198" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="585" y="172" width="86" height="52" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="628.0" y="196" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">全結合</text>
+  <text x="628.0" y="215" font-size="13" font-weight="700" fill="#F5A524" text-anchor="middle">T17</text>
+  <line x1="673" y1="198" x2="687" y2="198" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="690" y="172" width="86" height="52" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="733.0" y="196" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力</text>
+  <text x="733.0" y="215" font-size="14" fill="#6B7280" text-anchor="middle">クラス</text>
+  <path d="M157 180 C 157 142, 365 142, 365 176" stroke="#F2645A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrowc)"/>
+  <text x="261.0" y="142" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">スキップ結合 T21（近道）</text>
+  <path d="M165 236 L165 244 L566 244 L566 236" stroke="#9AA2CC" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="365.5" y="266" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">ここを何回もくり返して、特徴を取り出す</text>
+  <text x="680.0" y="266" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">最後に分類</text>
+  <g filter="url(#shadow)"><rect x="40" y="302" width="720" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="302" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="70" cy="340" r="16" fill="#4F5BD5"/>
+  <text x="70" y="345.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="96" y="338" font-size="18" font-weight="800" fill="#1F2A5C">畳み込み層</text>
+  <text x="96" y="358" font-size="14" fill="#6B7280">小さなフィルタをずらしながら当てて、特徴を取り出す</text>
+  <rect x="60.0" y="380" width="220.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="170.0" y="407.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">CNN</text>
+  <rect x="290.0" y="380" width="220.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="400.0" y="407.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">畳み込み操作</text>
+  <rect x="520.0" y="380" width="220.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="630.0" y="407.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">フィルタ・カーネル</text>
+  <rect x="60.0" y="434" width="220.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="170.0" y="461.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">特徴マップ</text>
+  <rect x="290.0" y="434" width="220.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="400.0" y="461.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ストライド</text>
+  <rect x="520.0" y="434" width="220.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="630.0" y="461.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">パディング</text>
+  <rect x="60.0" y="488" width="220.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="170.0" y="515.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Dilated・Atrous</text>
+  <rect x="290.0" y="488" width="220.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="400.0" y="515.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Depthwise Separable</text>
+  <text x="630.0" y="516" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">← 畳み込みの工夫</text>
+  <g filter="url(#shadow)"><rect x="40" y="572" width="350" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="572" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="70" cy="610" r="16" fill="#4F5BD5"/>
+  <text x="70" y="615.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="96" y="608" font-size="18" font-weight="800" fill="#1F2A5C">正規化層</text>
+  <text x="96" y="628" font-size="14" fill="#6B7280">値のばらつきを整える</text>
+  <rect x="60.0" y="650" width="150.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="135.0" y="677.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">バッチ正規化</text>
+  <rect x="220.0" y="650" width="150.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="295.0" y="677.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">レイヤー正規化</text>
+  <rect x="60.0" y="704" width="150.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="135.0" y="731.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">インスタンス正規化</text>
+  <rect x="220.0" y="704" width="150.0" height="44" rx="10" fill="#EEF0FF"/>
+  <text x="295.0" y="731.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">グループ正規化</text>
+  <g filter="url(#shadow)"><rect x="410" y="572" width="350" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="572" width="350" height="8" rx="4" fill="#12A594"/>
+  <circle cx="440" cy="610" r="16" fill="#12A594"/>
+  <text x="440" y="615.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="466" y="608" font-size="18" font-weight="800" fill="#1F2A5C">プーリング層</text>
+  <text x="466" y="628" font-size="14" fill="#6B7280">近くの値をまとめて小さくする</text>
+  <rect x="430.0" y="650" width="150.0" height="44" rx="10" fill="#E3F7F4"/>
+  <text x="505.0" y="677.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">最大値プーリング</text>
+  <rect x="590.0" y="650" width="150.0" height="44" rx="10" fill="#E3F7F4"/>
+  <text x="665.0" y="677.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">平均値プーリング</text>
+  <rect x="430.0" y="704" width="150.0" height="44" rx="10" fill="#E3F7F4"/>
+  <text x="505.0" y="731.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">不変性の獲得</text>
+  <rect x="590.0" y="704" width="150.0" height="44" rx="10" fill="#E3F7F4"/>
+  <text x="665.0" y="731.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">GAP</text>
+  <g filter="url(#shadow)"><rect x="40" y="792" width="350" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="792" width="350" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="70" cy="830" r="16" fill="#F5A524"/>
+  <text x="70" y="835.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="96" y="828" font-size="18" font-weight="800" fill="#1F2A5C">全結合層</text>
+  <text x="96" y="848" font-size="14" fill="#6B7280">全部つないで、重み付きの合計</text>
+  <rect x="60.0" y="870" width="150.0" height="44" rx="10" fill="#FFF5E0"/>
+  <text x="135.0" y="897.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">重み</text>
+  <rect x="220.0" y="870" width="150.0" height="44" rx="10" fill="#FFF5E0"/>
+  <text x="295.0" y="897.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">線形関数</text>
+  <g filter="url(#shadow)"><rect x="410" y="792" width="350" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="792" width="350" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="440" cy="830" r="16" fill="#F2645A"/>
+  <text x="440" y="835.8" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="466" y="828" font-size="18" font-weight="800" fill="#1F2A5C">スキップ結合</text>
+  <text x="466" y="848" font-size="14" fill="#6B7280">層を飛びこえる近道で深くする</text>
+  <rect x="430.0" y="870" width="310.0" height="44" rx="10" fill="#FFEDEB"/>
+  <text x="585.0" y="897.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ResNet</text>
+</svg>

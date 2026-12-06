@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">フィルタの数と特徴マップの数</title>
+  <desc id="d">上：カラー画像は赤・緑・青の3枚（3チャンネル）。フィルタ1枚は3×3×3の大きさで、3チャンネルをまとめて計算して特徴マップを1枚作る。フィルタを4枚使うと特徴マップも4枚（出力4チャンネル）になる。下：層が深くなるほど、線や色の境目から、模様や形、目やタイヤなどの部品へと、複雑な特徴をとらえるようになる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">フィルタ1枚 → 特徴マップ1枚。深い層ほど複雑な特徴</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="720" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="98" y="122" width="96" height="96" rx="6" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <rect x="84" y="136" width="96" height="96" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="70" y="150" width="96" height="96" rx="6" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="132" y="292" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力：カラー画像</text>
+  <text x="132" y="312" font-size="14" fill="#6B7280" text-anchor="middle">縦×横×3チャンネル</text>
+  <line x1="212" y1="180" x2="262" y2="180" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="296" y="98" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="289" y="105" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="282" y="112" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="309" y="174" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">フィルタ1</text>
+  <rect x="372" y="98" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="365" y="105" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="358" y="112" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="385" y="174" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">フィルタ2</text>
+  <rect x="296" y="182" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="289" y="189" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="282" y="196" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="309" y="258" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">フィルタ3</text>
+  <rect x="372" y="182" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="365" y="189" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="358" y="196" width="40" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="385" y="258" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">フィルタ4</text>
+  <text x="352" y="292" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">フィルタ 4枚</text>
+  <text x="352" y="312" font-size="14" fill="#6B7280" text-anchor="middle">1枚＝3×3×3</text>
+  <line x1="446" y1="180" x2="482" y2="180" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="538" y="118" width="86" height="86" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="524" y="132" width="86" height="86" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="510" y="146" width="86" height="86" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="496" y="160" width="86" height="86" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="560" y="292" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力：特徴マップ 4枚</text>
+  <text x="560" y="312" font-size="14" fill="#6B7280" text-anchor="middle">＝出力 4チャンネル</text>
+  <rect x="642" y="140" width="108" height="80" rx="10" fill="#FFF5E0"/>
+  <text x="696" y="168" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">フィルタの数</text>
+  <text x="696" y="188" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">＝</text>
+  <text x="696" y="208" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">マップの数</text>
+  <g filter="url(#shadow)"><rect x="40" y="362" width="720" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="362" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="398" font-size="16" font-weight="800" fill="#1F2A5C">層が深くなるほど、とらえる特徴が複雑になる</text>
+  <rect x="60" y="414" width="208" height="68" rx="10" fill="#EEF0FF"/>
+  <text x="164" y="442" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">浅い層</text>
+  <text x="164" y="466" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="middle">線・色の境目</text>
+  <line x1="272" y1="448" x2="292" y2="448" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="296" y="414" width="208" height="68" rx="10" fill="#EEF0FF"/>
+  <text x="400" y="442" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">中間の層</text>
+  <text x="400" y="466" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="middle">模様・形</text>
+  <line x1="508" y1="448" x2="528" y2="448" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <rect x="532" y="414" width="208" height="68" rx="10" fill="#EEF0FF"/>
+  <text x="636" y="442" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">深い層</text>
+  <text x="636" y="466" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="middle">目・タイヤなどの部品</text>
+</svg>

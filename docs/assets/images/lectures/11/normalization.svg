@@ -1,0 +1,154 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">4種類の正規化：どの範囲で平均と分散を計算するか</title>
+  <desc id="d">4つのマス目は、横が4個のデータ（ミニバッチ）、縦が6個のチャンネルを表す。1マスは1枚の特徴マップ（縦×横の全画素）。色のついたマスが、いっしょに平均と分散を計算する範囲。バッチ正規化：同じチャンネルをバッチ全体で（横1列）。レイヤー正規化：1つのデータの全チャンネルで（縦1列）。インスタンス正規化：1つのデータの1チャンネルだけで（1マス）。グループ正規化：1つのデータの、チャンネルのグループで（縦1列の一部）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="700" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">4種類の正規化：平均と分散を「どの範囲で」計算するか</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="350" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="72" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="112" font-size="18" font-weight="800" fill="#1F2A5C">バッチ正規化</text>
+  <text x="60" y="134" font-size="14" fill="#6B7280">Batch Norm</text>
+  <text x="142" y="162" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">データ →</text>
+  <text x="78" y="248" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle" transform="rotate(90 78 248)">チャンネル →</text>
+  <rect x="90" y="170" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="170" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="170" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="170" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="196" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="196" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="196" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="196" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="222" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="222" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="222" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="222" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="248" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="248" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="248" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="248" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="274" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="274" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="274" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="274" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="300" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="300" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="300" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="300" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="218" y="200" font-size="15" font-weight="700" fill="#2B2F3A">同じチャンネルを</text>
+  <text x="218" y="224" font-size="15" font-weight="800" fill="#4F5BD5">バッチ全体で</text>
+  <text x="218" y="272" font-size="14" font-weight="700" fill="#12A594">バッチの大きさに</text>
+  <text x="218" y="294" font-size="14" font-weight="700" fill="#12A594">左右される</text>
+  <g filter="url(#shadow)"><rect x="410" y="72" width="350" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="72" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="112" font-size="18" font-weight="800" fill="#1F2A5C">レイヤー正規化</text>
+  <text x="430" y="134" font-size="14" fill="#6B7280">Layer Norm</text>
+  <text x="512" y="162" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">データ →</text>
+  <text x="448" y="248" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle" transform="rotate(90 448 248)">チャンネル →</text>
+  <rect x="460" y="170" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="170" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="170" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="170" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="196" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="196" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="196" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="196" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="222" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="222" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="222" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="222" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="248" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="248" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="248" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="248" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="274" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="274" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="274" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="274" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="300" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="300" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="300" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="300" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="588" y="200" font-size="15" font-weight="700" fill="#2B2F3A">1つのデータの</text>
+  <text x="588" y="224" font-size="15" font-weight="800" fill="#4F5BD5">全チャンネルで</text>
+  <text x="588" y="272" font-size="14" font-weight="700" fill="#12A594">RNN・Transformer</text>
+  <text x="588" y="294" font-size="14" font-weight="700" fill="#12A594">で使う</text>
+  <g filter="url(#shadow)"><rect x="40" y="362" width="350" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="362" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="402" font-size="18" font-weight="800" fill="#1F2A5C">インスタンス正規化</text>
+  <text x="60" y="424" font-size="14" fill="#6B7280">Instance Norm</text>
+  <text x="142" y="452" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">データ →</text>
+  <text x="78" y="538" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle" transform="rotate(90 78 538)">チャンネル →</text>
+  <rect x="90" y="460" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="460" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="460" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="460" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="486" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="486" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="486" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="486" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="512" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="512" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="512" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="512" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="538" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="538" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="538" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="538" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="564" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="564" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="564" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="564" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="90" y="590" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="116" y="590" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="142" y="590" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="168" y="590" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="218" y="490" font-size="15" font-weight="700" fill="#2B2F3A">1つのデータの</text>
+  <text x="218" y="514" font-size="15" font-weight="800" fill="#4F5BD5">1チャンネルだけ</text>
+  <text x="218" y="562" font-size="14" font-weight="700" fill="#12A594">画像のスタイル</text>
+  <text x="218" y="584" font-size="14" font-weight="700" fill="#12A594">変換で使う</text>
+  <g filter="url(#shadow)"><rect x="410" y="362" width="350" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="362" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="402" font-size="18" font-weight="800" fill="#1F2A5C">グループ正規化</text>
+  <text x="430" y="424" font-size="14" fill="#6B7280">Group Norm</text>
+  <text x="512" y="452" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">データ →</text>
+  <text x="448" y="538" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle" transform="rotate(90 448 538)">チャンネル →</text>
+  <rect x="460" y="460" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="460" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="460" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="460" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="486" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="486" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="486" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="486" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="512" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="512" width="26" height="26" fill="#4F5BD5" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="512" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="512" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="538" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="538" width="26" height="26" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="538" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="538" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="564" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="564" width="26" height="26" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="564" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="564" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="460" y="590" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="486" y="590" width="26" height="26" fill="#EEF0FF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="512" y="590" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <rect x="538" y="590" width="26" height="26" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <line x1="482" y1="538" x2="516" y2="538" stroke="#1F2A5C" stroke-width="3"/>
+  <text x="588" y="490" font-size="15" font-weight="700" fill="#2B2F3A">1つのデータの</text>
+  <text x="588" y="514" font-size="15" font-weight="800" fill="#4F5BD5">チャンネルの組で</text>
+  <text x="588" y="562" font-size="14" font-weight="700" fill="#12A594">小さいバッチでも</text>
+  <text x="588" y="584" font-size="14" font-weight="700" fill="#12A594">安定</text>
+  <rect x="40" y="652" width="720" height="36" rx="12" fill="#FFFFFF"/>
+  <text x="400" y="676" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">1マス＝1枚の特徴マップ（縦×横の全画素）。濃い色＝いっしょに平均・分散を計算する範囲</text>
+</svg>

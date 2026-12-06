@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">プーリングによる不変性の獲得</title>
+  <desc id="d">上の特徴マップと、それを1マス右にずらした下の特徴マップに、2×2の最大値プーリングをかける。大きな値9、5、7、3はずれても同じ区画の中にとどまるので、どちらも出力は9、5、7、3で同じになる。小さな位置のずれに結果が左右されにくくなることを、不変性の獲得という。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <marker id="arrowi" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker>
+    <marker id="arrowt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker>
+    <marker id="arrowa" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker>
+    <marker id="arrowc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C">不変性の獲得：少しずれても、同じ答え</text>
+  <g filter="url(#shadow)"><rect x="40" y="72" width="720" height="180" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="72" width="720" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="112" font-size="16" font-weight="800" fill="#1F2A5C">元の特徴マップ</text>
+  <rect x="250" y="90" width="38" height="38" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="269.0" y="114.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">9</text>
+  <rect x="288" y="90" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="307.0" y="114.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="326" y="90" width="38" height="38" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="345.0" y="114.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">5</text>
+  <rect x="364" y="90" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="383.0" y="114.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="250" y="128" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="269.0" y="152.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="288" y="128" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="307.0" y="152.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="326" y="128" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="345.0" y="152.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="364" y="128" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="383.0" y="152.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="250" y="166" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="269.0" y="190.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="288" y="166" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="307.0" y="190.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="326" y="166" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="345.0" y="190.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="364" y="166" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="383.0" y="190.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="250" y="204" width="38" height="38" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="269.0" y="228.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">7</text>
+  <rect x="288" y="204" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="307.0" y="228.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="326" y="204" width="38" height="38" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="345.0" y="228.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">3</text>
+  <rect x="364" y="204" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="383.0" y="228.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <line x1="326" y1="90" x2="326" y2="242" stroke="#1F2A5C" stroke-width="3"/>
+  <line x1="250" y1="166" x2="402" y2="166" stroke="#1F2A5C" stroke-width="3"/>
+  <line x1="416" y1="166" x2="486" y2="166" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="451" y="154" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">最大値</text>
+  <rect x="500" y="128" width="38" height="38" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="519.0" y="152.76" font-size="16" font-weight="700" fill="#12A594" text-anchor="middle">9</text>
+  <rect x="538" y="128" width="38" height="38" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="557.0" y="152.76" font-size="16" font-weight="700" fill="#12A594" text-anchor="middle">5</text>
+  <rect x="500" y="166" width="38" height="38" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="519.0" y="190.76" font-size="16" font-weight="700" fill="#12A594" text-anchor="middle">7</text>
+  <rect x="538" y="166" width="38" height="38" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="557.0" y="190.76" font-size="16" font-weight="700" fill="#12A594" text-anchor="middle">3</text>
+  <text x="60" y="138" font-size="14" fill="#6B7280">2×2 最大値プーリング</text>
+  <g filter="url(#shadow)"><rect x="40" y="266" width="720" height="180" rx="16" fill="#FFFFFF"/></g>
+  <rect x="40" y="266" width="720" height="8" rx="4" fill="#F5A524"/>
+  <text x="60" y="306" font-size="16" font-weight="800" fill="#1F2A5C">1マス右にずれた</text>
+  <rect x="250" y="284" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="269.0" y="308.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="288" y="284" width="38" height="38" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="307.0" y="308.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">9</text>
+  <rect x="326" y="284" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="345.0" y="308.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="364" y="284" width="38" height="38" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="383.0" y="308.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">5</text>
+  <rect x="250" y="322" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="269.0" y="346.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="288" y="322" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="307.0" y="346.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="326" y="322" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="345.0" y="346.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="364" y="322" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="383.0" y="346.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="250" y="360" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="269.0" y="384.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="288" y="360" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="307.0" y="384.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="326" y="360" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="345.0" y="384.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="364" y="360" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="383.0" y="384.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="250" y="398" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="269.0" y="422.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="288" y="398" width="38" height="38" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="307.0" y="422.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">7</text>
+  <rect x="326" y="398" width="38" height="38" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="345.0" y="422.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="364" y="398" width="38" height="38" fill="#FFF5E0" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="383.0" y="422.76" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">3</text>
+  <line x1="326" y1="284" x2="326" y2="436" stroke="#1F2A5C" stroke-width="3"/>
+  <line x1="250" y1="360" x2="402" y2="360" stroke="#1F2A5C" stroke-width="3"/>
+  <line x1="416" y1="360" x2="486" y2="360" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#arrow)"/>
+  <text x="451" y="348" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">最大値</text>
+  <rect x="500" y="322" width="38" height="38" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="519.0" y="346.76" font-size="16" font-weight="700" fill="#12A594" text-anchor="middle">9</text>
+  <rect x="538" y="322" width="38" height="38" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="557.0" y="346.76" font-size="16" font-weight="700" fill="#12A594" text-anchor="middle">5</text>
+  <rect x="500" y="360" width="38" height="38" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="519.0" y="384.76" font-size="16" font-weight="700" fill="#12A594" text-anchor="middle">7</text>
+  <rect x="538" y="360" width="38" height="38" fill="#E3F7F4" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="557.0" y="384.76" font-size="16" font-weight="700" fill="#12A594" text-anchor="middle">3</text>
+  <text x="60" y="332" font-size="14" fill="#6B7280">大きい値は同じ区画に</text>
+  <text x="60" y="354" font-size="14" fill="#6B7280">とどまっている</text>
+  <rect x="620" y="336" width="124" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="682" y="365" font-size="16" font-weight="800" fill="#12A594" text-anchor="middle">上と同じ！</text>
+  <rect x="40" y="464" width="720" height="40" rx="12" fill="#FFFFFF"/>
+  <text x="400" y="490" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">小さなずれには強い。ただし、ずれが大きい・回転などには弱い</text>
+</svg>
