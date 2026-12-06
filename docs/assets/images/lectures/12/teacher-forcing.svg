@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">教師強制（学習時と推論時の違い）</title>
+  <desc id="d">上：学習時（教師強制あり）。デコーダの各時刻の入力に、1つ前の時刻の正解データ（＜開始＞、I、like）を入れる。途中で「love」とまちがえても、次の入力は正解の「like」なので、まちがいが連鎖せず速く安定して学べる。下：推論時は正解がないので、自分の出力（I、love）をそのまま次の入力にする。一度まちがえると、その後もずれていく（I love dogs）。学習と推論で入力の性質がずれることを露出バイアスといい、スケジュールドサンプリングなどで緩和する。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">教師強制：学習中は、1つ前の「正解」を次の入力にする</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">学習時（教師強制あり）</text>
+  <rect x="60" y="130" width="120" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="120.0" y="155.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">I</text>
+  <rect x="60" y="190" width="120" height="40" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="120.0" y="215.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">デコーダ</text>
+  <rect x="60" y="250" width="120" height="40" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="120.0" y="275.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">＜開始＞</text>
+  <line x1="120" y1="248" x2="120" y2="234" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="120" y1="188" x2="120" y2="174" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="182" y1="210" x2="226" y2="210" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="230" y="130" width="120" height="40" rx="10" fill="#FEEEED" stroke="#F2645A" stroke-width="2"/>
+  <text x="290.0" y="155.8" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">love</text>
+  <rect x="230" y="190" width="120" height="40" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="290.0" y="215.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">デコーダ</text>
+  <rect x="230" y="250" width="120" height="40" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="290.0" y="275.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">I</text>
+  <line x1="290" y1="248" x2="290" y2="234" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="290" y1="188" x2="290" y2="174" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="352" y1="210" x2="396" y2="210" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="400" y="130" width="120" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="460.0" y="155.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">cats</text>
+  <rect x="400" y="190" width="120" height="40" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="460.0" y="215.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">デコーダ</text>
+  <rect x="400" y="250" width="120" height="40" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="460.0" y="275.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">like</text>
+  <line x1="460" y1="248" x2="460" y2="234" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="460" y1="188" x2="460" y2="174" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <text x="560" y="282" font-size="14" font-weight="800" fill="#12A594" text-anchor="start">緑＝正解データ</text>
+  <text x="560" y="152" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">途中で「love」と</text>
+  <text x="560" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">まちがえても、次の</text>
+  <text x="560" y="196" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">入力は正解の「like」</text>
+  <text x="560" y="226" font-size="14" font-weight="800" fill="#12A594" text-anchor="start">→ まちがいが連鎖せず、</text>
+  <text x="560" y="248" font-size="14" font-weight="800" fill="#12A594" text-anchor="start">速く安定して学べる</text>
+  <g filter="url(#shadow)"><rect x="30" y="340" width="740" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="340" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="376" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">推論時（正解はない）</text>
+  <rect x="60" y="400" width="120" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="120.0" y="425.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">I</text>
+  <rect x="60" y="460" width="120" height="40" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="120.0" y="485.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">デコーダ</text>
+  <rect x="60" y="520" width="120" height="40" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="120.0" y="545.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">＜開始＞</text>
+  <line x1="120" y1="518" x2="120" y2="504" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="120" y1="458" x2="120" y2="444" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="182" y1="480" x2="226" y2="480" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <path d="M182 420 C 210 420, 210 540, 226 540" stroke="#F2645A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#a-c)"/>
+  <rect x="230" y="400" width="120" height="40" rx="10" fill="#FEEEED" stroke="#F2645A" stroke-width="2"/>
+  <text x="290.0" y="425.8" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">love</text>
+  <rect x="230" y="460" width="120" height="40" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="290.0" y="485.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">デコーダ</text>
+  <rect x="230" y="520" width="120" height="40" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="290.0" y="545.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">I</text>
+  <line x1="290" y1="518" x2="290" y2="504" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="290" y1="458" x2="290" y2="444" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="352" y1="480" x2="396" y2="480" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <path d="M352 420 C 380 420, 380 540, 396 540" stroke="#F2645A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#a-c)"/>
+  <rect x="400" y="400" width="120" height="40" rx="10" fill="#FEEEED" stroke="#F2645A" stroke-width="2"/>
+  <text x="460.0" y="425.8" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">dogs</text>
+  <rect x="400" y="460" width="120" height="40" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="460.0" y="485.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">デコーダ</text>
+  <rect x="400" y="520" width="120" height="40" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="460.0" y="545.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">love</text>
+  <line x1="460" y1="518" x2="460" y2="504" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="460" y1="458" x2="460" y2="444" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <text x="560" y="552" font-size="14" font-weight="800" fill="#F2645A" text-anchor="start">赤の点線＝自分の出力</text>
+  <text x="560" y="422" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">自分の出力「love」を</text>
+  <text x="560" y="444" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">そのまま次の入力に</text>
+  <text x="560" y="466" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">する</text>
+  <text x="560" y="496" font-size="14" font-weight="800" fill="#F2645A" text-anchor="start">→ 一度まちがえると、</text>
+  <text x="560" y="518" font-size="14" font-weight="800" fill="#F2645A" text-anchor="start">その後もずれていく</text>
+  <text x="400" y="618" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">学習と推論で入力の性質がずれる＝露出バイアス（対策：スケジュールドサンプリングなど）</text>
+</svg>

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">BPTTと、RNNで起きる勾配消失・勾配爆発</title>
+  <desc id="d">上：RNNを時刻1〜4に展開し、最後に誤差Eを計算する。誤差は赤い矢印で時刻4から時刻1へさかのぼり、さかのぼるたびに同じ重みWとtanhの微分がかけ算される。左下：かける数が1より小さいと、0.5を10回かけて約0.001になり、遠い過去まで誤差が届かない（勾配消失問題、対策はLSTM・GRU）。右下：かける数が1より大きいと、2を10回かけて1024になり、重みが大きく動きすぎて発散する（勾配爆発問題、対策は勾配クリッピング）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">BPTT：時間方向に展開して、誤差を過去へさかのぼらせる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <rect x="60" y="110" width="100" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="110.0" y="143.1" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">h1</text>
+  <rect x="60" y="230" width="100" height="34" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="110.0" y="252.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x1</text>
+  <line x1="110" y1="228" x2="110" y2="168" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="162" y1="128" x2="206" y2="128" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="210" y="110" width="100" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="260.0" y="143.1" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">h2</text>
+  <rect x="210" y="230" width="100" height="34" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="260.0" y="252.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x2</text>
+  <line x1="260" y1="228" x2="260" y2="168" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="312" y1="128" x2="356" y2="128" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="360" y="110" width="100" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="410.0" y="143.1" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">h3</text>
+  <rect x="360" y="230" width="100" height="34" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="410.0" y="252.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x3</text>
+  <line x1="410" y1="228" x2="410" y2="168" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="462" y1="128" x2="506" y2="128" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="510" y="110" width="100" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="560.0" y="143.1" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">h4</text>
+  <rect x="510" y="230" width="100" height="34" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="560.0" y="252.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x4</text>
+  <line x1="560" y1="228" x2="560" y2="168" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="660" y="110" width="90" height="54" rx="10" fill="#FEEEED" stroke="#F2645A" stroke-width="2"/>
+  <text x="705.0" y="142.8" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">誤差 E</text>
+  <line x1="612" y1="128" x2="656" y2="128" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <path d="M530 168 C 500 205, 470 205, 440 168" stroke="#F2645A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-c)"/>
+  <text x="485" y="214" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">×W×tanh′</text>
+  <path d="M380 168 C 350 205, 320 205, 290 168" stroke="#F2645A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-c)"/>
+  <text x="335" y="214" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">×W×tanh′</text>
+  <path d="M230 168 C 200 205, 170 205, 140 168" stroke="#F2645A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-c)"/>
+  <text x="185" y="214" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">×W×tanh′</text>
+  <path d="M700 168 C 680 200, 620 205, 580 168" stroke="#F2645A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-c)"/>
+  <text x="50" y="298" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">さかのぼるたびに同じ重み W（と tanh の微分）をかけ算する</text>
+  <g filter="url(#shadow)"><rect x="30" y="340" width="360" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="340" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="50" y="376" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">かける数が1より小さいと</text>
+  <text x="50" y="412" font-size="16" font-weight="800" fill="#2E9BEA" text-anchor="start">0.5を10回かける → 約0.001</text>
+  <text x="50" y="444" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">遠い過去まで誤差が届かない</text>
+  <text x="50" y="474" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">＝勾配消失問題</text>
+  <text x="50" y="512" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">対策：LSTM・GRU（ゲート機構）</text>
+  <g filter="url(#shadow)"><rect x="410" y="340" width="360" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="340" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="376" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">かける数が1より大きいと</text>
+  <text x="430" y="412" font-size="16" font-weight="800" fill="#F2645A" text-anchor="start">2を10回かける → 1024</text>
+  <text x="430" y="444" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">重みが大きく動きすぎて発散</text>
+  <text x="430" y="474" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">＝勾配爆発問題</text>
+  <text x="430" y="512" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">対策：勾配クリッピング</text>
+</svg>

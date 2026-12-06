@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">189</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">38%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">211</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">43%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:38%"><span></span></div>
+<div class="g-progress" style="--p:43%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -36,7 +36,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 人工知能をめぐる動向（技術分野） | 4 | 36 | 36 | 100% |
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
-| ディープラーニングの要素技術（技術分野） | 9 | 60 | 21 | 35% |
+| ディープラーニングの要素技術（技術分野） | 9 | 60 | 43 | 72% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 0 | 0% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
@@ -260,28 +260,28 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | 不変性の獲得 | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
 |  | 平均値プーリング | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
 | `T21` スキップ結合 | ResNet | [第11回](../lectures/11-cnn-building-blocks.md) | ✅ |  |
-| `T22` 回帰結合層 | BPTT | 第12回 | ⬜ |  |
-|  | GRU | 第12回 | ⬜ |  |
-|  | LSTM | 第12回 | ⬜ |  |
-|  | エルマンネットワーク | 第12回 | ⬜ |  |
-|  | 勾配消失問題 | 第12回 | ⬜ |  |
-|  | 勾配爆発問題 | 第12回 | ⬜ |  |
-|  | 教師強制 | 第12回 | ⬜ |  |
-|  | ゲート機構 | 第12回 | ⬜ |  |
-|  | 双方向RNN (Bidirectional RNN) | 第12回 | ⬜ |  |
-|  | 時系列データ | 第12回 | ⬜ |  |
-|  | ジョルダンネットワーク | 第12回 | ⬜ |  |
-|  | リカレントニューラルネットワーク (RNN) | 第12回 | ⬜ |  |
-| `T23` Attention | Attention | 第12回 | ⬜ |  |
-|  | Multi-Head Attention | 第12回 | ⬜ |  |
-|  | Self-Attention | 第12回 | ⬜ |  |
-|  | Seq2Seq | 第12回 | ⬜ |  |
-|  | Source-Target Attention | 第12回 | ⬜ |  |
-|  | Transformer | 第12回 | ⬜ |  |
-|  | 位置エンコーディング | 第12回 | ⬜ |  |
-|  | キー | 第12回 | ⬜ |  |
-|  | クエリ | 第12回 | ⬜ |  |
-|  | バリュー | 第12回 | ⬜ |  |
+| `T22` 回帰結合層 | BPTT | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | GRU | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | LSTM | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | エルマンネットワーク | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | 勾配消失問題 | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | 勾配爆発問題 | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | 教師強制 | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | ゲート機構 | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | 双方向RNN (Bidirectional RNN) | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | 時系列データ | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | ジョルダンネットワーク | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | リカレントニューラルネットワーク (RNN) | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+| `T23` Attention | Attention | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | Multi-Head Attention | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | Self-Attention | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | Seq2Seq | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | Source-Target Attention | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | Transformer | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | 位置エンコーディング | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | キー | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | クエリ | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
+|  | バリュー | [第12回](../lectures/12-rnn-attention-transformer.md) | ✅ |  |
 | `T24` オートエンコーダ | VQ-VAE・info VAE・β-VAE | 第13回 | ⬜ |  |
 |  | 次元削減 | 第13回 | ⬜ |  |
 |  | 事前学習 | 第13回 | ⬜ |  |

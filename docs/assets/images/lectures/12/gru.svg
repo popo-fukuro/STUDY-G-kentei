@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">GRUのしくみとLSTMとの比較</title>
+  <desc id="d">左：GRU（チョら、2014年）の2つのゲート。リセットゲートrは、新しい候補を作るとき過去をどれだけ使うかを決める。更新ゲートzは、古い記憶h(t−1)と新しい候補を混ぜる割合を決め、zと1−zで重みをつけて足したものがh(t)になる。右：LSTMとGRUの比較表。発表はLSTM 1997年、GRU 2014年。ゲートの数は3つと2つ。記憶はLSTMがセルと隠れ状態、GRUは隠れ状態だけ。重みの組は4組と3組。計算はGRUが軽い。性能はタスクしだいでほぼ互角。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">GRU：ゲートを2つに減らした、LSTMの軽量版</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="380" height="430" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="380" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">GRUの2つのゲート</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">チョら（2014年）</text>
+  <rect x="50" y="150" width="340" height="64" rx="10" fill="#FEEEED" stroke="#F2645A" stroke-width="2"/>
+  <text x="220.0" y="176.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">リセットゲート r</text>
+  <text x="220.0" y="197.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">候補を作るとき過去をどれだけ使う？</text>
+  <rect x="50" y="230" width="340" height="64" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="220.0" y="256.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">更新ゲート z</text>
+  <text x="220.0" y="277.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">古い記憶と新しい候補を混ぜる割合</text>
+  <rect x="50" y="340" width="120" height="40" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="110.0" y="365.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">古い h(t−1)</text>
+  <rect x="50" y="420" width="120" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="110.0" y="445.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">新しい候補</text>
+  <circle cx="270" cy="400" r="22" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="3"/>
+  <text x="270" y="407.92" font-size="22" font-weight="800" fill="#8B5CF6" text-anchor="middle">+</text>
+  <path d="M172 360 C 220 360, 240 370, 254 385" stroke="#8B5CF6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-v)"/>
+  <path d="M172 440 C 220 440, 240 430, 254 415" stroke="#8B5CF6" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-v)"/>
+  <text x="205" y="350" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="middle" font-style="italic">z</text>
+  <text x="205" y="470" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="middle" font-style="italic">1−z</text>
+  <line x1="294" y1="400" x2="340" y2="400" stroke="#8B5CF6" stroke-width="3" stroke-linecap="round" marker-end="url(#a-v)"/>
+  <text x="366" y="406" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="middle">h(t)</text>
+  <g filter="url(#shadow)"><rect x="430" y="70" width="340" height="430" rx="16" fill="#FFFFFF"/></g>
+  <rect x="430" y="70" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="450" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">LSTMとGRUの比べ方</text>
+  <text x="598" y="150" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">LSTM</text>
+  <text x="710" y="150" font-size="16" font-weight="800" fill="#8B5CF6" text-anchor="middle">GRU</text>
+  <line x1="450" y1="176" x2="750" y2="176" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="450" y="206" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">発表</text>
+  <text x="598" y="206" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">1997年</text>
+  <text x="710" y="206" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">2014年</text>
+  <line x1="450" y1="232" x2="750" y2="232" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="450" y="262" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">ゲートの数</text>
+  <text x="598" y="262" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">3つ</text>
+  <text x="710" y="262" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">2つ</text>
+  <line x1="450" y1="288" x2="750" y2="288" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="450" y="318" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">記憶</text>
+  <text x="598" y="318" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">セル＋隠れ状態</text>
+  <text x="710" y="318" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">隠れ状態だけ</text>
+  <line x1="450" y1="344" x2="750" y2="344" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="450" y="374" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">重みの組</text>
+  <text x="598" y="374" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">4組</text>
+  <text x="710" y="374" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">3組</text>
+  <line x1="450" y1="400" x2="750" y2="400" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="450" y="430" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">計算</text>
+  <text x="598" y="430" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">やや重い</text>
+  <text x="710" y="430" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">軽い</text>
+  <text x="450" y="480" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">性能はタスクしだいで、ほぼ互角</text>
+</svg>

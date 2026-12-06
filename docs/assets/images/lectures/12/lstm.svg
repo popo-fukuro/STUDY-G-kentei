@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">LSTMのしくみ（セルと3つのゲート）</title>
+  <desc id="d">LSTMの1つのブロック。上を横切る線がセルc（長期の記憶）で、c(t−1)から×と＋を通ってc(t)へ流れる。下に4つの部品が並ぶ。忘却ゲート（シグモイド、0〜1）は古い記憶をどれだけ残すかを決め、セルの×につながる。入力ゲート（シグモイド）と候補（tanh、−1〜1）をかけ合わせたものが、新しく書きこむ情報としてセルの＋に足される。出力ゲート（シグモイド）は、tanhを通したセルのどこを外に出すかを決め、h(t)を出力する。4つの部品にはすべて入力x(t)と前の隠れ状態h(t−1)が入る。セルは足し算でつながるので勾配が消えにくい。1997年の原型には忘却ゲートがなく、2000年に追加された。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="650" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">LSTM：3つのゲートで「忘れる・書きこむ・出す」を決める</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="560" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="112" font-size="16" font-weight="800" fill="#12A594" text-anchor="start">セル c（長期の記憶のベルトコンベア）</text>
+  <text x="60" y="160" font-size="15" font-weight="800" fill="#12A594" text-anchor="start">c(t−1)</text>
+  <line x1="118" y1="155" x2="196" y2="155" stroke="#12A594" stroke-width="4" stroke-linecap="round" marker-end="url(#a-t)"/>
+  <circle cx="220" cy="155" r="20" fill="#FFFFFF" stroke="#F2645A" stroke-width="3"/>
+  <text x="220" y="162.2" font-size="20" font-weight="800" fill="#F2645A" text-anchor="middle">×</text>
+  <line x1="242" y1="155" x2="396" y2="155" stroke="#12A594" stroke-width="4" stroke-linecap="round" marker-end="url(#a-t)"/>
+  <circle cx="420" cy="155" r="20" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <text x="420" y="162.92" font-size="22" font-weight="800" fill="#12A594" text-anchor="middle">+</text>
+  <line x1="442" y1="155" x2="680" y2="155" stroke="#12A594" stroke-width="4" stroke-linecap="round" marker-end="url(#a-t)"/>
+  <text x="690" y="160" font-size="15" font-weight="800" fill="#12A594" text-anchor="start">c(t)</text>
+  <rect x="100" y="330" width="120" height="56" rx="10" fill="#FEEEED" stroke="#F2645A" stroke-width="2"/>
+  <text x="160.0" y="352.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">忘却ゲート</text>
+  <text x="160.0" y="373.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">σ：0〜1</text>
+  <text x="168" y="412" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">古い記憶を</text>
+  <text x="168" y="432" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">どれだけ残す？</text>
+  <rect x="240" y="330" width="120" height="56" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="300.0" y="352.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力ゲート</text>
+  <text x="300.0" y="373.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">σ：0〜1</text>
+  <text x="308" y="412" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">新しい情報を</text>
+  <text x="308" y="432" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">どれだけ書く？</text>
+  <rect x="380" y="330" width="120" height="56" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="440.0" y="352.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">候補</text>
+  <text x="440.0" y="373.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">tanh：−1〜1</text>
+  <text x="448" y="412" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">書きこむ</text>
+  <text x="448" y="432" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">中身</text>
+  <rect x="540" y="330" width="120" height="56" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="600.0" y="352.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力ゲート</text>
+  <text x="600.0" y="373.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">σ：0〜1</text>
+  <text x="608" y="412" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">記憶のどこを</text>
+  <text x="608" y="432" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">外に出す？</text>
+  <line x1="160" y1="328" x2="210" y2="178" stroke="#F2645A" stroke-width="3" stroke-linecap="round" marker-end="url(#a-c)"/>
+  <circle cx="370" cy="250" r="18" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="370" y="256.48" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">×</text>
+  <line x1="300" y1="328" x2="358" y2="266" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#a-i)"/>
+  <line x1="440" y1="328" x2="382" y2="266" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#a-i)"/>
+  <line x1="380" y1="234" x2="412" y2="176" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#a-i)"/>
+  <rect x="560" y="206" width="80" height="34" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="600.0" y="228.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">tanh</text>
+  <path d="M600 156 L 600 202" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <circle cx="660" cy="280" r="18" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="3"/>
+  <text x="660" y="286.48" font-size="18" font-weight="800" fill="#8B5CF6" text-anchor="middle">×</text>
+  <path d="M640 224 C 655 230, 660 240, 660 258" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <line x1="612" y1="328" x2="648" y2="296" stroke="#8B5CF6" stroke-width="3" stroke-linecap="round" marker-end="url(#a-v)"/>
+  <line x1="680" y1="280" x2="734" y2="280" stroke="#8B5CF6" stroke-width="3" stroke-linecap="round" marker-end="url(#a-v)"/>
+  <text x="700" y="264" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="middle">h(t)</text>
+  <path d="M60 500 L 560 500" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="110" y1="500" x2="110" y2="390" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="250" y1="500" x2="250" y2="390" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="390" y1="500" x2="390" y2="390" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="550" y1="500" x2="550" y2="390" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="60" y="522" width="240" height="40" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="180.0" y="547.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力 x(t) と 前の h(t−1)</text>
+  <line x1="180" y1="520" x2="180" y2="504" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <text x="330" y="548" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">σ＝シグモイド関数（0なら閉、1なら全開）</text>
+  <text x="330" y="574" font-size="14" font-weight="800" fill="#12A594" text-anchor="start">セルは足し算でつながるので勾配が消えにくい</text>
+  <text x="330" y="600" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（原型1997年は忘却ゲートなし。2000年に追加）</text>
+</svg>

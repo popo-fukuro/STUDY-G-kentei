@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 720" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Transformerの構造（エンコーダとデコーダ）</title>
+  <desc id="d">Transformer（ヴァスワニら、2017年）の構造。左のエンコーダ（読む側）：入力の単語ベクトルに位置エンコーディングを足し、Multi-Head Self-Attention、残差接続とレイヤー正規化、フィードフォワード（位置ごとの全結合層）、残差接続とレイヤー正規化からなるブロックを6回重ねる。全部の語を同時に（並列に）計算する。読んだ結果はキーとバリューとしてデコーダに渡す。右のデコーダ（書く側）：出力済みの単語ベクトルに位置エンコーディングを足し、Masked Multi-Head Self-Attention、Source-Target Attention（エンコーダの結果を使う）、フィードフォワードを、それぞれ残差接続とレイヤー正規化をはさんで6回重ねる。最後に線形変換とソフトマックスで次の単語の確率を出す。Maskedは、まだ出していない先の語を見ないこと。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="720" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Transformer：RNNを使わず、Attentionだけで組み立てる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="640" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">エンコーダ（読む側）</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="640" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">デコーダ（書く側）</text>
+  <rect x="60" y="620" width="300" height="40" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="210.0" y="645.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力の単語ベクトル</text>
+  <circle cx="210" cy="586" r="16" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <text x="210" y="593.2" font-size="20" font-weight="800" fill="#12A594" text-anchor="middle">+</text>
+  <text x="234" y="592" font-size="14" font-weight="800" fill="#12A594" text-anchor="start">位置エンコーディング</text>
+  <line x1="210" y1="618" x2="210" y2="606" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="50" y="250" width="320" height="306" rx="14" fill="none" stroke="#4F5BD5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="356" y="276" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="end">×6</text>
+  <line x1="210" y1="568" x2="210" y2="546" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="60" y="488" width="300" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="509.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Multi-Head</text>
+  <text x="210.0" y="530.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Self-Attention</text>
+  <rect x="60" y="428" width="300" height="36" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="210.0" y="451.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">残差接続＋レイヤー正規化</text>
+  <rect x="60" y="346" width="300" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="367.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">フィードフォワード</text>
+  <text x="210.0" y="388.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（位置ごとの全結合層）</text>
+  <rect x="60" y="288" width="300" height="36" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="210.0" y="311.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">残差接続＋レイヤー正規化</text>
+  <line x1="210" y1="486" x2="210" y2="468" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="210" y1="426" x2="210" y2="404" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="210" y1="344" x2="210" y2="328" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="210" y1="286" x2="210" y2="226" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="60" y="180" width="300" height="44" rx="10" fill="#FFF6E5" stroke="#F5A524" stroke-width="2"/>
+  <text x="210.0" y="207.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">読んだ結果（K・Vとして渡す）</text>
+  <path d="M362 202 C 400 202, 400 417, 436 417" stroke="#F5A524" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-a)"/>
+  <rect x="440" y="620" width="300" height="40" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="590.0" y="645.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力済みの単語ベクトル</text>
+  <circle cx="590" cy="586" r="16" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <text x="590" y="593.2" font-size="20" font-weight="800" fill="#12A594" text-anchor="middle">+</text>
+  <text x="614" y="592" font-size="14" font-weight="800" fill="#12A594" text-anchor="start">位置</text>
+  <line x1="590" y1="618" x2="590" y2="606" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="430" y="236" width="320" height="330" rx="14" fill="none" stroke="#8B5CF6" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="736" y="260" font-size="18" font-weight="800" fill="#8B5CF6" text-anchor="end">×6</text>
+  <line x1="590" y1="568" x2="590" y2="552" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="440" y="500" width="300" height="48" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="590.0" y="519.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">Masked Multi-Head</text>
+  <text x="590.0" y="539.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">Self-Attention</text>
+  <rect x="440" y="452" width="300" height="30" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="590.0" y="472.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">残差接続＋レイヤー正規化</text>
+  <rect x="440" y="398" width="300" height="38" rx="10" fill="#FFF6E5" stroke="#F5A524" stroke-width="2"/>
+  <text x="590.0" y="422.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Source-Target Attention</text>
+  <rect x="440" y="350" width="300" height="30" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="590.0" y="370.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">残差接続＋レイヤー正規化</text>
+  <rect x="440" y="296" width="300" height="38" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="590.0" y="320.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">フィードフォワード</text>
+  <rect x="440" y="248" width="300" height="30" rx="10" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="590.0" y="268.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">残差接続＋レイヤー正規化</text>
+  <line x1="590" y1="498" x2="590" y2="486" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="590" y1="450" x2="590" y2="440" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="590" y1="396" x2="590" y2="384" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="590" y1="348" x2="590" y2="338" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="590" y1="294" x2="590" y2="282" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="590" y1="246" x2="590" y2="226" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="440" y="180" width="300" height="44" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="207.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">線形変換＋ソフトマックス</text>
+  <text x="590" y="130" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">→ 次の単語の確率</text>
+  <line x1="590" y1="178" x2="590" y2="142" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <text x="590" y="690" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">Masked＝まだ出していない先の語を見ない</text>
+  <text x="210" y="690" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">全部の語を同時に（並列に）計算</text>
+</svg>

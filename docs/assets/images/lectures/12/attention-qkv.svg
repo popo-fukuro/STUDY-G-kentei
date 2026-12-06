@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Attentionの計算（クエリ・キー・バリュー）</title>
+  <desc id="d">Attentionの計算例。クエリq＝(1,1,0,0)。キーとバリューの組が3つある。キー1＝(2,2,0,0)、キー2＝(1,1,0,0)、キー3＝(0,0,1,1)。クエリとキーの内積（似ている度合い）は4、2、0。キーの次元4の平方根2で割ると2、1、0。ソフトマックスで合計1の重みにすると0.67、0.24、0.09。バリュー1＝(10,0)、バリュー2＝(0,10)、バリュー3＝(5,5)をこの重みで足すと、出力はおよそ(7.1, 2.9)。キーがクエリに似ているほど、そのバリューを多く混ぜる。たとえ：図書館で、質問（クエリ）を本のラベル（キー）と照らし合わせ、合う本の中身（バリュー）を多めに読む。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="660" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Attentionの計算：クエリで探し、キーで照合し、バリューを混ぜる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="470" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#8B5CF6"/>
+  <rect x="50" y="96" width="300" height="44" rx="10" fill="#FFF6E5" stroke="#F5A524" stroke-width="2"/>
+  <text x="200.0" y="123.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">クエリ q ＝ (1, 1, 0, 0)</text>
+  <text x="366" y="124" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">← 探したいもの（質問）</text>
+  <text x="120" y="178" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="start">キー k</text>
+  <text x="300" y="178" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="start">q・k</text>
+  <text x="390" y="178" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="start">÷√4</text>
+  <text x="470" y="178" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="start">重み</text>
+  <text x="570" y="178" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="start">バリュー v</text>
+  <line x1="50" y1="190" x2="750" y2="190" stroke="#E3E6EF" stroke-width="2"/>
+  <circle cx="64" cy="215" r="13" fill="#8B5CF6"/>
+  <text x="64" y="220.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="120" y="220" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">(2, 2, 0, 0)</text>
+  <text x="300" y="220" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">4</text>
+  <text x="390" y="220" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">2</text>
+  <text x="470" y="220" font-size="16" font-weight="800" fill="#F5A524" text-anchor="start">0.67</text>
+  <text x="570" y="220" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">(10, 0)</text>
+  <line x1="50" y1="242" x2="750" y2="242" stroke="#E3E6EF" stroke-width="2"/>
+  <circle cx="64" cy="267" r="13" fill="#8B5CF6"/>
+  <text x="64" y="272.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="120" y="272" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">(1, 1, 0, 0)</text>
+  <text x="300" y="272" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">2</text>
+  <text x="390" y="272" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">1</text>
+  <text x="470" y="272" font-size="16" font-weight="800" fill="#F5A524" text-anchor="start">0.24</text>
+  <text x="570" y="272" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">(0, 10)</text>
+  <line x1="50" y1="294" x2="750" y2="294" stroke="#E3E6EF" stroke-width="2"/>
+  <circle cx="64" cy="319" r="13" fill="#8B5CF6"/>
+  <text x="64" y="324.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="120" y="324" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">(0, 0, 1, 1)</text>
+  <text x="300" y="324" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">0</text>
+  <text x="390" y="324" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">0</text>
+  <text x="470" y="324" font-size="16" font-weight="800" fill="#F5A524" text-anchor="start">0.09</text>
+  <text x="570" y="324" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">(5, 5)</text>
+  <line x1="50" y1="346" x2="750" y2="346" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="300" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">似ている度合い</text>
+  <text x="470" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">ソフトマックス</text>
+  <text x="470" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（合計1）</text>
+  <rect x="50" y="420" width="700" height="50" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="450.8" font-size="16" font-weight="800" fill="#12A594" text-anchor="middle">出力 ＝ 0.67×(10, 0) ＋ 0.24×(0, 10) ＋ 0.09×(5, 5) ≒ (7.1, 2.9)</text>
+  <text x="50" y="504" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">キーがクエリに似ているほど、そのバリューを多く混ぜる（出力は1番に一番近い）</text>
+  <g filter="url(#shadow)"><rect x="30" y="556" width="740" height="84" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="556" width="740" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="50" y="592" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">たとえ：図書館で、質問（クエリ）を本のラベル（キー）と照らし合わせ、</text>
+  <text x="50" y="616" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">合う本の中身（バリュー）を多めに読む</text>
+</svg>
