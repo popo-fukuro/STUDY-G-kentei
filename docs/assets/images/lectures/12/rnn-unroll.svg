@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">RNNの回帰結合と、時間方向への展開</title>
+  <desc id="d">左：RNNをループで描いた図。入力xがRNN（隠れ状態h）に入り、出力yが出る。隠れ状態は矢印で自分自身に戻る（回帰結合）。右：同じRNNを時間方向に展開した図。時刻1〜3に「今日」「は」「晴れ」を順に入れ、隠れ状態h1→h2→h3と横の矢印で次の時刻へ渡す。横の矢印はどの時刻も同じ重みWを使い回す。h3には「今日」「は」の情報も残っている。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="490" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">RNN：前の時刻の自分（隠れ状態）を、次の時刻へ渡す</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="250" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="250" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ループで描くと</text>
+  <g filter="url(#shadow)"><rect x="300" y="70" width="470" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="300" y="70" width="470" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="320" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">時間方向に展開すると</text>
+  <rect x="95" y="140" width="120" height="36" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="155.0" y="163.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力 y</text>
+  <rect x="95" y="230" width="120" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="155.0" y="254.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">RNN</text>
+  <text x="155.0" y="276.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">隠れ状態 h</text>
+  <rect x="95" y="344" width="120" height="36" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="155.0" y="367.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力 x</text>
+  <line x1="155" y1="342" x2="155" y2="294" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="155" y1="228" x2="155" y2="180" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <path d="M217 270 C 262 270, 262 300, 240 312 C 225 320, 205 312, 200 296" stroke="#F2645A" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-c)"/>
+  <text x="155" y="420" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">出力の一部を</text>
+  <text x="155" y="442" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">自分に戻す（回帰結合）</text>
+  <rect x="330" y="140" width="110" height="36" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="385.0" y="163.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">y1</text>
+  <rect x="330" y="230" width="110" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="385.0" y="254.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">h1</text>
+  <text x="385.0" y="276.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">時刻1</text>
+  <rect x="330" y="344" width="110" height="36" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="385.0" y="367.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x1「今日」</text>
+  <line x1="385" y1="342" x2="385" y2="294" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="385" y1="228" x2="385" y2="180" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="442" y1="260" x2="476" y2="260" stroke="#F2645A" stroke-width="3" stroke-linecap="round" marker-end="url(#a-c)"/>
+  <text x="459" y="250" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle" font-style="italic">W</text>
+  <rect x="480" y="140" width="110" height="36" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="535.0" y="163.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">y2</text>
+  <rect x="480" y="230" width="110" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="535.0" y="254.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">h2</text>
+  <text x="535.0" y="276.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">時刻2</text>
+  <rect x="480" y="344" width="110" height="36" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="535.0" y="367.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x2「は」</text>
+  <line x1="535" y1="342" x2="535" y2="294" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="535" y1="228" x2="535" y2="180" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="592" y1="260" x2="626" y2="260" stroke="#F2645A" stroke-width="3" stroke-linecap="round" marker-end="url(#a-c)"/>
+  <text x="609" y="250" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle" font-style="italic">W</text>
+  <rect x="630" y="140" width="110" height="36" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="685.0" y="163.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">y3</text>
+  <rect x="630" y="230" width="110" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="685.0" y="254.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">h3</text>
+  <text x="685.0" y="276.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">時刻3</text>
+  <rect x="630" y="344" width="110" height="36" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="685.0" y="367.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">x3「晴れ」</text>
+  <line x1="685" y1="342" x2="685" y2="294" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="685" y1="228" x2="685" y2="180" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <text x="535" y="420" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">横の矢印はどの時刻も同じ重み W（使い回し）</text>
+  <text x="535" y="442" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">h3 には「今日」「は」の情報も残っている</text>
+</svg>

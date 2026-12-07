@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">エルマンネットワークとジョルダンネットワークの違い</title>
+  <desc id="d">左：エルマンネットワーク（エルマン、1990年）。入力層→隠れ層→出力層に加えて文脈層があり、1時刻前の隠れ層をコピーして文脈層に入れ、次の時刻に隠れ層へ戻す。今のRNNの基本の形。右：ジョルダンネットワーク（ジョーダン、1986年）。1時刻前の出力層をコピーして文脈層に入れ、隠れ層へ戻す。文脈層は自分自身にも戻る。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">エルマンとジョルダン：何を「文脈」として戻すかが違う</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="430" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">エルマンネットワーク</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">エルマン（1990年）</text>
+  <rect x="70" y="150" width="140" height="44" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="140.0" y="177.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力層</text>
+  <rect x="70" y="260" width="140" height="44" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="140.0" y="287.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">隠れ層</text>
+  <rect x="70" y="370" width="140" height="44" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="140.0" y="397.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力層</text>
+  <line x1="140" y1="368" x2="140" y2="308" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="140" y1="258" x2="140" y2="198" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="260" y="260" width="110" height="44" rx="10" fill="#FFF6E5" stroke="#F5A524" stroke-width="2"/>
+  <text x="315.0" y="287.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">文脈層</text>
+  <line x1="258" y1="290" x2="214" y2="290" stroke="#F5A524" stroke-width="3" stroke-linecap="round" marker-end="url(#a-a)"/>
+  <path d="M212 266 C 250 230, 300 220, 315 256" stroke="#F5A524" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#a-a)"/>
+  <text x="292" y="206" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle">隠れ層をコピー</text>
+  <text x="292" y="224" font-size="14" font-weight="600" fill="#F5A524" text-anchor="middle">（次の時刻で使う）</text>
+  <text x="50" y="452" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">文脈＝1時刻前の隠れ層</text>
+  <text x="50" y="476" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">今のRNNの基本の形</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="430" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ジョルダンネットワーク</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ジョーダン（1986年）</text>
+  <rect x="450" y="150" width="140" height="44" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="520.0" y="177.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力層</text>
+  <rect x="450" y="260" width="140" height="44" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="520.0" y="287.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">隠れ層</text>
+  <rect x="450" y="370" width="140" height="44" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="520.0" y="397.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力層</text>
+  <line x1="520" y1="368" x2="520" y2="308" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <line x1="520" y1="258" x2="520" y2="198" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="640" y="260" width="110" height="44" rx="10" fill="#FFF6E5" stroke="#F5A524" stroke-width="2"/>
+  <text x="695.0" y="287.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">文脈層</text>
+  <line x1="638" y1="290" x2="594" y2="290" stroke="#F5A524" stroke-width="3" stroke-linecap="round" marker-end="url(#a-a)"/>
+  <path d="M592 172 C 680 172, 695 200, 695 256" stroke="#F5A524" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 6" marker-end="url(#a-a)"/>
+  <text x="700" y="132" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle">出力層をコピー</text>
+  <text x="700" y="150" font-size="14" font-weight="600" fill="#F5A524" text-anchor="middle">（次の時刻で使う）</text>
+  <path d="M720 306 C 740 340, 680 345, 690 310" stroke="#F5A524" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-a)"/>
+  <text x="700" y="360" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">自分にも戻る</text>
+  <text x="430" y="452" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">文脈＝1時刻前の出力</text>
+  <text x="430" y="476" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">出力を見ながら次を決める</text>
+</svg>

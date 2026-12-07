@@ -119,8 +119,8 @@ lectures:
     items: [T22, T23]
     minutes: 120
     focus: LSTM/GRUのゲート、Self-AttentionのQ・K・V、位置エンコーディング
-    status: planned
-    page: null
+    status: published
+    page: lectures/12-rnn-attention-transformer.md
   - number: 13
     part: P4
     title: オートエンコーダとデータ拡張

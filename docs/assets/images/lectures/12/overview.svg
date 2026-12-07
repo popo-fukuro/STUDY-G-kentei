@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第12回の地図：RNNとAttention</title>
+  <desc id="d">第12回の22語を2枚のカードで整理した図。左のカードA 回帰結合層（RNN、T22）は、1 時系列データ、2 RNN（エルマンネットワーク・ジョルダンネットワーク）、3 BPTTと、その敵である勾配消失問題・勾配爆発問題、4 ゲート機構（LSTM・GRU）、5 双方向RNN・教師強制の順に並ぶ。右のカードB Attention（T23）は、1 Seq2Seq（エンコーダとデコーダ）、2 Attention（クエリ・キー・バリュー）、3 Source-Target AttentionとSelf-Attention、4 Multi-Head Attention、5 Transformerと位置エンコーディングの順に並ぶ。下の帯：RNNで作ったSeq2SeqにAttentionを足し、最後はRNNを使わないTransformerへ。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="650" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第12回の地図：順番のあるデータを読む2つの道具</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="490" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A 回帰結合層（RNN）</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">T22・12語</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="490" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B Attention</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">T23・10語</text>
+  <rect x="50" y="146" width="320" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="170.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">時系列データ</text>
+  <text x="210.0" y="191.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">順番に意味があるデータ</text>
+  <circle cx="50" cy="146" r="13" fill="#4F5BD5"/>
+  <text x="50" y="151.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <line x1="210" y1="208" x2="210" y2="222" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="50" y="226" width="320" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="250.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">RNN</text>
+  <text x="210.0" y="271.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">エルマン・ジョルダンネットワーク</text>
+  <circle cx="50" cy="226" r="13" fill="#4F5BD5"/>
+  <text x="50" y="231.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <line x1="210" y1="288" x2="210" y2="302" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="50" y="306" width="320" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="330.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">BPTT（時間をさかのぼる学習）</text>
+  <text x="210.0" y="351.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">敵：勾配消失問題・勾配爆発問題</text>
+  <circle cx="50" cy="306" r="13" fill="#4F5BD5"/>
+  <text x="50" y="311.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <line x1="210" y1="368" x2="210" y2="382" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="50" y="386" width="320" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="410.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ゲート機構</text>
+  <text x="210.0" y="431.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">LSTM・GRU</text>
+  <circle cx="50" cy="386" r="13" fill="#4F5BD5"/>
+  <text x="50" y="391.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <line x1="210" y1="448" x2="210" y2="462" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="50" y="466" width="320" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="490.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">さらなる工夫</text>
+  <text x="210.0" y="511.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">双方向RNN・教師強制</text>
+  <circle cx="50" cy="466" r="13" fill="#4F5BD5"/>
+  <text x="50" y="471.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <rect x="430" y="146" width="320" height="60" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="590.0" y="170.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Seq2Seq</text>
+  <text x="590.0" y="191.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">エンコーダ＋デコーダ</text>
+  <circle cx="430" cy="146" r="13" fill="#8B5CF6"/>
+  <text x="430" y="151.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <line x1="590" y1="208" x2="590" y2="222" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="430" y="226" width="320" height="60" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="590.0" y="250.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Attention</text>
+  <text x="590.0" y="271.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">クエリ・キー・バリュー</text>
+  <circle cx="430" cy="226" r="13" fill="#8B5CF6"/>
+  <text x="430" y="231.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <line x1="590" y1="288" x2="590" y2="302" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="430" y="306" width="320" height="60" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="590.0" y="330.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2種類のAttention</text>
+  <text x="590.0" y="351.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Source-Target・Self</text>
+  <circle cx="430" cy="306" r="13" fill="#8B5CF6"/>
+  <text x="430" y="311.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <line x1="590" y1="368" x2="590" y2="382" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="430" y="386" width="320" height="60" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="590.0" y="410.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Multi-Head Attention</text>
+  <text x="590.0" y="431.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">いくつもの視点で同時に</text>
+  <circle cx="430" cy="386" r="13" fill="#8B5CF6"/>
+  <text x="430" y="391.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <line x1="590" y1="448" x2="590" y2="462" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="430" y="466" width="320" height="60" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="590.0" y="490.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Transformer</text>
+  <text x="590.0" y="511.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">＋位置エンコーディング</text>
+  <circle cx="430" cy="466" r="13" fill="#8B5CF6"/>
+  <text x="430" y="471.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <rect x="30" y="576" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="606.4" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">RNNで作ったSeq2SeqにAttentionを足し、最後はRNNを使わないTransformerへ</text>
+</svg>

@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Multi-Head Attentionのしくみ</title>
+  <desc id="d">Multi-Head Attentionの図。512次元の入力を8個のヘッドに分けて送る。各ヘッドは64次元で、クエリ・キー・バリューを別々の重みで変換してからAttentionを計算する。ヘッドごとに注目のしかたが変わり、たとえばヘッド1は主語と動詞、ヘッド2はとなりの語、ヘッド3は代名詞の指す先に注目する（何を見るかは学習で決まる）。8個の結果をつなげ（連結）、線形変換して出力する。原論文ではヘッド8個×64次元＝512次元。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <marker id="a-g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker><marker id="a-i" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#4F5BD5"/></marker><marker id="a-v" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#8B5CF6"/></marker><marker id="a-t" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#12A594"/></marker><marker id="a-a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F5A524"/></marker><marker id="a-c" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker><marker id="a-s" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#2E9BEA"/></marker><marker id="a-n" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#1F2A5C"/></marker>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Multi-Head Attention：小さなAttentionを並べて、視点を増やす</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="470" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#8B5CF6"/>
+  <rect x="60" y="270" width="120" height="56" rx="10" fill="#F2F3F8" stroke="#C9CEE3" stroke-width="2"/>
+  <text x="120.0" y="292.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力</text>
+  <text x="120.0" y="313.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（512次元）</text>
+  <rect x="260" y="100" width="200" height="62" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="360.0" y="125.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ヘッド1（64次元）</text>
+  <text x="360.0" y="146.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">主語と動詞</text>
+  <path d="M182 298 C 220 298, 220 131, 256 131" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <path d="M462 131 C 500 131, 500 298, 536 298" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <rect x="260" y="180" width="200" height="62" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="360.0" y="205.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ヘッド2（64次元）</text>
+  <text x="360.0" y="226.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">となりの語</text>
+  <path d="M182 298 C 220 298, 220 211, 256 211" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <path d="M462 211 C 500 211, 500 298, 536 298" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <rect x="260" y="260" width="200" height="62" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="360.0" y="285.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ヘッド3（64次元）</text>
+  <text x="360.0" y="306.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">代名詞の指す先</text>
+  <path d="M182 298 C 220 298, 220 291, 256 291" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <path d="M462 291 C 500 291, 500 298, 536 298" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <text x="360" y="350" font-size="22" font-weight="800" fill="#8B5CF6" text-anchor="middle">⋮</text>
+  <rect x="260" y="400" width="200" height="62" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="360.0" y="425.9" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ヘッド8（64次元）</text>
+  <text x="360.0" y="446.9" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（学習で決まる）</text>
+  <path d="M182 298 C 220 298, 220 431, 256 431" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <path d="M462 431 C 500 431, 500 298, 536 298" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a-g)"/>
+  <rect x="540" y="270" width="90" height="56" rx="10" fill="#FFF6E5" stroke="#F5A524" stroke-width="2"/>
+  <text x="585.0" y="293.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">つなげる</text>
+  <text x="585.0" y="313.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">（連結）</text>
+  <line x1="632" y1="298" x2="652" y2="298" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#a-g)"/>
+  <rect x="656" y="270" width="96" height="56" rx="10" fill="#E6F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="704.0" y="293.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">線形変換</text>
+  <text x="704.0" y="313.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">→出力</text>
+  <text x="260" y="494" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">各ヘッドは Q・K・V を別々の重みで変換してから Attention を計算</text>
+  <text x="260" y="518" font-size="14" font-weight="800" fill="#8B5CF6" text-anchor="start">原論文：ヘッド8個 × 64次元 ＝ 512次元</text>
+  <text x="60" y="360" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">1つの入力から</text>
+  <text x="60" y="380" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">8個のヘッドへ</text>
+</svg>
