@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">VAEの改良版：β-VAE・info VAE・VQ-VAE</title>
+  <desc id="d">3段のカード。β-VAE（ヒギンズら、2017年、DeepMind）：誤差関数のKL情報量の項にβ（1より大きい数）をかけて強める。潜在変数の1つ1つが「顔の向き」「表情」のように別々の意味を持つ、もつれを解いた表現（disentangled representation）が得られやすい。info VAE（ジャオら、2017年、スタンフォード大学）：入力と潜在変数の相互情報量を大きく保つ。デコーダが強力でも潜在変数を無視しにくくなる。VQ-VAE（ヴァン・デン・オードら、2017年、DeepMind）：潜在変数を連続した値ではなく、コードブックの中のいちばん近いベクトルの番号（離散的な値）で表す。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">VAE の改良版：どこを変えたかで区別する</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="740" height="128" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="12" height="128" rx="6" fill="#E0457B"/>
+  <text x="62" y="120" font-size="22" font-weight="800" fill="#E0457B" text-anchor="start">β-VAE</text>
+  <text x="62" y="150" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">ヒギンズら 2017</text>
+  <text x="62" y="172" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">DeepMind</text>
+  <rect x="262" y="94" width="488" height="92" rx="10" fill="#FDEBF2"/>
+  <text x="278" y="122" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">誤差 ＝ 再構成誤差 ＋ β × KL情報量（β ＞ 1）</text>
+  <text x="278" y="148" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">→ z の1つ1つが別々の意味を持つ（もつれを解く）</text>
+  <text x="278" y="172" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">例：z₁＝顔の向き、z₂＝表情</text>
+  <g filter="url(#shadow)"><rect x="30" y="220" width="740" height="128" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="220" width="12" height="128" rx="6" fill="#8B5CF6"/>
+  <text x="62" y="264" font-size="22" font-weight="800" fill="#8B5CF6" text-anchor="start">info VAE</text>
+  <text x="62" y="294" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">ジャオら 2017</text>
+  <text x="62" y="316" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">スタンフォード大学</text>
+  <rect x="262" y="238" width="488" height="92" rx="10" fill="#F3EEFF"/>
+  <text x="278" y="266" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">入力と z の「相互情報量」を大きく保つ項を加える</text>
+  <text x="278" y="292" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">→ デコーダが強力でも z を無視しにくい</text>
+  <text x="278" y="316" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">KL の代わりに MMD などで分布を近づける</text>
+  <g filter="url(#shadow)"><rect x="30" y="364" width="740" height="128" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="364" width="12" height="128" rx="6" fill="#4F5BD5"/>
+  <text x="62" y="408" font-size="22" font-weight="800" fill="#4F5BD5" text-anchor="start">VQ-VAE</text>
+  <text x="62" y="438" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">ヴァン・デン・オードら</text>
+  <text x="62" y="460" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">2017・DeepMind</text>
+  <rect x="262" y="382" width="488" height="92" rx="10" fill="#EEF0FF"/>
+  <text x="278" y="410" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">z を連続値でなく「コードブックの番号」にする</text>
+  <text x="278" y="436" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">→ 離散的な表現。音声・画像の生成に強い</text>
+  <text x="278" y="460" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">Vector Quantized（ベクトル量子化）</text>
+</svg>
