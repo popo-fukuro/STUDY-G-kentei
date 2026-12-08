@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">文章のデータ拡張：noisingとparaphrasing</title>
+  <desc id="d">元の文「この映画は本当に面白かった」（ラベル：好意的）。上：noising（ノイズを加える）。単語を消すと「この映画は面白かった」、単語を入れかえると「この映画は本当に楽しかった」、順番を入れかえると「本当にこの映画は面白かった」。下：paraphrasing（言いかえ）。日本語を英語に翻訳し「This film was truly amusing.」、それを日本語に訳し戻すと「この作品は実に愉快だった」になる（逆翻訳）。どちらもラベルは好意的のまま。右下の注意：「面白かった」を「つまらなかった」に変えるとラベルが逆になるのでいけない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">文章のデータ拡張：ノイズを加える・言いかえる</text>
+  <rect x="200" y="70" width="400" height="50" rx="12" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2.5"/>
+  <text x="400" y="102" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">元の文：この映画は本当に面白かった</text>
+  <text x="620" y="101" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">ラベル：好意的</text>
+  <g filter="url(#shadow)"><rect x="30" y="140" width="360" height="252" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="140" width="360" height="8" rx="4" fill="#E0457B"/>
+  <text x="50" y="176" font-size="16" font-weight="800" fill="#E0457B" text-anchor="start">noising（ノイズを加える）</text>
+  <rect x="50" y="196" width="320" height="50" rx="10" fill="#FDEBF2"/>
+  <text x="62" y="227" font-size="14" font-weight="800" fill="#E0457B" text-anchor="start">消す</text>
+  <text x="152" y="227" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">この映画は＿＿＿面白かった</text>
+  <rect x="50" y="258" width="320" height="50" rx="10" fill="#FDEBF2"/>
+  <text x="62" y="289" font-size="14" font-weight="800" fill="#E0457B" text-anchor="start">置きかえる</text>
+  <text x="152" y="289" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">この映画は本当に楽しかった</text>
+  <rect x="50" y="320" width="320" height="50" rx="10" fill="#FDEBF2"/>
+  <text x="62" y="351" font-size="14" font-weight="800" fill="#E0457B" text-anchor="start">入れかえる</text>
+  <text x="152" y="351" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">本当にこの映画は面白かった</text>
+  <g filter="url(#shadow)"><rect x="410" y="140" width="360" height="252" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="140" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="430" y="176" font-size="16" font-weight="800" fill="#2E9BEA" text-anchor="start">paraphrasing（言いかえ）</text>
+  <rect x="430" y="196" width="320" height="44" rx="10" fill="#E6F3FD"/>
+  <text x="590" y="224" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">英訳：This film was truly amusing.</text>
+  <text x="590" y="260" font-size="14" font-weight="700" fill="#2E9BEA" text-anchor="middle">↓ 日本語に訳し戻す（逆翻訳）</text>
+  <rect x="430" y="274" width="320" height="44" rx="10" fill="#E6F3FD"/>
+  <text x="590" y="302" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">この作品は実に愉快だった</text>
+  <text x="590" y="346" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">同じ意味の別の文が手に入る</text>
+  <text x="590" y="370" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">（大規模言語モデルで言いかえる方法も）</text>
+  <path d="M360 120 C 300 130, 260 135, 230 152" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <path d="M440 120 C 500 130, 540 135, 570 152" stroke="#9AA2CC" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <rect x="30" y="406" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="400" y="437" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">NG：「面白かった」→「つまらなかった」はラベルが逆になる</text>
+</svg>

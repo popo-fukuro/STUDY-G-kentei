@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">積層オートエンコーダによる事前学習とファインチューニング</title>
+  <desc id="d">3枚のパネル。パネル1：入力層から隠れ層1を作り、入力を復元するオートエンコーダを学習する。パネル2：学習済みの隠れ層1を固定し、その値から隠れ層2を作り、隠れ層1を復元する2つ目のオートエンコーダを学習する。パネル3：学習したエンコーダ部分（入力→隠れ層1→隠れ層2）を積み重ね、最後に出力層（例：分類）を足して、正解ラベルを使ってネットワーク全体を調整する（ファインチューニング）。下の帯：1から2までが事前学習（ラベル不要・1層ずつ）、3がファインチューニング（ラベルを使って全体を微調整）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">積層オートエンコーダ：1層ずつ事前学習 → 全体を調整</text>
+  <g filter="url(#shadow)"><rect x="30" y="72" width="240" height="326" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="72" width="240" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="158" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">1段目を学習</text>
+  <circle cx="58" cy="101" r="13" fill="#8B5CF6"/>
+  <text x="58" y="106.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <g filter="url(#shadow)"><rect x="280" y="72" width="240" height="326" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="72" width="240" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="408" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">2段目を学習</text>
+  <circle cx="308" cy="101" r="13" fill="#8B5CF6"/>
+  <text x="308" y="106.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <g filter="url(#shadow)"><rect x="530" y="72" width="240" height="326" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="72" width="240" height="8" rx="4" fill="#12A594"/>
+  <text x="658" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">積んで全体を調整</text>
+  <circle cx="558" cy="101" r="13" fill="#12A594"/>
+  <text x="558" y="106.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <line x1="70" y1="165.0" x2="150" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="165.0" x2="150" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="165.0" x2="150" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="165.0" x2="150" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="195.0" x2="150" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="195.0" x2="150" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="195.0" x2="150" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="195.0" x2="150" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="225.0" x2="150" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="225.0" x2="150" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="225.0" x2="150" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="225.0" x2="150" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="255.0" x2="150" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="255.0" x2="150" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="255.0" x2="150" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="255.0" x2="150" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="285.0" x2="150" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="285.0" x2="150" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="285.0" x2="150" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="285.0" x2="150" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="315.0" x2="150" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="315.0" x2="150" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="315.0" x2="150" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="70" y1="315.0" x2="150" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="195.0" x2="230" y2="165.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="195.0" x2="230" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="195.0" x2="230" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="195.0" x2="230" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="195.0" x2="230" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="195.0" x2="230" y2="315.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="225.0" x2="230" y2="165.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="225.0" x2="230" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="225.0" x2="230" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="225.0" x2="230" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="225.0" x2="230" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="225.0" x2="230" y2="315.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="255.0" x2="230" y2="165.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="255.0" x2="230" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="255.0" x2="230" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="255.0" x2="230" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="255.0" x2="230" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="255.0" x2="230" y2="315.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="285.0" x2="230" y2="165.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="285.0" x2="230" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="285.0" x2="230" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="285.0" x2="230" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="285.0" x2="230" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="150" y1="285.0" x2="230" y2="315.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <circle cx="70" cy="165.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="70" cy="195.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="70" cy="225.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="70" cy="255.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="70" cy="285.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="70" cy="315.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <text x="70" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">入力</text>
+  <circle cx="150" cy="195.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="150" cy="225.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="150" cy="255.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="150" cy="285.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <text x="150" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">隠れ層1</text>
+  <circle cx="230" cy="165.0" r="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="230" cy="195.0" r="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="230" cy="225.0" r="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="230" cy="255.0" r="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="230" cy="285.0" r="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="230" cy="315.0" r="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2.5"/>
+  <text x="230" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">復元</text>
+  <line x1="320" y1="195.0" x2="400" y2="210.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="195.0" x2="400" y2="240.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="195.0" x2="400" y2="270.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="225.0" x2="400" y2="210.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="225.0" x2="400" y2="240.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="225.0" x2="400" y2="270.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="255.0" x2="400" y2="210.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="255.0" x2="400" y2="240.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="255.0" x2="400" y2="270.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="285.0" x2="400" y2="210.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="285.0" x2="400" y2="240.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="320" y1="285.0" x2="400" y2="270.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="210.0" x2="480" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="210.0" x2="480" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="210.0" x2="480" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="210.0" x2="480" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="240.0" x2="480" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="240.0" x2="480" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="240.0" x2="480" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="240.0" x2="480" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="270.0" x2="480" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="270.0" x2="480" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="270.0" x2="480" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="270.0" x2="480" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <circle cx="320" cy="195.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="320" cy="225.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="320" cy="255.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="320" cy="285.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <text x="320" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">隠れ層1</text>
+  <circle cx="400" cy="210.0" r="10" fill="#FDEBF2" stroke="#E0457B" stroke-width="2.5"/>
+  <circle cx="400" cy="240.0" r="10" fill="#FDEBF2" stroke="#E0457B" stroke-width="2.5"/>
+  <circle cx="400" cy="270.0" r="10" fill="#FDEBF2" stroke="#E0457B" stroke-width="2.5"/>
+  <text x="400" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">隠れ層2</text>
+  <circle cx="480" cy="195.0" r="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="480" cy="225.0" r="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="480" cy="255.0" r="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="480" cy="285.0" r="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <text x="480" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">復元</text>
+  <line x1="565" y1="165.0" x2="625" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="165.0" x2="625" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="165.0" x2="625" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="165.0" x2="625" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="195.0" x2="625" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="195.0" x2="625" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="195.0" x2="625" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="195.0" x2="625" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="225.0" x2="625" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="225.0" x2="625" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="225.0" x2="625" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="225.0" x2="625" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="255.0" x2="625" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="255.0" x2="625" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="255.0" x2="625" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="255.0" x2="625" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="285.0" x2="625" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="285.0" x2="625" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="285.0" x2="625" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="285.0" x2="625" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="315.0" x2="625" y2="195.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="315.0" x2="625" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="315.0" x2="625" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="565" y1="315.0" x2="625" y2="285.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="195.0" x2="685" y2="210.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="195.0" x2="685" y2="240.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="195.0" x2="685" y2="270.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="225.0" x2="685" y2="210.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="225.0" x2="685" y2="240.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="225.0" x2="685" y2="270.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="255.0" x2="685" y2="210.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="255.0" x2="685" y2="240.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="255.0" x2="685" y2="270.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="285.0" x2="685" y2="210.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="285.0" x2="685" y2="240.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="625" y1="285.0" x2="685" y2="270.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="685" y1="210.0" x2="742" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="685" y1="210.0" x2="742" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="685" y1="240.0" x2="742" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="685" y1="240.0" x2="742" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="685" y1="270.0" x2="742" y2="225.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="685" y1="270.0" x2="742" y2="255.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <circle cx="565" cy="165.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="565" cy="195.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="565" cy="225.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="565" cy="255.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="565" cy="285.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <circle cx="565" cy="315.0" r="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2.5"/>
+  <text x="565" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">入力</text>
+  <circle cx="625" cy="195.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="625" cy="225.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="625" cy="255.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="625" cy="285.0" r="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <text x="625" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">隠れ1</text>
+  <circle cx="685" cy="210.0" r="10" fill="#FDEBF2" stroke="#E0457B" stroke-width="2.5"/>
+  <circle cx="685" cy="240.0" r="10" fill="#FDEBF2" stroke="#E0457B" stroke-width="2.5"/>
+  <circle cx="685" cy="270.0" r="10" fill="#FDEBF2" stroke="#E0457B" stroke-width="2.5"/>
+  <text x="685" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">隠れ2</text>
+  <circle cx="742" cy="225.0" r="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="742" cy="255.0" r="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <text x="742" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">出力</text>
+  <rect x="296" y="130" width="48" height="24" rx="12" fill="#E8F0F5"/>
+  <text x="320" y="147" font-size="14" font-weight="700" fill="#3B6E8F" text-anchor="middle">固定</text>
+  <text x="150" y="147" font-size="14" font-weight="700" fill="#8B5CF6" text-anchor="middle">学習する</text>
+  <text x="400" y="147" font-size="14" font-weight="700" fill="#E0457B" text-anchor="middle">学習する</text>
+  <text x="653" y="147" font-size="14" font-weight="700" fill="#12A594" text-anchor="middle">ラベルで全体を</text>
+  <text x="653" y="166" font-size="14" font-weight="700" fill="#12A594" text-anchor="middle">微調整</text>
+  <text x="150" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">入力を復元できるか</text>
+  <text x="400" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">隠れ層1を復元できるか</text>
+  <text x="650" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">正解ラベルとのずれ</text>
+  <line x1="272" y1="240" x2="288" y2="240" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="522" y1="240" x2="538" y2="240" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="30" y="414" width="490" height="66" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="275" y="440" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="middle">1・2 事前学習（ラベル不要・1層ずつ）</text>
+  <text x="275" y="463" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">重みのよい初期値を作る</text>
+  <rect x="530" y="414" width="240" height="66" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="650" y="440" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">3 ファインチューニング</text>
+  <text x="650" y="463" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">ラベルで全体を調整</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">データ拡張の落とし穴：ラベルが変わってしまう変換</title>
+  <desc id="d">3枚のカード。1：手書き数字の6を180度回転すると9に見え、ラベルが変わってしまう。2：左向きの矢印の標識を左右反転すると右向きになり、意味が逆になる。3：文の「面白かった」を「つまらなかった」に置きかえると、感情のラベルが好意的から否定的に変わる。下の帯：データ拡張は、ラベルが変わらない範囲の変換を選ぶ。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-coral" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2645A"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="330" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">落とし穴：ラベルが変わる変換は使えない</text>
+  <g filter="url(#shadow)"><rect x="30" y="72" width="240" height="186" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="72" width="240" height="8" rx="4" fill="#F2645A"/>
+  <text x="150" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">数字を180°回す</text>
+  <rect x="52" y="124" width="80" height="70" rx="10" fill="#EEF0FF"/>
+  <text x="92" y="174.4" font-size="44" font-weight="800" fill="#1F2A5C" text-anchor="middle">6</text>
+  <line x1="136" y1="159" x2="162" y2="159" stroke="#F2645A" stroke-width="3" stroke-linecap="round" marker-end="url(#m-coral)"/>
+  <rect x="168" y="124" width="80" height="70" rx="10" fill="#FFEDEB"/>
+  <text x="208" y="174.4" font-size="44" font-weight="800" fill="#F2645A" text-anchor="middle">9</text>
+  <text x="150" y="228" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">「6」が「9」になる</text>
+  <g filter="url(#shadow)"><rect x="280" y="72" width="240" height="186" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="72" width="240" height="8" rx="4" fill="#F2645A"/>
+  <text x="400" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">標識を左右反転</text>
+  <rect x="302" y="124" width="80" height="70" rx="10" fill="#EEF0FF"/>
+  <text x="342" y="174.4" font-size="44" font-weight="800" fill="#1F2A5C" text-anchor="middle">←</text>
+  <line x1="386" y1="159" x2="412" y2="159" stroke="#F2645A" stroke-width="3" stroke-linecap="round" marker-end="url(#m-coral)"/>
+  <rect x="418" y="124" width="80" height="70" rx="10" fill="#FFEDEB"/>
+  <text x="458" y="174.4" font-size="44" font-weight="800" fill="#F2645A" text-anchor="middle">→</text>
+  <text x="400" y="228" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">左折が右折になる</text>
+  <g filter="url(#shadow)"><rect x="530" y="72" width="240" height="186" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="72" width="240" height="8" rx="4" fill="#F2645A"/>
+  <text x="650" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">否定語に置きかえ</text>
+  <rect x="552" y="124" width="80" height="70" rx="10" fill="#EEF0FF"/>
+  <text x="592" y="165.3" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">好意的</text>
+  <line x1="636" y1="159" x2="662" y2="159" stroke="#F2645A" stroke-width="3" stroke-linecap="round" marker-end="url(#m-coral)"/>
+  <rect x="668" y="124" width="80" height="70" rx="10" fill="#FFEDEB"/>
+  <text x="708" y="165.3" font-size="18" font-weight="800" fill="#F2645A" text-anchor="middle">否定的</text>
+  <text x="650" y="228" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">感情が逆になる</text>
+  <rect x="30" y="268" width="740" height="46" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="297" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">ラベル（正解）が変わらない範囲の変換を、タスクに合わせて選ぶ</text>
+</svg>

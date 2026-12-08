@@ -127,8 +127,8 @@ lectures:
     items: [T24, T25]
     minutes: 60
     focus: VAEと派生モデル、画像とテキストのデータ拡張手法
-    status: planned
-    page: null
+    status: published
+    page: lectures/13-autoencoder-data-augmentation.md
   - number: 14
     part: P5
     title: 画像認識（分類・物体検出・セグメンテーション）

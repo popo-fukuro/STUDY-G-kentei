@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">オートエンコーダの仕組み</title>
+  <desc id="d">左から、入力の手書き数字「3」が、エンコーダ（符号化器）で6個→4個→2個とニューロンの数を減らした層を通り、真ん中の小さな層（潜在変数 z、データの要約）に縮められる。そこからデコーダ（復号化器）で2個→4個→6個と戻し、入力とよく似た「3」を出力する。入力層と出力層のニューロンの数は同じ。下の帯：入力と出力のずれ（再構成誤差）を小さくするように学習する。正解ラベルはいらず、入力そのものが正解になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">オートエンコーダ：入力を縮めて、元に戻す</text>
+  <g filter="url(#shadow)"><rect x="30" y="72" width="740" height="300" rx="16" fill="#FFFFFF"/></g>
+  <line x1="200" y1="148.0" x2="285" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="148.0" x2="285" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="148.0" x2="285" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="148.0" x2="285" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="176.0" x2="285" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="176.0" x2="285" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="176.0" x2="285" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="176.0" x2="285" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="204.0" x2="285" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="204.0" x2="285" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="204.0" x2="285" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="204.0" x2="285" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="232.0" x2="285" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="232.0" x2="285" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="232.0" x2="285" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="232.0" x2="285" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="260.0" x2="285" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="260.0" x2="285" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="260.0" x2="285" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="260.0" x2="285" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="288.0" x2="285" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="288.0" x2="285" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="288.0" x2="285" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="200" y1="288.0" x2="285" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="285" y1="176.0" x2="400" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="285" y1="176.0" x2="400" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="285" y1="204.0" x2="400" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="285" y1="204.0" x2="400" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="285" y1="232.0" x2="400" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="285" y1="232.0" x2="400" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="285" y1="260.0" x2="400" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="285" y1="260.0" x2="400" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="204.0" x2="515" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="204.0" x2="515" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="204.0" x2="515" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="204.0" x2="515" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="232.0" x2="515" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="232.0" x2="515" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="232.0" x2="515" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="400" y1="232.0" x2="515" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="176.0" x2="600" y2="148.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="176.0" x2="600" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="176.0" x2="600" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="176.0" x2="600" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="176.0" x2="600" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="176.0" x2="600" y2="288.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="204.0" x2="600" y2="148.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="204.0" x2="600" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="204.0" x2="600" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="204.0" x2="600" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="204.0" x2="600" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="204.0" x2="600" y2="288.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="232.0" x2="600" y2="148.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="232.0" x2="600" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="232.0" x2="600" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="232.0" x2="600" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="232.0" x2="600" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="232.0" x2="600" y2="288.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="260.0" x2="600" y2="148.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="260.0" x2="600" y2="176.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="260.0" x2="600" y2="204.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="260.0" x2="600" y2="232.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="260.0" x2="600" y2="260.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <line x1="515" y1="260.0" x2="600" y2="288.0" stroke="#C9CEE3" stroke-width="1.2" opacity="0.9"/>
+  <circle cx="200" cy="148.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="200" cy="176.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="200" cy="204.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="200" cy="232.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="200" cy="260.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="200" cy="288.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="285" cy="176.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="285" cy="204.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="285" cy="232.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="285" cy="260.0" r="12" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2.5"/>
+  <circle cx="400" cy="204.0" r="12" fill="#FFF5E0" stroke="#F5A524" stroke-width="2.5"/>
+  <circle cx="400" cy="232.0" r="12" fill="#FFF5E0" stroke="#F5A524" stroke-width="2.5"/>
+  <circle cx="515" cy="176.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="515" cy="204.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="515" cy="232.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="515" cy="260.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="600" cy="148.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="600" cy="176.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="600" cy="204.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="600" cy="232.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="600" cy="260.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <circle cx="600" cy="288.0" r="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2.5"/>
+  <rect x="60" y="160" width="100" height="100" rx="10" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="110" y="236" font-size="72" font-weight="800" fill="#1F2A5C" text-anchor="middle" opacity="1">3</text>
+  <text x="110" y="286" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="middle">入力 x</text>
+  <rect x="650" y="160" width="100" height="100" rx="10" fill="#FFFFFF" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="700" y="236" font-size="72" font-weight="800" fill="#1F2A5C" text-anchor="middle" opacity="0.75">3</text>
+  <text x="700" y="286" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">出力 x̂</text>
+  <line x1="162" y1="210" x2="182" y2="210" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="620" y1="210" x2="644" y2="210" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="190" y="84" width="220" height="34" rx="17" fill="#F3EEFF"/>
+  <text x="300" y="107" font-size="15" font-weight="800" fill="#8B5CF6" text-anchor="middle">エンコーダ（符号化器）</text>
+  <rect x="390" y="84" width="220" height="34" rx="17" fill="#E3F7F4"/>
+  <text x="500" y="107" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">デコーダ（復号化器）</text>
+  <rect x="340" y="300" width="120" height="54" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="400" y="322" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">潜在変数 z</text>
+  <text x="400" y="343" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">データの要約</text>
+  <line x1="400" y1="260" x2="400" y2="298" stroke="#F5A524" stroke-width="2" stroke-linecap="round" stroke-dasharray="4 4"/>
+  <text x="150" y="330" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">入力層と出力層の</text>
+  <text x="150" y="350" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ニューロン数は同じ</text>
+  <rect x="30" y="388" width="740" height="62" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="400" y="414" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">入力 x と出力 x̂ のずれ（再構成誤差）を小さくするように学習する</text>
+  <text x="400" y="437" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">正解ラベルは不要：入力そのものが「正解」になる</text>
+</svg>

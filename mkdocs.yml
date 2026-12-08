@@ -124,6 +124,7 @@ nav:
       - ディープラーニングの要素技術:
           - 第11回 CNNの部品: lectures/11-cnn-building-blocks.md
           - 第12回 RNNとAttention・Transformer: lectures/12-rnn-attention-transformer.md
+          - 第13回 オートエンコーダとデータ拡張: lectures/13-autoencoder-data-augmentation.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

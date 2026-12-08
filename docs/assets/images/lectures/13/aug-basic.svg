@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">画像の基本的なデータ拡張：形と色を変える</title>
+  <desc id="d">6枚の小さな風景画像。元の画像（左上に太陽、右に山と木）。Random Flip：左右を反転し、太陽が右上に来る。Rotate：画像を少し回転する。Crop：画像の一部を切り抜いて拡大する。Brightness：全体を明るくする。Contrast：明るいところと暗いところの差を大きくする。上の段は形を変える変換（幾何学的な変換）、下の段は色を変える変換。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <clipPath id="b-orig"><rect x="80" y="100" width="140" height="140" rx="10"/></clipPath>
+    <clipPath id="b-flip"><rect x="330" y="100" width="140" height="140" rx="10"/></clipPath>
+    <clipPath id="b-rotate"><rect x="580" y="100" width="140" height="140" rx="10"/></clipPath>
+    <clipPath id="b-crop"><rect x="80" y="336" width="140" height="140" rx="10"/></clipPath>
+    <clipPath id="b-bright"><rect x="330" y="336" width="140" height="140" rx="10"/></clipPath>
+    <clipPath id="b-contrast"><rect x="580" y="336" width="140" height="140" rx="10"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">形を変える・色を変える</text>
+  <g filter="url(#shadow)"><rect x="30" y="78" width="240" height="222" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="78" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <g clip-path="url(#b-orig)">
+  <g>
+  <rect x="80" y="100" width="140" height="140" fill="#E6F3FD"/>
+  <circle cx="116.0" cy="136.0" r="17.0" fill="#F5A524"/>
+  <path d="M110.0 240.0 L168.0 152.0 L226.0 240.0 z" fill="#12A594"/>
+  <path d="M74.0 240.0 L126.0 184.0 L178.0 240.0 z" fill="#0E8577"/>
+  <rect x="80" y="218.0" width="140" height="22.0" fill="#E3F7F4"/>
+  <rect x="192.0" y="196.0" width="6.0" height="24.0" fill="#3B6E8F"/>
+  <circle cx="195.0" cy="192.0" r="12.0" fill="#3B6E8F"/>
+  </g>
+  </g>
+  <rect x="80" y="100" width="140" height="140" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="150" y="264" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">元の画像</text>
+  <text x="150" y="286" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">（比べるための基準）</text>
+  <g filter="url(#shadow)"><rect x="280" y="78" width="240" height="222" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="78" width="240" height="8" rx="4" fill="#12A594"/>
+  <g clip-path="url(#b-flip)">
+  <g transform="translate(800.0 0) scale(-1 1)">
+  <rect x="330" y="100" width="140" height="140" fill="#E6F3FD"/>
+  <circle cx="366.0" cy="136.0" r="17.0" fill="#F5A524"/>
+  <path d="M360.0 240.0 L418.0 152.0 L476.0 240.0 z" fill="#12A594"/>
+  <path d="M324.0 240.0 L376.0 184.0 L428.0 240.0 z" fill="#0E8577"/>
+  <rect x="330" y="218.0" width="140" height="22.0" fill="#E3F7F4"/>
+  <rect x="442.0" y="196.0" width="6.0" height="24.0" fill="#3B6E8F"/>
+  <circle cx="445.0" cy="192.0" r="12.0" fill="#3B6E8F"/>
+  </g>
+  </g>
+  <rect x="330" y="100" width="140" height="140" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="400" y="264" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">Random Flip</text>
+  <text x="400" y="286" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">左右（上下）を反転</text>
+  <g filter="url(#shadow)"><rect x="530" y="78" width="240" height="222" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="78" width="240" height="8" rx="4" fill="#12A594"/>
+  <g clip-path="url(#b-rotate)">
+  <rect x="580" y="100" width="140" height="140" fill="#2B2F3A"/>
+  <g transform="rotate(15 650.0 170.0)">
+  <rect x="580" y="100" width="140" height="140" fill="#E6F3FD"/>
+  <circle cx="616.0" cy="136.0" r="17.0" fill="#F5A524"/>
+  <path d="M610.0 240.0 L668.0 152.0 L726.0 240.0 z" fill="#12A594"/>
+  <path d="M574.0 240.0 L626.0 184.0 L678.0 240.0 z" fill="#0E8577"/>
+  <rect x="580" y="218.0" width="140" height="22.0" fill="#E3F7F4"/>
+  <rect x="692.0" y="196.0" width="6.0" height="24.0" fill="#3B6E8F"/>
+  <circle cx="695.0" cy="192.0" r="12.0" fill="#3B6E8F"/>
+  </g>
+  </g>
+  <rect x="580" y="100" width="140" height="140" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="650" y="264" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">Rotate</text>
+  <text x="650" y="286" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">回転させる</text>
+  <g filter="url(#shadow)"><rect x="30" y="314" width="240" height="222" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="314" width="240" height="8" rx="4" fill="#F5A524"/>
+  <g clip-path="url(#b-crop)">
+  <g transform="translate(166.8 422.8) scale(1.6) translate(-166.8 -422.8)">
+  <rect x="80" y="336" width="140" height="140" fill="#E6F3FD"/>
+  <circle cx="116.0" cy="372.0" r="17.0" fill="#F5A524"/>
+  <path d="M110.0 476.0 L168.0 388.0 L226.0 476.0 z" fill="#12A594"/>
+  <path d="M74.0 476.0 L126.0 420.0 L178.0 476.0 z" fill="#0E8577"/>
+  <rect x="80" y="454.0" width="140" height="22.0" fill="#E3F7F4"/>
+  <rect x="192.0" y="432.0" width="6.0" height="24.0" fill="#3B6E8F"/>
+  <circle cx="195.0" cy="428.0" r="12.0" fill="#3B6E8F"/>
+  </g>
+  </g>
+  <rect x="80" y="336" width="140" height="140" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="150" y="500" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">Crop</text>
+  <text x="150" y="522" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">一部を切り抜く</text>
+  <g filter="url(#shadow)"><rect x="280" y="314" width="240" height="222" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="314" width="240" height="8" rx="4" fill="#F5A524"/>
+  <g clip-path="url(#b-bright)">
+  <g>
+  <rect x="330" y="336" width="140" height="140" fill="#E6F3FD"/>
+  <circle cx="366.0" cy="372.0" r="17.0" fill="#F5A524"/>
+  <path d="M360.0 476.0 L418.0 388.0 L476.0 476.0 z" fill="#12A594"/>
+  <path d="M324.0 476.0 L376.0 420.0 L428.0 476.0 z" fill="#0E8577"/>
+  <rect x="330" y="454.0" width="140" height="22.0" fill="#E3F7F4"/>
+  <rect x="442.0" y="432.0" width="6.0" height="24.0" fill="#3B6E8F"/>
+  <circle cx="445.0" cy="428.0" r="12.0" fill="#3B6E8F"/>
+  </g>
+  <rect x="330" y="336" width="140" height="140" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <rect x="330" y="336" width="140" height="140" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="400" y="500" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">Brightness</text>
+  <text x="400" y="522" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">明るさを変える</text>
+  <g filter="url(#shadow)"><rect x="530" y="314" width="240" height="222" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="314" width="240" height="8" rx="4" fill="#F5A524"/>
+  <g clip-path="url(#b-contrast)">
+  <g>
+  <rect x="580" y="336" width="140" height="140" fill="#FFFFFF"/>
+  <circle cx="616.0" cy="372.0" r="17.0" fill="#E08C00"/>
+  <path d="M610.0 476.0 L668.0 388.0 L726.0 476.0 z" fill="#0B6B60"/>
+  <path d="M574.0 476.0 L626.0 420.0 L678.0 476.0 z" fill="#1F2A5C"/>
+  <rect x="580" y="454.0" width="140" height="22.0" fill="#FFFFFF"/>
+  <rect x="692.0" y="432.0" width="6.0" height="24.0" fill="#1F2A5C"/>
+  <circle cx="695.0" cy="428.0" r="12.0" fill="#1F2A5C"/>
+  </g>
+  </g>
+  <rect x="580" y="336" width="140" height="140" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="650" y="500" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">Contrast</text>
+  <text x="650" y="522" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">明暗の差を変える</text>
+  <text x="770" y="66" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start"></text>
+</svg>

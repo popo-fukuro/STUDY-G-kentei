@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">データ拡張の考え方</title>
+  <desc id="d">左に元の学習用画像が1枚ある。学習のたびにランダムに変換をかけ、1エポック目は左右反転、2エポック目は回転、3エポック目は切り抜き…と、毎回少しずつ違う画像をモデルに見せる。ラベル（風景）は変えない。右下：テスト用のデータには、ふつうは変換をかけない。下の帯：同じ画像の丸暗記（過学習）を防ぎ、向きや明るさが変わっても正しく答えられる（汎化性能が上がる）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+    <clipPath id="c-orig"><rect x="56" y="140" width="120" height="120" rx="10"/></clipPath>
+    <clipPath id="c-flip"><rect x="316" y="150" width="96" height="96" rx="10"/></clipPath>
+    <clipPath id="c-rotate"><rect x="424" y="150" width="96" height="96" rx="10"/></clipPath>
+    <clipPath id="c-crop"><rect x="532" y="150" width="96" height="96" rx="10"/></clipPath>
+    <clipPath id="c-bright"><rect x="640" y="150" width="96" height="96" rx="10"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">データ拡張：1枚の画像を、毎回少し変えて見せる</text>
+  <g filter="url(#shadow)"><rect x="30" y="72" width="740" height="280" rx="16" fill="#FFFFFF"/></g>
+  <g clip-path="url(#c-orig)">
+  <g>
+  <rect x="56" y="140" width="120" height="120" fill="#E6F3FD"/>
+  <circle cx="86.9" cy="170.9" r="14.6" fill="#F5A524"/>
+  <path d="M81.7 260.0 L131.4 184.6 L181.1 260.0 z" fill="#12A594"/>
+  <path d="M50.9 260.0 L95.4 212.0 L140.0 260.0 z" fill="#0E8577"/>
+  <rect x="56" y="241.1" width="120" height="18.9" fill="#E3F7F4"/>
+  <rect x="152.0" y="222.3" width="5.1" height="20.6" fill="#3B6E8F"/>
+  <circle cx="154.6" cy="218.9" r="10.3" fill="#3B6E8F"/>
+  </g>
+  </g>
+  <rect x="56" y="140" width="120" height="120" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="116" y="286" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">元の学習データ</text>
+  <text x="116" y="308" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ラベル：風景</text>
+  <text x="116" y="120" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1枚</text>
+  <rect x="196" y="172" width="92" height="56" rx="14" fill="#E3F7F4"/>
+  <text x="242" y="196" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">ランダム</text>
+  <text x="242" y="216" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">に変換</text>
+  <line x1="180" y1="200" x2="194" y2="200" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="290" y1="200" x2="306" y2="200" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <g clip-path="url(#c-flip)">
+  <g transform="translate(728.0 0) scale(-1 1)">
+  <rect x="316" y="150" width="96" height="96" fill="#E6F3FD"/>
+  <circle cx="340.7" cy="174.7" r="11.7" fill="#F5A524"/>
+  <path d="M336.6 246.0 L376.3 185.7 L416.1 246.0 z" fill="#12A594"/>
+  <path d="M311.9 246.0 L347.5 207.6 L383.2 246.0 z" fill="#0E8577"/>
+  <rect x="316" y="230.9" width="96" height="15.1" fill="#E3F7F4"/>
+  <rect x="392.8" y="215.8" width="4.1" height="16.5" fill="#3B6E8F"/>
+  <circle cx="394.9" cy="213.1" r="8.2" fill="#3B6E8F"/>
+  </g>
+  </g>
+  <rect x="316" y="150" width="96" height="96" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="364" y="272" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">1エポック目</text>
+  <text x="364" y="294" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ラベル：風景</text>
+  <g clip-path="url(#c-rotate)">
+  <rect x="424" y="150" width="96" height="96" fill="#2B2F3A"/>
+  <g transform="rotate(18 472.0 198.0)">
+  <rect x="424" y="150" width="96" height="96" fill="#E6F3FD"/>
+  <circle cx="448.7" cy="174.7" r="11.7" fill="#F5A524"/>
+  <path d="M444.6 246.0 L484.3 185.7 L524.1 246.0 z" fill="#12A594"/>
+  <path d="M419.9 246.0 L455.5 207.6 L491.2 246.0 z" fill="#0E8577"/>
+  <rect x="424" y="230.9" width="96" height="15.1" fill="#E3F7F4"/>
+  <rect x="500.8" y="215.8" width="4.1" height="16.5" fill="#3B6E8F"/>
+  <circle cx="502.9" cy="213.1" r="8.2" fill="#3B6E8F"/>
+  </g>
+  </g>
+  <rect x="424" y="150" width="96" height="96" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="472" y="272" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">2エポック目</text>
+  <text x="472" y="294" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ラベル：風景</text>
+  <g clip-path="url(#c-crop)">
+  <g transform="translate(591.52 209.51999999999998) scale(1.6) translate(-591.52 -209.51999999999998)">
+  <rect x="532" y="150" width="96" height="96" fill="#E6F3FD"/>
+  <circle cx="556.7" cy="174.7" r="11.7" fill="#F5A524"/>
+  <path d="M552.6 246.0 L592.3 185.7 L632.1 246.0 z" fill="#12A594"/>
+  <path d="M527.9 246.0 L563.5 207.6 L599.2 246.0 z" fill="#0E8577"/>
+  <rect x="532" y="230.9" width="96" height="15.1" fill="#E3F7F4"/>
+  <rect x="608.8" y="215.8" width="4.1" height="16.5" fill="#3B6E8F"/>
+  <circle cx="610.9" cy="213.1" r="8.2" fill="#3B6E8F"/>
+  </g>
+  </g>
+  <rect x="532" y="150" width="96" height="96" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="580" y="272" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">3エポック目</text>
+  <text x="580" y="294" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ラベル：風景</text>
+  <g clip-path="url(#c-bright)">
+  <g>
+  <rect x="640" y="150" width="96" height="96" fill="#E6F3FD"/>
+  <circle cx="664.7" cy="174.7" r="11.7" fill="#F5A524"/>
+  <path d="M660.6 246.0 L700.3 185.7 L740.1 246.0 z" fill="#12A594"/>
+  <path d="M635.9 246.0 L671.5 207.6 L707.2 246.0 z" fill="#0E8577"/>
+  <rect x="640" y="230.9" width="96" height="15.1" fill="#E3F7F4"/>
+  <rect x="716.8" y="215.8" width="4.1" height="16.5" fill="#3B6E8F"/>
+  <circle cx="718.9" cy="213.1" r="8.2" fill="#3B6E8F"/>
+  </g>
+  <rect x="640" y="150" width="96" height="96" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <rect x="640" y="150" width="96" height="96" rx="10" fill="none" stroke="#C9CEE3" stroke-width="1.5"/>
+  <text x="688" y="272" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">4エポック目</text>
+  <text x="688" y="294" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ラベル：風景</text>
+  <text x="530" y="120" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">毎回ちがう画像として学習する</text>
+  <rect x="316" y="310" width="420" height="30" rx="15" fill="#E8F0F5"/>
+  <text x="526" y="330" font-size="14" font-weight="700" fill="#3B6E8F" text-anchor="middle">テスト用のデータには、ふつう変換しない</text>
+  <rect x="30" y="366" width="740" height="58" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="391" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">丸暗記（過学習）を防ぎ、汎化性能を上げる</text>
+  <text x="400" y="413" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">データを集め直さずに、学習データの種類を増やせる（正則化の一種）</text>
+</svg>

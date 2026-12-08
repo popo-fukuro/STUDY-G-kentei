@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 690" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第13回の地図：オートエンコーダとデータ拡張</title>
+  <desc id="d">第13回の17語を2枚のカードで整理した図。左のカードA オートエンコーダ（T24・5語）は、1 オートエンコーダ（入力を縮めて元に戻す）、2 次元削減（真ん中の層がデータの要約になる）、3 積層オートエンコーダと事前学習（1層ずつ学んでから全体を調整）、4 変分オートエンコーダ VAE（分布で表し、新しいデータを作る）、5 VQ-VAE・info VAE・β-VAE（VAEの改良版）の順に並ぶ。右のカードB データ拡張（T25・12語）は、1 形を変える（Random Flip・Rotate・Crop）、2 色を変える（Brightness・Contrast）、3 一部を隠す（Cutout・Random Erasing）、4 2枚を混ぜる（Mixup・CutMix）、5 自動で組み合わせる（RandAugment）、6 文章を変える（noising・paraphrasing）。下の帯：どちらも「ラベルの少なさ」を補う道具。オートエンコーダはラベルなしで特徴を学び、データ拡張は手持ちのデータを水増しする。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="690" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第13回の地図：データを「縮めて学ぶ」と「増やして学ぶ」</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="520" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A オートエンコーダ</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">T24・5語</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="520" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B データ拡張</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">T25・12語</text>
+  <rect x="50" y="146" width="320" height="62" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="210.0" y="172.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">オートエンコーダ</text>
+  <text x="210.0" y="192.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">入力を縮めて、元に戻す</text>
+  <circle cx="50" cy="146" r="13" fill="#8B5CF6"/>
+  <text x="50" y="151.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <line x1="210" y1="210" x2="210" y2="228" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="232" width="320" height="62" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="210.0" y="258.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">次元削減</text>
+  <text x="210.0" y="278.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">真ん中の層がデータの要約</text>
+  <circle cx="50" cy="232" r="13" fill="#8B5CF6"/>
+  <text x="50" y="237.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <line x1="210" y1="296" x2="210" y2="314" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="318" width="320" height="62" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="210.0" y="344.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">積層オートエンコーダ・事前学習</text>
+  <text x="210.0" y="364.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">1層ずつ学び、最後に全体を調整</text>
+  <circle cx="50" cy="318" r="13" fill="#8B5CF6"/>
+  <text x="50" y="323.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <line x1="210" y1="382" x2="210" y2="400" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="404" width="320" height="62" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="210.0" y="430.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">変分オートエンコーダ (VAE)</text>
+  <text x="210.0" y="450.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">分布で表し、新しいデータを作る</text>
+  <circle cx="50" cy="404" r="13" fill="#8B5CF6"/>
+  <text x="50" y="409.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <line x1="210" y1="468" x2="210" y2="486" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="490" width="320" height="62" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="210.0" y="516.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">VQ-VAE・info VAE・β-VAE</text>
+  <text x="210.0" y="536.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">VAEを改良した仲間たち</text>
+  <circle cx="50" cy="490" r="13" fill="#8B5CF6"/>
+  <text x="50" y="495.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <rect x="430" y="146" width="320" height="58" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="170.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">形を変える</text>
+  <text x="590.0" y="190.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Random Flip・Rotate・Crop</text>
+  <circle cx="430" cy="146" r="13" fill="#12A594"/>
+  <text x="430" y="151.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="430" y="218" width="320" height="58" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="242.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">色を変える</text>
+  <text x="590.0" y="262.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Brightness・Contrast</text>
+  <circle cx="430" cy="218" r="13" fill="#12A594"/>
+  <text x="430" y="223.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <rect x="430" y="290" width="320" height="58" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="314.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">一部を隠す</text>
+  <text x="590.0" y="334.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Cutout・Random Erasing</text>
+  <circle cx="430" cy="290" r="13" fill="#12A594"/>
+  <text x="430" y="295.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <rect x="430" y="362" width="320" height="58" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="386.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2枚を混ぜる</text>
+  <text x="590.0" y="406.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Mixup・CutMix</text>
+  <circle cx="430" cy="362" r="13" fill="#12A594"/>
+  <text x="430" y="367.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <rect x="430" y="434" width="320" height="58" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="458.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">自動で組み合わせる</text>
+  <text x="590.0" y="478.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">RandAugment</text>
+  <circle cx="430" cy="434" r="13" fill="#12A594"/>
+  <text x="430" y="439.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <rect x="430" y="506" width="320" height="58" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="530.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">文章を変える</text>
+  <text x="590.0" y="550.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">noising・paraphrasing</text>
+  <circle cx="430" cy="506" r="13" fill="#12A594"/>
+  <text x="430" y="511.5" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+  <rect x="30" y="606" width="740" height="60" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="631" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">どちらも「ラベル付きデータの少なさ」を補う道具</text>
+  <text x="400" y="653" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Aはラベルなしで特徴を学ぶ／Bは手持ちのデータを水増しする</text>
+</svg>
