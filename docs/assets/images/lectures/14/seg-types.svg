@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">セマンティック・インスタンス・パノプティックセグメンテーション</title>
+  <desc id="d">3種類のセグメンテーションを比べた図。犬が2匹いて、背景に空と地面がある写真。セマンティックセグメンテーション：クラスごとに塗り、空・地面・犬を塗り分けるが、2匹の犬は同じ色で区別しない。インスタンスセグメンテーション：物体を1つずつ区別して犬1・犬2と番号をつけるが、空や地面は塗らない。パノプティックセグメンテーション：背景の空と地面も、物体の犬1・犬2も、全部の画素に両方の情報をつける。下の帯：パノプティックはセマンティックとインスタンスを合わせたもの（2018年、キリロフら）。数えられない背景（stuff：空・道）と数えられる物体（things：人・車）をまとめて扱う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">3種類のセグメンテーション：何を区別して塗るか</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="236" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="236" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="148.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">セマンティック</text>
+  <text x="148.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">クラスごとに塗る</text>
+  <rect x="46" y="150" width="204" height="90" rx="6" fill="#EEF0FF"/>
+  <rect x="46" y="234" width="204" height="66" rx="6" fill="#E3E6EF"/>
+  <rect x="46" y="150" width="204" height="150" rx="6" fill="none" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="70" y="172" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">空</text>
+  <text x="72" y="290" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">地面</text>
+  <g transform="translate(108 242) scale(0.62)" fill="#F2645A" stroke="#F2645A" stroke-width="3.23" stroke-linejoin="round">
+    <path d="M44 -2 Q62 -10 60 -26" fill="none" stroke-linecap="round"/>
+    <rect x="-32" y="18" width="9" height="26" rx="4"/>
+    <rect x="-14" y="18" width="9" height="26" rx="4"/>
+    <rect x="10" y="18" width="9" height="26" rx="4"/>
+    <rect x="28" y="18" width="9" height="26" rx="4"/>
+    <ellipse cx="0" cy="8" rx="46" ry="22"/>
+    <circle cx="-42" cy="-18" r="20"/>
+    <ellipse cx="-62" cy="-12" rx="10" ry="7"/>
+    <ellipse cx="-34" cy="-30" rx="7" ry="14" transform="rotate(20 -34 -30)"/>
+  </g>
+  <g transform="translate(196 246) scale(0.62)" fill="#F2645A" stroke="#F2645A" stroke-width="3.23" stroke-linejoin="round">
+    <path d="M44 -2 Q62 -10 60 -26" fill="none" stroke-linecap="round"/>
+    <rect x="-32" y="18" width="9" height="26" rx="4"/>
+    <rect x="-14" y="18" width="9" height="26" rx="4"/>
+    <rect x="10" y="18" width="9" height="26" rx="4"/>
+    <rect x="28" y="18" width="9" height="26" rx="4"/>
+    <ellipse cx="0" cy="8" rx="46" ry="22"/>
+    <circle cx="-42" cy="-18" r="20"/>
+    <ellipse cx="-62" cy="-12" rx="10" ry="7"/>
+    <ellipse cx="-34" cy="-30" rx="7" ry="14" transform="rotate(20 -34 -30)"/>
+  </g>
+  <text x="108" y="220" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬</text>
+  <text x="196" y="224" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬</text>
+  <text x="148" y="336" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">同じクラスは同じ色</text>
+  <text x="148" y="360" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">2匹の犬を区別しない</text>
+  <g filter="url(#shadow)"><rect x="282" y="70" width="236" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="282" y="70" width="236" height="8" rx="4" fill="#F2645A"/>
+  <text x="400.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">インスタンス</text>
+  <text x="400.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">物体を1つずつ区別</text>
+  <rect x="298" y="150" width="204" height="150" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <g transform="translate(360 242) scale(0.62)" fill="#F2645A" stroke="#F2645A" stroke-width="3.23" stroke-linejoin="round">
+    <path d="M44 -2 Q62 -10 60 -26" fill="none" stroke-linecap="round"/>
+    <rect x="-32" y="18" width="9" height="26" rx="4"/>
+    <rect x="-14" y="18" width="9" height="26" rx="4"/>
+    <rect x="10" y="18" width="9" height="26" rx="4"/>
+    <rect x="28" y="18" width="9" height="26" rx="4"/>
+    <ellipse cx="0" cy="8" rx="46" ry="22"/>
+    <circle cx="-42" cy="-18" r="20"/>
+    <ellipse cx="-62" cy="-12" rx="10" ry="7"/>
+    <ellipse cx="-34" cy="-30" rx="7" ry="14" transform="rotate(20 -34 -30)"/>
+  </g>
+  <g transform="translate(448 246) scale(0.62)" fill="#FFEDEB" stroke="#F2645A" stroke-width="3.23" stroke-linejoin="round">
+    <path d="M44 -2 Q62 -10 60 -26" fill="none" stroke-linecap="round"/>
+    <rect x="-32" y="18" width="9" height="26" rx="4"/>
+    <rect x="-14" y="18" width="9" height="26" rx="4"/>
+    <rect x="10" y="18" width="9" height="26" rx="4"/>
+    <rect x="28" y="18" width="9" height="26" rx="4"/>
+    <ellipse cx="0" cy="8" rx="46" ry="22"/>
+    <circle cx="-42" cy="-18" r="20"/>
+    <ellipse cx="-62" cy="-12" rx="10" ry="7"/>
+    <ellipse cx="-34" cy="-30" rx="7" ry="14" transform="rotate(20 -34 -30)"/>
+  </g>
+  <text x="360" y="220" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬1</text>
+  <text x="448" y="224" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬2</text>
+  <text x="400" y="336" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">物体ごとに番号</text>
+  <text x="400" y="360" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">空や地面は塗らない</text>
+  <g filter="url(#shadow)"><rect x="534" y="70" width="236" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="534" y="70" width="236" height="8" rx="4" fill="#12A594"/>
+  <text x="652.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">パノプティック</text>
+  <text x="652.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">全部の画素に両方</text>
+  <rect x="550" y="150" width="204" height="90" rx="6" fill="#EEF0FF"/>
+  <rect x="550" y="234" width="204" height="66" rx="6" fill="#E3E6EF"/>
+  <rect x="550" y="150" width="204" height="150" rx="6" fill="none" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="574" y="172" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">空</text>
+  <text x="576" y="290" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">地面</text>
+  <g transform="translate(612 242) scale(0.62)" fill="#F2645A" stroke="#F2645A" stroke-width="3.23" stroke-linejoin="round">
+    <path d="M44 -2 Q62 -10 60 -26" fill="none" stroke-linecap="round"/>
+    <rect x="-32" y="18" width="9" height="26" rx="4"/>
+    <rect x="-14" y="18" width="9" height="26" rx="4"/>
+    <rect x="10" y="18" width="9" height="26" rx="4"/>
+    <rect x="28" y="18" width="9" height="26" rx="4"/>
+    <ellipse cx="0" cy="8" rx="46" ry="22"/>
+    <circle cx="-42" cy="-18" r="20"/>
+    <ellipse cx="-62" cy="-12" rx="10" ry="7"/>
+    <ellipse cx="-34" cy="-30" rx="7" ry="14" transform="rotate(20 -34 -30)"/>
+  </g>
+  <g transform="translate(700 246) scale(0.62)" fill="#FFEDEB" stroke="#F2645A" stroke-width="3.23" stroke-linejoin="round">
+    <path d="M44 -2 Q62 -10 60 -26" fill="none" stroke-linecap="round"/>
+    <rect x="-32" y="18" width="9" height="26" rx="4"/>
+    <rect x="-14" y="18" width="9" height="26" rx="4"/>
+    <rect x="10" y="18" width="9" height="26" rx="4"/>
+    <rect x="28" y="18" width="9" height="26" rx="4"/>
+    <ellipse cx="0" cy="8" rx="46" ry="22"/>
+    <circle cx="-42" cy="-18" r="20"/>
+    <ellipse cx="-62" cy="-12" rx="10" ry="7"/>
+    <ellipse cx="-34" cy="-30" rx="7" ry="14" transform="rotate(20 -34 -30)"/>
+  </g>
+  <text x="612" y="220" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬1</text>
+  <text x="700" y="224" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬2</text>
+  <text x="652" y="336" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">背景も物体も塗る</text>
+  <text x="652" y="360" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">物体には番号も</text>
+  <rect x="30" y="416" width="740" height="64" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="443.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">パノプティック ＝ セマンティック ＋ インスタンス（2018・キリロフら）</text>
+  <text x="400.0" y="465.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">数えられない背景（stuff：空・道）と、数えられる物体（things：人・車）をまとめて扱う</text>
+
+</svg>

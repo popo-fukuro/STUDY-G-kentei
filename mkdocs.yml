@@ -125,6 +125,8 @@ nav:
           - 第11回 CNNの部品: lectures/11-cnn-building-blocks.md
           - 第12回 RNNとAttention・Transformer: lectures/12-rnn-attention-transformer.md
           - 第13回 オートエンコーダとデータ拡張: lectures/13-autoencoder-data-augmentation.md
+      - ディープラーニングの応用例:
+          - 第14回 画像認識: lectures/14-image-recognition.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

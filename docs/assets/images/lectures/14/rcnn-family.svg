@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 418" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">R-CNNの一族の系譜</title>
+  <desc id="d">R-CNNの一族の改良の流れ。R-CNN（2014年、ガーシックら）：選択的検索で候補を約2,000個出し、1つずつCNNに通してSVMで分類するのでとても遅い。Fast R-CNN（2015年、ガーシック）：画像全体を1回だけCNNに通し、RoIプーリングで候補ごとの特徴を切り出し、分類と枠の調整を1つのネットワークで行う。Faster R-CNN（2015年、レン・ヘーら）：候補もCNN（RPN、領域提案ネットワーク）で出し、アンカーを使う。ほぼ全部が1つのネットワークになった。Mask R-CNN（2017年、ヘーら）：物体ごとのマスクを出す枝を追加し、RoIAlignで位置を正確にした。インスタンスセグメンテーションができる。下の帯：共通するのは候補を出してから候補ごとに調べる2段階の流れ。Faster R-CNNにFPNを組み合わせると小さな物体にも強くなる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="418" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">R-CNN の一族：遅いところを1つずつ速くした</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="176" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="176" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="118.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">R-CNN</text>
+  <text x="118.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">2014年</text>
+  <text x="118" y="160" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">候補を約2,000個</text>
+  <text x="118" y="186" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">1つずつ CNN へ</text>
+  <text x="118" y="212" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">→ とても遅い</text>
+  <line x1="208" y1="200" x2="216" y2="200" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="218" y="70" width="176" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="218" y="70" width="176" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="306.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">Fast R-CNN</text>
+  <text x="306.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">2015年</text>
+  <text x="306" y="160" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">画像全体を1回</text>
+  <text x="306" y="186" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">だけ CNN へ</text>
+  <text x="306" y="212" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">RoI プーリング</text>
+  <line x1="396" y1="200" x2="404" y2="200" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="406" y="70" width="176" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="406" y="70" width="176" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="494.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">Faster R-CNN</text>
+  <text x="494.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">2015年</text>
+  <text x="494" y="160" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">候補も CNN で出す</text>
+  <text x="494" y="186" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">RPN・アンカー</text>
+  <text x="494" y="212" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">ほぼ全部を1つに</text>
+  <line x1="584" y1="200" x2="592" y2="200" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="594" y="70" width="176" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="594" y="70" width="176" height="8" rx="4" fill="#12A594"/>
+  <text x="682.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">Mask R-CNN</text>
+  <text x="682.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">2017年</text>
+  <text x="682" y="160" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">物体ごとの</text>
+  <text x="682" y="186" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">マスクを追加</text>
+  <text x="682" y="212" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">RoIAlign</text>
+  <rect x="40" y="250" width="156" height="56" rx="10" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="118" y="272" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">ガーシックら</text>
+  <text x="118" y="294" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">選択的検索＋CNN</text>
+  <rect x="228" y="250" width="156" height="56" rx="10" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="306" y="272" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">ガーシック</text>
+  <text x="306" y="294" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">分類と枠を1つに</text>
+  <rect x="416" y="250" width="156" height="56" rx="10" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="494" y="272" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">レン・ヘーら</text>
+  <text x="494" y="294" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">候補を出す網 RPN</text>
+  <rect x="604" y="250" width="156" height="56" rx="10" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="682" y="272" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">ヘーら</text>
+  <text x="682" y="294" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">物体ごとに塗る</text>
+  <rect x="30" y="336" width="740" height="62" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="362.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">共通するのは「候補を出す → 候補ごとに調べる」の2段階</text>
+  <text x="400.0" y="384.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Faster R-CNN に FPN を組み合わせると、小さな物体にも強くなる</text>
+
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 696" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">FCN・SegNet・U-Netの違い</title>
+  <desc id="d">画素ごとに塗る3つのモデルを比べた図。どれも左の層で特徴マップを縮め、元の大きさに戻して画素ごとのクラスを出す。FCN（2014〜15年、ロングら）：全結合層を使わず全部を畳み込みにし、縮めた特徴を逆畳み込みで一気に拡大する。SegNet（2015年、バドリナラヤナンら）：縮めるときの最大値プーリングの位置（インデックス）を覚えておき、戻すときにその位置に値を戻す（点線）。U-Net（2015年、ロンネベルガーら）：縮める側の同じ大きさの層の特徴マップをコピーして、戻す側に連結する（実線）。医療画像で生まれた。下の帯：どれもエンコーダで縮めてデコーダで元の大きさに戻すが、縮める前の細かい情報をどう渡すかが違う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="696" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">画素ごとに塗るモデル：縮めてから、元の大きさに戻す</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="166" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="110" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="start">FCN</text>
+  <text x="50" y="134" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2014〜15・ロングら</text>
+  <text x="50" y="172" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">全結合層を使わず</text>
+  <text x="50" y="194" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">全部を畳み込みに</text>
+  <rect x="330" y="98" width="28" height="96" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="376" y="120" width="28" height="74" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="422" y="142" width="28" height="52" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="468" y="164" width="28" height="30" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <line x1="500" y1="194" x2="592" y2="194" stroke="#F5A524" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="544" y="182" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle">一気に拡大</text>
+  <rect x="600" y="98" width="28" height="96" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="642" y="152" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="start">出力</text>
+  <text x="500" y="220" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">縮めた特徴を逆畳み込みで拡大</text>
+  <g filter="url(#shadow)"><rect x="30" y="250" width="740" height="166" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="250" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="290" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="start">SegNet</text>
+  <text x="50" y="314" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2015・バドリナラヤナンら</text>
+  <text x="50" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">プーリングの位置</text>
+  <text x="50" y="374" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">を覚えて戻す</text>
+  <rect x="330" y="278" width="28" height="96" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="376" y="300" width="28" height="74" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="422" y="322" width="28" height="52" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="468" y="344" width="28" height="30" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="514" y="322" width="28" height="52" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <line x1="452" y1="332" x2="510" y2="332" stroke="#4F5BD5" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#m-arrow)"/>
+  <rect x="560" y="300" width="28" height="74" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <line x1="406" y1="310" x2="556" y2="310" stroke="#4F5BD5" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#m-arrow)"/>
+  <rect x="606" y="278" width="28" height="96" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <line x1="360" y1="288" x2="602" y2="288" stroke="#4F5BD5" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5" marker-end="url(#m-arrow)"/>
+  <text x="500" y="400" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">点線：最大値の位置（インデックス）を渡す</text>
+  <g filter="url(#shadow)"><rect x="30" y="430" width="740" height="166" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="430" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="470" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="start">U-Net</text>
+  <text x="50" y="494" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2015・ロンネベルガーら</text>
+  <text x="50" y="532" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">同じ大きさの層を</text>
+  <text x="50" y="554" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">コピーして連結</text>
+  <rect x="330" y="458" width="28" height="96" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="376" y="480" width="28" height="74" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="422" y="502" width="28" height="52" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="468" y="524" width="28" height="30" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="514" y="502" width="28" height="52" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <line x1="452" y1="512" x2="510" y2="512" stroke="#12A594" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="560" y="480" width="28" height="74" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <line x1="406" y1="490" x2="556" y2="490" stroke="#12A594" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="606" y="458" width="28" height="96" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <line x1="360" y1="468" x2="602" y2="468" stroke="#12A594" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="500" y="580" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">実線：特徴マップごと渡して連結（医療画像）</text>
+  <rect x="30" y="614" width="740" height="62" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="640.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">どれも「エンコーダで縮める → デコーダで元の大きさに戻す」</text>
+  <text x="400.0" y="662.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">戻すときに、縮める前の細かい情報をどう渡すかが違う</text>
+
+</svg>

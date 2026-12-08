@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">EfficientNetの複合スケーリング</title>
+  <desc id="d">モデルを大きくする4つの方法を比べた5枚のパネル。元のモデル（基準のB0）は3段の層と小さな入力画像。幅を広げる（Wide ResNetなど）は層の横幅（チャンネル数）だけを広げる。深くする（ResNet-152など）は層の段数だけを増やす。解像度を上げるは入力画像だけを大きくする。EfficientNetは、深さ・幅・解像度の全部を少しずつ大きくする。下の帯：3つを決まった比率で同時に大きくする複合スケーリング。NASで設計したB0からB7まで大きくし、少ない計算で高い精度を出した。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">EfficientNet：深さ・幅・解像度を「バランスよく」大きくする</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="140" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="140" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="100" y="104" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">元のモデル</text>
+  <text x="100" y="126" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">基準（B0）</text>
+  <rect x="80.0" y="315" width="40" height="40" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="72.0" y="283" width="56" height="20" rx="5" fill="#E3E6EF" stroke="#6B7280" stroke-width="2"/>
+  <rect x="72.0" y="255" width="56" height="20" rx="5" fill="#E3E6EF" stroke="#6B7280" stroke-width="2"/>
+  <rect x="72.0" y="227" width="56" height="20" rx="5" fill="#E3E6EF" stroke="#6B7280" stroke-width="2"/>
+  <g filter="url(#shadow)"><rect x="180" y="70" width="140" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="180" y="70" width="140" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="250" y="104" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">幅を広げる</text>
+  <text x="250" y="126" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">Wide ResNet など</text>
+  <rect x="230.0" y="315" width="40" height="40" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="202.0" y="283" width="96" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="202.0" y="255" width="96" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="202.0" y="227" width="96" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <g filter="url(#shadow)"><rect x="330" y="70" width="140" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="330" y="70" width="140" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="400" y="104" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">深くする</text>
+  <text x="400" y="126" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">ResNet-152 など</text>
+  <rect x="380.0" y="315" width="40" height="40" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="372.0" y="283" width="56" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="372.0" y="255" width="56" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="372.0" y="227" width="56" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="372.0" y="199" width="56" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="372.0" y="171" width="56" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <g filter="url(#shadow)"><rect x="480" y="70" width="140" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="480" y="70" width="140" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="550" y="104" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">解像度を上げる</text>
+  <text x="550" y="126" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">大きな画像を入力</text>
+  <rect x="518.0" y="291" width="64" height="64" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="522.0" y="259" width="56" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="522.0" y="231" width="56" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="522.0" y="203" width="56" height="20" rx="5" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <g filter="url(#shadow)"><rect x="630" y="70" width="140" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="630" y="70" width="140" height="8" rx="4" fill="#12A594"/>
+  <text x="700" y="104" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">全部を少しずつ</text>
+  <text x="700" y="126" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">EfficientNet</text>
+  <rect x="673.0" y="301" width="54" height="54" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <rect x="661.0" y="269" width="78" height="20" rx="5" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="661.0" y="241" width="78" height="20" rx="5" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="661.0" y="213" width="78" height="20" rx="5" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="661.0" y="185" width="78" height="20" rx="5" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">■ 層（横幅＝チャンネル数、段数＝深さ）　■ 入力画像（大きさ＝解像度）</text>
+  <rect x="30" y="416" width="740" height="64" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="443.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">3つを決まった比率で同時に大きくする（複合スケーリング）</text>
+  <text x="400.0" y="465.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">B0（NASで設計）→ B7 と大きくし、少ない計算で高い精度</text>
+
+</svg>

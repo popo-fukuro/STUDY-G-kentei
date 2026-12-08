@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">228</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">46%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">259</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">52%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:46%"><span></span></div>
+<div class="g-progress" style="--p:52%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -37,7 +37,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 60 | 100% |
-| ディープラーニングの応用例（技術分野） | 9 | 131 | 0 | 0% |
+| ディープラーニングの応用例（技術分野） | 9 | 131 | 31 | 24% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 0 | 0% |
@@ -304,37 +304,37 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 
 | 項目 | キーワード | 担当 | 講義 | Q&Aノート |
 |---|---|:-:|:-:|---|
-| `T26` 画像認識 | AlexNet | 第14回 | ⬜ |  |
-|  | DeepLab | 第14回 | ⬜ |  |
-|  | DenseNet | 第14回 | ⬜ |  |
-|  | EfficientNet | 第14回 | ⬜ |  |
-|  | Fast R-CNN | 第14回 | ⬜ |  |
-|  | Faster R-CNN | 第14回 | ⬜ |  |
-|  | FCN (Fully Convolutional Network) | 第14回 | ⬜ |  |
-|  | FPN | 第14回 | ⬜ |  |
-|  | GoogLeNet | 第14回 | ⬜ |  |
-|  | Mask R-CNN | 第14回 | ⬜ |  |
-|  | MnasNet | 第14回 | ⬜ |  |
-|  | MobileNet | 第14回 | ⬜ |  |
-|  | NAS (Neural Architecture Search) | 第14回 | ⬜ |  |
-|  | OpenPose | 第14回 | ⬜ |  |
-|  | PSPNet | 第14回 | ⬜ |  |
-|  | ResNet | 第14回 | ⬜ |  |
-|  | SegNet | 第14回 | ⬜ |  |
-|  | SENet | 第14回 | ⬜ |  |
-|  | SSD | 第14回 | ⬜ |  |
-|  | U-Net | 第14回 | ⬜ |  |
-|  | VGG | 第14回 | ⬜ |  |
-|  | Vision Transformer | 第14回 | ⬜ |  |
-|  | Wide ResNet | 第14回 | ⬜ |  |
-|  | YOLO | 第14回 | ⬜ |  |
-|  | 一般物体認識 | 第14回 | ⬜ |  |
-|  | インスタンスセグメンテーション | 第14回 | ⬜ |  |
-|  | 姿勢推定 | 第14回 | ⬜ |  |
-|  | セマンティックセグメンテーション | 第14回 | ⬜ |  |
-|  | 物体検出 | 第14回 | ⬜ |  |
-|  | 物体識別 | 第14回 | ⬜ |  |
-|  | パノプティックセグメンテーション | 第14回 | ⬜ |  |
+| `T26` 画像認識 | AlexNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | DeepLab | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | DenseNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | EfficientNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | Fast R-CNN | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | Faster R-CNN | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | FCN (Fully Convolutional Network) | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | FPN | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | GoogLeNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | Mask R-CNN | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | MnasNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | MobileNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | NAS (Neural Architecture Search) | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | OpenPose | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | PSPNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | ResNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | SegNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | SENet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | SSD | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | U-Net | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | VGG | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | Vision Transformer | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | Wide ResNet | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | YOLO | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | 一般物体認識 | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | インスタンスセグメンテーション | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | 姿勢推定 | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | セマンティックセグメンテーション | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | 物体検出 | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | 物体識別 | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
+|  | パノプティックセグメンテーション | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
 | `T27` 自然言語処理 | BERT | 第15回 | ⬜ |  |
 |  | BoW (Bag-of-Words) | 第15回 | ⬜ |  |
 |  | CBOW | 第15回 | ⬜ |  |

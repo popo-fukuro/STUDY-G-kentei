@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 556" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">PSPNetとDeepLabの工夫</title>
+  <desc id="d">左：PSPNet（2016〜17年）のピラミッドプーリング。特徴マップを1×1、2×2、3×3、6×6の4段階のマス目でプーリングし、それぞれを拡大して連結する。1×1は画像全体の雰囲気、6×6はもっと細かい場所ごとの情報をまとめる。右：DeepLab（2014〜18年）。Atrous畳み込みは、3×3のフィルタの間隔を1、2、3と空けて、重みは9個のまま3×3、5×5、7×7の範囲を見る（第11回のDilated畳み込み）。ASPPは間隔の違うAtrous畳み込みを並べて、大小の範囲を同時に見る。下の帯：この緑は芝生か水面か、周りの文脈を見るとまちがいが減る。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="556" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">PSPNet と DeepLab：広い範囲の「文脈」を見る工夫</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">PSPNet（2016〜17）</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ピラミッドプーリング</text>
+  <rect x="60" y="150" width="70" height="70" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="95" y="240" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">特徴マップ</text>
+  <line x1="132" y1="185" x2="182" y2="164" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="190" y="142" width="42.0" height="42.0" fill="#FFF5E0" stroke="#4F5BD5" stroke-width="1.2"/>
+  <text x="250" y="169" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="start">1×1</text>
+  <line x1="292" y1="164" x2="330" y2="260" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="132" y1="185" x2="182" y2="216" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="190" y="194" width="42.0" height="42.0" fill="#FFF5E0" stroke="#4F5BD5" stroke-width="1.2"/>
+  <line x1="211.0" y1="194" x2="211.0" y2="236.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="190" y1="215.0" x2="232.0" y2="215.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="250" y="221" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="start">2×2</text>
+  <line x1="292" y1="216" x2="330" y2="260" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="132" y1="185" x2="182" y2="268" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="190" y="246" width="42.0" height="42.0" fill="#FFF5E0" stroke="#4F5BD5" stroke-width="1.2"/>
+  <line x1="204.0" y1="246" x2="204.0" y2="288.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="218.0" y1="246" x2="218.0" y2="288.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="190" y1="260.0" x2="232.0" y2="260.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="190" y1="274.0" x2="232.0" y2="274.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="250" y="273" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="start">3×3</text>
+  <line x1="292" y1="268" x2="330" y2="260" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="132" y1="185" x2="182" y2="320" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="190" y="298" width="42.0" height="42.0" fill="#FFF5E0" stroke="#4F5BD5" stroke-width="1.2"/>
+  <line x1="197.0" y1="298" x2="197.0" y2="340.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="204.0" y1="298" x2="204.0" y2="340.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="211.0" y1="298" x2="211.0" y2="340.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="218.0" y1="298" x2="218.0" y2="340.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="225.0" y1="298" x2="225.0" y2="340.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="190" y1="305.0" x2="232.0" y2="305.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="190" y1="312.0" x2="232.0" y2="312.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="190" y1="319.0" x2="232.0" y2="319.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="190" y1="326.0" x2="232.0" y2="326.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="190" y1="333.0" x2="232.0" y2="333.0" stroke="#4F5BD5" stroke-width="1.2" stroke-linecap="round"/>
+  <text x="250" y="325" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="start">6×6</text>
+  <line x1="292" y1="320" x2="330" y2="260" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="334" y="232" width="40" height="56" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="354" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">連結</text>
+  <rect x="46" y="362" width="328" height="94" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210" y="388" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">画像全体〜細部を4段階でまとめる</text>
+  <text x="210" y="412" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">1×1 ＝ 画像全体の雰囲気</text>
+  <text x="210" y="434" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">6×6 ＝ もっと細かい場所ごと</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">DeepLab（2014〜18）</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">Atrous 畳み込みと ASPP</text>
+  <rect x="428" y="140" width="84" height="84" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1"/>
+  <line x1="440" y1="140" x2="440" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="452" y1="140" x2="452" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="464" y1="140" x2="464" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="476" y1="140" x2="476" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="488" y1="140" x2="488" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="500" y1="140" x2="500" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="428" y1="152" x2="512" y2="152" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="428" y1="164" x2="512" y2="164" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="428" y1="176" x2="512" y2="176" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="428" y1="188" x2="512" y2="188" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="428" y1="200" x2="512" y2="200" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="428" y1="212" x2="512" y2="212" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <rect x="452" y="164" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="452" y="176" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="452" y="188" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="464" y="164" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="464" y="176" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="464" y="188" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="476" y="164" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="476" y="176" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="476" y="188" width="12" height="12" rx="0" fill="#12A594"/>
+  <text x="470" y="248" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">間隔 1</text>
+  <text x="470" y="268" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3×3 の範囲</text>
+  <rect x="540" y="140" width="84" height="84" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1"/>
+  <line x1="552" y1="140" x2="552" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="564" y1="140" x2="564" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="576" y1="140" x2="576" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="588" y1="140" x2="588" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="600" y1="140" x2="600" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="612" y1="140" x2="612" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="540" y1="152" x2="624" y2="152" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="540" y1="164" x2="624" y2="164" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="540" y1="176" x2="624" y2="176" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="540" y1="188" x2="624" y2="188" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="540" y1="200" x2="624" y2="200" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="540" y1="212" x2="624" y2="212" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <rect x="552" y="152" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="552" y="176" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="552" y="200" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="576" y="152" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="576" y="176" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="576" y="200" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="600" y="152" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="600" y="176" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="600" y="200" width="12" height="12" rx="0" fill="#12A594"/>
+  <text x="582" y="248" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">間隔 2</text>
+  <text x="582" y="268" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5×5 の範囲</text>
+  <rect x="652" y="140" width="84" height="84" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1"/>
+  <line x1="664" y1="140" x2="664" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="676" y1="140" x2="676" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="688" y1="140" x2="688" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="700" y1="140" x2="700" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="712" y1="140" x2="712" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="724" y1="140" x2="724" y2="224" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="652" y1="152" x2="736" y2="152" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="652" y1="164" x2="736" y2="164" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="652" y1="176" x2="736" y2="176" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="652" y1="188" x2="736" y2="188" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="652" y1="200" x2="736" y2="200" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="652" y1="212" x2="736" y2="212" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <rect x="652" y="140" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="652" y="176" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="652" y="212" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="688" y="140" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="688" y="176" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="688" y="212" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="724" y="140" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="724" y="176" width="12" height="12" rx="0" fill="#12A594"/>
+  <rect x="724" y="212" width="12" height="12" rx="0" fill="#12A594"/>
+  <text x="694" y="248" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">間隔 3</text>
+  <text x="694" y="268" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">7×7 の範囲</text>
+  <rect x="426" y="290" width="328" height="60" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="590" y="314" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">ASPP：間隔の違う Atrous 畳み込みを</text>
+  <text x="590" y="336" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">並べて、大小の範囲を同時に見る</text>
+  <rect x="426" y="362" width="328" height="94" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590" y="388" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">重みは 3×3 ＝ 9 個のまま</text>
+  <text x="590" y="412" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">すき間を空けて広い範囲を見る</text>
+  <text x="590" y="434" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">（Dilated 畳み込み、第11回）</text>
+  <rect x="30" y="486" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="516.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">「この緑は芝生？ 水面？」…周りの文脈を見ると、まちがいが減る</text>
+
+</svg>

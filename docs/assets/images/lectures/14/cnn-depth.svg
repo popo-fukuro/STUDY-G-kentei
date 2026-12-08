@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ILSVRCの上位モデルの深さの推移</title>
+  <desc id="d">ILSVRCの上位モデルの層の数を比べた横棒グラフ。2012年AlexNetは8層（優勝、top-5誤り率15.3%）、2014年VGGは最大19層（2位、7.3%）、2014年GoogLeNetは22層（優勝、6.7%）、2015年ResNetは152層（優勝、3.57%）。下の帯：深くするほど精度は上がるが、ただ積むだけでは学習できない。VGGは3×3だけ、GoogLeNetは1×1で節約、ResNetはスキップ結合で近道を作った。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">ILSVRCの上位モデルは、年ごとにどんどん深くなった</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="60" y="108" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">層の数（畳み込み層・全結合層など、重みを持つ層）</text>
+  <text x="60" y="148" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">2012 AlexNet</text>
+  <text x="60" y="170" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">優勝・誤り率 15.3%</text>
+  <rect x="250" y="136" width="21.052631578947366" height="34" rx="8" fill="#4F5BD5"/>
+  <text x="283.05263157894734" y="159" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">8層</text>
+  <text x="60" y="212" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">2014 VGG</text>
+  <text x="60" y="234" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2位・誤り率 7.3%</text>
+  <rect x="250" y="200" width="50.0" height="34" rx="8" fill="#4F5BD5"/>
+  <text x="312.0" y="223" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">19層（VGG-19）</text>
+  <text x="60" y="276" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">2014 GoogLeNet</text>
+  <text x="60" y="298" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">優勝・誤り率 6.7%</text>
+  <rect x="250" y="264" width="57.89473684210527" height="34" rx="8" fill="#4F5BD5"/>
+  <text x="319.89473684210526" y="287" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">22層</text>
+  <text x="60" y="340" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">2015 ResNet</text>
+  <text x="60" y="362" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">優勝・誤り率 3.57%</text>
+  <rect x="250" y="328" width="400.0" height="34" rx="8" fill="#12A594"/>
+  <text x="662.0" y="351" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">152層</text>
+  <text x="400" y="392" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">誤り率は ILSVRC の top-5 誤り率（上位5つの候補に正解がない割合）</text>
+  <rect x="30" y="416" width="740" height="64" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="443.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">深くするほど精度は上がるが、ただ積むだけでは学習できない</text>
+  <text x="400.0" y="465.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">VGG：3×3 だけ／GoogLeNet：1×1 で節約／ResNet：スキップ結合で近道</text>
+
+</svg>

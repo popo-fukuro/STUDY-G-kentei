@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 576" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">IoUとNMS</title>
+  <desc id="d">左：IoU（重なりの割合）。正解の枠（4×4＝16）と、1マス右にずれた予測の枠（4×4＝16）が、3×4＝12だけ重なっている。IoUは重なりを2つを合わせた面積で割ったもので、合わせた面積は16＋16−12＝20なので、IoU＝12÷20＝0.6。右：NMS（非最大値抑制）。整理する前は1匹の犬に確信度0.9、0.75、0.6の枠が重なっている。①いちばん自信のある0.9の枠を残し、②それとIoUが大きい枠を消し、③残った枠でくり返すと、物体の数だけ枠が残る。下の帯：物体検出の精度はIoUをもとにmAP（平均適合率の平均）で比べる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="576" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">物体検出の採点：IoU と、重なった枠の整理（NMS）</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="420" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">IoU（重なりの割合）</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">正解の枠と予測の枠がどれだけ重なるか</text>
+  <rect x="70" y="150" width="240" height="160" fill="none" stroke="#E3E6EF" stroke-width="1"/>
+  <line x1="110" y1="150" x2="110" y2="310" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="150" y1="150" x2="150" y2="310" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="190" y1="150" x2="190" y2="310" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="230" y1="150" x2="230" y2="310" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="270" y1="150" x2="270" y2="310" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="190" x2="310" y2="190" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="230" x2="310" y2="230" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <line x1="70" y1="270" x2="310" y2="270" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <rect x="70" y="150" width="160" height="160" rx="0" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <rect x="110" y="150" width="160" height="160" rx="0" fill="#F2645A" stroke="#F2645A" stroke-width="3" opacity="0.25"/>
+  <rect x="110" y="150" width="160" height="160" rx="0" fill="none" stroke="#F2645A" stroke-width="3"/>
+  <text x="90" y="334" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">正解</text>
+  <text x="260" y="334" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">予測</text>
+  <text x="170.0" y="235" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">重なり</text>
+  <rect x="46" y="360" width="328" height="116" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="210" y="386" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">IoU ＝ 重なり ÷ 2つを合わせた面積</text>
+  <text x="210" y="412" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">重なり 3×4 ＝ 12</text>
+  <text x="210" y="434" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">合わせた面積 16 ＋ 16 − 12 ＝ 20</text>
+  <text x="210" y="458" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">IoU ＝ 12 ÷ 20 ＝ 0.6</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="420" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">NMS（非最大値抑制）</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">同じ物体への枠を1つにしぼる</text>
+  <rect x="430" y="150" width="150" height="120" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <g transform="translate(505 216) scale(0.75)" fill="#E3E6EF" stroke="#6B7280" stroke-width="2.67" stroke-linejoin="round">
+    <path d="M44 -2 Q62 -10 60 -26" fill="none" stroke-linecap="round"/>
+    <rect x="-32" y="18" width="9" height="26" rx="4"/>
+    <rect x="-14" y="18" width="9" height="26" rx="4"/>
+    <rect x="10" y="18" width="9" height="26" rx="4"/>
+    <rect x="28" y="18" width="9" height="26" rx="4"/>
+    <ellipse cx="0" cy="8" rx="46" ry="22"/>
+    <circle cx="-42" cy="-18" r="20"/>
+    <ellipse cx="-62" cy="-12" rx="10" ry="7"/>
+    <ellipse cx="-34" cy="-30" rx="7" ry="14" transform="rotate(20 -34 -30)"/>
+  </g>
+  <text x="505" y="296" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">整理する前</text>
+  <rect x="600" y="150" width="150" height="120" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <g transform="translate(675 216) scale(0.75)" fill="#E3E6EF" stroke="#6B7280" stroke-width="2.67" stroke-linejoin="round">
+    <path d="M44 -2 Q62 -10 60 -26" fill="none" stroke-linecap="round"/>
+    <rect x="-32" y="18" width="9" height="26" rx="4"/>
+    <rect x="-14" y="18" width="9" height="26" rx="4"/>
+    <rect x="10" y="18" width="9" height="26" rx="4"/>
+    <rect x="28" y="18" width="9" height="26" rx="4"/>
+    <ellipse cx="0" cy="8" rx="46" ry="22"/>
+    <circle cx="-42" cy="-18" r="20"/>
+    <ellipse cx="-62" cy="-12" rx="10" ry="7"/>
+    <ellipse cx="-34" cy="-30" rx="7" ry="14" transform="rotate(20 -34 -30)"/>
+  </g>
+  <text x="675" y="296" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">整理した後</text>
+  <rect x="440" y="160" width="128" height="92" rx="2" fill="none" stroke="#F2645A" stroke-width="2"/>
+  <rect x="450" y="172" width="118" height="88" rx="2" fill="none" stroke="#F2645A" stroke-width="2"/>
+  <rect x="434" y="168" width="112" height="76" rx="2" fill="none" stroke="#F2645A" stroke-width="2"/>
+  <rect x="610" y="160" width="128" height="92" rx="2" fill="none" stroke="#F2645A" stroke-width="3"/>
+  <rect x="610" y="140" width="50" height="22" rx="4" fill="#F2645A"/>
+  <text x="635" y="156" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">0.9</text>
+  <line x1="584" y1="210" x2="596" y2="210" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="426" y="316" width="328" height="160" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="442" y="348" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">① いちばん自信のある枠（0.9）を残す</text>
+  <text x="442" y="376" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">② それと IoU が大きい枠を消す</text>
+  <text x="442" y="404" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">③ 残った枠で ①② をくり返す</text>
+  <text x="590" y="450" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">物体の数だけ枠が残る</text>
+  <rect x="30" y="506" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="536.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">物体検出の精度は、IoU をもとに mAP（平均適合率の平均）で比べる</text>
+
+</svg>
