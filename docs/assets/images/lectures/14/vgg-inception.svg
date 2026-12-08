@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 490" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">VGGとGoogLeNetの工夫</title>
+  <desc id="d">左：VGG（2014年）。3×3の畳み込みだけを重ねる。1層目で5×5の範囲を3×3のフィルタでずらしながら見ると3×3の出力になり、2層目でもう一度3×3をかけると1つの値になる。3×3を2回重ねると5×5と同じ範囲を見られ、重みは1チャンネルあたり18個で、5×5の25個より少ない。右：GoogLeNet（2014年）のInceptionモジュール。前の層の出力を、1×1、1×1→3×3、1×1→5×5、3×3最大値プーリング→1×1の4つの道に並べて通し、最後にチャンネル方向に連結する。大きさの違うフィルタを並べて使い、1×1の畳み込みで事前にチャンネルを減らして計算を節約する。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="490" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">VGGは「小さく重ねる」、GoogLeNetは「並べて選ばせる」</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">VGG（2014）</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">3×3 の畳み込みだけを重ねる</text>
+  <rect x="104" y="132" width="110" height="110" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="1.5"/>
+  <line x1="126" y1="132" x2="126" y2="242" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="148" y1="132" x2="148" y2="242" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="170" y1="132" x2="170" y2="242" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="192" y1="132" x2="192" y2="242" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="104" y1="154" x2="214" y2="154" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="104" y1="176" x2="214" y2="176" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="104" y1="198" x2="214" y2="198" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="104" y1="220" x2="214" y2="220" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="126" y="154" width="66" height="66" rx="0" fill="none" stroke="#F2645A" stroke-width="3"/>
+  <line x1="159.0" y1="248" x2="159.0" y2="280" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="126" y="286" width="66" height="66" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="1.5"/>
+  <line x1="148" y1="286" x2="148" y2="352" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="170" y1="286" x2="170" y2="352" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="126" y1="308" x2="192" y2="308" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="126" y1="330" x2="192" y2="330" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <rect x="148" y="308" width="22" height="22" rx="0" fill="#F2645A"/>
+  <text x="324" y="181.0" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">1層目</text>
+  <text x="324" y="201.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">3×3 を</text>
+  <text x="324" y="219.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">ずらして</text>
+  <text x="324" y="313.0" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">2層目</text>
+  <text x="324" y="333.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">3×3 を</text>
+  <text x="324" y="351.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">もう一度</text>
+  <rect x="46" y="396" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210" y="420" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">3×3 を2回 ＝ 5×5 と同じ範囲を見る</text>
+  <text x="210" y="442" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">重みは 18 個 ＜ 25 個（1チャンネル分）</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">GoogLeNet（2014）</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">Inception モジュールを積み重ねる</text>
+  <rect x="510" y="140" width="160" height="40" rx="10" fill="#F7F8FC" stroke="#6B7280" stroke-width="2"/>
+  <text x="590" y="166" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">前の層</text>
+  <line x1="590" y1="182" x2="465" y2="214" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="428" y="218" width="74" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="465" y="244" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1×1</text>
+  <line x1="465" y1="260" x2="465" y2="352" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="590" y1="182" x2="549" y2="214" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="512" y="218" width="74" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="549" y="244" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1×1</text>
+  <line x1="549" y1="260" x2="549" y2="282" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="512" y="286" width="74" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="549" y="312" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">3×3</text>
+  <line x1="549" y1="328" x2="549" y2="352" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="590" y1="182" x2="633" y2="214" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="596" y="218" width="74" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="633" y="244" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1×1</text>
+  <line x1="633" y1="260" x2="633" y2="282" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="596" y="286" width="74" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="633" y="312" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">5×5</text>
+  <line x1="633" y1="328" x2="633" y2="352" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="590" y1="182" x2="717" y2="214" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="680" y="218" width="74" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="717" y="244" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">プール</text>
+  <line x1="717" y1="260" x2="717" y2="282" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="680" y="286" width="74" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="717" y="312" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1×1</text>
+  <line x1="717" y1="328" x2="717" y2="352" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="428" y="356" width="326" height="36" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="590" y="380" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">チャンネル方向に連結</text>
+  <rect x="426" y="404" width="328" height="52" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590" y="426" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">大きさの違うフィルタを並べて使う</text>
+  <text x="590" y="446" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">1×1 で事前にチャンネルを減らして節約</text>
+
+</svg>

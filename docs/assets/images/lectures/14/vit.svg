@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Vision Transformerのしくみ</title>
+  <desc id="d">Vision Transformerのしくみ。画像を16×16画素のパッチに切り、文の単語のように1列に並べる。各パッチを線形変換でベクトルにし（埋め込み）、位置の情報を加える。先頭に分類用の特別な記号CLSを加え、Transformerエンコーダ（第12回）に入れる。Self-Attentionで全部のパッチどうしの関係を一度に見る。CLSの出力をMLPヘッドに通して「犬」などのクラスを出す。大量のデータで事前学習するとCNNと同等以上の精度になるが、データが少ないとCNNが有利。近くの画素は関係が深いという前提を持たないため。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Vision Transformer：画像を「単語の列」のように扱う</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="470" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <rect x="60" y="110" width="40" height="40" rx="0" fill="#EEF0FF" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="100" y="110" width="40" height="40" rx="0" fill="#E3F7F4" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="140" y="110" width="40" height="40" rx="0" fill="#FFF5E0" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="60" y="150" width="40" height="40" rx="0" fill="#E3F7F4" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="100" y="150" width="40" height="40" rx="0" fill="#FFEDEB" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="140" y="150" width="40" height="40" rx="0" fill="#EEF0FF" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="60" y="190" width="40" height="40" rx="0" fill="#FFF5E0" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="100" y="190" width="40" height="40" rx="0" fill="#EEF0FF" stroke="#6B7280" stroke-width="1.5"/>
+  <rect x="140" y="190" width="40" height="40" rx="0" fill="#E3F7F4" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="120" y="256" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">画像を 16×16 画素の</text>
+  <text x="120" y="276" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">パッチに切る</text>
+  <line x1="190" y1="170" x2="226" y2="170" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="236" y="150" width="36" height="36" rx="4" fill="#EEF0FF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="254" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="280" y="150" width="36" height="36" rx="4" fill="#E3F7F4" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="298" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">2</text>
+  <rect x="324" y="150" width="36" height="36" rx="4" fill="#FFF5E0" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="342" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">3</text>
+  <rect x="368" y="150" width="36" height="36" rx="4" fill="#E3F7F4" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="386" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">4</text>
+  <rect x="412" y="150" width="36" height="36" rx="4" fill="#FFEDEB" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="430" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">5</text>
+  <rect x="456" y="150" width="36" height="36" rx="4" fill="#EEF0FF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="474" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">6</text>
+  <rect x="500" y="150" width="36" height="36" rx="4" fill="#FFF5E0" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="518" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">7</text>
+  <rect x="544" y="150" width="36" height="36" rx="4" fill="#EEF0FF" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="562" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">8</text>
+  <rect x="588" y="150" width="36" height="36" rx="4" fill="#E3F7F4" stroke="#6B7280" stroke-width="1.5"/>
+  <text x="606" y="174" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">9</text>
+  <text x="432" y="140" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">1列に並べる（文の単語のように）</text>
+  <text x="432" y="210" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">↓ 線形変換でベクトルに（埋め込み）＋ 位置の情報</text>
+  <rect x="236" y="228" width="52" height="40" rx="6" fill="#F5A524"/>
+  <text x="262" y="254" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">CLS</text>
+  <rect x="296" y="228" width="44" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="318" y="254" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">p1</text>
+  <rect x="346" y="228" width="44" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="368" y="254" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">p2</text>
+  <rect x="396" y="228" width="44" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="418" y="254" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">p3</text>
+  <rect x="446" y="228" width="44" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="468" y="254" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">p4</text>
+  <rect x="496" y="228" width="44" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="518" y="254" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">p5</text>
+  <rect x="546" y="228" width="44" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="568" y="254" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">p6</text>
+  <rect x="596" y="228" width="44" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="618" y="254" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">p7</text>
+  <rect x="646" y="228" width="44" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="668" y="254" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">p8</text>
+  <rect x="696" y="228" width="44" height="40" rx="6" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="718" y="254" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">p9</text>
+  <text x="262" y="292" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">分類用の</text>
+  <text x="262" y="310" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">特別な記号</text>
+  <line x1="262" y1="318" x2="262" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="318" y1="270" x2="318" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="368" y1="270" x2="368" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="418" y1="270" x2="418" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="468" y1="270" x2="468" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="518" y1="270" x2="518" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="568" y1="270" x2="568" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="618" y1="270" x2="618" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="668" y1="270" x2="668" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="718" y1="270" x2="718" y2="334" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="150" y="338" width="600" height="60" rx="10" fill="#F3EEFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="450" y="364" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">Transformer エンコーダ（第12回）</text>
+  <text x="450" y="386" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Self-Attention で、全部のパッチどうしの関係を一度に見る</text>
+  <line x1="262" y1="400" x2="262" y2="428" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="212" y="432" width="100" height="36" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="262" y="456" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">MLP ヘッド</text>
+  <line x1="314" y1="450" x2="352" y2="450" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="362" y="456" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">クラス：「犬」</text>
+  <text x="400" y="504" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">大量のデータで事前学習すると、CNN と同等以上の精度</text>
+  <text x="400" y="526" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">データが少ないと CNN が有利（「近くの画素は関係が深い」という前提を持たないため）</text>
+
+</svg>

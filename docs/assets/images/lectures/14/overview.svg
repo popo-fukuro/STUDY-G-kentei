@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 792" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第14回の地図：画像認識の4つのグループ</title>
+  <desc id="d">第14回の31語を4枚のカードで整理した図。A 画像分類のモデル（物体識別・一般物体認識）：ILSVRCの優勝・上位モデル（AlexNet→VGG・GoogLeNet→ResNet）、ResNetの発展形（Wide ResNet・DenseNet・SENet）、Transformerで画像を見るVision Transformer（2020年）。B 軽く・自動で設計する：スマホでも動く軽いMobileNet（2017年）、構造を自動で探すNAS（2016年）とMnasNet（2018年）、深さ・幅・解像度をまとめて拡大するEfficientNet（2019年）。C 物体検出：2段階で探すFast R-CNN→Faster R-CNN、1回で探すYOLO・SSD、大小の物体に強くするFPN。D 塗り分け・姿勢推定：セマンティック・インスタンス・パノプティックの3種類のセグメンテーション、画素ごとに塗るFCN・SegNet・U-Net・PSPNet・DeepLab、物体ごとのMask R-CNNと姿勢推定のOpenPose。下の帯：答えは分類（何が）→検出（どこに何が）→セグメンテーション（どの画素が何か）とだんだん細かくなる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="792" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第14回の地図：画像を「見分ける・探す・塗り分ける」</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A 画像分類のモデル</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">物体識別・一般物体認識（12語）</text>
+  <rect x="46" y="150" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="176.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ILSVRCの優勝・上位モデル</text>
+  <text x="210.0" y="196.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">AlexNet → VGG・GoogLeNet → ResNet</text>
+  <rect x="46" y="222" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="248.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ResNetの発展形</text>
+  <text x="210.0" y="268.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Wide ResNet・DenseNet・SENet</text>
+  <rect x="46" y="294" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="320.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Transformerで画像を見る</text>
+  <text x="210.0" y="340.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Vision Transformer（2020）</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B 軽く・自動で設計する</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">スマホ向けと自動探索（4語）</text>
+  <rect x="426" y="150" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="176.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">スマホでも動く軽いモデル</text>
+  <text x="590.0" y="196.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">MobileNet（2017）</text>
+  <rect x="426" y="222" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="248.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">構造を自動で探す</text>
+  <text x="590.0" y="268.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">NAS（2016）・MnasNet（2018）</text>
+  <rect x="426" y="294" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="320.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">深さ・幅・解像度をまとめて拡大</text>
+  <text x="590.0" y="340.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">EfficientNet（2019）</text>
+  <g filter="url(#shadow)"><rect x="30" y="390" width="360" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="390" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="426" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">C 物体検出</text>
+  <text x="50" y="448" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">どこに・何が（6語）</text>
+  <rect x="46" y="470" width="328" height="60" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="496.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2段階で探す（R-CNN系）</text>
+  <text x="210.0" y="516.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Fast R-CNN → Faster R-CNN</text>
+  <rect x="46" y="542" width="328" height="60" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="568.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1回で探す（1段階）</text>
+  <text x="210.0" y="588.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">YOLO・SSD</text>
+  <rect x="46" y="614" width="328" height="60" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="640.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">大小の物体に強くする</text>
+  <text x="210.0" y="660.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">FPN（特徴ピラミッド）</text>
+  <g filter="url(#shadow)"><rect x="410" y="390" width="360" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="390" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="426" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">D 塗り分け・姿勢推定</text>
+  <text x="430" y="448" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">画素ごと・関節ごと（10語）</text>
+  <rect x="426" y="470" width="328" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="496.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">3種類のセグメンテーション</text>
+  <text x="590.0" y="516.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">セマンティック・インスタンス・パノプティック</text>
+  <rect x="426" y="542" width="328" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="568.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">画素ごとに塗るモデル</text>
+  <text x="590.0" y="588.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">FCN・SegNet・U-Net・PSPNet・DeepLab</text>
+  <rect x="426" y="614" width="328" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="640.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">物体ごと・関節ごと</text>
+  <text x="590.0" y="660.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Mask R-CNN／姿勢推定の OpenPose</text>
+  <rect x="30" y="706" width="740" height="62" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="732.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">答えはだんだん細かくなる</text>
+  <text x="400.0" y="754.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">分類（何が）→ 検出（どこに何が）→ セグメンテーション（どの画素が何か）</text>
+
+</svg>

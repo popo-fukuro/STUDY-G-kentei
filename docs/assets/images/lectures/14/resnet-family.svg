@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 510" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ResNet・Wide ResNet・DenseNetの違い</title>
+  <desc id="d">ResNetとその仲間を比べた3枚のカード。ResNet（2015年、ヘーら）：入力xを2つの畳み込み層に通した結果F(x)に、近道（スキップ結合）で運んだ入力xを足してF(x)+xを出す。差分（残差）だけを学ぶ。Wide ResNet（2016年、ザゴルイコら）：畳み込み層のチャンネル数をk倍に広げ、層の数を減らす。浅く太くしたネットワークで、16層でも千層を超えるResNetより高い精度を出した。DenseNet（2016年、ファンら）：層1〜層4のそれぞれに、それより前の全部の層の出力を連結して入力する。足さずにつなげることで特徴を使い回し、パラメータを節約する。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="510" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">ResNetの「近道」から生まれた仲間たち</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="236" height="420" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="236" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="148.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">ResNet</text>
+  <text x="148.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">2015・ヘーら</text>
+  <g filter="url(#shadow)"><rect x="282" y="70" width="236" height="420" rx="16" fill="#FFFFFF"/></g>
+  <rect x="282" y="70" width="236" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="400.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">Wide ResNet</text>
+  <text x="400.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">2016・ザゴルイコら</text>
+  <g filter="url(#shadow)"><rect x="534" y="70" width="236" height="420" rx="16" fill="#FFFFFF"/></g>
+  <rect x="534" y="70" width="236" height="8" rx="4" fill="#12A594"/>
+  <text x="652.0" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">DenseNet</text>
+  <text x="652.0" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">2016・ファンら</text>
+  <rect x="85" y="150" width="100" height="34" rx="10" fill="#F7F8FC" stroke="#6B7280" stroke-width="2"/>
+  <text x="135" y="172" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力 x</text>
+  <line x1="135" y1="186" x2="135" y2="202" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="85" y="206" width="100" height="34" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="135" y="228" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">畳み込み</text>
+  <line x1="135" y1="242" x2="135" y2="258" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="85" y="262" width="100" height="34" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="135" y="284" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">畳み込み</text>
+  <line x1="135" y1="298" x2="135" y2="318" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <circle cx="135" cy="334" r="14" fill="#FFFFFF" stroke="#F5A524" stroke-width="3"/>
+  <text x="135" y="340" font-size="18" font-weight="800" fill="#F5A524" text-anchor="middle">+</text>
+  <path d="M185 167 H217 V334 H153" fill="none" stroke="#F5A524" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <text x="227" y="260" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle" transform="rotate(90 227 260)">近道</text>
+  <line x1="135" y1="350" x2="135" y2="372" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="135" y="392" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">F(x) + x</text>
+  <rect x="44" y="412" width="208" height="62" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="148" y="438" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力をそのまま足す</text>
+  <text x="148" y="460" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">差分（残差）だけ学ぶ</text>
+  <rect x="350" y="150" width="80" height="34" rx="10" fill="#F7F8FC" stroke="#6B7280" stroke-width="2"/>
+  <text x="390" y="172" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力 x</text>
+  <line x1="390" y1="186" x2="390" y2="214" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="310" y="218" width="160" height="50" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="390" y="240" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">畳み込み</text>
+  <text x="390" y="259" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">チャンネル×k</text>
+  <line x1="390" y1="270" x2="390" y2="318" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <circle cx="390" cy="334" r="14" fill="#FFFFFF" stroke="#F5A524" stroke-width="3"/>
+  <text x="390" y="340" font-size="18" font-weight="800" fill="#F5A524" text-anchor="middle">+</text>
+  <path d="M430 167 H488 V334 H408" fill="none" stroke="#F5A524" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <line x1="390" y1="350" x2="390" y2="372" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="390" y="392" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">浅く・太く</text>
+  <rect x="296" y="412" width="208" height="62" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="438" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">層を減らし幅を広げる</text>
+  <text x="400" y="460" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">16層でも千層超えに勝つ</text>
+  <rect x="580" y="141" width="88" height="34" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="624" y="163" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">層1</text>
+  <rect x="580" y="197" width="88" height="34" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="624" y="219" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">層2</text>
+  <rect x="580" y="253" width="88" height="34" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="624" y="275" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">層3</text>
+  <rect x="580" y="309" width="88" height="34" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="624" y="331" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">層4</text>
+  <line x1="624" y1="176" x2="624" y2="194" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="624" y1="232" x2="624" y2="250" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="624" y1="288" x2="624" y2="306" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <path d="M668 158 C748 158 748 270 672 270" fill="none" stroke="#F5A524" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <path d="M668 158 C770 158 770 326 672 326" fill="none" stroke="#F5A524" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <path d="M668 214 C748 214 748 326 672 326" fill="none" stroke="#F5A524" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <text x="624" y="392" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">前の全部を連結</text>
+  <rect x="548" y="412" width="208" height="62" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="652" y="438" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">足さずに「つなげる」</text>
+  <text x="652" y="460" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">特徴を使い回して節約</text>
+
+</svg>

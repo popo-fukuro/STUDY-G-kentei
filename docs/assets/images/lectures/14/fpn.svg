@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 548" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">FPN（特徴ピラミッドネットワーク）</title>
+  <desc id="d">FPN（特徴ピラミッドネットワーク）のしくみ。左はふつうのCNNで、入力に近い下の層から上の層へ進むほど特徴マップは小さくなり、意味が強くなる。右では、いちばん上の層を拡大しながら下へ配り、左の同じ大きさの層から横のつながりで足し合わせる。こうしてどの段も細かくて意味も強い特徴マップになり、それぞれの段で物体を予測する。下の帯：下の段で小さな物体、上の段で大きな物体を見つける（2017年、リンら）。Faster R-CNNやMask R-CNNと組み合わせて使われる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="548" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">FPN：上の層の「意味」を下の層へ配る</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <rect x="105.0" y="330" width="130" height="44" rx="4" fill="#E3E6EF" stroke="#6B7280" stroke-width="2"/>
+  <rect x="121.0" y="248" width="98" height="36" rx="4" fill="#E3E6EF" stroke="#6B7280" stroke-width="2"/>
+  <rect x="135.0" y="178" width="70" height="36" rx="4" fill="#E3E6EF" stroke="#6B7280" stroke-width="2"/>
+  <rect x="147.0" y="120" width="46" height="36" rx="4" fill="#E3E6EF" stroke="#6B7280" stroke-width="2"/>
+  <line x1="170" y1="328" x2="170" y2="288" stroke="#9AA2CC" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="170" y1="246" x2="170" y2="218" stroke="#9AA2CC" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="170" y1="176" x2="170" y2="158" stroke="#9AA2CC" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="170" y="110" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">下から上へ</text>
+  <text x="170" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ふつうの CNN（入力に近い層が下）</text>
+  <text x="170" y="414" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">上ほど小さく、意味が強い</text>
+  <rect x="405.0" y="330" width="130" height="44" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <line x1="239.0" y1="348" x2="399.0" y2="348" stroke="#F5A524" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="539.0" y1="348" x2="600" y2="348" stroke="#9AA2CC" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="606" y="332" width="140" height="32" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="676" y="353" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">予測</text>
+  <rect x="421.0" y="248" width="98" height="36" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <line x1="223.0" y1="266" x2="415.0" y2="266" stroke="#F5A524" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="523.0" y1="266" x2="600" y2="266" stroke="#9AA2CC" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="606" y="250" width="140" height="32" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="676" y="271" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">予測</text>
+  <rect x="435.0" y="178" width="70" height="36" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <line x1="209.0" y1="196" x2="429.0" y2="196" stroke="#F5A524" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="509.0" y1="196" x2="600" y2="196" stroke="#9AA2CC" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="606" y="180" width="140" height="32" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="676" y="201" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">予測</text>
+  <rect x="447.0" y="120" width="46" height="36" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <line x1="197.0" y1="138" x2="441.0" y2="138" stroke="#F5A524" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="497.0" y1="138" x2="600" y2="138" stroke="#9AA2CC" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="606" y="122" width="140" height="32" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="676" y="143" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">予測</text>
+  <line x1="470" y1="160" x2="470" y2="174" stroke="#4F5BD5" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="470" y1="218" x2="470" y2="244" stroke="#4F5BD5" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="470" y1="288" x2="470" y2="326" stroke="#4F5BD5" stroke-width="2.5" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="470" y="110" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">上から下へ</text>
+  <text x="470" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">上の層を拡大して下へ足す</text>
+  <text x="470" y="414" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">どの段も「細かくて意味も強い」</text>
+  <text x="320" y="125" font-size="14" font-weight="800" fill="#F5A524" text-anchor="middle">横のつながり</text>
+  <text x="676" y="110" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">各段で検出</text>
+  <rect x="30" y="466" width="740" height="62" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="492.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">下の段で小さな物体、上の段で大きな物体を見つける（2017・リンら）</text>
+  <text x="400.0" y="514.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Faster R-CNN や Mask R-CNN と組み合わせて使われる</text>
+
+</svg>

@@ -135,8 +135,8 @@ lectures:
     items: [T26]
     minutes: 120
     focus: モデルの系譜と年代、2段階/1段階の物体検出、3種類のセグメンテーション
-    status: planned
-    page: null
+    status: published
+    page: lectures/14-image-recognition.md
   - number: 15
     part: P5
     title: 自然言語処理と大規模言語モデル

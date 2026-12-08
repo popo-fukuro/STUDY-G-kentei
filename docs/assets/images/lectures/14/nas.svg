@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 562" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">NASとMnasNetのしくみ</title>
+  <desc id="d">NAS（ニューラルアーキテクチャ探索）のしくみ。①RNNのコントローラが、層の数やフィルタの大きさなどのネットワークの構造を提案する。②その構造の子ネットワークを学習して評価し、検証データの正解率を報酬として返す。③強化学習でコントローラを更新する。これを何千回もくり返してよい構造を見つけるので、計算がとても重い。下の2枚のカード：NAS（2016年、Googleのゾフとリー）は報酬が検証データの正解率で、CIFAR-10で人が設計したモデルに並んだ。MnasNet（2018年、Googleのタンら）は報酬が正解率とスマホでの速さで、実機で測った時間を使う。下の帯：MnasNetの探索で作ったB0を拡大したのがEfficientNet（2019年）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="562" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">NAS：ネットワークの設計そのものを、AIに探させる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <rect x="60" y="140" width="200" height="80" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="160" y="172" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">コントローラ</text>
+  <text x="160" y="196" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（RNN）</text>
+  <rect x="540" y="140" width="200" height="80" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="640" y="172" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">子ネットワーク</text>
+  <text x="640" y="196" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">を学習して評価</text>
+  <line x1="264" y1="160" x2="534" y2="160" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="400" y="132" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">① 構造を提案する</text>
+  <text x="400" y="152" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">層の数・フィルタの大きさ…</text>
+  <line x1="536" y1="200" x2="266" y2="200" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="400" y="226" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">② 正解率を「報酬」として返す</text>
+  <text x="400" y="248" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">③ 強化学習でコントローラを更新</text>
+  <text x="400" y="296" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">①〜③ を何千回もくり返し、よい構造を見つける（とても計算が重い）</text>
+  <g filter="url(#shadow)"><rect x="30" y="336" width="360" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="336" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="372" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">NAS（2016）</text>
+  <text x="50" y="394" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ゾフとリー（Google）</text>
+  <text x="50" y="428" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・報酬：検証データの正解率</text>
+  <text x="50" y="452" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・CIFAR-10 で人の設計に並ぶ</text>
+  <g filter="url(#shadow)"><rect x="410" y="336" width="360" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="336" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="372" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">MnasNet（2018）</text>
+  <text x="430" y="394" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">タンら（Google）</text>
+  <text x="430" y="428" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・報酬：正解率＋スマホでの速さ</text>
+  <text x="430" y="452" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・実機で測った時間を使う</text>
+  <rect x="30" y="492" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="522.0" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">MnasNet の探索で作った B0 を拡大したのが EfficientNet（2019）</text>
+
+</svg>
