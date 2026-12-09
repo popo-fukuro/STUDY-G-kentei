@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">形態素解析と構文解析</title>
+  <desc id="d">上：形態素解析。「私は赤い本を買った」を、意味を持つ最小の単位（形態素）に分けて品詞をつける。私（名詞）、は（助詞）、赤い（形容詞）、本（名詞）、を（助詞）、買っ（動詞）、た（助動詞）。下：構文解析（係り受け解析）。文節に区切ると「私は」「赤い」「本を」「買った」。「赤い」は「本を」にかかり、「私は」と「本を」は「買った」にかかる。下の帯：日本語は単語の間に空白がないので、まず形態素解析で区切る（分かち書き）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="580" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">形態素解析と構文解析：文の「部品」と「つながり」</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">① 形態素解析：最小の単位に分けて、品詞をつける</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">例文「私は赤い本を買った」</text>
+  <rect x="54.0" y="160" width="92" height="70" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="100.0" y="191.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">私</text>
+  <text x="100.0" y="211.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">名詞</text>
+  <rect x="154.0" y="160" width="92" height="70" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="200.0" y="191.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">は</text>
+  <text x="200.0" y="211.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">助詞</text>
+  <rect x="254.0" y="160" width="92" height="70" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="300.0" y="191.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">赤い</text>
+  <text x="300.0" y="211.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">形容詞</text>
+  <rect x="354.0" y="160" width="92" height="70" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="191.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">本</text>
+  <text x="400.0" y="211.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">名詞</text>
+  <rect x="454.0" y="160" width="92" height="70" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="500.0" y="191.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">を</text>
+  <text x="500.0" y="211.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">助詞</text>
+  <rect x="554.0" y="160" width="92" height="70" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="600.0" y="191.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">買っ</text>
+  <text x="600.0" y="211.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">動詞</text>
+  <rect x="654.0" y="160" width="92" height="70" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="700.0" y="191.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">た</text>
+  <text x="700.0" y="211.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">助動詞</text>
+  <g filter="url(#shadow)"><rect x="30" y="290" width="740" height="210" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="290" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="326" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">② 構文解析：どの語がどの語にかかるか</text>
+  <text x="50" y="348" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">係り受け解析（文節どうしの関係）</text>
+  <rect x="60.0" y="430" width="140" height="50" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="130.0" y="461.3" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">私は</text>
+  <rect x="240.0" y="430" width="140" height="50" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="310.0" y="461.3" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">赤い</text>
+  <rect x="420.0" y="430" width="140" height="50" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="490.0" y="461.3" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">本を</text>
+  <rect x="600.0" y="430" width="140" height="50" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="670.0" y="461.3" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">買った</text>
+  <path d="M310.0 428 C310.0 392 466.0 392 466.0 428" fill="none" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <path d="M514.0 428 C514.0 392 646.0 392 646.0 428" fill="none" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <path d="M130.0 428 C130.0 346 694.0 346 694.0 428" fill="none" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="30" y="516" width="740" height="48" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="545.25" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">日本語は単語の間に空白がない → まず形態素解析で区切る（分かち書き）</text>
+</svg>

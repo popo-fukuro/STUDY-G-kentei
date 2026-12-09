@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">BERTの事前学習とファインチューニング</title>
+  <desc id="d">上左：事前学習の課題1、Masked LM（マスク言語モデル）。「私は[MASK]を飲む」の[MASK]を、前後の両方の語から「コーヒー」と当てる。入力の単語の15%を選んで隠す。上右：事前学習の課題2、次文予測（NSP）。文A「雨が降ってきた」のあとに文B「傘をさした」が続くなら「続き」、「パンダは竹を食べる」なら「続きでない」と判定する。下：ファインチューニング。事前学習済みのBERTに出力層を足し、少量のデータで全体を調整して、文の分類（感情分析）、2文の関係（含意）、質問応答（答えの範囲を抜き出す）、単語ごとのタグ（固有表現）に使う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">BERT：2つの課題で事前学習し、追加学習でいろいろなタスクへ</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">① Masked LM</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">隠した単語を、前後の両方から当てる</text>
+  <rect x="50" y="150" width="44" height="40" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="72.0" y="175.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">私</text>
+  <rect x="102" y="150" width="44" height="40" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="124.0" y="175.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">は</text>
+  <rect x="154" y="150" width="90" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="199.0" y="174.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">[MASK]</text>
+  <rect x="252" y="150" width="44" height="40" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="274.0" y="175.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">を</text>
+  <rect x="304" y="150" width="60" height="40" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="334.0" y="175.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">飲む</text>
+  <rect x="50" y="214" width="320" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="239.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">BERT（Transformer のエンコーダ）</text>
+  <line x1="199.0" y1="258" x2="199.0" y2="280" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="139.0" y="284" width="120" height="38" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="199.0" y="308.6" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">コーヒー</text>
+  <text x="268" y="308" font-size="13" font-weight="700" fill="#6B7280" text-anchor="start">単語の15%を隠す</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">② 次文予測（NSP）</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2つの文がつながっているか</text>
+  <rect x="426" y="140" width="328" height="40" rx="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="590.0" y="165.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">文A：雨が降ってきた</text>
+  <rect x="426" y="196" width="220" height="40" rx="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="536.0" y="221.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">文B：傘をさした</text>
+  <rect x="656" y="196" width="98" height="40" rx="10" fill="#12A594"/>
+  <text x="705" y="222" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">続き</text>
+  <rect x="426" y="252" width="220" height="40" rx="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="2"/>
+  <text x="536.0" y="276.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">文B：パンダは竹を食べる</text>
+  <rect x="656" y="252" width="98" height="40" rx="10" fill="#F2645A"/>
+  <text x="705" y="278" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">続きでない</text>
+  <text x="590" y="320" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">（のちの研究で効果は小さいとされた）</text>
+  <g filter="url(#shadow)"><rect x="30" y="360" width="740" height="236" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="360" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="396" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">③ ファインチューニング</text>
+  <text x="50" y="418" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">出力層を足し、タスクのデータで全体を少し調整する</text>
+  <rect x="50" y="466" width="150" height="70" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="125.0" y="497.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">事前学習済み</text>
+  <text x="125.0" y="517.0" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle">BERT</text>
+  <line x1="204" y1="501" x2="226" y2="501" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="232" y="474" width="116" height="54" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="290.0" y="497.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力層を</text>
+  <text x="290.0" y="517.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">足す</text>
+  <line x1="352" y1="501" x2="374" y2="501" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="382" y="436" width="180" height="58" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="472.0" y="461.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">文の分類</text>
+  <text x="472.0" y="481.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">感情分析など</text>
+  <rect x="572" y="436" width="180" height="58" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="662.0" y="461.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2文の関係</text>
+  <text x="662.0" y="481.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">含意・言いかえ</text>
+  <rect x="382" y="508" width="180" height="58" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="472.0" y="533.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">質問応答</text>
+  <text x="472.0" y="553.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">答えの範囲を抜き出す</text>
+  <rect x="572" y="508" width="180" height="58" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="662.0" y="533.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">単語ごとのタグ</text>
+  <text x="662.0" y="553.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">固有表現の抽出</text>
+</svg>

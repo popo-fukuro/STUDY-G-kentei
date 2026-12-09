@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ELMo・GPT・BERTの文脈の読み方</title>
+  <desc id="d">3つのモデルが文脈をどう読むかを比べた図。左：ELMo。左から右へ読むLSTMと、右から左へ読むLSTMを別々に学習し、結果をつなぐ。2018年、アレン人工知能研究所など。中：GPT。左から右へ、それまでの語だけを見て次の語を予測する（Transformerのデコーダ）。2018年、OpenAI。右：BERT。隠した語を、左右の語を同時に見て予測する（Transformerのエンコーダ）。2018年、Google。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">文脈の読み方：ELMo・GPT・BERT（どれも2018年）</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="232" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="232" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ELMo</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2方向を別々に読んでつなぐ</text>
+  <rect x="48" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="70.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w1</text>
+  <rect x="98" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="120.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w2</text>
+  <rect x="148" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="170.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w3</text>
+  <rect x="198" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="220.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w4</text>
+  <line x1="70" y1="298" x2="70" y2="190" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round"/>
+  <line x1="120" y1="298" x2="120" y2="190" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round"/>
+  <line x1="170" y1="298" x2="170" y2="190" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round"/>
+  <line x1="220" y1="298" x2="220" y2="190" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="70" cy="178" r="12" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <circle cx="70" cy="246" r="12" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <circle cx="120" cy="178" r="12" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <circle cx="120" cy="246" r="12" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <circle cx="170" cy="178" r="12" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <circle cx="170" cy="246" r="12" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <circle cx="220" cy="178" r="12" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <circle cx="220" cy="246" r="12" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <line x1="84" y1="178" x2="106" y2="178" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="106" y1="246" x2="84" y2="246" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="134" y1="178" x2="156" y2="178" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="156" y1="246" x2="134" y2="246" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="184" y1="178" x2="206" y2="178" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="206" y1="246" x2="184" y2="246" stroke="#2E9BEA" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="146" y="156" font-size="13" font-weight="700" fill="#6B7280" text-anchor="middle">前向き（左→右）</text>
+  <rect x="70" y="210" width="152" height="20" rx="6" fill="#FFFFFF"/>
+  <text x="146" y="224" font-size="13" font-weight="700" fill="#6B7280" text-anchor="middle">後ろ向き（右→左）</text>
+  <text x="146" y="372" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">双方向 LSTM</text>
+  <text x="146" y="400" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">次の語・前の語を予測</text>
+  <text x="146" y="444" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">アレン人工知能研究所など</text>
+  <g filter="url(#shadow)"><rect x="284" y="70" width="232" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="284" y="70" width="232" height="8" rx="4" fill="#F2645A"/>
+  <text x="304" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">GPT</text>
+  <text x="304" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">左から右へ（前だけ見る）</text>
+  <rect x="302" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="324.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w1</text>
+  <rect x="352" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="374.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w2</text>
+  <rect x="402" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="424.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w3</text>
+  <rect x="452" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="474.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w4</text>
+  <line x1="324" y1="298" x2="324" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="324" y1="298" x2="374" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="374" y1="298" x2="374" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="324" y1="298" x2="424" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="374" y1="298" x2="424" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="424" y1="298" x2="424" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="324" y1="298" x2="474" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="374" y1="298" x2="474" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="424" y1="298" x2="474" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="474" y1="298" x2="474" y2="204" stroke="#F2645A" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="324" cy="190" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="374" cy="190" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="424" cy="190" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="474" cy="190" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="400" y="372" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">Transformer のデコーダ</text>
+  <text x="400" y="400" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">次の語を予測</text>
+  <text x="400" y="444" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">OpenAI</text>
+  <g filter="url(#shadow)"><rect x="538" y="70" width="232" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="538" y="70" width="232" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="558" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">BERT</text>
+  <text x="558" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">左右を同時に見る</text>
+  <rect x="556" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="578.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w1</text>
+  <rect x="606" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="628.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w2</text>
+  <rect x="656" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="678.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w3</text>
+  <rect x="706" y="300" width="44" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="728.0" y="321.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">w4</text>
+  <line x1="578" y1="298" x2="578" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="628" y1="298" x2="578" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="678" y1="298" x2="578" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="728" y1="298" x2="578" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="578" y1="298" x2="628" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="628" y1="298" x2="628" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="678" y1="298" x2="628" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="728" y1="298" x2="628" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="578" y1="298" x2="678" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="628" y1="298" x2="678" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="678" y1="298" x2="678" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="728" y1="298" x2="678" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="578" y1="298" x2="728" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="628" y1="298" x2="728" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="678" y1="298" x2="728" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <line x1="728" y1="298" x2="728" y2="204" stroke="#4F5BD5" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="578" cy="190" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="628" cy="190" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="678" cy="190" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="728" cy="190" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="654" y="372" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">Transformer のエンコーダ</text>
+  <text x="654" y="400" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">隠した語を予測</text>
+  <text x="654" y="444" font-size="13" font-weight="500" fill="#6B7280" text-anchor="middle">Google</text>
+</svg>

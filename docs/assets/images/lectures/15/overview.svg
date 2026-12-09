@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 776" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第15回の地図：自然言語処理の4つのまとまり</title>
+  <desc id="d">第15回の25語を4枚のカードで整理した図。A 自然言語処理のタスク（8語）：文を分ける・構造をつかむ形態素解析と構文解析、探す・答える・まとめる情報検索・質問応答・文書要約、気持ちを読む・訳す感情分析・機械翻訳・統計的機械翻訳。B 言葉を数字にする（4語）：1語に1つの目印をつけるワンホットベクトル、文書を単語の回数で表すBoWとn-gram、単語の重要度を測るTF-IDF。C 意味をベクトルにする（7語）：意味を数百次元のベクトルで表す分散表現・単語埋め込み、周りの語から学ぶword2vec（CBOW・スキップグラム、2013年）、部分文字列を使うfastTextと文脈で変わるELMo。D 系列モデルからLLMへ（6語）：長い記憶のCEC（LSTM）と系列を変換するSeq2Seq、事前学習モデルBERT（2018年）と評価のGLUE、巨大化したPaLM（2022年）と大規模言語モデル（LLM）。下の帯：単語を数える→意味をベクトルに→文脈ごとに読む→大規模に事前学習、と進んできた。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="776" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第15回の地図：言葉をコンピュータで扱う</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A 自然言語処理のタスク</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">何をしたいか（8語）</text>
+  <rect x="46" y="150" width="328" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="210.0" y="176.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">文を分ける・構造をつかむ</text>
+  <text x="210.0" y="196.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">形態素解析・構文解析</text>
+  <rect x="46" y="222" width="328" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="210.0" y="248.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">探す・答える・まとめる</text>
+  <text x="210.0" y="268.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">情報検索・質問応答・文書要約</text>
+  <rect x="46" y="294" width="328" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="210.0" y="320.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">気持ちを読む・訳す</text>
+  <text x="210.0" y="340.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">感情分析・機械翻訳・統計的機械翻訳</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B 言葉を数字にする</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">数えて表す（4語）</text>
+  <rect x="426" y="150" width="328" height="60" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="590.0" y="176.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1語に1つの目印</text>
+  <text x="590.0" y="196.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">ワンホットベクトル</text>
+  <rect x="426" y="222" width="328" height="60" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="590.0" y="248.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">文書を単語の回数で表す</text>
+  <text x="590.0" y="268.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">BoW・n-gram</text>
+  <rect x="426" y="294" width="328" height="60" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="590.0" y="320.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">単語の重要度を測る</text>
+  <text x="590.0" y="340.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">TF-IDF</text>
+  <g filter="url(#shadow)"><rect x="30" y="390" width="360" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="390" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="426" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">C 意味をベクトルにする</text>
+  <text x="50" y="448" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">単語埋め込み（7語）</text>
+  <rect x="46" y="470" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="496.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">意味を数百次元のベクトルで</text>
+  <text x="210.0" y="516.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">分散表現・単語埋め込み</text>
+  <rect x="46" y="542" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="568.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">周りの語から学ぶ（2013）</text>
+  <text x="210.0" y="588.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">word2vec（CBOW・スキップグラム）</text>
+  <rect x="46" y="614" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="640.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">部分文字列・文脈つき</text>
+  <text x="210.0" y="660.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">fastText・ELMo</text>
+  <g filter="url(#shadow)"><rect x="410" y="390" width="360" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="390" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="426" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">D 系列モデルから LLM へ</text>
+  <text x="430" y="448" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">事前学習と大規模化（6語）</text>
+  <rect x="426" y="470" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="496.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">長い記憶と系列の変換</text>
+  <text x="590.0" y="516.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">CEC（LSTM）・Seq2Seq</text>
+  <rect x="426" y="542" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="568.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">事前学習モデルと評価</text>
+  <text x="590.0" y="588.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">BERT（2018）・GLUE</text>
+  <rect x="426" y="614" width="328" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="640.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">巨大化した言語モデル</text>
+  <text x="590.0" y="660.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">PaLM（2022）・大規模言語モデル (LLM)</text>
+  <rect x="30" y="710" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="740.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">単語を数える → 意味をベクトルに → 文脈ごとに読む → 大規模に事前学習（LLM）</text>
+</svg>

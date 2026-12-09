@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">fastTextとELMo</title>
+  <desc id="d">左：fastText（Facebook、2016年）。単語を文字のn-gramに分けて、それぞれのベクトルを足し合わせて単語のベクトルにする。例：where は &lt;wh、whe、her、ere、re&gt; と単語全体の &lt;where&gt; に分ける（&lt;と&gt;は単語の始まりと終わりの印）。学習データにない語や活用形にも強く、文書の分類も速い。右：ELMo（2018年）。文脈によって同じ単語のベクトルが変わる。「電話をかける」と「眼鏡をかける」で、word2vecでは「かける」は同じ1つのベクトルだが、ELMoでは別のベクトルになる。双方向のLSTMで作った言語モデルを使う。下の帯：word2vecは1語に1つのベクトル、ELMoは文脈ごとにベクトルを作り、これがBERTにつながる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">word2vec のその後：fastText と ELMo</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">fastText（2016）</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">単語を文字の n-gram に分けて足す</text>
+  <rect x="140" y="140" width="140" height="44" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="210.0" y="168.3" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">where</text>
+  <line x1="210" y1="188" x2="75" y2="216" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="46" y="220" width="58" height="38" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="75.0" y="244.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">&lt;wh</text>
+  <line x1="210" y1="188" x2="141" y2="216" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="112" y="220" width="58" height="38" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="141.0" y="244.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">whe</text>
+  <line x1="210" y1="188" x2="207" y2="216" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="178" y="220" width="58" height="38" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="207.0" y="244.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">her</text>
+  <line x1="210" y1="188" x2="273" y2="216" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="244" y="220" width="58" height="38" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="273.0" y="244.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ere</text>
+  <line x1="210" y1="188" x2="339" y2="216" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="310" y="220" width="58" height="38" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="339.0" y="244.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">re&gt;</text>
+  <rect x="130" y="272" width="160" height="38" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="210.0" y="296.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">&lt;where&gt;</text>
+  <text x="210" y="340" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">全部のベクトルを足す ＝ where のベクトル</text>
+  <text x="210" y="372" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">・学習データにない語や活用形にも強い</text>
+  <text x="210" y="398" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">・文書の分類がとても速い</text>
+  <text x="210" y="430" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">Facebook（現 Meta）の研究チーム</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ELMo（2018）</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">文脈によってベクトルが変わる</text>
+  <rect x="430" y="140" width="150" height="42" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="505.0" y="166.6" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">電話を かける</text>
+  <line x1="584" y1="161" x2="616" y2="161" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="624" y="144" width="126" height="34" rx="8" fill="#12A594"/>
+  <text x="687" y="167" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">かける のベクトル</text>
+  <rect x="430" y="196" width="150" height="42" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="505.0" y="222.6" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">眼鏡を かける</text>
+  <line x1="584" y1="217" x2="616" y2="217" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="624" y="200" width="126" height="34" rx="8" fill="#F2645A"/>
+  <text x="687" y="223" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">かける のベクトル</text>
+  <rect x="426" y="264" width="328" height="92" rx="10" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="590" y="290" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">word2vec：「かける」は1つだけ</text>
+  <text x="590" y="316" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">ELMo：文ごとに違うベクトル</text>
+  <text x="590" y="342" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">→ 多義語を区別できる</text>
+  <text x="590" y="392" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">双方向 LSTM の言語モデルを使う</text>
+  <text x="590" y="420" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">アレン人工知能研究所などのチーム</text>
+  <rect x="30" y="468" width="740" height="52" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="499.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">word2vec：1語に1つ → ELMo：文脈ごとに作る → BERT へ（Transformer で）</text>
+</svg>

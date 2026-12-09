@@ -127,6 +127,7 @@ nav:
           - 第13回 オートエンコーダとデータ拡張: lectures/13-autoencoder-data-augmentation.md
       - ディープラーニングの応用例:
           - 第14回 画像認識: lectures/14-image-recognition.md
+          - 第15回 自然言語処理と大規模言語モデル: lectures/15-natural-language-processing.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

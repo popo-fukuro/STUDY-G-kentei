@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">TF-IDFの考え方と計算例</title>
+  <desc id="d">左：TF-IDFはTFとIDFのかけ算。TF（単語の出現頻度）はその文書の中でどれだけ多く出るか。IDF（逆文書頻度）は、全文書数をその単語が出る文書の数で割った値の対数で、少ない文書にしか出ない語ほど大きい。右：3つの文書での計算例。文書A「ラーメン ラーメン が おいしい」で、ラーメンはTF＝2/4＝0.5、3文書中1文書にしか出ないのでIDF＝log3≒1.1、TF-IDF≒0.55。「が」はTF＝1/4＝0.25だが、3文書すべてに出るのでIDF＝log1＝0、TF-IDF＝0。下の帯：その文書でよく出て、ほかの文書にはあまり出ない語ほど、その文書らしい重要な語。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">TF-IDF：その文書らしい単語に高い点をつける</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="340" height="390" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">考え方</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2つの点数のかけ算</text>
+  <rect x="50" y="150" width="300" height="72" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="200.0" y="182.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">TF（単語の出現頻度）</text>
+  <text x="200.0" y="202.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">その文書の中で多いほど大きい</text>
+  <text x="200" y="248" font-size="26" font-weight="800" fill="#4F5BD5" text-anchor="middle">×</text>
+  <rect x="50" y="264" width="300" height="72" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="200.0" y="296.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">IDF（逆文書頻度）</text>
+  <text x="200.0" y="316.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">出る文書が少ないほど大きい</text>
+  <text x="200" y="362" font-size="26" font-weight="800" fill="#4F5BD5" text-anchor="middle">＝</text>
+  <rect x="50" y="378" width="300" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="200.0" y="413.6" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">TF-IDF（単語の重要度）</text>
+  <g filter="url(#shadow)"><rect x="390" y="70" width="380" height="390" rx="16" fill="#FFFFFF"/></g>
+  <rect x="390" y="70" width="380" height="8" rx="4" fill="#12A594"/>
+  <text x="410" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">計算例（文書が3つ）</text>
+  <text x="410" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">IDF ＝ log（全文書数 ÷ 出てくる文書数）</text>
+  <circle cx="424" cy="160" r="13" fill="#12A594"/>
+  <text x="424" y="165" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">A</text>
+  <text x="446" y="166" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">ラーメン ラーメン が おいしい</text>
+  <circle cx="424" cy="198" r="13" fill="#12A594"/>
+  <text x="424" y="203" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">B</text>
+  <text x="446" y="204" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">そば が 好き</text>
+  <circle cx="424" cy="236" r="13" fill="#12A594"/>
+  <text x="424" y="241" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">C</text>
+  <text x="446" y="242" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">うどん が 安い</text>
+  <rect x="406" y="266" width="348" height="82" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="420" y="292" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">Aの「ラーメン」</text>
+  <text x="420" y="316" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">TF ＝ 2/4 ＝ 0.5　IDF ＝ log3 ≒ 1.1</text>
+  <text x="420" y="338" font-size="14" font-weight="800" fill="#12A594" text-anchor="start">TF-IDF ≒ 0.55（高い）</text>
+  <rect x="406" y="360" width="348" height="82" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="420" y="386" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">Aの「が」</text>
+  <text x="420" y="410" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">TF ＝ 1/4 ＝ 0.25　IDF ＝ log1 ＝ 0</text>
+  <text x="420" y="432" font-size="14" font-weight="800" fill="#F2645A" text-anchor="start">TF-IDF ＝ 0（どの文書にも出る）</text>
+  <rect x="30" y="480" width="740" height="56" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="513.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">その文書でよく出て、ほかの文書にはあまり出ない語ほど重要</text>
+</svg>

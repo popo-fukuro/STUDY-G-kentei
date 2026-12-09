@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ワンホットと分散表現の比較</title>
+  <desc id="d">左上：ワンホット（局所表現）。犬は10万次元の中で1か所だけ1、猫も別の1か所だけ1なので、2つの内積は0で、似ているかどうかがわからない。左下：分散表現（単語埋め込み）。犬は(0.8, 0.1, −0.3, …)、猫は(0.7, 0.2, −0.2, …)のように、数百次元の実数のベクトル。似た語は似たベクトルになる。右：単語ベクトルを2次元に描いた図。犬と猫は近くに集まる。男性→女性の向きと、王様→女王の向きがそろっていて、王様−男性＋女性≒女王という計算ができる。下の帯：分布仮説。似た文脈に出てくる単語は、似た意味を持つ。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">分散表現：単語の意味を短いベクトルで表す</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="176" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ワンホット（局所表現）</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">10万次元のうち1か所だけ1</text>
+  <text x="50" y="166" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">犬　(0, 0, 1, 0, 0, …, 0)</text>
+  <text x="50" y="194" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">猫　(0, 0, 0, 1, 0, …, 0)</text>
+  <text x="50" y="226" font-size="14" font-weight="700" fill="#F2645A" text-anchor="start">犬と猫の内積 ＝ 0 → 似ていない扱い</text>
+  <g filter="url(#shadow)"><rect x="30" y="262" width="360" height="186" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="262" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="298" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">分散表現（単語埋め込み）</text>
+  <text x="50" y="320" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">数百次元の実数のベクトル</text>
+  <text x="50" y="358" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">犬　(0.8, 0.1, −0.3, …)</text>
+  <text x="50" y="386" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">猫　(0.7, 0.2, −0.2, …)</text>
+  <text x="50" y="420" font-size="14" font-weight="700" fill="#12A594" text-anchor="start">似た語は似たベクトル → 計算できる</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="378" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">意味の地図（2次元に描くと）</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">近い ＝ 意味が似ている</text>
+  <rect x="426" y="146" width="328" height="286" rx="10" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <line x1="470" y1="380" x2="590" y2="260" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <line x1="560" y1="330" x2="680" y2="210" stroke="#6B7280" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <line x1="476" y1="377" x2="548" y2="336" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="596" y1="257" x2="668" y2="216" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <circle cx="470" cy="380" r="7" fill="#4F5BD5"/>
+  <text x="458" y="385" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="end">男性</text>
+  <circle cx="560" cy="330" r="7" fill="#4F5BD5"/>
+  <text x="572" y="335" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">女性</text>
+  <circle cx="590" cy="260" r="7" fill="#4F5BD5"/>
+  <text x="602" y="265" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">王様</text>
+  <circle cx="680" cy="210" r="7" fill="#4F5BD5"/>
+  <text x="692" y="215" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">女王</text>
+  <circle cx="500" cy="190" r="7" fill="#12A594"/>
+  <text x="488" y="195" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="end">犬</text>
+  <circle cx="538" cy="178" r="7" fill="#12A594"/>
+  <text x="550" y="183" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">猫</text>
+  <text x="590" y="420" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">王様 − 男性 ＋ 女性 ≒ 女王</text>
+  <rect x="30" y="466" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="498.25" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">分布仮説：似た文脈に出てくる単語は、似た意味を持つ</text>
+</svg>
