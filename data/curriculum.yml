@@ -143,8 +143,8 @@ lectures:
     items: [T27]
     minutes: 120
     focus: BoW〜word2vec〜BERT/GPTの流れ、LLMの仕組みと評価
-    status: planned
-    page: null
+    status: published
+    page: lectures/15-natural-language-processing.md
   - number: 16
     part: P5
     title: 音声処理

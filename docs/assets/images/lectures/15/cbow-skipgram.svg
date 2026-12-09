@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 590" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">word2vecのCBOWとスキップグラム</title>
+  <desc id="d">上：例文「私は毎朝コーヒーを飲む」。真ん中の語を「コーヒー」、前後2語ずつ（は・毎朝・を・飲む）を周りの語（文脈）とする。左：CBOW。周りの4語を入力し、隠れ層で平均して、真ん中の語「コーヒー」を当てる。右：スキップグラム。真ん中の語「コーヒー」を入力し、周りの語（は・毎朝・を・飲む）をそれぞれ当てる。下の帯：学習後に使うのは予測の結果ではなく、入力側の重み（各単語のベクトル）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="590" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">word2vec の2つの学び方：CBOW とスキップグラム</text>
+  <rect x="30" y="66" width="740" height="92" rx="16" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="151.0" y="82" width="56" height="40" rx="10" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="179.0" y="108" font-size="16" font-weight="700" fill="#6B7280" text-anchor="middle">私</text>
+  <rect x="217.0" y="82" width="56" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="245.0" y="107.6" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">は</text>
+  <rect x="283.0" y="82" width="80" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="323.0" y="107.6" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">毎朝</text>
+  <rect x="373.0" y="82" width="120" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="433.0" y="107.6" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">コーヒー</text>
+  <rect x="503.0" y="82" width="56" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="531.0" y="107.6" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">を</text>
+  <rect x="569.0" y="82" width="80" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="609.0" y="107.6" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">飲む</text>
+  <text x="400" y="146" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">真ん中の語（黄）と、前後2語ずつの周りの語（青）＝ ウィンドウサイズ2</text>
+  <g filter="url(#shadow)"><rect x="30" y="176" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="176" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="212" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">CBOW</text>
+  <text x="50" y="234" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">Continuous Bag-of-Words</text>
+  <rect x="50" y="256" width="76" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="88.0" y="281.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">は</text>
+  <line x1="128" y1="276" x2="170" y2="333.0" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="306" width="76" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="88.0" y="331.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">毎朝</text>
+  <line x1="128" y1="326" x2="170" y2="345.0" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="356" width="76" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="88.0" y="381.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">を</text>
+  <line x1="128" y1="376" x2="170" y2="357.0" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="406" width="76" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="88.0" y="431.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">飲む</text>
+  <line x1="128" y1="426" x2="170" y2="369.0" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="176" y="321" width="84" height="60" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="218.0" y="347.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">隠れ層</text>
+  <text x="218.0" y="367.0" font-size="12" font-weight="600" fill="#2B2F3A" text-anchor="middle">（ベクトル）</text>
+  <line x1="264" y1="351" x2="288" y2="351" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="294" y="331" width="76" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="332.0" y="356.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">コーヒー</text>
+  <text x="210" y="480" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">周りの語 → 真ん中の語を当てる</text>
+  <g filter="url(#shadow)"><rect x="410" y="176" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="176" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="212" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">スキップグラム</text>
+  <text x="430" y="234" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">Skip-gram</text>
+  <rect x="674" y="256" width="76" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="712.0" y="281.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">は</text>
+  <line x1="646" y1="333.0" x2="668" y2="276" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="674" y="306" width="76" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="712.0" y="331.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">毎朝</text>
+  <line x1="646" y1="345.0" x2="668" y2="326" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="674" y="356" width="76" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="712.0" y="381.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">を</text>
+  <line x1="646" y1="357.0" x2="668" y2="376" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="674" y="406" width="76" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="712.0" y="431.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">飲む</text>
+  <line x1="646" y1="369.0" x2="668" y2="426" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="556" y="321" width="84" height="60" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="598.0" y="347.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">隠れ層</text>
+  <text x="598.0" y="367.0" font-size="12" font-weight="600" fill="#2B2F3A" text-anchor="middle">（ベクトル）</text>
+  <rect x="430" y="331" width="76" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="468.0" y="356.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">コーヒー</text>
+  <line x1="508" y1="351" x2="550" y2="351" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="590" y="480" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">真ん中の語 → 周りの語を当てる</text>
+  <rect x="30" y="522" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="552.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">学習後に使うのは予測の結果ではなく、重み ＝ 各単語のベクトル（埋め込み）</text>
+</svg>

@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">259</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">52%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">284</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">57%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:52%"><span></span></div>
+<div class="g-progress" style="--p:57%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -37,7 +37,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 60 | 100% |
-| ディープラーニングの応用例（技術分野） | 9 | 131 | 31 | 24% |
+| ディープラーニングの応用例（技術分野） | 9 | 131 | 56 | 43% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 0 | 0% |
@@ -335,31 +335,31 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | 物体検出 | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
 |  | 物体識別 | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
 |  | パノプティックセグメンテーション | [第14回](../lectures/14-image-recognition.md) | ✅ |  |
-| `T27` 自然言語処理 | BERT | 第15回 | ⬜ |  |
-|  | BoW (Bag-of-Words) | 第15回 | ⬜ |  |
-|  | CBOW | 第15回 | ⬜ |  |
-|  | CEC | 第15回 | ⬜ |  |
-|  | ELMo | 第15回 | ⬜ |  |
-|  | fastText | 第15回 | ⬜ |  |
-|  | GLUE | 第15回 | ⬜ |  |
-|  | n-gram | 第15回 | ⬜ |  |
-|  | PaLM | 第15回 | ⬜ |  |
-|  | Seq2Seq | 第15回 | ⬜ |  |
-|  | TF-IDF | 第15回 | ⬜ |  |
-|  | word2vec | 第15回 | ⬜ |  |
-|  | 感情分析 | 第15回 | ⬜ |  |
-|  | 機械翻訳 | 第15回 | ⬜ |  |
-|  | 形態素解析 | 第15回 | ⬜ |  |
-|  | 構文解析 | 第15回 | ⬜ |  |
-|  | 質問応答 | 第15回 | ⬜ |  |
-|  | 情報検索 | 第15回 | ⬜ |  |
-|  | スキップグラム | 第15回 | ⬜ |  |
-|  | 単語埋め込み | 第15回 | ⬜ |  |
-|  | 分散表現 | 第15回 | ⬜ |  |
-|  | 文書要約 | 第15回 | ⬜ |  |
-|  | ワンホットベクトル | 第15回 | ⬜ |  |
-|  | 大規模言語モデル (LLM) | 第15回 | ⬜ |  |
-|  | 統計的機械翻訳 | 第15回 | ⬜ |  |
+| `T27` 自然言語処理 | BERT | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | BoW (Bag-of-Words) | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | CBOW | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | CEC | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | ELMo | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | fastText | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | GLUE | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | n-gram | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | PaLM | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | Seq2Seq | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | TF-IDF | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | word2vec | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 感情分析 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 機械翻訳 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 形態素解析 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 構文解析 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 質問応答 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 情報検索 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | スキップグラム | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 単語埋め込み | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 分散表現 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 文書要約 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | ワンホットベクトル | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 大規模言語モデル (LLM) | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
+|  | 統計的機械翻訳 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
 | `T28` 音声処理 | A-D変換 | 第16回 | ⬜ |  |
 |  | WaveNet | 第16回 | ⬜ |  |
 |  | 音韻 | 第16回 | ⬜ |  |

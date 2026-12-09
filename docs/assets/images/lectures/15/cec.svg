@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ふつうのRNNとCECの比較</title>
+  <desc id="d">左：ふつうのRNN。誤差（勾配）を時間をさかのぼって伝えるたびに、1より小さい数（例：0.5）がかけられ、1、0.5、0.25、0.125と小さくなる。これが勾配消失。右：CEC（Constant Error Carousel、一定誤差カルーセル）。セルが重み1.0で自分自身につながっているので、誤差が1、1、1、1と弱まらずに回り続ける。入力ゲートと出力ゲートが、セルへの書きこみと読み出しを調整する。ホッフライターとシュミットフーバーが1997年のLSTMで考えた。下の帯：CECとゲートを組み合わせたものがLSTMで、2000年に忘却ゲートが加わった（第12回）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">CEC：誤差を弱めずに運び続ける LSTM の芯</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ふつうの RNN</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">さかのぼるたびに小さくなる</text>
+  <rect x="56" y="170" width="62" height="50" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="87.0" y="200.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">t1</text>
+  <text x="87" y="260" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">0.125</text>
+  <line x1="120" y1="195" x2="134" y2="195" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="138" y="170" width="62" height="50" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="169.0" y="200.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">t2</text>
+  <text x="169" y="260" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">0.25</text>
+  <line x1="202" y1="195" x2="216" y2="195" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="220" y="170" width="62" height="50" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="251.0" y="200.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">t3</text>
+  <text x="251" y="260" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">0.5</text>
+  <line x1="284" y1="195" x2="298" y2="195" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="302" y="170" width="62" height="50" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="333.0" y="200.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">t4</text>
+  <text x="333" y="260" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">1</text>
+  <path d="M330 286 L70 286" fill="none" stroke="#F2645A" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="200" y="314" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">誤差を戻すたびに ×0.5</text>
+  <text x="200" y="348" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">→ 遠い過去まで届かない</text>
+  <text x="200" y="376" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">（勾配消失問題）</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">CEC（一定誤差カルーセル）</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">重み1.0で自分にもどる</text>
+  <circle cx="590" cy="254" r="40" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <text x="590" y="260" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">セル</text>
+  <path d="M612 222 C646 168 534 168 566 220" fill="none" stroke="#12A594" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="640" y="184" font-size="14" font-weight="800" fill="#12A594" text-anchor="start">重み 1.0</text>
+  <rect x="426" y="234" width="100" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="476.0" y="258.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力ゲート</text>
+  <line x1="528" y1="254" x2="546" y2="254" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="654" y="234" width="100" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="704.0" y="258.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力ゲート</text>
+  <line x1="632" y1="254" x2="650" y2="254" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="590" y="324" font-size="16" font-weight="800" fill="#12A594" text-anchor="middle">誤差 1 → 1 → 1 → 1</text>
+  <text x="590" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">弱まらずに回り続ける</text>
+  <text x="590" y="382" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">ホッフライターとシュミットフーバー（1997）</text>
+  <rect x="30" y="420" width="740" height="56" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="453.25" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">CEC ＋ ゲート ＝ LSTM。2000年に忘却ゲートが加わった（第12回）</text>
+</svg>

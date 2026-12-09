@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">GLUEの9つのタスク</title>
+  <desc id="d">GLUEは英語の9つのタスクで言葉の理解力を総合評価するベンチマーク（2018年）。1文のタスク：CoLA（文法的に自然な文か）、SST-2（映画レビューの肯定・否定）。似ている・言いかえ：MRPC（ニュースの2文が同じ意味か）、QQP（2つの質問が同じ内容か）、STS-B（2文の似ている度合いを点数で）。推論：MNLI（含意・矛盾・中立の判定）、QNLI（文が質問の答えを含むか）、RTE（前の文から後の文が言えるか）、WNLI（代名詞が何を指すか）。下の帯：BERT（2018年）はGLUEスコア80.5で当時の最高。より難しいSuperGLUE（2019年）、日本語版のJGLUE（2022年）もある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">GLUE：9つのタスクで「言葉の理解力」を総合評価</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="232" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="232" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">1文のタスク</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2タスク</text>
+  <rect x="44" y="148" width="204" height="60" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="146.0" y="174.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">CoLA</text>
+  <text x="146.0" y="194.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">文法的に自然な文か</text>
+  <rect x="44" y="220" width="204" height="60" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="146.0" y="246.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">SST-2</text>
+  <text x="146.0" y="266.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">映画レビューの肯定・否定</text>
+  <g filter="url(#shadow)"><rect x="284" y="70" width="232" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="284" y="70" width="232" height="8" rx="4" fill="#12A594"/>
+  <text x="304" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">似ている・言いかえ</text>
+  <text x="304" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">3タスク</text>
+  <rect x="298" y="148" width="204" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="174.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">MRPC</text>
+  <text x="400.0" y="194.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">ニュースの2文が同じ意味か</text>
+  <rect x="298" y="220" width="204" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="246.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">QQP</text>
+  <text x="400.0" y="266.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">2つの質問が同じ内容か</text>
+  <rect x="298" y="292" width="204" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="318.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">STS-B</text>
+  <text x="400.0" y="338.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">2文の似ている度合いを点数で</text>
+  <g filter="url(#shadow)"><rect x="538" y="70" width="232" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="538" y="70" width="232" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="558" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">推論（含意関係）</text>
+  <text x="558" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">4タスク</text>
+  <rect x="552" y="148" width="204" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="654.0" y="174.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">MNLI</text>
+  <text x="654.0" y="194.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">含意・矛盾・中立の判定</text>
+  <rect x="552" y="220" width="204" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="654.0" y="246.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">QNLI</text>
+  <text x="654.0" y="266.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">文が質問の答えを含むか</text>
+  <rect x="552" y="292" width="204" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="654.0" y="318.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">RTE</text>
+  <text x="654.0" y="338.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">前の文から後の文が言えるか</text>
+  <rect x="552" y="364" width="204" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="654.0" y="390.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">WNLI</text>
+  <text x="654.0" y="410.0" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">代名詞が何を指すか</text>
+  <rect x="30" y="466" width="740" height="74" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="496" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">BERT（2018）は GLUE スコア 80.5 で当時の最高</text>
+  <text x="400" y="524" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">より難しい SuperGLUE（2019）、日本語版の JGLUE（2022）もある</text>
+</svg>

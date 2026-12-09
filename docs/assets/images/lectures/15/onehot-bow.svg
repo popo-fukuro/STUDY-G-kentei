@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ワンホットベクトル・BoW・n-gram</title>
+  <desc id="d">語彙を「犬・猫・が・好き・嫌い」の5語とする。左：ワンホットベクトル。犬は(1,0,0,0,0)、猫は(0,1,0,0,0)、好きは(0,0,0,1,0)のように、語彙の数だけの長さで1か所だけが1。どの2語も同じだけ離れていて、似ているかがわからない。右：BoW（Bag-of-Words）。文書の中の単語の回数を数える。「犬が好き」は(1,0,1,1,0)、「犬が嫌い」は(1,0,1,0,1)、「猫が好き。犬が好き」は(1,1,2,2,0)。語順は捨てる。下：n-gram。連続するn個の単位。単語の2-gramなら「犬が好き」は「犬・が」「が・好き」、文字の2-gramなら「自然言語」は「自然」「然言」「言語」。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">言葉を数字にする：ワンホットベクトルと BoW</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ワンホットベクトル</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">語彙の数の長さで、1か所だけ1</text>
+  <text x="171.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">犬</text>
+  <text x="213.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">猫</text>
+  <text x="255.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">が</text>
+  <text x="297.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">好き</text>
+  <text x="339.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">嫌い</text>
+  <text x="140" y="198" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="end">犬</text>
+  <rect x="152" y="172" width="38" height="36" rx="6" fill="#2E9BEA" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="171.0" y="196" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="194" y="172" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="213.0" y="196" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="236" y="172" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="255.0" y="196" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="278" y="172" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="297.0" y="196" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="320" y="172" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="339.0" y="196" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <text x="140" y="242" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="end">猫</text>
+  <rect x="152" y="216" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="171.0" y="240" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="194" y="216" width="38" height="36" rx="6" fill="#2E9BEA" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="213.0" y="240" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="236" y="216" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="255.0" y="240" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="278" y="216" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="297.0" y="240" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="320" y="216" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="339.0" y="240" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <text x="140" y="286" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="end">好き</text>
+  <rect x="152" y="260" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="171.0" y="284" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="194" y="260" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="213.0" y="284" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="236" y="260" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="255.0" y="284" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="278" y="260" width="38" height="36" rx="6" fill="#2E9BEA" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="297.0" y="284" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="320" y="260" width="38" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="339.0" y="284" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <text x="210" y="340" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">どの2語も同じだけ離れている</text>
+  <text x="210" y="364" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">→ 意味が似ているかがわからない</text>
+  <text x="210" y="388" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">語彙10万語なら10万次元</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">BoW（Bag-of-Words）</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">文書ごとに単語の回数を数える</text>
+  <text x="579.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">犬</text>
+  <text x="617.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">猫</text>
+  <text x="655.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">が</text>
+  <text x="693.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">好き</text>
+  <text x="731.0" y="160" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">嫌い</text>
+  <text x="550" y="198" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="end">犬が好き</text>
+  <rect x="562" y="172" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="579.0" y="196" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="600" y="172" width="34" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="617.0" y="196" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="638" y="172" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="655.0" y="196" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="676" y="172" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="693.0" y="196" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="714" y="172" width="34" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="731.0" y="196" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <text x="550" y="242" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="end">犬が嫌い</text>
+  <rect x="562" y="216" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="579.0" y="240" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="600" y="216" width="34" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="617.0" y="240" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="638" y="216" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="655.0" y="240" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="676" y="216" width="34" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="693.0" y="240" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="714" y="216" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="731.0" y="240" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="550" y="286" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="end">猫が好き。犬が好き</text>
+  <rect x="562" y="260" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="579.0" y="284" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="600" y="260" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="617.0" y="284" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <rect x="638" y="260" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="655.0" y="284" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <rect x="676" y="260" width="34" height="36" rx="6" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <text x="693.0" y="284" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <rect x="714" y="260" width="34" height="36" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="731.0" y="284" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">0</text>
+  <text x="590" y="340" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">語順は捨てる（袋に入れて数える）</text>
+  <text x="590" y="364" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">「犬が猫を追う」と「猫が犬を追う」</text>
+  <text x="590" y="388" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">は同じベクトルになる</text>
+  <g filter="url(#shadow)"><rect x="30" y="420" width="740" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="420" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="456" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">n-gram：となり合う n 個をひとまとまりにする</text>
+  <text x="50" y="478" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">n＝1 ユニグラム、n＝2 バイグラム、n＝3 トライグラム</text>
+  <text x="50" y="512" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">単語の2-gram</text>
+  <rect x="200" y="490" width="116" height="34" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="258.0" y="512.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬｜が</text>
+  <rect x="330" y="490" width="116" height="34" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="388.0" y="512.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">が｜好き</text>
+  <text x="470" y="512" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">文字の2-gram</text>
+  <rect x="590" y="490" width="50" height="34" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="615.0" y="512.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">自然</text>
+  <rect x="648" y="490" width="50" height="34" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="673.0" y="512.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">然言</text>
+  <rect x="706" y="490" width="50" height="34" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="731.0" y="512.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">言語</text>
+  <text x="400" y="556" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">BoW に n-gram を加えると、語の並びも少し表せる（「好きでない」など）</text>
+</svg>
