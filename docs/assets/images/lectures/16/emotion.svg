@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">音声の感情分析：声と言葉の手がかり</title>
+  <desc id="d">音声の感情分析。左のカード：声の手がかり（音響的特徴）。声の高さ（基本周波数）とその上がり下がり、声の大きさ（強さ）、話す速さと間、声の質（かすれ・張り）。中のカード：言葉の手がかり。何と言ったか（文字の感情分析、第15回）。右：両方を合わせて、喜び・怒り・悲しみ・平静などの感情や、ポジティブかネガティブかを推定する。下の帯：同じ「いいですね」でも、声の調子で本気か皮肉かが変わる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">音声の感情分析：「どう言ったか」と「何を言ったか」</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="280" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="280" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">声の手がかり</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">どう言ったか（音響）</text>
+  <rect x="46" y="140" width="248" height="44" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="62" y="168" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">高さ</text>
+  <text x="140" y="168" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">基本周波数と抑揚</text>
+  <rect x="46" y="192" width="248" height="44" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="62" y="220" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">大きさ</text>
+  <text x="140" y="220" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">声の強さ</text>
+  <rect x="46" y="244" width="248" height="44" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="62" y="272" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">速さ</text>
+  <text x="140" y="272" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">話す速さと間</text>
+  <rect x="46" y="296" width="248" height="44" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="62" y="324" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">声の質</text>
+  <text x="140" y="324" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">かすれ・張り</text>
+  <g filter="url(#shadow)"><rect x="330" y="70" width="220" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="330" y="70" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="350" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">言葉の手がかり</text>
+  <text x="350" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">何を言ったか（文字）</text>
+  <rect x="346" y="140" width="188" height="96" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="440.0" y="184.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">音声認識で文字に</text>
+  <text x="440.0" y="205.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">→ 文字の感情分析</text>
+  <text x="440" y="272" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">（第15回）</text>
+  <text x="440" y="310" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">「最悪」「うれしい」</text>
+  <text x="440" y="334" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">などの言葉</text>
+  <g filter="url(#shadow)"><rect x="590" y="70" width="180" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="590" y="70" width="180" height="8" rx="4" fill="#12A594"/>
+  <text x="610" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">推定する</text>
+  <rect x="606" y="118" width="148" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="680.0" y="145.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">喜び</text>
+  <rect x="606" y="174" width="148" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="680.0" y="201.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">怒り</text>
+  <rect x="606" y="230" width="148" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="680.0" y="257.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">悲しみ</text>
+  <rect x="606" y="286" width="148" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="680.0" y="313.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">平静</text>
+  <line x1="314" y1="215" x2="326" y2="215" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="554" y1="215" x2="586" y2="215" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="30" y="380" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="400.0" y="412.25" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">同じ「いいですね」でも、声の調子で本気か皮肉かが変わる</text>
+</svg>

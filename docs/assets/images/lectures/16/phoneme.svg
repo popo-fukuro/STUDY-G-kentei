@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">音素と音韻：意味を区別する音の単位</title>
+  <desc id="d">音素と音韻。左のカード：最小対。「かき（柿）」と「かぎ（鍵）」は、/k/と/g/の1か所だけが違い、それで意味が変わる。だから/k/と/g/は日本語の別の音素。中のカード：単位の大きさ。「さかな」は、拍（モーラ）で数えると「さ・か・な」の3つ、音素で数えると/s/ /a/ /k/ /a/ /n/ /a/の6つ。右のカード：音韻は言語ごとに違う。英語ではrightとlightの/r/と/l/が別の音素だが、日本語ではどちらもラ行の同じ音として聞く。下の帯：音声学は物理的な音そのものを、音韻論はその言語で区別される音のしくみ（音韻）を調べる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">音素：意味を区別できる、いちばん小さな音の単位</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="240" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">最小対で見つける</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">1か所だけ違う2語</text>
+  <rect x="46" y="140" width="208" height="58" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="150.0" y="165.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">かき（柿）</text>
+  <text x="150.0" y="186.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">/k a k i/</text>
+  <rect x="46" y="222" width="208" height="58" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="150.0" y="247.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">かぎ（鍵）</text>
+  <text x="150.0" y="268.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">/k a g i/</text>
+  <text x="150" y="214" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">↕ ここだけ違う</text>
+  <text x="150" y="310" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">/k/ と /g/ は</text>
+  <text x="150" y="334" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">別の音素</text>
+  <g filter="url(#shadow)"><rect x="280" y="70" width="240" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="70" width="240" height="8" rx="4" fill="#12A594"/>
+  <text x="300" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">単位の大きさ</text>
+  <text x="300" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">「さかな」の場合</text>
+  <text x="400" y="150" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">拍（モーラ）＝3つ</text>
+  <rect x="310" y="164" width="54" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="337.0" y="193.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">さ</text>
+  <rect x="372" y="164" width="54" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="399.0" y="193.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">か</text>
+  <rect x="434" y="164" width="54" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="461.0" y="193.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">な</text>
+  <text x="400" y="250" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">音素＝6つ</text>
+  <rect x="296" y="264" width="31" height="40" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="311.5" y="289.95" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">s</text>
+  <rect x="331" y="264" width="31" height="40" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="346.5" y="289.95" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">a</text>
+  <rect x="366" y="264" width="31" height="40" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="381.5" y="289.95" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">k</text>
+  <rect x="401" y="264" width="31" height="40" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="416.5" y="289.95" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">a</text>
+  <rect x="436" y="264" width="31" height="40" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="451.5" y="289.95" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">n</text>
+  <rect x="471" y="264" width="31" height="40" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="486.5" y="289.95" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">a</text>
+  <text x="400" y="340" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">子音＋母音に分かれる</text>
+  <g filter="url(#shadow)"><rect x="530" y="70" width="240" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="70" width="240" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="550" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">音韻は言語で違う</text>
+  <text x="550" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">r と l の例</text>
+  <rect x="546" y="140" width="208" height="58" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="650.0" y="165.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">英語</text>
+  <text x="650.0" y="186.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">right ≠ light（別の音素）</text>
+  <rect x="546" y="222" width="208" height="58" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="650.0" y="247.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">日本語</text>
+  <text x="650.0" y="268.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">どちらも「ラ行」1つ</text>
+  <text x="650" y="316" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">日本語の話し手には</text>
+  <text x="650" y="340" font-size="16" font-weight="800" fill="#2E9BEA" text-anchor="middle">聞き分けにくい</text>
+  <rect x="30" y="390" width="740" height="60" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="425.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">音声学＝物理的な音そのもの／音韻論＝その言語で区別される音のしくみ（音韻）</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">音声合成の3つの世代</title>
+  <desc id="d">音声合成の方式の3つの世代。1 波形接続型（1990年代〜）：録音した大量の音声を細かい断片に切っておき、つなぎ合わせる。肉声に近いが、つなぎ目が不自然になりやすく、声を変えにくい。2 統計的パラメトリック（HMM音声合成など、2000年代〜）：声の特徴量の変化を統計モデルで作り、ボコーダで波形にする。声を変えやすく小さいが、こもった機械的な声になりやすい。3 ニューラル（2016年〜）：WaveNetやTacotron 2など、ニューラルネットワークで特徴量や波形を直接作る。人の声に近い自然さになった。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">音声合成の3つの世代</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="240" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="240" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">1 波形接続型</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">1990年代〜</text>
+  <rect x="46" y="146" width="208" height="70" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="150.0" y="177.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">録音の断片を</text>
+  <text x="150.0" y="198.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">つなぎ合わせる</text>
+  <rect x="46" y="232" width="208" height="70" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="150.0" y="271.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">○ 肉声に近い</text>
+  <rect x="46" y="318" width="208" height="62" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="150.0" y="353.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">× つなぎ目・声の変更</text>
+  <g filter="url(#shadow)"><rect x="280" y="70" width="240" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="70" width="240" height="8" rx="4" fill="#12A594"/>
+  <text x="300" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">2 統計的パラメトリック</text>
+  <text x="300" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2000年代〜（HMM音声合成）</text>
+  <rect x="296" y="146" width="208" height="70" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="177.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">特徴量を統計で作り</text>
+  <text x="400.0" y="198.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">ボコーダで波形に</text>
+  <rect x="296" y="232" width="208" height="70" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="271.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">○ 小さい・声を変えやすい</text>
+  <rect x="296" y="318" width="208" height="62" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="353.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">× こもった機械的な声</text>
+  <g filter="url(#shadow)"><rect x="530" y="70" width="240" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="70" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="550" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">3 ニューラル</text>
+  <text x="550" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">2016年〜</text>
+  <rect x="546" y="146" width="208" height="70" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="650.0" y="177.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">NN が特徴量や</text>
+  <text x="650.0" y="198.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">波形を直接つくる</text>
+  <rect x="546" y="232" width="208" height="70" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="650.0" y="271.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">○ 人に近い自然さ</text>
+  <rect x="546" y="318" width="208" height="62" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="650.0" y="353.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">例：WaveNet・Tacotron 2</text>
+  <line x1="272" y1="240" x2="278" y2="240" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="522" y1="240" x2="528" y2="240" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+</svg>

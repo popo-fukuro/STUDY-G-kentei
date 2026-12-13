@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">284</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">57%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">301</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">61%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:57%"><span></span></div>
+<div class="g-progress" style="--p:61%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -37,7 +37,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 60 | 100% |
-| ディープラーニングの応用例（技術分野） | 9 | 131 | 56 | 43% |
+| ディープラーニングの応用例（技術分野） | 9 | 131 | 73 | 56% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 0 | 0% |
@@ -360,23 +360,23 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | ワンホットベクトル | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
 |  | 大規模言語モデル (LLM) | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
 |  | 統計的機械翻訳 | [第15回](../lectures/15-natural-language-processing.md) | ✅ |  |
-| `T28` 音声処理 | A-D変換 | 第16回 | ⬜ |  |
-|  | WaveNet | 第16回 | ⬜ |  |
-|  | 音韻 | 第16回 | ⬜ |  |
-|  | 音声合成 | 第16回 | ⬜ |  |
-|  | 音声認識 | 第16回 | ⬜ |  |
-|  | 音素 | 第16回 | ⬜ |  |
-|  | 隠れマルコフモデル | 第16回 | ⬜ |  |
-|  | 感情分析 | 第16回 | ⬜ |  |
-|  | 高速フーリエ変換 (FFT) | 第16回 | ⬜ |  |
-|  | スペクトル包絡 | 第16回 | ⬜ |  |
-|  | パルス符号変調器 (PCM) | 第16回 | ⬜ |  |
-|  | フォルマント | 第16回 | ⬜ |  |
-|  | フォルマント周波数 | 第16回 | ⬜ |  |
-|  | メル周波数ケプストラム係数 (MFCC) | 第16回 | ⬜ |  |
-|  | メル尺度 | 第16回 | ⬜ |  |
-|  | 話者識別 | 第16回 | ⬜ |  |
-|  | CTC | 第16回 | ⬜ |  |
+| `T28` 音声処理 | A-D変換 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | WaveNet | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | 音韻 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | 音声合成 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | 音声認識 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | 音素 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | 隠れマルコフモデル | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | 感情分析 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | 高速フーリエ変換 (FFT) | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | スペクトル包絡 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | パルス符号変調器 (PCM) | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | フォルマント | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | フォルマント周波数 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | メル周波数ケプストラム係数 (MFCC) | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | メル尺度 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | 話者識別 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
+|  | CTC | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
 | `T29` 深層強化学習 | A3C | 第17回 | ⬜ |  |
 |  | Agent57 | 第17回 | ⬜ |  |
 |  | APE-X | 第17回 | ⬜ |  |

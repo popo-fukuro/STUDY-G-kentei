@@ -151,8 +151,8 @@ lectures:
     items: [T28]
     minutes: 60
     focus: A-D変換〜MFCC、音声認識（HMM・CTC）と音声合成（WaveNet）
-    status: planned
-    page: null
+    status: published
+    page: lectures/16-speech-processing.md
   - number: 17
     part: P5
     title: 深層強化学習

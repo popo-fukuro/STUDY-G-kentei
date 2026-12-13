@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">母音の違いはF1とF2で決まる</title>
+  <desc id="d">日本語の5つの母音を、第1フォルマント（F1）と第2フォルマント（F2）の平面に置いた図（成人男性のおおよその位置関係）。横軸はF2で、左ほど高い。縦軸はF1で、下ほど高い。「い」は左上（F1が低くF2が高い）、「え」はその下、「あ」は下の真ん中（F1がいちばん高い）、「お」は右の中ほど、「う」は上の右寄り。右のカード：口を大きく開けるほどF1が高くなり、舌が前に出るほどF2が高くなる。F1とF2の2つの数で、5つの母音をおおよそ区別できる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">母音の地図：F1 と F2 の2つの数で区別できる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="450" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="450" height="8" rx="4" fill="#12A594"/>
+  <rect x="90" y="96" width="360" height="270" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <path d="M145.4 135.7 L219.2 207.2 L339.2 314.4 L403.8 215.1 L311.5 147.6 L145.4 135.7" fill="none" stroke="#12A594" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+  <circle cx="145.4" cy="135.7" r="22" fill="#12A594"/>
+  <text x="145.4" y="143.7" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">い</text>
+  <circle cx="219.2" cy="207.2" r="22" fill="#12A594"/>
+  <text x="219.2" y="215.2" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">え</text>
+  <circle cx="339.2" cy="314.4" r="22" fill="#12A594"/>
+  <text x="339.2" y="322.4" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">あ</text>
+  <circle cx="403.8" cy="215.1" r="22" fill="#12A594"/>
+  <text x="403.8" y="223.1" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">お</text>
+  <circle cx="311.5" cy="147.6" r="22" fill="#12A594"/>
+  <text x="311.5" y="155.6" font-size="22" font-weight="800" fill="#FFFFFF" text-anchor="middle">う</text>
+  <text x="270" y="394" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">F2（高い ← → 低い）</text>
+  <text x="64" y="236" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="middle">F1</text>
+  <text x="64" y="120" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">低</text>
+  <text x="64" y="362" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">高</text>
+  <text x="270" y="426" font-size="14" font-weight="500" fill="#6B7280" text-anchor="middle">※成人男性のおおよその位置関係</text>
+  <g filter="url(#shadow)"><rect x="500" y="70" width="270" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="500" y="70" width="270" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="520" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">読み方</text>
+  <rect x="516" y="124" width="238" height="56" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="635.0" y="148.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">F1（いちばん低い山）</text>
+  <text x="635.0" y="169.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">口の開き</text>
+  <rect x="516" y="190" width="238" height="56" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="635.0" y="214.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">大きく開ける「あ」</text>
+  <text x="635.0" y="235.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">→ F1 が高い</text>
+  <rect x="516" y="256" width="238" height="56" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="635.0" y="280.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">F2（2番めの山）</text>
+  <text x="635.0" y="301.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">舌の前後</text>
+  <rect x="516" y="322" width="238" height="56" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="635.0" y="346.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">舌が前の「い」「え」</text>
+  <text x="635.0" y="367.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">→ F2 が高い</text>
+  <text x="635" y="425" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">2つの数で5つの母音を区別</text>
+</svg>
