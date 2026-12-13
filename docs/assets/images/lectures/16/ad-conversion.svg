@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">A-D変換：標本化・量子化・符号化</title>
+  <desc id="d">A-D変換の3つの手順。1 標本化：なめらかな音の波から、決まった時間の間隔ごとに値を取り出す（CDは1秒に44,100回）。2 量子化：取り出した値を、決まった段階（図では8段階＝3ビット、CDは65,536段階＝16ビット）のいちばん近い値に丸める。3 符号化：丸めた値を0と1の符号（2進数）にする。図の例では 100、110、110、101、100、010、000、001、100。下の帯：この3つの手順でできる信号がPCM（パルス符号変調）。標本化の速さは、含まれるいちばん高い周波数の2倍より大きくする（標本化定理）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">A-D変換：なめらかな波を数字の列にする</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="240" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="240" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="64" cy="104" r="14" fill="#2E9BEA"/>
+  <text x="64" y="109" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="110" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">標本化</text>
+  <text x="50" y="140" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">時間を区切って値をとる</text>
+  <g filter="url(#shadow)"><rect x="280" y="70" width="240" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="70" width="240" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="314" cy="104" r="14" fill="#2E9BEA"/>
+  <text x="314" y="109" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="336" y="110" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">量子化</text>
+  <text x="300" y="140" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">値を段階に丸める</text>
+  <g filter="url(#shadow)"><rect x="530" y="70" width="240" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="70" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="564" cy="104" r="14" fill="#4F5BD5"/>
+  <text x="564" y="109" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="586" y="110" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">符号化</text>
+  <text x="550" y="140" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">0と1の符号にする</text>
+  <line x1="52" y1="265" x2="248" y2="265" stroke="#E3E6EF" stroke-width="2"/>
+  <path d="M52.0 253.0 L53.0 249.9 L54.0 246.9 L54.9 243.9 L55.9 241.0 L56.9 238.2 L57.9 235.4 L58.9 232.8 L59.8 230.2 L60.8 227.7 L61.8 225.3 L62.8 223.0 L63.8 220.8 L64.7 218.7 L65.7 216.7 L66.7 214.8 L67.7 213.1 L68.7 211.4 L69.6 209.9 L70.6 208.4 L71.6 207.1 L72.6 206.0 L73.6 204.9 L74.5 203.9 L75.5 203.1 L76.5 202.4 L77.5 201.8 L78.5 201.3 L79.4 200.9 L80.4 200.6 L81.4 200.5 L82.4 200.4 L83.4 200.4 L84.3 200.5 L85.3 200.8 L86.3 201.1 L87.3 201.5 L88.3 201.9 L89.2 202.5 L90.2 203.1 L91.2 203.8 L92.2 204.5 L93.2 205.3 L94.1 206.2 L95.1 207.1 L96.1 208.0 L97.1 209.0 L98.1 210.0 L99.0 211.1 L100.0 212.2 L101.0 213.2 L102.0 214.4 L103.0 215.5 L103.9 216.6 L104.9 217.7 L105.9 218.9 L106.9 220.0 L107.9 221.1 L108.8 222.2 L109.8 223.3 L110.8 224.4 L111.8 225.4 L112.8 226.5 L113.7 227.5 L114.7 228.5 L115.7 229.4 L116.7 230.4 L117.7 231.3 L118.6 232.2 L119.6 233.0 L120.6 233.8 L121.6 234.6 L122.6 235.4 L123.5 236.1 L124.5 236.8 L125.5 237.5 L126.5 238.1 L127.5 238.7 L128.4 239.3 L129.4 239.9 L130.4 240.5 L131.4 241.1 L132.4 241.6 L133.3 242.1 L134.3 242.7 L135.3 243.2 L136.3 243.7 L137.3 244.3 L138.2 244.8 L139.2 245.3 L140.2 245.9 L141.2 246.5 L142.2 247.1 L143.1 247.7 L144.1 248.4 L145.1 249.0 L146.1 249.7 L147.1 250.5 L148.0 251.3 L149.0 252.1 L150.0 253.0 L151.0 253.9 L152.0 254.9 L152.9 255.9 L153.9 257.0 L154.9 258.1 L155.9 259.3 L156.9 260.6 L157.8 261.9 L158.8 263.3 L159.8 264.7 L160.8 266.2 L161.8 267.7 L162.7 269.3 L163.7 271.0 L164.7 272.7 L165.7 274.5 L166.7 276.3 L167.6 278.2 L168.6 280.1 L169.6 282.1 L170.6 284.1 L171.6 286.2 L172.5 288.3 L173.5 290.4 L174.5 292.5 L175.5 294.7 L176.5 296.9 L177.4 299.1 L178.4 301.4 L179.4 303.6 L180.4 305.8 L181.4 308.1 L182.3 310.3 L183.3 312.5 L184.3 314.7 L185.3 316.8 L186.3 318.9 L187.2 321.0 L188.2 323.0 L189.2 325.0 L190.2 327.0 L191.2 328.8 L192.1 330.6 L193.1 332.3 L194.1 334.0 L195.1 335.5 L196.1 337.0 L197.0 338.3 L198.0 339.6 L199.0 340.7 L200.0 341.8 L201.0 342.7 L201.9 343.5 L202.9 344.2 L203.9 344.8 L204.9 345.2 L205.9 345.5 L206.8 345.7 L207.8 345.7 L208.8 345.6 L209.8 345.4 L210.8 345.0 L211.7 344.5 L212.7 343.8 L213.7 343.0 L214.7 342.1 L215.7 341.0 L216.6 339.8 L217.6 338.5 L218.6 337.0 L219.6 335.3 L220.6 333.6 L221.5 331.7 L222.5 329.7 L223.5 327.6 L224.5 325.4 L225.5 323.1 L226.4 320.6 L227.4 318.1 L228.4 315.4 L229.4 312.7 L230.4 309.9 L231.3 307.0 L232.3 304.1 L233.3 301.1 L234.3 298.0 L235.3 294.9 L236.2 291.7 L237.2 288.5 L238.2 285.3 L239.2 282.1 L240.2 278.8 L241.1 275.5 L242.1 272.2 L243.1 269.0 L244.1 265.7 L245.1 262.5 L246.0 259.3 L247.0 256.1 L248.0 253.0" fill="none" stroke="#2E9BEA" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="52.0" y1="265" x2="52.0" y2="253.0" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="52.0" cy="253.0" r="5" fill="#4F5BD5"/>
+  <line x1="76.5" y1="265" x2="76.5" y2="202.4" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="76.5" cy="202.4" r="5" fill="#4F5BD5"/>
+  <line x1="101.0" y1="265" x2="101.0" y2="213.2" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="101.0" cy="213.2" r="5" fill="#4F5BD5"/>
+  <line x1="125.5" y1="265" x2="125.5" y2="237.5" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="125.5" cy="237.5" r="5" fill="#4F5BD5"/>
+  <line x1="150.0" y1="265" x2="150.0" y2="253.0" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="150.0" cy="253.0" r="5" fill="#4F5BD5"/>
+  <line x1="174.5" y1="265" x2="174.5" y2="292.5" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="174.5" cy="292.5" r="5" fill="#4F5BD5"/>
+  <line x1="199.0" y1="265" x2="199.0" y2="340.7" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="199.0" cy="340.7" r="5" fill="#4F5BD5"/>
+  <line x1="223.5" y1="265" x2="223.5" y2="327.6" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="223.5" cy="327.6" r="5" fill="#4F5BD5"/>
+  <line x1="248.0" y1="265" x2="248.0" y2="253.0" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="4 4"/>
+  <circle cx="248.0" cy="253.0" r="5" fill="#4F5BD5"/>
+  <text x="150" y="380" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">1秒に44,100回（CD）</text>
+  <line x1="302" y1="350.0" x2="498" y2="350.0" stroke="#E3E6EF" stroke-width="1.5"/>
+  <line x1="302" y1="325.7" x2="498" y2="325.7" stroke="#E3E6EF" stroke-width="1.5"/>
+  <line x1="302" y1="301.4" x2="498" y2="301.4" stroke="#E3E6EF" stroke-width="1.5"/>
+  <line x1="302" y1="277.1" x2="498" y2="277.1" stroke="#E3E6EF" stroke-width="1.5"/>
+  <line x1="302" y1="252.9" x2="498" y2="252.9" stroke="#E3E6EF" stroke-width="1.5"/>
+  <line x1="302" y1="228.6" x2="498" y2="228.6" stroke="#E3E6EF" stroke-width="1.5"/>
+  <line x1="302" y1="204.3" x2="498" y2="204.3" stroke="#E3E6EF" stroke-width="1.5"/>
+  <line x1="302" y1="180.0" x2="498" y2="180.0" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="296" y="185" font-size="12" font-weight="600" fill="#6B7280" text-anchor="start">7</text>
+  <text x="296" y="355" font-size="12" font-weight="600" fill="#6B7280" text-anchor="start">0</text>
+  <circle cx="302.0" cy="253.0" r="4" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="302.0" cy="252.9" r="6" fill="#4F5BD5"/>
+  <circle cx="326.5" cy="202.4" r="4" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="326.5" cy="204.3" r="6" fill="#4F5BD5"/>
+  <circle cx="351.0" cy="213.2" r="4" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="351.0" cy="204.3" r="6" fill="#4F5BD5"/>
+  <circle cx="375.5" cy="237.5" r="4" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="375.5" cy="228.6" r="6" fill="#4F5BD5"/>
+  <circle cx="400.0" cy="253.0" r="4" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="400.0" cy="252.9" r="6" fill="#4F5BD5"/>
+  <circle cx="424.5" cy="292.5" r="4" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="424.5" cy="301.4" r="6" fill="#4F5BD5"/>
+  <circle cx="449.0" cy="340.7" r="4" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="449.0" cy="350.0" r="6" fill="#4F5BD5"/>
+  <circle cx="473.5" cy="327.6" r="4" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="473.5" cy="325.7" r="6" fill="#4F5BD5"/>
+  <circle cx="498.0" cy="253.0" r="4" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="498.0" cy="252.9" r="6" fill="#4F5BD5"/>
+  <text x="400" y="380" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">8段階＝3ビットの例</text>
+  <rect x="552" y="158" width="92" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="598" y="181" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">4 → 100</text>
+  <rect x="654" y="158" width="92" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="700" y="181" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">6 → 110</text>
+  <rect x="552" y="200" width="92" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="598" y="223" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">6 → 110</text>
+  <rect x="654" y="200" width="92" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="700" y="223" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">5 → 101</text>
+  <rect x="552" y="242" width="92" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="598" y="265" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">4 → 100</text>
+  <rect x="654" y="242" width="92" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="700" y="265" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2 → 010</text>
+  <rect x="552" y="284" width="92" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="598" y="307" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">0 → 000</text>
+  <rect x="654" y="284" width="92" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="700" y="307" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1 → 001</text>
+  <rect x="552" y="326" width="92" height="34" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="598" y="349" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">4 → 100</text>
+  <text x="650" y="380" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">CDは16ビット（65,536段階）</text>
+  <line x1="272" y1="250" x2="278" y2="250" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="522" y1="250" x2="528" y2="250" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="30" y="420" width="740" height="56" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="453.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">この3つでできる信号が PCM。標本化は「いちばん高い周波数の2倍より速く」</text>
+</svg>

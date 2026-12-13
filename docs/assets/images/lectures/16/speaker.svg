@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">話者認識：話者識別・話者照合・ダイアリゼーション</title>
+  <desc id="d">話者認識の3つの使い方。左：話者識別（1対N）。声を聞いて、登録してあるN人のうち誰の声かを当てる。例：会議の録音で発言者に名前をつける。中：話者照合（1対1）。「Aさんです」と名乗った人の声が、本当にAさんの登録した声と同じかを判定する。例：電話の声で本人確認。右：話者ダイアリゼーション。1つの録音を「いつ誰が話したか」で区切る。下の帯：共通のしくみは、声を話者の特徴を表すベクトル（i-vector、x-vectorなど）に変えて、登録した声との近さを比べること。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">話者認識：「誰の声か」を当てる3つの使い方</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="240" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="240" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">話者識別</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">1対N：誰の声？</text>
+  <rect x="46" y="140" width="208" height="46" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="150.0" y="168.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">声</text>
+  <line x1="150" y1="190" x2="150" y2="210" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="52" y="216" width="44" height="44" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="74.0" y="243.95" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">A</text>
+  <rect x="104" y="216" width="44" height="44" rx="10" fill="#12A594" stroke="#12A594" stroke-width="2"/>
+  <rect x="156" y="216" width="44" height="44" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="178.0" y="243.95" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">C</text>
+  <rect x="208" y="216" width="44" height="44" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="230.0" y="243.95" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">D</text>
+  <text x="126" y="245" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">B</text>
+  <text x="150" y="300" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">登録した N 人から選ぶ</text>
+  <text x="150" y="330" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">例：会議の発言者の名前</text>
+  <g filter="url(#shadow)"><rect x="280" y="70" width="240" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="70" width="240" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="300" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">話者照合</text>
+  <text x="300" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">1対1：本人？</text>
+  <rect x="296" y="140" width="208" height="46" rx="10" fill="#FFFFFF" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="400.0" y="168.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">声＋「Aです」</text>
+  <line x1="400" y1="190" x2="400" y2="210" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="296" y="216" width="98" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="345.0" y="243.25" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">本人</text>
+  <rect x="406" y="216" width="98" height="44" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="455.0" y="242.9" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">なりすまし</text>
+  <text x="400" y="300" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">登録した A さんと比べる</text>
+  <text x="400" y="330" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">例：電話での本人確認</text>
+  <g filter="url(#shadow)"><rect x="530" y="70" width="240" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="70" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="550" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ダイアリゼーション</text>
+  <text x="550" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">いつ誰が話した？</text>
+  <rect x="546" y="160" width="47" height="44" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="571.0" y="188" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">A</text>
+  <rect x="596" y="160" width="57" height="44" rx="8" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="626.0" y="188" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">B</text>
+  <rect x="656" y="160" width="27" height="44" rx="8" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="671.0" y="188" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">A</text>
+  <rect x="686" y="160" width="65" height="44" rx="8" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="720.0" y="188" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">C</text>
+  <line x1="546" y1="226" x2="754" y2="226" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <text x="650" y="250" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">時間</text>
+  <text x="650" y="300" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">録音を話者ごとに区切る</text>
+  <text x="650" y="330" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">例：議事録の自動作成</text>
+  <rect x="30" y="390" width="740" height="60" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="424.9" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">共通のしくみ：声 → 話者のベクトル（i-vector・x-vector）→ 登録した声と近さを比べる</text>
+</svg>

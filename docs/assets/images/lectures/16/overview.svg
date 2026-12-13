@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 806" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第16回の地図：声をコンピュータで扱う6つのまとまり</title>
+  <desc id="d">第16回の17語を6枚のカードで整理した図。A 音をデジタルにする（3語）：標本化・量子化・符号化のA-D変換とパルス符号変調器 (PCM)、波を周波数に分ける高速フーリエ変換 (FFT)。B 声の特徴を取り出す（5語）：声道の形を表すスペクトル包絡と共鳴の山のフォルマント・フォルマント周波数、耳に合わせたメル尺度とメル周波数ケプストラム係数 (MFCC)。C ことばの音の単位（2語）：意味を区別する最小の音の音素と、その言語の音のしくみの音韻。D 音声認識（3語）：声を文字にする音声認識と、時間のずれを吸収する隠れマルコフモデル・CTC。E 音声合成（2語）：文字を声にする音声合成と、波形を直接つくるWaveNet（2016年）。F 声から人と気持ちを読む（2語）：誰の声かを当てる話者識別と、気持ちを推定する感情分析。下の帯：空気の波を数字にし、周波数に分け、声の特徴を取り出して、文字・話者・感情を読む。逆向きに文字から声を作るのが音声合成。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="806" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第16回の地図：声をコンピュータで扱う</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="206" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A 音をデジタルにする</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">空気の波を数字に（3語）</text>
+  <rect x="46" y="146" width="328" height="54" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="210.0" y="169.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">標本化・量子化・符号化</text>
+  <text x="210.0" y="190.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">A-D変換・パルス符号変調器 (PCM)</text>
+  <rect x="46" y="208" width="328" height="54" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="210.0" y="231.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">波を周波数に分ける</text>
+  <text x="210.0" y="252.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">高速フーリエ変換 (FFT)</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="206" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B 声の特徴を取り出す</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">どんな声かを数字に（5語）</text>
+  <rect x="426" y="146" width="328" height="54" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="590.0" y="169.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">声道の形と共鳴の山</text>
+  <text x="590.0" y="190.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">スペクトル包絡・フォルマント（周波数）</text>
+  <rect x="426" y="208" width="328" height="54" rx="10" fill="#E6F3FD" stroke="#2E9BEA" stroke-width="2"/>
+  <text x="590.0" y="231.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">耳の感じ方に合わせる</text>
+  <text x="590.0" y="252.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">メル尺度・MFCC</text>
+  <g filter="url(#shadow)"><rect x="30" y="290" width="360" height="206" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="290" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="326" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">C ことばの音の単位</text>
+  <text x="50" y="348" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">音と文字をつなぐ（2語）</text>
+  <rect x="46" y="366" width="328" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="389.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">意味を区別する最小の音</text>
+  <text x="210.0" y="410.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">音素</text>
+  <rect x="46" y="428" width="328" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="451.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">その言語の音のしくみ</text>
+  <text x="210.0" y="472.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">音韻</text>
+  <g filter="url(#shadow)"><rect x="410" y="290" width="360" height="206" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="290" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="326" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">D 音声認識</text>
+  <text x="430" y="348" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">声 → 文字（3語）</text>
+  <rect x="426" y="366" width="328" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="389.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">聞いて書き起こす</text>
+  <text x="590.0" y="410.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">音声認識</text>
+  <rect x="426" y="428" width="328" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="451.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">時間のずれを吸収する</text>
+  <text x="590.0" y="472.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">隠れマルコフモデル・CTC</text>
+  <g filter="url(#shadow)"><rect x="30" y="510" width="360" height="206" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="510" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="546" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">E 音声合成</text>
+  <text x="50" y="568" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">文字 → 声（2語）</text>
+  <rect x="46" y="586" width="328" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="609.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">読み上げる</text>
+  <text x="210.0" y="630.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">音声合成</text>
+  <rect x="46" y="648" width="328" height="54" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="671.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">波形を1点ずつ直接つくる</text>
+  <text x="210.0" y="692.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">WaveNet（2016）</text>
+  <g filter="url(#shadow)"><rect x="410" y="510" width="360" height="206" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="510" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="546" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">F 声から人と気持ちを読む</text>
+  <text x="430" y="568" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">誰が・どんな気分で（2語）</text>
+  <rect x="426" y="586" width="328" height="54" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="609.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">誰の声かを当てる</text>
+  <text x="590.0" y="630.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">話者識別</text>
+  <rect x="426" y="648" width="328" height="54" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="671.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">気持ちを推定する</text>
+  <text x="590.0" y="692.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">感情分析</text>
+  <rect x="30" y="736" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="765.9" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">空気の波 → 数字 → 周波数 → 声の特徴 → 文字・話者・感情（逆向きが音声合成）</text>
+</svg>

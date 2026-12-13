@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">CTC：フレームごとの出力をまとめて文字列にする</title>
+  <desc id="d">CTCが出力をまとめる手順。1段目：音声の12個のフレームそれぞれに、文字かブランク（_、何も出さない記号）を1つずつ出す。例 h h _ e _ l l _ l o o _。2段目：手順1、同じ文字が続いたら1つにまとめる → h _ e _ l _ l o _。3段目：手順2、ブランクを消す → hello。右下の注意：lとlの間にブランクがあるので、lが2つ残る。ブランクがないとllが1つにまとまりheloになってしまう。下の帯：どのフレームがどの文字かという対応（アラインメント）を人が教えなくても、正解の文字列だけで学習できる。グレイブスら2006年。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">CTC：ブランクを使って「時間のずれ」を吸収する</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="360" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">ネットワークの出力（12フレーム）</text>
+  <rect x="50" y="120" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="76.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">h</text>
+  <rect x="109" y="120" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="135.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">h</text>
+  <rect x="168" y="120" width="52" height="48" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="194.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">_</text>
+  <rect x="227" y="120" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="253.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">e</text>
+  <rect x="286" y="120" width="52" height="48" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="312.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">_</text>
+  <rect x="345" y="120" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="371.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">l</text>
+  <rect x="404" y="120" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="430.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">l</text>
+  <rect x="463" y="120" width="52" height="48" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="489.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">_</text>
+  <rect x="522" y="120" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="548.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">l</text>
+  <rect x="581" y="120" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="607.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">o</text>
+  <rect x="640" y="120" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="666.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">o</text>
+  <rect x="699" y="120" width="52" height="48" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="725.0" y="151.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">_</text>
+  <circle cx="64" cy="206" r="14" fill="#12A594"/>
+  <text x="64" y="211" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="212" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">同じ文字が続いたら1つにまとめる</text>
+  <rect x="50" y="228" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="76.0" y="259.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">h</text>
+  <rect x="109" y="228" width="52" height="48" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="135.0" y="259.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">_</text>
+  <rect x="168" y="228" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="194.0" y="259.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">e</text>
+  <rect x="227" y="228" width="52" height="48" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="253.0" y="259.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">_</text>
+  <rect x="286" y="228" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="312.0" y="259.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">l</text>
+  <rect x="345" y="228" width="52" height="48" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="371.0" y="259.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">_</text>
+  <rect x="404" y="228" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="430.0" y="259.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">l</text>
+  <rect x="463" y="228" width="52" height="48" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="489.0" y="259.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">o</text>
+  <rect x="522" y="228" width="52" height="48" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="548.0" y="259.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">_</text>
+  <circle cx="64" cy="314" r="14" fill="#12A594"/>
+  <text x="64" y="319" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="86" y="320" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">ブランク（_）を消す</text>
+  <rect x="50" y="336" width="52" height="48" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="76.0" y="367.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">h</text>
+  <rect x="109" y="336" width="52" height="48" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="135.0" y="367.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">e</text>
+  <rect x="168" y="336" width="52" height="48" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="194.0" y="367.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">l</text>
+  <rect x="227" y="336" width="52" height="48" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="253.0" y="367.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">l</text>
+  <rect x="286" y="336" width="52" height="48" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="312.0" y="367.0" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">o</text>
+  <text x="372" y="368" font-size="20" font-weight="800" fill="#12A594" text-anchor="start">＝ hello</text>
+  <rect x="560" y="300" width="196" height="112" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="658" y="328" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">ブランクがないと</text>
+  <text x="658" y="352" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">l l l → l にまとまり</text>
+  <text x="658" y="376" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">「helo」になる</text>
+  <text x="658" y="400" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">_ が区切りの役目</text>
+  <rect x="30" y="446" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="478.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">どのフレームがどの文字かを教えなくても、正解の文字列だけで学習できる</text>
+</svg>

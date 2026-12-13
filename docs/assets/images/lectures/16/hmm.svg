@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">隠れマルコフモデル：見えない状態から見える特徴量が出る</title>
+  <desc id="d">隠れマルコフモデル（HMM）で音素「あ」を表す図。上の段：隠れている状態。「始まり」「中」「終わり」の3つの状態が左から右へ並び、それぞれ自分に戻る矢印（自己遷移）と次へ進む矢印（遷移確率）を持つ。下の段：見えている観測。10ミリ秒ごとの特徴量（MFCC）が7つ並ぶ。状態1が観測1・2を、状態2が観測3・4・5を、状態3が観測6・7を出したと考える（出力確率）。下の帯：音素ごとのHMMをつないで単語や文にする。ゆっくり話すと自分に戻る回数が増えるだけなので、話す速さの違いを吸収できる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">隠れマルコフモデル（HMM）：音素「あ」の例</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="start">隠れている：状態（直接は見えない）</text>
+  <circle cx="200" cy="180" r="36" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="200" y="176" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">状態1</text>
+  <text x="200" y="196" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">始まり</text>
+  <path d="M180 148 C166 102 234 102 220 148" fill="none" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <circle cx="400" cy="180" r="36" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="400" y="176" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">状態2</text>
+  <text x="400" y="196" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">中</text>
+  <path d="M380 148 C366 102 434 102 420 148" fill="none" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <circle cx="600" cy="180" r="36" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="600" y="176" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">状態3</text>
+  <text x="600" y="196" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">終わり</text>
+  <path d="M580 148 C566 102 634 102 620 148" fill="none" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <line x1="240" y1="180" x2="358" y2="180" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="440" y1="180" x2="558" y2="180" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="300" y="170" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">進む</text>
+  <text x="500" y="170" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">進む</text>
+  <text x="700" y="120" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">自分に戻る</text>
+  <text x="700" y="140" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">＝ゆっくり話す</text>
+  <text x="400" y="432" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">見えている：観測（10ミリ秒ごとの特徴量）</text>
+  <rect x="110" y="300" width="70" height="100" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="120" y="382" width="8" height="8" rx="2" fill="#12A594"/>
+  <rect x="131" y="355" width="8" height="35" rx="2" fill="#12A594"/>
+  <rect x="142" y="373" width="8" height="17" rx="2" fill="#12A594"/>
+  <rect x="153" y="346" width="8" height="44" rx="2" fill="#12A594"/>
+  <rect x="164" y="364" width="8" height="26" rx="2" fill="#12A594"/>
+  <text x="145" y="326" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">o1</text>
+  <line x1="200" y1="218" x2="145" y2="298" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="202" y="300" width="70" height="100" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="212" y="364" width="8" height="26" rx="2" fill="#12A594"/>
+  <rect x="223" y="382" width="8" height="8" rx="2" fill="#12A594"/>
+  <rect x="234" y="355" width="8" height="35" rx="2" fill="#12A594"/>
+  <rect x="245" y="373" width="8" height="17" rx="2" fill="#12A594"/>
+  <rect x="256" y="346" width="8" height="44" rx="2" fill="#12A594"/>
+  <text x="237" y="326" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">o2</text>
+  <line x1="200" y1="218" x2="237" y2="298" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="294" y="300" width="70" height="100" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="304" y="346" width="8" height="44" rx="2" fill="#12A594"/>
+  <rect x="315" y="364" width="8" height="26" rx="2" fill="#12A594"/>
+  <rect x="326" y="382" width="8" height="8" rx="2" fill="#12A594"/>
+  <rect x="337" y="355" width="8" height="35" rx="2" fill="#12A594"/>
+  <rect x="348" y="373" width="8" height="17" rx="2" fill="#12A594"/>
+  <text x="329" y="326" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">o3</text>
+  <line x1="400" y1="218" x2="329" y2="298" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="386" y="300" width="70" height="100" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="396" y="373" width="8" height="17" rx="2" fill="#12A594"/>
+  <rect x="407" y="346" width="8" height="44" rx="2" fill="#12A594"/>
+  <rect x="418" y="364" width="8" height="26" rx="2" fill="#12A594"/>
+  <rect x="429" y="382" width="8" height="8" rx="2" fill="#12A594"/>
+  <rect x="440" y="355" width="8" height="35" rx="2" fill="#12A594"/>
+  <text x="421" y="326" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">o4</text>
+  <line x1="400" y1="218" x2="421" y2="298" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="478" y="300" width="70" height="100" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="488" y="355" width="8" height="35" rx="2" fill="#12A594"/>
+  <rect x="499" y="373" width="8" height="17" rx="2" fill="#12A594"/>
+  <rect x="510" y="346" width="8" height="44" rx="2" fill="#12A594"/>
+  <rect x="521" y="364" width="8" height="26" rx="2" fill="#12A594"/>
+  <rect x="532" y="382" width="8" height="8" rx="2" fill="#12A594"/>
+  <text x="513" y="326" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">o5</text>
+  <line x1="400" y1="218" x2="513" y2="298" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="570" y="300" width="70" height="100" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="580" y="382" width="8" height="8" rx="2" fill="#12A594"/>
+  <rect x="591" y="355" width="8" height="35" rx="2" fill="#12A594"/>
+  <rect x="602" y="373" width="8" height="17" rx="2" fill="#12A594"/>
+  <rect x="613" y="346" width="8" height="44" rx="2" fill="#12A594"/>
+  <rect x="624" y="364" width="8" height="26" rx="2" fill="#12A594"/>
+  <text x="605" y="326" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">o6</text>
+  <line x1="600" y1="218" x2="605" y2="298" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="662" y="300" width="70" height="100" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="672" y="364" width="8" height="26" rx="2" fill="#12A594"/>
+  <rect x="683" y="382" width="8" height="8" rx="2" fill="#12A594"/>
+  <rect x="694" y="355" width="8" height="35" rx="2" fill="#12A594"/>
+  <rect x="705" y="373" width="8" height="17" rx="2" fill="#12A594"/>
+  <rect x="716" y="346" width="8" height="44" rx="2" fill="#12A594"/>
+  <text x="697" y="326" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">o7</text>
+  <line x1="600" y1="218" x2="697" y2="298" stroke="#9AA2CC" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="30" y="466" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="498.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">音素ごとの HMM をつないで単語・文に。速さのちがいは「自分に戻る」で吸収</text>
+</svg>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ソース・フィルタモデル：音源×声道＝声</title>
+  <desc id="d">声ができるしくみ（ソース・フィルタモデル）。左：音源。声帯がふるえてできる音は、基本の高さ（基本周波数）とその整数倍の成分（倍音）が並んだくし形のスペクトル。中：フィルタ。のど・口・鼻の形（声道）で、ある周波数は強められ、ある周波数は弱められる。その形をなめらかな曲線で表したものがスペクトル包絡。右：口から出る声。くしの1本1本の高さが包絡の形にそろう。包絡の山がフォルマントで、山の周波数を低い順にF1・F2・F3と呼ぶ（フォルマント周波数）。下の帯：声の高さは声帯（くしの間隔）、母音の違いは声道（包絡の形）で決まる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="470" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">声のしくみ：音源 × 声道のフィルタ ＝ 声</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="230" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="230" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">音源（声帯）</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">高さが決まる</text>
+  <g filter="url(#shadow)"><rect x="285" y="70" width="230" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="285" y="70" width="230" height="8" rx="4" fill="#12A594"/>
+  <text x="305" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">フィルタ（声道）</text>
+  <text x="305" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">母音の色が決まる</text>
+  <g filter="url(#shadow)"><rect x="540" y="70" width="230" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="540" y="70" width="230" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="560" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">声（口から出る音）</text>
+  <text x="560" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">包絡の山＝フォルマント</text>
+  <line x1="48" y1="320" x2="242" y2="320" stroke="#2B2F3A" stroke-width="2"/>
+  <line x1="60.6" y1="320" x2="60.6" y2="183.9" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="73.2" y1="320" x2="73.2" y2="195.2" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="85.8" y1="320" x2="85.8" y2="204.4" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="98.4" y1="320" x2="98.4" y2="212.2" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="111.1" y1="320" x2="111.1" y2="218.8" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="123.7" y1="320" x2="123.7" y2="224.4" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="136.3" y1="320" x2="136.3" y2="229.3" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="148.9" y1="320" x2="148.9" y2="233.7" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="161.5" y1="320" x2="161.5" y2="237.5" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="174.1" y1="320" x2="174.1" y2="240.9" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="186.7" y1="320" x2="186.7" y2="244.0" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="199.3" y1="320" x2="199.3" y2="246.7" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="211.9" y1="320" x2="211.9" y2="249.2" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <line x1="224.5" y1="320" x2="224.5" y2="251.5" stroke="#2E9BEA" stroke-width="4" stroke-linecap="round"/>
+  <text x="145.0" y="346" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">基本周波数の整数倍</text>
+  <line x1="303" y1="320" x2="497" y2="320" stroke="#2B2F3A" stroke-width="2"/>
+  <path d="M303.0 301.6 L304.0 301.5 L304.9 301.3 L305.9 301.0 L306.9 300.7 L307.9 300.2 L308.8 299.6 L309.8 298.8 L310.8 297.8 L311.7 296.6 L312.7 295.0 L313.7 293.1 L314.6 290.8 L315.6 288.1 L316.6 284.9 L317.6 281.1 L318.5 276.7 L319.5 271.8 L320.5 266.2 L321.4 260.1 L322.4 253.4 L323.4 246.3 L324.3 238.7 L325.3 230.8 L326.3 222.8 L327.2 214.7 L328.2 206.8 L329.2 199.2 L330.2 192.1 L331.1 185.8 L332.1 180.3 L333.1 175.9 L334.0 172.7 L335.0 170.7 L336.0 170.0 L336.9 170.7 L337.9 172.7 L338.9 175.9 L339.9 180.3 L340.8 185.8 L341.8 192.1 L342.8 199.2 L343.7 206.8 L344.7 214.7 L345.7 222.7 L346.6 230.8 L347.6 238.7 L348.6 246.3 L349.6 253.4 L350.5 260.1 L351.5 266.2 L352.5 271.7 L353.4 276.6 L354.4 280.9 L355.4 284.7 L356.4 287.8 L357.3 290.5 L358.3 292.7 L359.3 294.4 L360.2 295.8 L361.2 296.8 L362.2 297.5 L363.1 297.9 L364.1 298.0 L365.1 297.9 L366.1 297.5 L367.0 296.9 L368.0 296.1 L369.0 295.0 L369.9 293.7 L370.9 292.0 L371.9 290.1 L372.8 287.9 L373.8 285.3 L374.8 282.5 L375.8 279.3 L376.7 275.8 L377.7 271.9 L378.7 267.8 L379.6 263.4 L380.6 258.7 L381.6 253.9 L382.5 249.0 L383.5 244.0 L384.5 239.1 L385.4 234.2 L386.4 229.6 L387.4 225.2 L388.4 221.2 L389.3 217.7 L390.3 214.6 L391.3 212.2 L392.2 210.4 L393.2 209.4 L394.2 209.0 L395.1 209.4 L396.1 210.4 L397.1 212.2 L398.1 214.6 L399.0 217.7 L400.0 221.2 L401.0 225.2 L401.9 229.6 L402.9 234.2 L403.9 239.1 L404.9 244.0 L405.8 249.0 L406.8 253.9 L407.8 258.7 L408.7 263.4 L409.7 267.8 L410.7 271.9 L411.6 275.8 L412.6 279.3 L413.6 282.5 L414.6 285.3 L415.5 287.9 L416.5 290.1 L417.5 292.0 L418.4 293.7 L419.4 295.1 L420.4 296.2 L421.3 297.1 L422.3 297.8 L423.3 298.2 L424.2 298.5 L425.2 298.6 L426.2 298.5 L427.2 298.1 L428.1 297.6 L429.1 296.8 L430.1 295.9 L431.0 294.7 L432.0 293.2 L433.0 291.5 L434.0 289.5 L434.9 287.3 L435.9 284.8 L436.9 282.1 L437.8 279.2 L438.8 276.1 L439.8 272.9 L440.7 269.6 L441.7 266.3 L442.7 263.0 L443.6 259.9 L444.6 257.1 L445.6 254.5 L446.6 252.2 L447.5 250.4 L448.5 249.1 L449.5 248.3 L450.4 248.0 L451.4 248.3 L452.4 249.1 L453.4 250.4 L454.3 252.2 L455.3 254.5 L456.3 257.1 L457.2 259.9 L458.2 263.0 L459.2 266.3 L460.1 269.6 L461.1 272.9 L462.1 276.1 L463.0 279.2 L464.0 282.1 L465.0 284.9 L466.0 287.4 L466.9 289.6 L467.9 291.7 L468.9 293.4 L469.8 295.0 L470.8 296.3 L471.8 297.4 L472.8 298.4 L473.7 299.1 L474.7 299.8 L475.7 300.3 L476.6 300.7 L477.6 301.0 L478.6 301.3 L479.5 301.5 L480.5 301.6 L481.5 301.7 L482.5 301.8 L483.4 301.9 L484.4 301.9 L485.4 301.9 L486.3 301.9 L487.3 302.0 L488.3 302.0 L489.2 302.0 L490.2 302.0 L491.2 302.0 L492.1 302.0 L493.1 302.0 L494.1 302.0 L495.1 302.0 L496.0 302.0 L497.0 302.0" fill="none" stroke="#12A594" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="400.0" y="346" font-size="14" font-weight="800" fill="#12A594" text-anchor="middle">スペクトル包絡</text>
+  <line x1="558" y1="320" x2="752" y2="320" stroke="#2B2F3A" stroke-width="2"/>
+  <line x1="570.6" y1="320" x2="570.6" y2="288.1" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="583.2" y1="320" x2="583.2" y2="206.8" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="595.8" y1="320" x2="595.8" y2="185.8" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="608.4" y1="320" x2="608.4" y2="276.6" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="621.0" y1="320" x2="621.0" y2="297.5" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="633.7" y1="320" x2="633.7" y2="267.8" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="646.3" y1="320" x2="646.3" y2="212.2" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="658.9" y1="320" x2="658.9" y2="239.1" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="671.5" y1="320" x2="671.5" y2="290.1" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="684.1" y1="320" x2="684.1" y2="296.8" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="696.7" y1="320" x2="696.7" y2="266.3" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="709.3" y1="320" x2="709.3" y2="252.2" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="721.9" y1="320" x2="721.9" y2="289.6" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <line x1="734.5" y1="320" x2="734.5" y2="301.5" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <path d="M558.0 301.6 L559.0 301.5 L559.9 301.3 L560.9 301.0 L561.9 300.7 L562.9 300.2 L563.8 299.6 L564.8 298.8 L565.8 297.8 L566.7 296.6 L567.7 295.0 L568.7 293.1 L569.6 290.8 L570.6 288.1 L571.6 284.9 L572.5 281.1 L573.5 276.7 L574.5 271.8 L575.5 266.2 L576.4 260.1 L577.4 253.4 L578.4 246.3 L579.3 238.7 L580.3 230.8 L581.3 222.8 L582.2 214.7 L583.2 206.8 L584.2 199.2 L585.2 192.1 L586.1 185.8 L587.1 180.3 L588.1 175.9 L589.0 172.7 L590.0 170.7 L591.0 170.0 L592.0 170.7 L592.9 172.7 L593.9 175.9 L594.9 180.3 L595.8 185.8 L596.8 192.1 L597.8 199.2 L598.7 206.8 L599.7 214.7 L600.7 222.7 L601.6 230.8 L602.6 238.7 L603.6 246.3 L604.6 253.4 L605.5 260.1 L606.5 266.2 L607.5 271.7 L608.4 276.6 L609.4 280.9 L610.4 284.7 L611.4 287.8 L612.3 290.5 L613.3 292.7 L614.3 294.4 L615.2 295.8 L616.2 296.8 L617.2 297.5 L618.1 297.9 L619.1 298.0 L620.1 297.9 L621.0 297.5 L622.0 296.9 L623.0 296.1 L624.0 295.0 L624.9 293.7 L625.9 292.0 L626.9 290.1 L627.8 287.9 L628.8 285.3 L629.8 282.5 L630.8 279.3 L631.7 275.8 L632.7 271.9 L633.7 267.8 L634.6 263.4 L635.6 258.7 L636.6 253.9 L637.5 249.0 L638.5 244.0 L639.5 239.1 L640.5 234.2 L641.4 229.6 L642.4 225.2 L643.4 221.2 L644.3 217.7 L645.3 214.6 L646.3 212.2 L647.2 210.4 L648.2 209.4 L649.2 209.0 L650.1 209.4 L651.1 210.4 L652.1 212.2 L653.1 214.6 L654.0 217.7 L655.0 221.2 L656.0 225.2 L656.9 229.6 L657.9 234.2 L658.9 239.1 L659.9 244.0 L660.8 249.0 L661.8 253.9 L662.8 258.7 L663.7 263.4 L664.7 267.8 L665.7 271.9 L666.6 275.8 L667.6 279.3 L668.6 282.5 L669.5 285.3 L670.5 287.9 L671.5 290.1 L672.5 292.0 L673.4 293.7 L674.4 295.1 L675.4 296.2 L676.3 297.1 L677.3 297.8 L678.3 298.2 L679.2 298.5 L680.2 298.6 L681.2 298.5 L682.2 298.1 L683.1 297.6 L684.1 296.8 L685.1 295.9 L686.0 294.7 L687.0 293.2 L688.0 291.5 L689.0 289.5 L689.9 287.3 L690.9 284.8 L691.9 282.1 L692.8 279.2 L693.8 276.1 L694.8 272.9 L695.7 269.6 L696.7 266.3 L697.7 263.0 L698.6 259.9 L699.6 257.1 L700.6 254.5 L701.6 252.2 L702.5 250.4 L703.5 249.1 L704.5 248.3 L705.4 248.0 L706.4 248.3 L707.4 249.1 L708.4 250.4 L709.3 252.2 L710.3 254.5 L711.3 257.1 L712.2 259.9 L713.2 263.0 L714.2 266.3 L715.1 269.6 L716.1 272.9 L717.1 276.1 L718.0 279.2 L719.0 282.1 L720.0 284.9 L721.0 287.4 L721.9 289.6 L722.9 291.7 L723.9 293.4 L724.8 295.0 L725.8 296.3 L726.8 297.4 L727.8 298.4 L728.7 299.1 L729.7 299.8 L730.7 300.3 L731.6 300.7 L732.6 301.0 L733.6 301.3 L734.5 301.5 L735.5 301.6 L736.5 301.7 L737.5 301.8 L738.4 301.9 L739.4 301.9 L740.4 301.9 L741.3 301.9 L742.3 302.0 L743.3 302.0 L744.2 302.0 L745.2 302.0 L746.2 302.0 L747.1 302.0 L748.1 302.0 L749.1 302.0 L750.1 302.0 L751.0 302.0 L752.0 302.0" fill="none" stroke="#12A594" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+  <text x="590.98" y="157.9999273531485" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">F1</text>
+  <text x="649.18" y="196.99999670887453" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">F2</text>
+  <text x="705.44" y="235.99981736583544" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">F3</text>
+  <text x="655.0" y="346" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">山の周波数＝フォルマント周波数</text>
+  <text x="267" y="225" font-size="30" font-weight="800" fill="#9AA2CC" text-anchor="middle">×</text>
+  <text x="522" y="225" font-size="30" font-weight="800" fill="#9AA2CC" text-anchor="middle">＝</text>
+  <rect x="30" y="386" width="740" height="60" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="421.25" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">声の高さ＝声帯（くしの間隔）、母音の違い＝声道（包絡の形と F1・F2）</text>
+</svg>
