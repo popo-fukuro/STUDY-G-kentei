@@ -25,10 +25,10 @@ hide:
 <!-- progress:start -->
 <!-- この部分は scripts/build_tables.py が自動生成する。手で編集しない。 -->
 <div class="g-progress-card" markdown>
-<div class="g-progress-card__row"><span>講義</span><strong>16 / 28 回</strong></div>
-<div class="g-progress" style="--p:57%"><span></span></div>
-<div class="g-progress-card__row"><span>キーワード網羅</span><strong>301 / 495 語（61%）</strong></div>
+<div class="g-progress-card__row"><span>講義</span><strong>17 / 28 回</strong></div>
 <div class="g-progress" style="--p:61%"><span></span></div>
+<div class="g-progress-card__row"><span>キーワード網羅</span><strong>321 / 495 語（65%）</strong></div>
+<div class="g-progress" style="--p:65%"><span></span></div>
 <div class="g-progress-card__row"><span>Q&Aノート</span><strong>0 ページ</strong></div>
 </div>
 <!-- progress:end -->
@@ -82,6 +82,7 @@ hide:
 ## 最近の更新
 
 <!-- 新しいものを一番上に追加する -->
+- 2026-12-15　講義 [第17回 深層強化学習](lectures/17-deep-reinforcement-learning.md)を公開（T29の20語）
 - 2026-12-13　講義 [第16回 音声処理](lectures/16-speech-processing.md)を公開（T28の17語）
 - 2026-12-09　講義 [第15回 自然言語処理と大規模言語モデル](lectures/15-natural-language-processing.md)を公開（T27の25語）
 - 2026-12-08　講義 [第14回 画像認識（分類・物体検出・セグメンテーション）](lectures/14-image-recognition.md)を公開（T26の31語）

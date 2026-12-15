@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">オフライン強化学習：環境と新たにやり取りせず、集め終わったデータだけで方策を学ぶ</title>
+  <desc id="d">左：ふつうの（オンライン）強化学習。エージェントが環境で試し、経験を集め、学ぶことをくり返す。右：オフライン強化学習。過去に集め終わった記録（運転の記録、診療の記録など）だけで方策を学び、学び終わってから使う。学ぶ間、環境とのやり取りはしない。下：むずかしさ。データにない行動の価値を、試して確かめられないまま高く見積もってしまう（分布シフト）。対策は、データの行動から離れすぎないようにすること（BCQ、CQLなど）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">オフライン強化学習：記録だけで学ぶ</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ふつうの強化学習</text>
+  <text x="50" y="130" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">試して → 集めて → 学ぶ をくり返す</text>
+  <rect x="60" y="178" width="120" height="76" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="120.0" y="208.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">エージェント</text>
+  <text x="120.0" y="234.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">方策</text>
+  <rect x="240" y="178" width="120" height="76" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="300.0" y="208.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">環境</text>
+  <text x="300.0" y="234.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">ゲーム・現実</text>
+  <path d="M120 258 C120 300, 300 300, 300 258" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <path d="M300 174 C300 148, 120 148, 120 174" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <text x="210" y="322" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">行動 → 報酬と次の状態</text>
+  <text x="210" y="346" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">何度でも試せる</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">オフライン強化学習</text>
+  <text x="430" y="130" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">環境とのやり取りなし</text>
+  <rect x="430" y="156" width="320" height="56" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="590.0" y="178.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">① 集め終わった記録</text>
+  <text x="590.0" y="200.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">運転の記録・診療の記録・操作ログ</text>
+  <line x1="590" y1="214" x2="590" y2="230" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="430" y="234" width="320" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="261.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">② 記録だけで方策を学ぶ</text>
+  <line x1="590" y1="280" x2="590" y2="296" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="430" y="300" width="320" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="327.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">③ 学び終わってから使う</text>
+  <g filter="url(#shadow)"><rect x="30" y="380" width="740" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="380" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="416" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">むずかしさ：分布シフト</text>
+  <text x="50" y="448" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">データにない行動の価値を、試して確かめられないまま高く見積もってしまう</text>
+  <text x="50" y="480" font-size="14" font-weight="700" fill="#12A594" text-anchor="start">対策：データの行動から離れすぎない（BCQ・CQL など）、Decision Transformer</text>
+</svg>

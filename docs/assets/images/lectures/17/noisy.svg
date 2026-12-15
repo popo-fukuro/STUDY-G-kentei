@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ノイジーネットワーク：ε-greedyの代わりに、重みのゆらぎで探索する</title>
+  <desc id="d">左：ε-greedy方策。サイコロを振り、確率εでランダムな行動、それ以外はQ値が最大の行動を選ぶ。どの場面でも同じ割合で、でたらめに探索する。εの下げ方は人が決める。右：ノイジーネットワーク。全結合層の重みを w＝μ＋σ×ノイズ にする。ゆらぎの大きさσも学習するので、探索が必要な場面では大きく、わかってきた場面では小さくなる。下の帯：Fortunatoら（DeepMind）2017年。探索の加減をネットワーク自身が学ぶ。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">ノイジーネットワーク：重みをゆらして探索する</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="260" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="108" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ε-greedy 方策（第6回）</text>
+  <rect x="50" y="126" width="320" height="64" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="151.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">確率 ε でランダムな行動</text>
+  <text x="210.0" y="175.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">それ以外は Q値が最大の行動</text>
+  <text x="50" y="228" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・どの場面でも同じ割合で、でたらめに</text>
+  <text x="50" y="256" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・ε の下げ方は人が決める</text>
+  <text x="50" y="284" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・行動の出口に乱数を足す</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="260" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="108" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ノイジーネットワーク</text>
+  <rect x="430" y="126" width="320" height="64" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="151.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">重み w ＝ μ ＋ σ × ノイズ</text>
+  <text x="590.0" y="175.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">ゆらぎの大きさ σ も学習する</text>
+  <text x="430" y="228" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・必要な場面では大きくゆらす</text>
+  <text x="430" y="256" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・わかってきたら σ が小さくなる</text>
+  <text x="430" y="284" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">・ネットワークの中身をゆらす</text>
+  <rect x="30" y="350" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="382.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">Fortunato ら（DeepMind）2017年：探索の加減を、ネットワーク自身が学ぶ</text>
+</svg>

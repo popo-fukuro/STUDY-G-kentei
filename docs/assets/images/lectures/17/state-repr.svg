@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">状態表現学習：画像のような大きな観測から、制御に役立つ小さな状態の表し方を学ぶ</title>
+  <desc id="d">上：画面（84×84画素を4コマで約2.8万個の数）をエンコーダに入れ、位置や速さなどを表す少ない数（例：32個）の状態の表現にし、それを方策・価値のネットワークに渡す。下：表し方を学ぶ4つの方法。1 元の画面に戻す（オートエンコーダ）。2 次の状態を予測する（順モデル）。3 2つの状態から、間にとった行動を当てる（逆モデル）。4 同じ場面の見え方違いを近づける（対照学習）。下の帯：よい表し方があると、少ない試行で学べ、見た目が変わっても強くなる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">状態表現学習：大きな観測を小さな状態に</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <rect x="50" y="110" width="160" height="120" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="130.0" y="149.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">画面</text>
+  <text x="130.0" y="175.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">約2.8万個の数</text>
+  <text x="130.0" y="201.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（84×84×4）</text>
+  <line x1="213" y1="170" x2="227" y2="170" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="230" y="110" width="160" height="120" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="310.0" y="162.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">エンコーダ</text>
+  <text x="310.0" y="188.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">CNN など</text>
+  <line x1="393" y1="170" x2="407" y2="170" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="410" y="110" width="160" height="120" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="490.0" y="149.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">状態の表現</text>
+  <text x="490.0" y="175.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">例：32個の数</text>
+  <text x="490.0" y="201.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">位置・速さ…</text>
+  <line x1="573" y1="170" x2="587" y2="170" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="590" y="110" width="160" height="120" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="670.0" y="162.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">方策・価値</text>
+  <text x="670.0" y="188.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">行動を決める</text>
+  <g filter="url(#shadow)"><rect x="30" y="280" width="740" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="280" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="316" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">表し方を学ぶ方法（補助のタスク）</text>
+  <rect x="50" y="336" width="160" height="90" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="130.0" y="372.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">① 元に戻す</text>
+  <text x="130.0" y="400.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">オートエンコーダ</text>
+  <rect x="230" y="336" width="160" height="90" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="310.0" y="372.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">② 次を予測</text>
+  <text x="310.0" y="400.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">順モデル</text>
+  <rect x="410" y="336" width="160" height="90" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="490.0" y="372.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">③ 行動を当てる</text>
+  <text x="490.0" y="400.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">逆モデル</text>
+  <rect x="590" y="336" width="160" height="90" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="670.0" y="372.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">④ 近づける</text>
+  <text x="670.0" y="400.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">対照学習</text>
+  <rect x="30" y="466" width="740" height="46" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="494.5" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">よい表し方 → 少ない試行で学べ、見た目が変わっても強くなる</text>
+</svg>

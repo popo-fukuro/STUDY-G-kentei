@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 970" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第17回の地図：深層強化学習の20語を7つのまとまりで</title>
+  <desc id="d">第17回の20語を7枚のカードで整理した図。A 画像から学ぶ出発点（2語）：画面からQ値を学ぶDQNと、画像から役に立つ状態の表し方を学ぶ状態表現学習。B DQNの改良（4語）：ダブルDQN・デュエリングネットワーク・ノイジーネットワークと、それらを合わせたRainbow。C 並列・分散で速く学ぶ（3語）：A3C・APE-X・Agent57。D 方策を学ぶ・なめらかな動き（2語）：PPOと連続値制御。E ゲームで人を超える（3語）：アルファスター (AlphaStar)・OpenAI Five・マルチエージェント強化学習 (MARL)。F 現実の世界へ（4語）：sim2real・ドメインランダマイゼーション・残差強化学習・オフライン強化学習。G 報酬を設計する（2語）：報酬成形とRLHF。右下のカード：第6回とのつながり。Q学習にディープラーニングを組み合わせたのがDQN、Actor-Criticの発展がA3CとPPO。下の帯：強化学習とディープラーニングを組み合わせ、画像のような大きな入力から価値や方策を学ぶ。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="970" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第17回の地図：深層強化学習</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="192" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A 画像から学ぶ出発点</text>
+  <text x="50" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">画面からQ値を学ぶ（2語）</text>
+  <rect x="46" y="144" width="328" height="46" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210" y="173" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">DQN</text>
+  <rect x="46" y="198" width="328" height="46" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210" y="227" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">状態表現学習</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="192" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B DQN の改良</text>
+  <text x="430" y="128" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">弱点を1つずつ直す（4語）</text>
+  <rect x="426" y="144" width="328" height="46" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590" y="173" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ダブルDQN・デュエリングネットワーク</text>
+  <rect x="426" y="198" width="328" height="46" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590" y="227" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ノイジーネットワーク・Rainbow</text>
+  <g filter="url(#shadow)"><rect x="30" y="276" width="360" height="192" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="276" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="312" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">C 並列・分散で速く学ぶ</text>
+  <text x="50" y="334" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">たくさんの分身で集める（3語）</text>
+  <rect x="46" y="350" width="328" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="210" y="379" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">A3C・APE-X</text>
+  <rect x="46" y="404" width="328" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="210" y="433" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Agent57</text>
+  <g filter="url(#shadow)"><rect x="410" y="276" width="360" height="192" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="276" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="312" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">D 方策を学ぶ・なめらかな動き</text>
+  <text x="430" y="334" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">変えすぎずに直す（2語）</text>
+  <rect x="426" y="350" width="328" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590" y="379" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">PPO</text>
+  <rect x="426" y="404" width="328" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590" y="433" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">連続値制御</text>
+  <g filter="url(#shadow)"><rect x="30" y="482" width="360" height="192" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="482" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="518" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">E ゲームで人を超える</text>
+  <text x="50" y="540" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">複数のAIが戦い・協力する（3語）</text>
+  <rect x="46" y="556" width="328" height="46" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="210" y="585" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">アルファスター・OpenAI Five</text>
+  <rect x="46" y="610" width="328" height="46" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="210" y="639" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">マルチエージェント強化学習 (MARL)</text>
+  <g filter="url(#shadow)"><rect x="410" y="482" width="360" height="192" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="482" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="430" y="518" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">F 現実の世界へ</text>
+  <text x="430" y="540" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ロボットや記録データで（4語）</text>
+  <rect x="426" y="556" width="328" height="46" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="590" y="585" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">sim2real・ドメインランダマイゼーション</text>
+  <rect x="426" y="610" width="328" height="46" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="590" y="639" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">残差強化学習・オフライン強化学習</text>
+  <g filter="url(#shadow)"><rect x="30" y="688" width="360" height="192" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="688" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="724" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">G 報酬を設計する</text>
+  <text x="50" y="746" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">何をほめるかを決める（2語）</text>
+  <rect x="46" y="762" width="328" height="46" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="210" y="791" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">報酬成形</text>
+  <rect x="46" y="816" width="328" height="46" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="210" y="845" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">RLHF</text>
+  <rect x="410" y="688" width="360" height="192" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2" stroke-dasharray="8 6"/>
+  <text x="430" y="724" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">第6回とのつながり</text>
+  <text x="430" y="746" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">表をネットワークに置きかえる</text>
+  <text x="590" y="788" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">Q学習 ＋ CNN → DQN</text>
+  <text x="590" y="820" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">Actor-Critic → A3C・PPO</text>
+  <text x="590" y="852" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ε-greedy・UCB → 探索の工夫</text>
+  <rect x="30" y="900" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="930.5" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">強化学習 ＋ ディープラーニング：画像のような大きな入力から、価値や方策を学ぶ</text>
+</svg>

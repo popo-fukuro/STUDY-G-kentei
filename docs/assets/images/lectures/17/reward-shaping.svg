@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">報酬成形：ゴールだけの報酬に、近づいたら少しほめる報酬を足す。ただし設計を誤ると報酬ハッキングが起きる</title>
+  <desc id="d">左：疎な報酬。5×5のマス目で、ゴールに着いたときだけ+1。途中のマスはすべて0なので、何をすればよいか手がかりがない。右：報酬成形。ゴールに近いマスほど大きな値（ポテンシャル）を決め、近づくと少しプラス、遠ざかると少しマイナスの報酬を足す。手がかりができて学びが速くなる。下の左：ポテンシャルに基づく報酬成形 F＝γΦ(s′)−Φ(s) の形なら、最適な方策は変わらない（Ngら1999年）。下の右：設計を誤ると報酬ハッキング。ボートレースのゲームで、ゴールせずに同じ得点アイテムをぐるぐる取り続けた例（OpenAI、2016年）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">報酬成形：途中の手がかりを足す</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">疎な報酬</text>
+  <text x="50" y="130" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">ゴール（G）に着いたときだけ +1</text>
+  <rect x="70" y="148" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="96" y="174" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="126" y="148" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="152" y="174" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="182" y="148" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="208" y="174" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="238" y="148" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="264" y="174" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="294" y="148" width="52" height="40" rx="6" fill="#12A594" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="320" y="174" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">G</text>
+  <rect x="70" y="192" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="96" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="126" y="192" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="152" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="182" y="192" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="208" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="238" y="192" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="264" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="294" y="192" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="320" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="70" y="236" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="96" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="126" y="236" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="152" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="182" y="236" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="208" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="238" y="236" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="264" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="294" y="236" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="320" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="70" y="280" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="96" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="126" y="280" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="152" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="182" y="280" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="208" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="238" y="280" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="264" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="294" y="280" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="320" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="70" y="324" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="96" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="126" y="324" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="152" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="182" y="324" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="208" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="238" y="324" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="264" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="294" y="324" width="52" height="40" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="320" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <text x="210" y="384" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">途中は全部0 → 手がかりがない</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">報酬成形</text>
+  <text x="430" y="130" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">近づくと少し＋、遠ざかると少し−</text>
+  <rect x="450" y="148" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="476" y="174" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">4</text>
+  <rect x="506" y="148" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="532" y="174" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">5</text>
+  <rect x="562" y="148" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="588" y="174" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">6</text>
+  <rect x="618" y="148" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="644" y="174" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">7</text>
+  <rect x="674" y="148" width="52" height="40" rx="6" fill="#12A594" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="700" y="174" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">G</text>
+  <rect x="450" y="192" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="476" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <rect x="506" y="192" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="532" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">4</text>
+  <rect x="562" y="192" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="588" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">5</text>
+  <rect x="618" y="192" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="644" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">6</text>
+  <rect x="674" y="192" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="700" y="218" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">7</text>
+  <rect x="450" y="236" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="476" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2</text>
+  <rect x="506" y="236" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="532" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <rect x="562" y="236" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="588" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">4</text>
+  <rect x="618" y="236" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="644" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">5</text>
+  <rect x="674" y="236" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="700" y="262" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">6</text>
+  <rect x="450" y="280" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="476" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">1</text>
+  <rect x="506" y="280" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="532" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2</text>
+  <rect x="562" y="280" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="588" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <rect x="618" y="280" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="644" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">4</text>
+  <rect x="674" y="280" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="700" y="306" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">5</text>
+  <rect x="450" y="324" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="476" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0</text>
+  <rect x="506" y="324" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="532" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">1</text>
+  <rect x="562" y="324" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="588" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2</text>
+  <rect x="618" y="324" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="644" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <rect x="674" y="324" width="52" height="40" rx="6" fill="#E3F7F4" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="700" y="350" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">4</text>
+  <text x="590" y="384" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">数字＝ゴールへの近さ（Φ）</text>
+  <g filter="url(#shadow)"><rect x="30" y="420" width="360" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="420" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="456" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">安全な足し方</text>
+  <text x="50" y="492" font-size="16" font-weight="800" fill="#12A594" text-anchor="start">F ＝ γΦ(s′) − Φ(s)</text>
+  <text x="50" y="524" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">なら最適な方策は変わらない</text>
+  <text x="50" y="552" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（Ng・Harada・Russell 1999年）</text>
+  <g filter="url(#shadow)"><rect x="410" y="420" width="360" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="420" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="456" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">失敗例：報酬ハッキング</text>
+  <text x="430" y="490" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">ボートレースのゲームで、ゴールせず</text>
+  <text x="430" y="516" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">得点アイテムをぐるぐる取り続けた</text>
+  <text x="430" y="548" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（OpenAI、2016年）</text>
+</svg>

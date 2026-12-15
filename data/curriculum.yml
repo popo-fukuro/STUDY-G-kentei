@@ -159,8 +159,8 @@ lectures:
     items: [T29]
     minutes: 90
     focus: DQNとその改良（Rainbow）、AlphaStar/OpenAI Five、RLHF、sim2real
-    status: planned
-    page: null
+    status: published
+    page: lectures/17-deep-reinforcement-learning.md
   - number: 18
     part: P5
     title: データ生成（生成モデル）と転移学習

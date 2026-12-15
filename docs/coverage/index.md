@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">301</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">61%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">321</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">65%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:61%"><span></span></div>
+<div class="g-progress" style="--p:65%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -37,7 +37,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 60 | 100% |
-| ディープラーニングの応用例（技術分野） | 9 | 131 | 73 | 56% |
+| ディープラーニングの応用例（技術分野） | 9 | 131 | 93 | 71% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 0 | 0% |
@@ -377,26 +377,26 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | メル尺度 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
 |  | 話者識別 | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
 |  | CTC | [第16回](../lectures/16-speech-processing.md) | ✅ |  |
-| `T29` 深層強化学習 | A3C | 第17回 | ⬜ |  |
-|  | Agent57 | 第17回 | ⬜ |  |
-|  | APE-X | 第17回 | ⬜ |  |
-|  | DQN | 第17回 | ⬜ |  |
-|  | OpenAI Five | 第17回 | ⬜ |  |
-|  | PPO | 第17回 | ⬜ |  |
-|  | Rainbow | 第17回 | ⬜ |  |
-|  | RLHF | 第17回 | ⬜ |  |
-|  | sim2real | 第17回 | ⬜ |  |
-|  | アルファスター (AlphaStar) | 第17回 | ⬜ |  |
-|  | オフライン強化学習 | 第17回 | ⬜ |  |
-|  | 残差強化学習 | 第17回 | ⬜ |  |
-|  | 状態表現学習 | 第17回 | ⬜ |  |
-|  | ダブルDQN | 第17回 | ⬜ |  |
-|  | デュエリングネットワーク | 第17回 | ⬜ |  |
-|  | ドメインランダマイゼーション | 第17回 | ⬜ |  |
-|  | ノイジーネットワーク | 第17回 | ⬜ |  |
-|  | 報酬成形 | 第17回 | ⬜ |  |
-|  | マルチエージェント強化学習 (MARL) | 第17回 | ⬜ |  |
-|  | 連続値制御 | 第17回 | ⬜ |  |
+| `T29` 深層強化学習 | A3C | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | Agent57 | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | APE-X | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | DQN | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | OpenAI Five | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | PPO | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | Rainbow | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | RLHF | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | sim2real | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | アルファスター (AlphaStar) | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | オフライン強化学習 | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | 残差強化学習 | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | 状態表現学習 | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | ダブルDQN | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | デュエリングネットワーク | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | ドメインランダマイゼーション | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | ノイジーネットワーク | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | 報酬成形 | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | マルチエージェント強化学習 (MARL) | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
+|  | 連続値制御 | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
 | `T30` データ生成 | CycleGAN | 第18回 | ⬜ |  |
 |  | DCGAN | 第18回 | ⬜ |  |
 |  | Diffusion Model | 第18回 | ⬜ |  |
