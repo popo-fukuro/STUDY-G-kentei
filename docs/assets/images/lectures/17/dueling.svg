@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">デュエリングネットワーク：Q値を状態価値Vとアドバンテージに分けて推定する</title>
+  <desc id="d">デュエリングネットワークの構造。画面を共通のCNNに入れたあと、2つの流れに分かれる。上の流れは状態価値V(s)で、その場面そのもののよさを1つの値で表す。下の流れはアドバンテージA(s,a)で、行動ごとの有利さを表す。最後に、Q(s,a)＝V(s)＋（A(s,a)−Aの平均）として合わせる。下のカード：例えばレースゲームで前に車がいないときは、どのハンドル操作でもほぼ同じ。行動を1つずつ試さなくてもVが育つので、学習が速い。Wangら2016年。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">デュエリングネットワーク：V と A に分ける</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <rect x="50" y="175" width="110" height="80" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="105.0" y="209.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">画面</text>
+  <text x="105.0" y="231.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">入力</text>
+  <line x1="164" y1="215" x2="186" y2="215" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="192" y="165" width="130" height="100" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="257.0" y="209.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">CNN</text>
+  <text x="257.0" y="231.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（共通の部分）</text>
+  <path d="M326 200 L350 150" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <path d="M326 230 L350 282" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <rect x="356" y="100" width="200" height="96" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="456.0" y="129.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">状態価値 V(s)</text>
+  <text x="456.0" y="153.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">この場面のよさ</text>
+  <text x="456.0" y="177.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（値は1つ）</text>
+  <rect x="356" y="236" width="200" height="96" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="456.0" y="265.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">アドバンテージ A(s, a)</text>
+  <text x="456.0" y="289.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">行動ごとの有利さ</text>
+  <text x="456.0" y="313.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（行動の数だけ）</text>
+  <path d="M560 150 L588 198" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <path d="M560 282 L588 234" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <rect x="594" y="166" width="160" height="100" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="674.0" y="195.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Q(s, a)</text>
+  <text x="674.0" y="221.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">＝ V ＋ (A − 平均)</text>
+  <text x="674.0" y="247.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">行動ごとのQ値</text>
+  <g filter="url(#shadow)"><rect x="30" y="380" width="740" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="380" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="418" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">例：レースゲームで、前に車がいないとき</text>
+  <text x="50" y="448" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">どのハンドル操作でもほぼ同じ → 行動を1つずつ試さなくても V が育つ</text>
+  <text x="50" y="474" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">Wang ら 2016年。ネットワークの形を変えるだけなので、ほかの改良と組み合わせられる</text>
+</svg>

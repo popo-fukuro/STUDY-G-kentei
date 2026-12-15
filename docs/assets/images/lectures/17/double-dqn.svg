@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ダブルDQN：行動を選ぶ役と、値を測る役を分けて過大評価を減らす</title>
+  <desc id="d">左：DQNで過大評価が起きるしくみ。本当の価値はどの行動も0なのに、見積もりには誤差があり、行動1は+0.8、行動2は−0.6、行動3は+0.3、行動4は−0.2になっている。maxをとると、たまたま大きく見積もった+0.8を選ぶので、価値を0.8と高く見積もってしまう。右：ダブルDQNの直し方。1 選ぶ：今のネットワークで、次の状態で値が最大の行動を選ぶ。2 測る：その行動の値を、ターゲットネットワークという別の重みで読む。片方の上振れを、もう片方がそのまま信じないので過大評価が減る。下の帯：DQNの目標はr＋γ×max Q′(s′,·)で、選ぶのも測るのもQ′。ダブルDQNの目標はr＋γ×Q′(s′, argmax Q(s′,·))。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="530" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">ダブルDQN：選ぶ役と測る役を分ける</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="64" cy="108" r="14" fill="#F2645A"/>
+  <text x="64" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="114" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">DQN：max が上振れを拾う</text>
+  <text x="50" y="146" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">本当の価値はどれも 0（点線）</text>
+  <line x1="56" y1="262" x2="364" y2="262" stroke="#1F2A5C" stroke-width="2" stroke-dasharray="6 5"/>
+  <rect x="70" y="198.0" width="50" height="64.0" rx="4" fill="#F2645A" />
+  <text x="95" y="190.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">+0.8</text>
+  <text x="95" y="354" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">行動1</text>
+  <rect x="144" y="262" width="50" height="48.0" rx="4" fill="#9AA2CC" />
+  <text x="169" y="330.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">−0.6</text>
+  <text x="169" y="354" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">行動2</text>
+  <rect x="218" y="238.0" width="50" height="24.0" rx="4" fill="#9AA2CC" />
+  <text x="243" y="230.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">+0.3</text>
+  <text x="243" y="354" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">行動3</text>
+  <rect x="292" y="262" width="50" height="16.0" rx="4" fill="#9AA2CC" />
+  <text x="317" y="298.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">−0.2</text>
+  <text x="317" y="354" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">行動4</text>
+  <text x="210" y="392" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">max → 0.8 と見積もってしまう</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="340" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <circle cx="444" cy="108" r="14" fill="#12A594"/>
+  <text x="444" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="466" y="114" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">ダブルDQN：役割を分ける</text>
+  <rect x="426" y="134" width="328" height="72" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="162.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">① 選ぶ（今のネットワーク）</text>
+  <text x="590.0" y="188.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">次の状態で値が最大の行動を選ぶ</text>
+  <line x1="590" y1="210" x2="590" y2="232" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="426" y="238" width="328" height="72" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="266.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">② 測る（ターゲットネットワーク）</text>
+  <text x="590.0" y="292.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">選んだ行動の値を、別の重みで読む</text>
+  <text x="590" y="348" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="middle">片方の上振れを、もう片方が</text>
+  <text x="590" y="374" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="middle">そのまま信じない → 過大評価が減る</text>
+  <rect x="30" y="430" width="740" height="80" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="463.5" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">DQN の目標：r ＋ γ × max Q′(s′, ·)　（選ぶのも測るのも Q′）</text>
+  <text x="400.0" y="487.5" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">ダブルDQN の目標：r ＋ γ × Q′(s′, argmax Q(s′, ·))</text>
+</svg>

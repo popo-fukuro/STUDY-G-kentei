@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 574" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">DQNのしくみ：画面からQ値を出し、経験再生とターゲットネットワークで安定させる</title>
+  <desc id="d">DQNの流れ。上：ゲーム画面を4コマ重ねた84×84画素の画像を、畳み込み3層と全結合2層のCNNに入れ、行動ごとのQ値（例：左2.1、右3.4、撃つ1.0）を出し、Q値が最大の行動をε-greedyで選ぶ。下の左：経験再生。経験（状態・行動・報酬・次の状態）を最大100万件ためておき、ランダムに取り出してまとめて学ぶので、続いた場面の偏りが消え、同じ経験を何度も使える。下の右：ターゲットネットワーク。目標の値は、少し前の重みのコピーで計算し、コピーは一定の間隔（1万回ごと）で更新するので、目標が動き回らず学習が安定する。下の帯：2015年のNature論文で、Atariの49種類のゲームを同じ設定のまま学び、人間のプロのテスター並みの成績を出した。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="574" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">DQN：Q学習の「表」をCNNに置きかえる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="104" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">画面を見て → Q値を出し → 行動を選ぶ</text>
+  <rect x="50" y="124" width="136" height="128" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="118.0" y="169.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ゲーム画面</text>
+  <text x="118.0" y="193.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">4コマ重ねる</text>
+  <text x="118.0" y="217.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">84×84画素</text>
+  <rect x="238" y="124" width="136" height="128" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="306.0" y="169.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">CNN</text>
+  <text x="306.0" y="193.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">畳み込み3層</text>
+  <text x="306.0" y="217.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">＋全結合2層</text>
+  <rect x="426" y="124" width="136" height="128" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="494.0" y="160.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">行動ごとのQ値</text>
+  <text x="494.0" y="182.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Q(s,←)＝2.1</text>
+  <text x="494.0" y="204.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Q(s,→)＝3.4</text>
+  <text x="494.0" y="226.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Q(s,撃つ)＝1.0</text>
+  <rect x="614" y="124" width="136" height="128" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="682.0" y="169.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">最大の行動</text>
+  <text x="682.0" y="193.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">「→」を選ぶ</text>
+  <text x="682.0" y="217.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（ε-greedy）</text>
+  <line x1="190" y1="188" x2="234" y2="188" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="378" y1="188" x2="422" y2="188" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="566" y1="188" x2="610" y2="188" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="30" y="290" width="360" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="290" width="360" height="8" rx="4" fill="#12A594"/>
+  <circle cx="64" cy="330" r="14" fill="#12A594"/>
+  <text x="64" y="335" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="336" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">経験再生</text>
+  <text x="54" y="378" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">経験 (s, a, r, s′) を最大100万件ためる</text>
+  <text x="54" y="408" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">ランダムに取り出して、まとめて学ぶ</text>
+  <text x="54" y="438" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">→ 続いた場面の偏りが消え、何度も使える</text>
+  <g filter="url(#shadow)"><rect x="410" y="290" width="360" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="290" width="360" height="8" rx="4" fill="#12A594"/>
+  <circle cx="444" cy="330" r="14" fill="#12A594"/>
+  <text x="444" y="335" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="466" y="336" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ターゲットネットワーク</text>
+  <text x="434" y="378" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">目標の値は、少し前の重みのコピーで計算</text>
+  <text x="434" y="408" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">コピーは一定の間隔（1万回ごと）で更新</text>
+  <text x="434" y="438" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">→ 目標が動き回らず、学習が安定する</text>
+  <rect x="30" y="500" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="532.5" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">2015年 Nature：Atari の49種類のゲームを、同じ設定のまま人間のプロのテスター並みに</text>
+</svg>

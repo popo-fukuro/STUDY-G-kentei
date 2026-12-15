@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">連続値制御：行動が「どれか1つ」ではなく「どのくらい」の値になる問題</title>
+  <desc id="d">左：離散的な行動。ボタンが「左」「右」「撃つ」のように決まった数しかなく、DQNは行動ごとのQ値を出して最大のものを選べる。右：連続的な行動。ロボットの腕の関節の角度や力は、12.5度のようにいくらでも細かい値をとる。方策のネットワークが、正規分布の平均μ（例：12.5度）とばらつきσ（例：2.0度）を出し、そこから値を選ぶ。下の帯：関節7つをそれぞれ10段階に区切っても10の7乗＝1,000万通りになり、全部のQ値を比べるのは無理。DDPG・PPO・SACなどの手法を使う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">連続値制御：「どれか」から「どのくらい」へ</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">離散的な行動（ゲーム）</text>
+  <text x="50" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">選べる行動は決まった数だけ</text>
+  <rect x="50" y="150" width="96" height="90" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="98.0" y="185.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">←</text>
+  <text x="98.0" y="215.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Q＝2.1</text>
+  <rect x="158" y="150" width="96" height="90" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="206.0" y="185.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">→</text>
+  <text x="206.0" y="215.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Q＝3.4</text>
+  <rect x="266" y="150" width="96" height="90" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="314.0" y="185.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">撃つ</text>
+  <text x="314.0" y="215.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Q＝1.0</text>
+  <text x="210" y="286" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">Q値が最大の「→」を選ぶ</text>
+  <text x="210" y="316" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">DQN でそのまま扱える</text>
+  <text x="210" y="370" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">例：Atari、囲碁の一手</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">連続的な行動（ロボット）</text>
+  <text x="430" y="130" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">関節の角度・力・ハンドルの量</text>
+  <line x1="470" y1="300" x2="520" y2="230" stroke="#1F2A5C" stroke-width="10"/>
+  <line x1="520" y1="230" x2="590" y2="200" stroke="#1F2A5C" stroke-width="10"/>
+  <circle cx="520" cy="230" r="9" fill="#F5A524"/>
+  <circle cx="470" cy="300" r="9" fill="#F5A524"/>
+  <rect x="445" y="300" width="50" height="16" rx="4" fill="#6B7280" />
+  <text x="538" y="256" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">12.5°</text>
+  <rect x="616" y="160" width="140" height="120" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="686.0" y="189.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">方策の出力</text>
+  <text x="686.0" y="213.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">平均 μ＝12.5°</text>
+  <text x="686.0" y="237.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">ばらつき</text>
+  <text x="686.0" y="261.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">σ＝2.0°</text>
+  <text x="590" y="336" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">正規分布から値を選ぶ</text>
+  <text x="590" y="370" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">例：ロボットの腕・歩行・運転</text>
+  <rect x="30" y="420" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="451.5" font-size="15" font-weight="800" fill="#F5A524" text-anchor="middle">関節7つ × 10段階 ＝ 10⁷（1,000万）通り → 全部の Q値は比べられない</text>
+  <text x="400.0" y="475.5" font-size="15" font-weight="800" fill="#F5A524" text-anchor="middle">→ DDPG・PPO・SAC など、方策を直接学ぶ手法を使う</text>
+</svg>

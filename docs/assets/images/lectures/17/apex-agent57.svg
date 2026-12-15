@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">APE-XとAgent57：分散して経験を集め、探索を工夫してAtariの全ゲームを攻略する</title>
+  <desc id="d">上：APE-Xのしくみ。探索の多さが違う多数のアクター（行動役）がそれぞれ環境で経験を集め、共有の経験メモリにためる。メモリは優先度付きで、大事な経験ほどよく取り出される。1つのラーナー（学習役、GPU）がメモリから取り出して学び、新しい重みを定期的にアクターに配る。下：Agent57までの系譜。DQN（2015、土台）→ APE-X（2018、分散して集める）→ R2D2（2019、RNNで記憶）→ NGU（2020、好奇心の報酬）→ Agent57（2020、探索の加減を選ぶ）。下の帯：Agent57（DeepMind、2020年）は、57種類すべてのAtariのゲームで、初めて人間の基準を上回った。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="650" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">APE-X と Agent57：分散 ＋ 探索の工夫</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="260" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="104" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">APE-X：集める役と学ぶ役を分ける</text>
+  <rect x="50" y="124" width="190" height="38" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="145" y="149" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">アクター（探索多め）</text>
+  <rect x="50" y="170" width="190" height="38" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="145" y="195" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">アクター（ふつう）</text>
+  <rect x="50" y="216" width="190" height="38" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="145" y="241" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">アクター（探索少なめ）</text>
+  <rect x="50" y="262" width="190" height="38" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="145" y="287" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">… 数百のアクター</text>
+  <line x1="244" y1="214" x2="280" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="286" y="150" width="210" height="128" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="391.0" y="183.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">経験メモリ</text>
+  <text x="391.0" y="207.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（優先度付き）</text>
+  <text x="391.0" y="231.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">大事な経験ほど</text>
+  <text x="391.0" y="255.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">よく取り出す</text>
+  <line x1="500" y1="214" x2="536" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="542" y="150" width="208" height="128" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="646.0" y="183.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ラーナー</text>
+  <text x="646.0" y="207.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">（GPU 1つ）</text>
+  <text x="646.0" y="231.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">取り出して学び、</text>
+  <text x="646.0" y="255.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">重みをアクターへ</text>
+  <g filter="url(#shadow)"><rect x="30" y="350" width="740" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="350" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="384" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">Agent57 までの道のり</text>
+  <rect x="50" y="404" width="128" height="120" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="114.0" y="441.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">DQN</text>
+  <text x="114.0" y="469.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">2015</text>
+  <text x="114.0" y="497.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">土台</text>
+  <line x1="179" y1="464" x2="191" y2="464" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="193" y="404" width="128" height="120" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="257.0" y="441.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">APE-X</text>
+  <text x="257.0" y="469.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">2018</text>
+  <text x="257.0" y="497.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">分散して集める</text>
+  <line x1="322" y1="464" x2="334" y2="464" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="336" y="404" width="128" height="120" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="441.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">R2D2</text>
+  <text x="400.0" y="469.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">2019</text>
+  <text x="400.0" y="497.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">RNNで記憶</text>
+  <line x1="465" y1="464" x2="477" y2="464" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="479" y="404" width="128" height="120" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="543.0" y="441.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">NGU</text>
+  <text x="543.0" y="469.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">2020</text>
+  <text x="543.0" y="497.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">好奇心の報酬</text>
+  <line x1="608" y1="464" x2="620" y2="464" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="622" y="404" width="128" height="120" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="686.0" y="441.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">Agent57</text>
+  <text x="686.0" y="469.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">2020</text>
+  <text x="686.0" y="497.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">探索の加減を選ぶ</text>
+  <rect x="30" y="570" width="740" height="56" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="603.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">Agent57（DeepMind、2020年）：57種類すべての Atari で、初めて人間の基準を上回った</text>
+</svg>

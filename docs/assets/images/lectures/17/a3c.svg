@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 610" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">A3C：たくさんのワーカーが別々に試し、共有のネットワークを非同期に更新する</title>
+  <desc id="d">A3Cのしくみ。上に共有のネットワーク（方策πと価値V）がある。その下に4つのワーカーがあり、それぞれ自分用の環境のコピーで試行錯誤する。各ワーカーは、計算した勾配をばらばらのタイミング（非同期）で共有のネットワークに送り、最新の重みを受け取る。下の3つの箱は名前の意味。Asynchronous＝非同期に、Advantage＝平均よりどれだけ良いか、Actor-Critic＝行動役と評価役。下の帯：Mnihら（DeepMind）2016年。ワーカーごとに違う経験を集めるので、経験再生がなくても偏りが減り、CPUだけでも速く学べる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="610" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">A3C：分身たちが別々に試して、1つの頭を育てる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#12A594"/>
+  <rect x="170" y="96" width="300" height="76" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="320.0" y="126.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">共有のネットワーク</text>
+  <text x="320.0" y="152.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">方策 π と価値 V</text>
+  <text x="496" y="124" font-size="14" font-weight="700" fill="#12A594" text-anchor="start">↑ 勾配を非同期に送る</text>
+  <text x="496" y="152" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">↓ 最新の重みを受け取る</text>
+  <rect x="50" y="262" width="160" height="112" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="130.0" y="297.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ワーカー1</text>
+  <text x="130.0" y="323.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">環境のコピーで</text>
+  <text x="130.0" y="349.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">試行錯誤</text>
+  <path d="M130 258 L260 178" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <rect x="230" y="262" width="160" height="112" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="310.0" y="297.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ワーカー2</text>
+  <text x="310.0" y="323.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">環境のコピーで</text>
+  <text x="310.0" y="349.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">試行錯誤</text>
+  <path d="M310 258 L300 178" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <rect x="410" y="262" width="160" height="112" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="490.0" y="297.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ワーカー3</text>
+  <text x="490.0" y="323.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">環境のコピーで</text>
+  <text x="490.0" y="349.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">試行錯誤</text>
+  <path d="M490 258 L340 178" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <rect x="590" y="262" width="160" height="112" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="670.0" y="297.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ワーカー4</text>
+  <text x="670.0" y="323.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">環境のコピーで</text>
+  <text x="670.0" y="349.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">試行錯誤</text>
+  <path d="M670 258 L380 178" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <rect x="30" y="420" width="240" height="90" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="150.0" y="456.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Asynchronous</text>
+  <text x="150.0" y="484.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">非同期に</text>
+  <rect x="280" y="420" width="240" height="90" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="456.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Advantage</text>
+  <text x="400.0" y="484.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">平均よりどれだけ良いか</text>
+  <rect x="530" y="420" width="240" height="90" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="650.0" y="456.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Actor-Critic</text>
+  <text x="650.0" y="484.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">行動役と評価役</text>
+  <rect x="30" y="530" width="740" height="70" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="558.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">Mnih ら（DeepMind）2016年：ワーカーごとに違う経験を集めるので、</text>
+  <text x="400.0" y="582.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">経験再生なしでも偏りが減り、CPU だけでも速く学べる</text>
+</svg>

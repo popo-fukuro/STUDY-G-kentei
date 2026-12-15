@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">残差強化学習：従来の制御の出力に、強化学習で学んだ補正を足す</title>
+  <desc id="d">残差強化学習のしくみ。状態（センサーの値）が2つの道に入る。上の道：従来の制御（人が作ったルールやPID制御）が基本の行動を出す。下の道：強化学習の方策が、足りない分の補正（残差）だけを出す。2つを足して最終的な行動とし、ロボットに送る。下の帯：最初からそこそこ動くので安全で、少ない試行で学べる。強化学習は、摩擦や接触などルールで書きにくい分だけを受け持つ。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">残差強化学習：ルール ＋ 学んだ補正</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="280" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <rect x="50" y="165" width="130" height="90" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="115.0" y="201.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">状態</text>
+  <text x="115.0" y="229.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">センサーの値</text>
+  <path d="M184 195 L240 135" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <path d="M184 225 L240 285" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <rect x="246" y="92" width="250" height="84" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="371.0" y="125.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">従来の制御</text>
+  <text x="371.0" y="153.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">ルール・PID → 基本の行動</text>
+  <rect x="246" y="244" width="250" height="84" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="371.0" y="277.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">強化学習の方策</text>
+  <text x="371.0" y="305.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">足りない分の補正（残差）</text>
+  <path d="M500 134 L556 196" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <path d="M500 286 L556 224" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#m-arrow)"/>
+  <circle cx="580" cy="210" r="22" fill="#FFFFFF" stroke="#1F2A5C" stroke-width="3"/>
+  <text x="580" y="219" font-size="24" font-weight="800" fill="#1F2A5C" text-anchor="middle">＋</text>
+  <line x1="604" y1="210" x2="630" y2="210" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="636" y="160" width="118" height="100" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="695.0" y="201.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ロボット</text>
+  <text x="695.0" y="229.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">へ送る行動</text>
+  <rect x="30" y="370" width="740" height="70" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="398.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">最初からそこそこ動く → 安全で、少ない試行で学べる</text>
+  <text x="400.0" y="422.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">強化学習は、摩擦・接触などルールで書きにくい分だけ受け持つ</text>
+</svg>

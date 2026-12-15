@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">RLHFの3つの手順：お手本で調整し、人の好みを点数にするモデルを作り、強化学習で点を上げる</title>
+  <desc id="d">RLHFの3つの手順。1 教師ありファインチューニング：人が書いたお手本の答えで、事前学習した言語モデルを調整する。2 報酬モデルを学ぶ：同じ質問へのいくつかの答えを人が良い順に並べ、そのデータから好みを点数にする報酬モデルを作る。3 強化学習：報酬モデルの点が高くなるように、PPOでモデルを調整する。元のモデルから離れすぎないように罰（KL）をかける。下の帯：InstructGPT（OpenAI、2022年）では、13億パラメータのモデルの答えが、1,750億パラメータのGPT-3より好まれた。同じ年の11月にChatGPTを公開。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">RLHF：人の好みで言語モデルを調整する</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="230" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="230" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="64" cy="108" r="14" fill="#4F5BD5"/>
+  <text x="64" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="114" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">お手本で調整</text>
+  <rect x="46" y="138" width="198" height="240" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="145" y="202" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">人が書いた</text>
+  <text x="145" y="242" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">お手本の答えで</text>
+  <text x="145" y="282" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">モデルを調整</text>
+  <text x="145" y="322" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">（SFT）</text>
+  <line x1="263" y1="235" x2="282" y2="235" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="285" y="70" width="230" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="285" y="70" width="230" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="319" cy="108" r="14" fill="#F5A524"/>
+  <text x="319" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="341" y="114" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">報酬モデル</text>
+  <rect x="301" y="138" width="198" height="240" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="400" y="202" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">複数の答えを</text>
+  <text x="400" y="242" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">人が順位づけ</text>
+  <text x="400" y="282" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">→ 好みを点数に</text>
+  <text x="400" y="322" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">するモデル</text>
+  <line x1="518" y1="235" x2="537" y2="235" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="540" y="70" width="230" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="540" y="70" width="230" height="8" rx="4" fill="#12A594"/>
+  <circle cx="574" cy="108" r="14" fill="#12A594"/>
+  <text x="574" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="596" y="114" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">強化学習</text>
+  <rect x="556" y="138" width="198" height="240" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="655" y="202" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">点が上がるよう</text>
+  <text x="655" y="242" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">PPO で調整</text>
+  <text x="655" y="282" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">離れすぎない</text>
+  <text x="655" y="322" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">罰（KL）</text>
+  <rect x="30" y="420" width="740" height="80" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="453.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">InstructGPT（OpenAI、2022年）：13億パラメータの答えが、</text>
+  <text x="400.0" y="477.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">1,750億パラメータの GPT-3 より好まれた → 同じ年の11月に ChatGPT</text>
+</svg>

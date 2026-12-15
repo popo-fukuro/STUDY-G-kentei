@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">PPO：方策の変化の比rを0.8〜1.2の範囲に切り取り、一度に変えすぎない</title>
+  <desc id="d">PPOのクリップの考え方。比r＝新しい方策の確率÷古い方策の確率。左のグラフ：良い行動（アドバンテージA＞0）では、rを大きくするほど目的の値が増えるが、r＝1.2を超えると平らになり、それ以上確率を上げても得をしない。右のグラフ：悪い行動（A＜0）では、rを小さくするほど目的の値がよくなるが、r＝0.8より下では平らになり、それ以上確率を下げても得をしない。0.8〜1.2の範囲を色で示す。点線はクリップしない場合。下の帯：Schulmanら（OpenAI）2017年。TRPOより簡単で安定しており、OpenAI FiveやRLHF（InstructGPT）でも使われた。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">PPO：一度に変えすぎない（クリップ）</text>
+  <text x="400" y="88" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="middle">r ＝ 新しい方策の確率 ÷ 古い方策の確率（ε ＝ 0.2 なら 0.8〜1.2）</text>
+  <g filter="url(#shadow)"><rect x="30" y="110" width="360" height="320" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="110" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="146" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">良い行動（A ＞ 0）</text>
+  <text x="50" y="170" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">確率を上げるのは 1.2倍まで</text>
+  <rect x="184.0" y="186" width="52.0" height="214" rx="0" fill="#FFF5E0" />
+  <line x1="80" y1="380" x2="353.0" y2="380" stroke="#6B7280" stroke-width="2"/>
+  <line x1="80" y1="186" x2="80" y2="400" stroke="#6B7280" stroke-width="2"/>
+  <path d="M236.0 284.0 L340 220" fill="none" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+  <path d="M80 380 L236.0 284.0 L340 284.0" fill="none" stroke="#12A594" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="184.0" y="418" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.8</text>
+  <text x="236.0" y="418" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">1.2</text>
+  <text x="349.0" y="372" font-size="15" font-weight="800" fill="#6B7280" text-anchor="end">r</text>
+  <g filter="url(#shadow)"><rect x="410" y="110" width="360" height="320" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="110" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="146" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">悪い行動（A ＜ 0）</text>
+  <text x="430" y="170" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">確率を下げるのは 0.8倍まで</text>
+  <rect x="564.0" y="186" width="52.0" height="214" rx="0" fill="#FFF5E0" />
+  <line x1="460" y1="200" x2="733.0" y2="200" stroke="#6B7280" stroke-width="2"/>
+  <line x1="460" y1="186" x2="460" y2="400" stroke="#6B7280" stroke-width="2"/>
+  <path d="M460 200 L564.0 264.0" fill="none" stroke="#9AA2CC" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 5"/>
+  <path d="M460 264.0 L564.0 264.0 L720 360" fill="none" stroke="#F2645A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="564.0" y="418" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.8</text>
+  <text x="616.0" y="418" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">1.2</text>
+  <text x="729.0" y="192" font-size="15" font-weight="800" fill="#6B7280" text-anchor="end">r</text>
+  <rect x="30" y="450" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="479.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">Schulman ら（OpenAI）2017年：TRPO より簡単で安定</text>
+  <text x="400.0" y="503.5" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">→ OpenAI Five や RLHF（InstructGPT）でも使われた</text>
+</svg>

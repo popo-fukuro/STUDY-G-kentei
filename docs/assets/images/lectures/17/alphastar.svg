@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">アルファスターの学び方：人のプレイのまねから始めて、リーグで鍛える</title>
+  <desc id="d">AlphaStarの学習の流れ。1 まねる：人のプレイの記録（リプレイ）から教師あり学習で基本を覚える。2 リーグで鍛える：3種類のエージェントが戦う。メインエージェントは全員に勝てるように強くなる。メインエクスプロイターはメインエージェントの弱点を突く。リーグエクスプロイターはリーグ全体の弱点を突く。3 結果：2019年1月にプロ選手に勝ち、2019年10月のNature論文では、3つの種族すべてでグランドマスターになり、公式にランク付けされた人間のプレイヤーの99.8%より上になった。下の帯：StarCraft IIは、相手が見えない、リアルタイム、行動の種類がとても多い、長い試合、という難しいゲーム。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">アルファスター（AlphaStar）：リーグで鍛える</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="220" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="64" cy="108" r="14" fill="#4F5BD5"/>
+  <text x="64" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="114" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">まねる</text>
+  <text x="50" y="156" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">人のプレイの記録</text>
+  <text x="50" y="184" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">（リプレイ）で</text>
+  <text x="50" y="212" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">教師あり学習</text>
+  <text x="50" y="268" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">基本の動きを覚える</text>
+  <line x1="254" y1="220" x2="276" y2="220" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="280" y="70" width="260" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="70" width="260" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="314" cy="108" r="14" fill="#F2645A"/>
+  <text x="314" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="336" y="114" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">リーグで鍛える</text>
+  <rect x="296" y="134" width="228" height="66" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="410.0" y="160.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">メインエージェント</text>
+  <text x="410.0" y="184.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">全員に勝てるように</text>
+  <rect x="296" y="210" width="228" height="66" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="410.0" y="236.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">メインエクスプロイター</text>
+  <text x="410.0" y="260.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">メインの弱点を突く</text>
+  <rect x="296" y="286" width="228" height="66" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="410.0" y="312.0" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">リーグエクスプロイター</text>
+  <text x="410.0" y="336.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">リーグ全体の弱点を突く</text>
+  <line x1="544" y1="220" x2="566" y2="220" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="570" y="70" width="200" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="570" y="70" width="200" height="8" rx="4" fill="#12A594"/>
+  <circle cx="604" cy="108" r="14" fill="#12A594"/>
+  <text x="604" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="626" y="114" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">結果</text>
+  <text x="590" y="156" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="start">2019年1月</text>
+  <text x="590" y="182" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">プロ選手に勝利</text>
+  <text x="590" y="234" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="start">2019年10月</text>
+  <text x="590" y="260" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">3種族すべてで</text>
+  <text x="590" y="286" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">グランドマスター</text>
+  <text x="590" y="312" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">人間の上位0.2%</text>
+  <text x="590" y="338" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">（99.8%より上）</text>
+  <rect x="30" y="390" width="740" height="80" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="423.5" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">StarCraft II：相手が見えない・リアルタイム・行動の種類が膨大・長い試合</text>
+  <text x="400.0" y="447.5" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">→ 囲碁より難しい条件で、トップクラスの人間と同じ土俵に立った（DeepMind）</text>
+  <g filter="url(#shadow)"><rect x="30" y="490" width="740" height="54" rx="16" fill="#FFFFFF"/></g>
+  <text x="400" y="523" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">人と公平にするため、1分あたりの操作回数や画面の見え方に制限をかけた</text>
+</svg>
