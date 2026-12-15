@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 610" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">GAN：作る役と見破る役を競わせる</title>
+  <desc id="d">上の段：乱数のノイズzを生成器Gに入れると偽物の画像ができる。識別器Dは、偽物と訓練データの本物を受け取り、本物である確率を出す（例：本物0.9、偽物0.1）。識別器が見破った理由（勾配）は生成器に伝わり、生成器はだませる方向へ直す。下の2枚：識別器の目標は本物を1、偽物を0と正しく見分けること。生成器の目標は識別器に偽物を本物（1）と言わせること。下の帯：識別器は見分ける力を最大に、生成器はそれを最小にしようとするミニマックスゲーム。理想のゴールは、識別器の出力がどれも0.5になり見分けられなくなること。グッドフェローら2014年。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="610" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">GAN：作る役と見破る役を競わせる</text>
+  <rect x="30" y="112" width="120" height="86" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="90.0" y="148.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ノイズ z</text>
+  <text x="90.0" y="172.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">乱数</text>
+  <line x1="152" y1="155" x2="182" y2="155" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="186" y="96" width="168" height="118" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="270.0" y="136.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">生成器 G</text>
+  <text x="270.0" y="160.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Generator</text>
+  <text x="270.0" y="184.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">偽物を作る</text>
+  <line x1="356" y1="155" x2="386" y2="155" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="390" y="112" width="120" height="86" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="450.0" y="148.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">偽物</text>
+  <text x="450.0" y="172.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">G(z)</text>
+  <rect x="390" y="226" width="120" height="86" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="450.0" y="262.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">本物</text>
+  <text x="450.0" y="286.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">訓練データ</text>
+  <rect x="556" y="150" width="214" height="118" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="663.0" y="190.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">識別器 D</text>
+  <text x="663.0" y="214.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">Discriminator</text>
+  <text x="663.0" y="238.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">本物の確率を出す</text>
+  <line x1="512" y1="160" x2="552" y2="188" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="512" y1="268" x2="552" y2="236" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="663" y1="270" x2="663" y2="296" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="556" y="300" width="214" height="50" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="663.0" y="330.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">本物 0.9？ 偽物 0.1？</text>
+  <path d="M 556 340 L 270 340 L 270 220" fill="none" stroke="#F2645A" stroke-width="3" stroke-dasharray="7 5" marker-end="url(#m-arrow)"/>
+  <text x="410" y="368" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">見破られた理由（勾配）を生成器に伝える</text>
+  <g filter="url(#shadow)"><rect x="30" y="396" width="360" height="118" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="396" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="440" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">識別器 D の目標</text>
+  <text x="50" y="470" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">本物 → 1、偽物 → 0 と</text>
+  <text x="50" y="496" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">正しく見分ける</text>
+  <g filter="url(#shadow)"><rect x="410" y="396" width="360" height="118" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="396" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="440" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">生成器 G の目標</text>
+  <text x="430" y="470" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">識別器に、偽物を「本物（1）」と</text>
+  <text x="430" y="496" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">言わせる（だます）</text>
+  <rect x="30" y="528" width="740" height="66" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="554.5" font-size="14" font-weight="600" fill="#4F5BD5" text-anchor="middle">D は見分ける力を最大に、G はそれを最小に（ミニマックスゲーム）</text>
+  <text x="400.0" y="577.5" font-size="14" font-weight="600" fill="#4F5BD5" text-anchor="middle">ゴール：D の答えがどれも 0.5（見分けられない）。グッドフェローら 2014年</text>
+</svg>

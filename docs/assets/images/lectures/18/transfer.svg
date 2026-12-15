@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">転移学習：大量のデータで学んだネットワークの層を、別の課題に使い回す</title>
+  <desc id="d">上：事前学習。ImageNetの約120万枚・1,000クラスで学んだネットワーク。浅い層は線や角、中間の層は模様や部品、深い層は犬の顔など、出力は1,000クラス。重みをコピーして、出力層だけ新しい課題（例：工場の部品の良品と不良品の2クラス）用に取りかえる。下の左：特徴抽出。コピーした層は固定し、新しい出力層だけ学習する。データがとても少ないとき向き。下の右：ファインチューニング。新しい出力層に加えて、コピーした層の全部または深い側の一部も、小さな学習率で学習し直す。データがある程度あるとき向き。下の帯：浅い層ほど、どの課題にも使える一般的な特徴を学ぶ（ヨシンスキーら2014年）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">転移学習：学んだ層を別の課題に使い回す</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="114" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">① 事前学習：ImageNet（約120万枚・1,000クラス）で学ぶ</text>
+  <rect x="50" y="130" width="160" height="76" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="130.0" y="161.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">浅い層</text>
+  <text x="130.0" y="185.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">線・角</text>
+  <line x1="212" y1="168" x2="226" y2="168" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="230" y="130" width="160" height="76" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="310.0" y="161.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">中間の層</text>
+  <text x="310.0" y="185.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">模様・部品</text>
+  <line x1="392" y1="168" x2="406" y2="168" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="410" y="130" width="160" height="76" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="490.0" y="161.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">深い層</text>
+  <text x="490.0" y="185.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">犬の顔など</text>
+  <line x1="572" y1="168" x2="586" y2="168" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="590" y="130" width="160" height="76" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="670.0" y="161.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力層</text>
+  <text x="670.0" y="185.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">1,000クラス</text>
+  <text x="400" y="240" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">浅い層ほど一般的、深い層ほどその課題専用の特徴</text>
+  <line x1="60" y1="262" x2="60" y2="296" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <text x="76" y="286" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="start">重みをコピーし、出力層だけ新しい課題用に取りかえる</text>
+  <g filter="url(#shadow)"><rect x="30" y="300" width="360" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="300" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="344" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">② 特徴抽出</text>
+  <rect x="50" y="362" width="320" height="58" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="210.0" y="384.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">コピーした層</text>
+  <text x="210.0" y="408.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">固定（学習しない）</text>
+  <rect x="50" y="432" width="320" height="58" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="210.0" y="454.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">新しい出力層</text>
+  <text x="210.0" y="478.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">学習する</text>
+  <text x="50" y="528" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="start">データがとても少ないとき</text>
+  <g filter="url(#shadow)"><rect x="410" y="300" width="360" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="300" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="344" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">③ ファインチューニング</text>
+  <rect x="430" y="362" width="320" height="58" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="590.0" y="384.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">コピーした層</text>
+  <text x="590.0" y="408.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">全部か一部を小さな学習率で</text>
+  <rect x="430" y="432" width="320" height="58" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="590.0" y="454.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">新しい出力層</text>
+  <text x="590.0" y="478.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">学習する</text>
+  <text x="430" y="528" font-size="15" font-weight="800" fill="#F2645A" text-anchor="start">データがある程度あるとき</text>
+  <rect x="30" y="564" width="740" height="60" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="599.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">浅い層ほど、どの課題にも使える特徴を学ぶ（ヨシンスキーら 2014年）</text>
+</svg>

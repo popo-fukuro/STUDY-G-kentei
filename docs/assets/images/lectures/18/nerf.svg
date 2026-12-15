@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">NeRF：何枚かの写真から、どの向きからの見え方も作る</title>
+  <desc id="d">上の左：物体のまわりのいろいろな位置から撮った写真。1台のカメラの画素から光線をのばし、光線の上に点をいくつも取る。上の右：ニューラルネットワーク（全結合の多層パーセプトロン）に、点の位置x,y,zと見る向きθ,φの5つの数を入れると、その点の色RGBと密度σが出る。下：4つの手順。1 画素ごとに光線をのばし点を取る。2 各点の色と密度を出す。3 光線にそって足し合わせ画素の色にする（ボリュームレンダリング）。4 本物の写真との差が小さくなるよう学ぶ。下の帯：ミルデンホールら2020年。学習のあとは、撮っていない新しい視点の画像を作れる。2023年の3D Gaussian Splattingは、もっと速く描ける。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">NeRF：写真から、新しい視点の見え方を作る</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="340" height="260" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="340" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="114" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">いろいろな向きの写真</text>
+  <circle cx="190" cy="214" r="42" fill="#E3F7F4" stroke="#12A594" stroke-width="3"/>
+  <rect x="168" y="196" width="44" height="36" rx="6" fill="#12A594" opacity="0.6"/>
+  <rect x="50" y="129" width="32" height="22" rx="5" fill="#4F5BD5"/><circle cx="66" cy="140" r="6" fill="#FFFFFF"/>
+  <rect x="54" y="285" width="32" height="22" rx="5" fill="#4F5BD5"/><circle cx="70" cy="296" r="6" fill="#FFFFFF"/>
+  <rect x="302" y="125" width="32" height="22" rx="5" fill="#4F5BD5"/><circle cx="318" cy="136" r="6" fill="#FFFFFF"/>
+  <line x1="304" y1="146" x2="110" y2="296" stroke="#F2645A" stroke-width="3" stroke-dasharray="2 0"/>
+  <circle cx="265.2" cy="176.0" r="5" fill="#F2645A"/>
+  <circle cx="240.0" cy="195.5" r="5" fill="#F2645A"/>
+  <circle cx="216.7" cy="213.5" r="5" fill="#F2645A"/>
+  <circle cx="197.3" cy="228.5" r="5" fill="#F2645A"/>
+  <circle cx="174.0" cy="246.5" r="5" fill="#F2645A"/>
+  <circle cx="148.8" cy="266.0" r="5" fill="#F2645A"/>
+  <text x="300" y="316" font-size="14" font-weight="700" fill="#F2645A" text-anchor="end">光線の上の点</text>
+  <line x1="374" y1="200" x2="404" y2="200" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="408" y="70" width="362" height="260" rx="16" fill="#FFFFFF"/></g>
+  <rect x="408" y="70" width="362" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="428" y="114" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">ネットワーク（MLP）</text>
+  <rect x="428" y="128" width="322" height="56" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="589.0" y="161.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力：位置 (x, y, z) と向き (θ, φ)</text>
+  <line x1="589" y1="186" x2="589" y2="210" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="428" y="214" width="322" height="40" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="589.0" y="239.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">全結合の層を重ねた MLP</text>
+  <line x1="589" y1="256" x2="589" y2="276" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="428" y="280" width="322" height="38" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="589.0" y="304.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力：色 (R, G, B) と密度 σ</text>
+  <g filter="url(#shadow)"><rect x="30" y="344" width="740" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="344" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="388" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">4つの手順</text>
+  <rect x="46" y="404" width="170" height="80" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="131.0" y="437.5" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">1</text>
+  <text x="131.0" y="460.5" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">画素ごとに光線、点を取る</text>
+  <rect x="228" y="404" width="170" height="80" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="313.0" y="437.5" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">2</text>
+  <text x="313.0" y="460.5" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">各点の色と密度を出す</text>
+  <rect x="410" y="404" width="170" height="80" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="495.0" y="437.5" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <text x="495.0" y="460.5" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">足し合わせて画素の色に</text>
+  <rect x="592" y="404" width="170" height="80" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="677.0" y="437.5" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">4</text>
+  <text x="677.0" y="460.5" font-size="13" font-weight="600" fill="#2B2F3A" text-anchor="middle">写真との差で学ぶ</text>
+  <rect x="30" y="518" width="740" height="66" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="544.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">ミルデンホールら 2020年。撮っていない視点の画像を作れる（新規視点合成）</text>
+  <text x="400.0" y="568.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">2023年の 3D Gaussian Splatting は、もっと速く描ける</text>
+</svg>

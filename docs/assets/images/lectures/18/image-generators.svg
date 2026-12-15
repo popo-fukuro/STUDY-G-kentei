@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">画像を生成する4つの方式の比べ方</title>
+  <desc id="d">4枚のカード。1 VAE（第13回）：潜在変数からデコーダで一度に作る。速く安定するが、ぼやけやすい。2 GAN：生成器が一度に作る。くっきりして速いが、学習が不安定でモード崩壊が起きやすい。3 自己回帰モデル：画素やトークンを1つずつ順に作る。確率をきちんと扱えるが、作るのが遅い。4 拡散モデル：ノイズから何十〜何百回かけて少しずつ作る。高画質で多様、学習も安定するが、作るのに時間がかかる。下の帯：評価の指標。FIDは本物と生成画像の特徴の分布の近さで、小さいほどよい。ISは、はっきりして多様なほど大きい。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">画像を生成する4つの方式</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="184" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="64" cy="108" r="14" fill="#4F5BD5"/>
+  <text x="64" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="114" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">VAE（第13回）</text>
+  <text x="50" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">潜在変数からデコーダで一度に</text>
+  <rect x="46" y="168" width="328" height="34" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="210.0" y="190.4" font-size="15" font-weight="600" fill="#1F2A5C" text-anchor="middle">◎ 速い・学習が安定</text>
+  <rect x="46" y="210" width="328" height="34" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="232.4" font-size="15" font-weight="600" fill="#1F2A5C" text-anchor="middle">△ ぼやけやすい</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="184" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="444" cy="108" r="14" fill="#4F5BD5"/>
+  <text x="444" y="113" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="466" y="114" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">GAN</text>
+  <text x="430" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">生成器が一度に作る</text>
+  <rect x="426" y="168" width="328" height="34" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="190.4" font-size="15" font-weight="600" fill="#1F2A5C" text-anchor="middle">◎ くっきり・速い</text>
+  <rect x="426" y="210" width="328" height="34" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="590.0" y="232.4" font-size="15" font-weight="600" fill="#1F2A5C" text-anchor="middle">△ 学習が不安定・モード崩壊</text>
+  <g filter="url(#shadow)"><rect x="30" y="268" width="360" height="184" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="268" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="64" cy="306" r="14" fill="#4F5BD5"/>
+  <text x="64" y="311" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="86" y="312" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">自己回帰モデル</text>
+  <text x="50" y="348" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">画素やトークンを1つずつ順に</text>
+  <rect x="46" y="366" width="328" height="34" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="210.0" y="388.4" font-size="15" font-weight="600" fill="#1F2A5C" text-anchor="middle">◎ 確率をきちんと扱える</text>
+  <rect x="46" y="408" width="328" height="34" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="430.4" font-size="15" font-weight="600" fill="#1F2A5C" text-anchor="middle">△ 作るのが遅い</text>
+  <g filter="url(#shadow)"><rect x="410" y="268" width="360" height="184" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="268" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="444" cy="306" r="14" fill="#4F5BD5"/>
+  <text x="444" y="311" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="466" y="312" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">拡散モデル</text>
+  <text x="430" y="348" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">ノイズから少しずつ、何十〜何百回</text>
+  <rect x="426" y="366" width="328" height="34" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="388.4" font-size="15" font-weight="600" fill="#1F2A5C" text-anchor="middle">◎ 高画質・多様・安定</text>
+  <rect x="426" y="408" width="328" height="34" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="590.0" y="430.4" font-size="15" font-weight="600" fill="#1F2A5C" text-anchor="middle">△ 作るのに時間がかかる</text>
+  <rect x="30" y="470" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="499.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">FID：本物と生成画像の特徴の分布の近さ（小さいほどよい）</text>
+  <text x="400.0" y="523.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">IS（Inception Score）：はっきりして多様なほど大きい</text>
+</svg>

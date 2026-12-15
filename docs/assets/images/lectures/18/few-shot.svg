@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Few-shotとOne-shot：少しの例から新しいクラスや課題を学ぶ</title>
+  <desc id="d">左：5-way 1-shotの例。5つの新しいクラス（A〜E）に、見本が1枚ずつある（サポート集合）。問題の画像（クエリ）を、ネットワークで特徴ベクトルにして、どの見本にいちばん近いかで答える。右：大規模言語モデルのfew-shot。プロンプトに例を2つ「りんご→apple」「みかん→orange」と書き、「ぶどう→」と聞くと「grape」と答える。重みは変えない（文脈内学習）。下の帯：One-shotは例1つ（顔認証の登録写真1枚など）、Few-shotは例が数個、Zero-shotは例なし（第19回）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="580" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Few-shot・One-shot：少しの例から学ぶ</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="410" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="410" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="114" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">画像：5-way 1-shot の例</text>
+  <text x="50" y="140" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">見本（サポート集合）：5クラス × 1枚</text>
+  <rect x="50" y="156" width="64" height="64" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="82.0" y="195.2" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">A</text>
+  <rect x="126" y="156" width="64" height="64" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="158.0" y="195.2" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">B</text>
+  <rect x="202" y="156" width="64" height="64" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="234.0" y="195.2" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">C</text>
+  <rect x="278" y="156" width="64" height="64" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="310.0" y="195.2" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">D</text>
+  <rect x="354" y="156" width="64" height="64" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="386.0" y="195.2" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="middle">E</text>
+  <text x="50" y="262" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">問題（クエリ）</text>
+  <rect x="50" y="276" width="64" height="64" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="82.0" y="315.9" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="middle">?</text>
+  <line x1="116" y1="308" x2="150" y2="308" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="154" y="280" width="266" height="56" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="287.0" y="313.0" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">特徴ベクトルにして距離を測る</text>
+  <text x="235" y="380" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">いちばん近い見本は「C」</text>
+  <text x="235" y="410" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">→ 答え：C</text>
+  <text x="235" y="446" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">距離を学ぶ（シャムネットワークなど）</text>
+  <g filter="url(#shadow)"><rect x="460" y="70" width="310" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="460" y="70" width="310" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="480" y="114" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">LLM：プロンプトに例を書く</text>
+  <rect x="480" y="128" width="270" height="180" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="500" y="168" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">りんご → apple</text>
+  <text x="500" y="218" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">みかん → orange</text>
+  <text x="500" y="268" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">ぶどう →</text>
+  <line x1="615" y1="312" x2="615" y2="340" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="480" y="344" width="270" height="52" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="615.0" y="376.1" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">答え：grape</text>
+  <text x="615" y="426" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">例は2つ ＝ few-shot</text>
+  <text x="615" y="450" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">重みは変えない（文脈内学習）</text>
+  <rect x="30" y="484" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="515.4" font-size="15" font-weight="600" fill="#12A594" text-anchor="middle">One-shot：例が1つ（顔認証の登録写真1枚など）　Few-shot：例が数個</text>
+  <text x="400.0" y="539.4" font-size="15" font-weight="600" fill="#12A594" text-anchor="middle">Zero-shot：例なしで解く（第19回）</text>
+</svg>

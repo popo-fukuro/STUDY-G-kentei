@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第18回の地図：データ生成と転移学習の16語を9つのまとまりで</title>
+  <desc id="d">第18回の16語を9枚のカードで整理した図。左の列はT30データ生成。A 競わせて作る（2語）：敵対的生成ネットワーク (GAN) とDCGAN。B 画像を別の画像に変える（2語）：ペアの画像で学ぶPix2Pixと、ペアなしで学ぶCycleGAN。C ノイズから少しずつ作る（1語）：Diffusion Model。D 3次元の場面を作る（1語）：NeRF。E 何を作るか（3語）：画像生成・文章生成・音声生成。右の列はT31転移学習・ファインチューニング。F 大きく学んで使い回す（2語）：事前学習と事前学習済みモデル。G ラベルが少ないときの学び方（2語）：自己教師あり学習と半教師あり学習。H 少しの例で学ぶ（2語）：Few-shotとOne-shot。I 学ぶと忘れる（1語）：破滅的忘却。右下のカード：つながり。大きく事前学習したモデルを、生成にも認識にも使い回す。下の帯：T30は本物そっくりの新しいデータを作る技術、T31は学んだことを別の課題に生かす技術。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="1000" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第18回の地図：データ生成と転移学習</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="110" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A 競わせて作る</text>
+  <text x="50" y="133" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">作る役と見破る役（2語）</text>
+  <rect x="46" y="148" width="328" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">敵対的生成ネットワーク (GAN)</text>
+  <rect x="46" y="196" width="328" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="221.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">DCGAN</text>
+  <g filter="url(#shadow)"><rect x="30" y="266" width="360" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="266" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="306" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B 画像を別の画像に変える</text>
+  <text x="50" y="329" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ペアあり・ペアなし（2語）</text>
+  <rect x="46" y="344" width="328" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="369.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Pix2Pix</text>
+  <rect x="46" y="392" width="328" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="417.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">CycleGAN</text>
+  <g filter="url(#shadow)"><rect x="30" y="462" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="462" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="502" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">C ノイズから少しずつ作る</text>
+  <text x="50" y="525" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">今の画像生成の主役（1語）</text>
+  <rect x="46" y="540" width="328" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="565.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Diffusion Model</text>
+  <g filter="url(#shadow)"><rect x="30" y="610" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="610" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="650" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">D 3次元の場面を作る</text>
+  <text x="50" y="673" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">写真から新しい視点（1語）</text>
+  <rect x="46" y="688" width="328" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">NeRF</text>
+  <g filter="url(#shadow)"><rect x="30" y="758" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="758" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="798" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">E 何を作るか</text>
+  <text x="50" y="821" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">生成の対象（3語）</text>
+  <rect x="46" y="836" width="328" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="210.0" y="861.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">画像生成・文章生成・音声生成</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="110" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">F 大きく学んで使い回す</text>
+  <text x="430" y="133" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">転移学習の出発点（2語）</text>
+  <rect x="426" y="148" width="328" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">事前学習</text>
+  <rect x="426" y="196" width="328" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="221.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">事前学習済みモデル</text>
+  <g filter="url(#shadow)"><rect x="410" y="266" width="360" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="266" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="306" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">G ラベルが少ないときに</text>
+  <text x="430" y="329" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ラベルなしデータを生かす（2語）</text>
+  <rect x="426" y="344" width="328" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="369.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">自己教師あり学習</text>
+  <rect x="426" y="392" width="328" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="417.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">半教師あり学習</text>
+  <g filter="url(#shadow)"><rect x="410" y="462" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="462" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="502" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">H 少しの例で学ぶ</text>
+  <text x="430" y="525" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">例の数で呼び分ける（2語）</text>
+  <rect x="426" y="540" width="328" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="565.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Few-shot・One-shot</text>
+  <g filter="url(#shadow)"><rect x="410" y="610" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="610" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="650" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">I 学ぶと忘れる</text>
+  <text x="430" y="673" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">追加学習の落とし穴（1語）</text>
+  <rect x="426" y="688" width="328" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">破滅的忘却</text>
+  <g filter="url(#shadow)"><rect x="410" y="758" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="758" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="430" y="798" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">つながり</text>
+  <text x="430" y="828" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">大きく事前学習したモデルを、</text>
+  <text x="430" y="852" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">生成にも認識にも使い回す</text>
+  <text x="430" y="876" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（基盤モデル → 第19回）</text>
+  <rect x="30" y="910" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="939.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">T30：本物そっくりの「新しいデータ」を作る</text>
+  <text x="400.0" y="963.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">T31：学んだことを「別の課題」に生かす</text>
+</svg>

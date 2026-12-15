@@ -167,8 +167,8 @@ lectures:
     items: [T30, T31]
     minutes: 90
     focus: GAN・VAE・拡散モデルの違い、事前学習とファインチューニング、Few-shot
-    status: planned
-    page: null
+    status: published
+    page: lectures/18-generative-models-transfer-learning.md
   - number: 19
     part: P5
     title: マルチモーダル・モデルの解釈性・軽量化
