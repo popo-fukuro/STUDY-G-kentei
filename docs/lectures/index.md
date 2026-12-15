@@ -17,7 +17,7 @@ hide:
 
 </div>
 
-シラバス1.4版（2026-05-11）の全55項目・495キーワードを、全28回に**重複なく**割り当てている。1日30分なら約79日（講義を読む＋確認テスト）。公開済み：**18/28回**。
+シラバス1.4版（2026-05-11）の全55項目・495キーワードを、全28回に**重複なく**割り当てている。1日30分なら約79日（講義を読む＋確認テスト）。公開済み：**19/28回**。
 
 !!! tip "進め方"
     - 講義は「次の資料作って」と言われたときに1回ずつ作る。
@@ -77,7 +77,7 @@ hide:
 | [第16回](16-speech-processing.md) | **音声処理**<br><small>A-D変換〜MFCC、音声認識（HMM・CTC）と音声合成（WaveNet）</small> | `T28` 音声処理 | 17 | 1時間 | ✅ 公開 |
 | [第17回](17-deep-reinforcement-learning.md) | **深層強化学習**<br><small>DQNとその改良（Rainbow）、AlphaStar/OpenAI Five、RLHF、sim2real</small> | `T29` 深層強化学習 | 20 | 1時間30分 | ✅ 公開 |
 | [第18回](18-generative-models-transfer-learning.md) | **データ生成（生成モデル）と転移学習**<br><small>GAN・VAE・拡散モデルの違い、事前学習とファインチューニング、Few-shot</small> | `T30` データ生成<br>`T31` 転移学習・ファインチューニング | 16 | 1時間30分 | ✅ 公開 |
-| 第19回 | **マルチモーダル・モデルの解釈性・軽量化**<br><small>CLIP/DALL-E と基盤モデル、Grad-CAM/LIME/SHAP、蒸留・量子化・プルーニング</small> | `T32` マルチモーダル<br>`T33` モデルの解釈性<br>`T34` モデルの軽量化 | 22 | 1時間30分 | ⬜ 未作成 |
+| [第19回](19-multimodal-interpretability-compression.md) | **マルチモーダル・モデルの解釈性・軽量化**<br><small>CLIP/DALL-E と基盤モデル、Grad-CAM/LIME/SHAP、蒸留・量子化・プルーニング</small> | `T32` マルチモーダル<br>`T33` モデルの解釈性<br>`T34` モデルの軽量化 | 22 | 1時間30分 | ✅ 公開 |
 
 ## :material-briefcase-outline: 社会実装と数理・統計
 

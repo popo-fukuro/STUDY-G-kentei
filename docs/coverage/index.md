@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">337</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">68%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">359</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">73%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:68%"><span></span></div>
+<div class="g-progress" style="--p:73%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -37,7 +37,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 60 | 100% |
-| ディープラーニングの応用例（技術分野） | 9 | 131 | 109 | 83% |
+| ディープラーニングの応用例（技術分野） | 9 | 131 | 131 | 100% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 0 | 0% |
@@ -413,28 +413,28 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | 事前学習済みモデル | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
 |  | 破滅的忘却 | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
 |  | 半教師あり学習 | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
-| `T32` マルチモーダル | CLIP | 第19回 | ⬜ |  |
-|  | DALL-E | 第19回 | ⬜ |  |
-|  | Flamingo | 第19回 | ⬜ |  |
-|  | Image Captioning | 第19回 | ⬜ |  |
-|  | Text-To-Image | 第19回 | ⬜ |  |
-|  | Visual Question Answering | 第19回 | ⬜ |  |
-|  | Unified-IO | 第19回 | ⬜ |  |
-|  | Zero-shot | 第19回 | ⬜ |  |
-|  | 基盤モデル | 第19回 | ⬜ |  |
-|  | マルチタスク学習 | 第19回 | ⬜ |  |
-| `T33` モデルの解釈性 | CAM | 第19回 | ⬜ |  |
-|  | Grad-CAM | 第19回 | ⬜ |  |
-|  | LIME | 第19回 | ⬜ |  |
-|  | Permutation Importance | 第19回 | ⬜ |  |
-|  | SHAP | 第19回 | ⬜ |  |
-|  | 説明可能AI (XAI) | 第19回 | ⬜ |  |
-| `T34` モデルの軽量化 | エッジAI | 第19回 | ⬜ |  |
-|  | 蒸留 | 第19回 | ⬜ |  |
-|  | 宝くじ仮説 | 第19回 | ⬜ |  |
-|  | プルーニング | 第19回 | ⬜ |  |
-|  | モデル圧縮 | 第19回 | ⬜ |  |
-|  | 量子化 | 第19回 | ⬜ |  |
+| `T32` マルチモーダル | CLIP | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | DALL-E | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | Flamingo | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | Image Captioning | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | Text-To-Image | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | Visual Question Answering | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | Unified-IO | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | Zero-shot | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | 基盤モデル | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | マルチタスク学習 | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+| `T33` モデルの解釈性 | CAM | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | Grad-CAM | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | LIME | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | Permutation Importance | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | SHAP | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | 説明可能AI (XAI) | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+| `T34` モデルの軽量化 | エッジAI | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | 蒸留 | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | 宝くじ仮説 | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | プルーニング | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | モデル圧縮 | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
+|  | 量子化 | [第19回](../lectures/19-multimodal-interpretability-compression.md) | ✅ |  |
 
 ### AIの社会実装に向けて
 

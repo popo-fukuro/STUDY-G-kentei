@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Visual Question Answering：画像と質問を組み合わせて答える</title>
+  <desc id="d">上のカード：VQAのしくみ。画像を画像エンコーダで、質問「犬は何匹いる？」を文章エンコーダでベクトルにし、2つを組み合わせて（掛け合わせやAttention）、よく出る答えの中から選ぶ分類として「2」と答える。下の左のカード：質問の例。何色？（色）、何匹？（数える）、何をしている？（動作）、これは食べられる？（常識）。下の右のカード：キャプションとの違い。キャプションは画像全体を自由に説明し、VQAは聞かれたことに答えるので、細かい理解と推論が必要。下の帯：VQAデータセット（アントルら 2015年）。約25万枚の画像、約76万の質問。今はLLMに画像を入れて文章で答える形が主流。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Visual Question Answering：画像について質問に答える</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="244" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">しくみ：画像と質問を組み合わせて答える</text>
+  <rect x="50" y="128" width="160" height="50" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="130.0" y="158.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">画像</text>
+  <rect x="50" y="198" width="160" height="50" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="130.0" y="228.4" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">「犬は何匹いる？」</text>
+  <line x1="214" y1="153" x2="236" y2="153" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="214" y1="223" x2="236" y2="223" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="240" y="128" width="150" height="50" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="315.0" y="158.4" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">画像エンコーダ</text>
+  <rect x="240" y="198" width="150" height="50" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="315.0" y="228.4" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">文章エンコーダ</text>
+  <line x1="394" y1="153" x2="418" y2="176" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="394" y1="223" x2="418" y2="200" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="422" y="152" width="150" height="72" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="497.0" y="181.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">組み合わせる</text>
+  <text x="497.0" y="205.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">掛け合わせなど</text>
+  <line x1="576" y1="188" x2="598" y2="188" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="602" y="152" width="148" height="72" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="676.0" y="181.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">答え「2」</text>
+  <text x="676.0" y="205.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">候補から選ぶ</text>
+  <text x="50" y="290" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">答えの候補（例：よく出る1,000個）から選ぶ「分類」として解くことが多い</text>
+  <g filter="url(#shadow)"><rect x="30" y="330" width="360" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="330" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="366" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">質問の例</text>
+  <text x="50" y="400" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">何色？</text>
+  <text x="370" y="400" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">色</text>
+  <text x="50" y="436" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">何匹？</text>
+  <text x="370" y="436" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">数える</text>
+  <text x="50" y="472" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">何をしている？</text>
+  <text x="370" y="472" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">動作</text>
+  <text x="50" y="508" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">これは食べられる？</text>
+  <text x="370" y="508" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">常識</text>
+  <g filter="url(#shadow)"><rect x="410" y="330" width="360" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="330" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="366" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">キャプションとの違い</text>
+  <text x="430" y="400" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">キャプション：画像全体を説明</text>
+  <text x="430" y="434" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="start">VQA：聞かれたことに答える</text>
+  <text x="430" y="476" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="start">→ 細かい理解と推論が必要</text>
+  <text x="430" y="510" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（数える・比べる・常識）</text>
+  <rect x="30" y="564" width="740" height="60" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="599.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">VQA データセット（アントルら 2015年）：約25万枚の画像・約76万の質問</text>
+</svg>

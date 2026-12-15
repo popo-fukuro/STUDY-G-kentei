@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 576" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">LIME：1件の予測の周りだけを単純なモデルでまねて、理由を説明する</title>
+  <desc id="d">左のカード：2次元のデータの図。複雑な曲線の境界で、赤い領域（陽性）と青い領域（陰性）に分かれている。説明したい1件を星で示す。その周りに少しずつ変えたデータを作り、近いものほど大きな点で重みをつける。点線の直線が、星の近くだけで当てはめた単純なモデル。右のカード：手順。1 説明したい1件を少しずつ変えたデータを作る（画像なら区画を隠す、文章なら単語を消す）。2 元のモデルに予測させる。3 近いデータほど重くして、線形回帰のような単純なモデルを当てはめる。4 その係数を説明として示す。下の帯：リベイロら 2016年。Local Interpretable Model-agnostic Explanations。どんなモデルにも使える局所的な説明。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="576" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">LIME：1件の周りだけを「単純なモデル」でまねる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="416" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">近くだけなら直線でまねられる</text>
+  <rect x="50" y="120" width="320" height="300" rx="8" fill="#E6F3FD"/>
+  <path d="M 50 370 C 170 350 160 270 220 250 C 280 230 300 180 370 160 L 370 120 L 50 120 Z" fill="#FFEDEB"/>
+  <path d="M 50 370 C 170 350 160 270 220 250 C 280 230 300 180 370 160" fill="none" stroke="#1F2A5C" stroke-width="2"/>
+  <circle cx="186.5" cy="190.6" r="4.1" fill="#F2645A" opacity="0.85"/>
+  <circle cx="248.7" cy="177.3" r="3.4" fill="#F2645A" opacity="0.85"/>
+  <circle cx="226.8" cy="227.2" r="7.3" fill="#F2645A" opacity="0.85"/>
+  <circle cx="136.0" cy="251.3" r="3.0" fill="#F2645A" opacity="0.85"/>
+  <circle cx="132.1" cy="238.7" r="3" fill="#F2645A" opacity="0.85"/>
+  <circle cx="138.3" cy="180.4" r="3" fill="#F2645A" opacity="0.85"/>
+  <circle cx="205.7" cy="305.6" r="4.9" fill="#2E9BEA" opacity="0.85"/>
+  <circle cx="148.5" cy="203.0" r="3" fill="#F2645A" opacity="0.85"/>
+  <circle cx="244.2" cy="326.1" r="3.3" fill="#2E9BEA" opacity="0.85"/>
+  <circle cx="234.6" cy="232.4" r="7.4" fill="#F2645A" opacity="0.85"/>
+  <circle cx="310.5" cy="172.9" r="3" fill="#F2645A" opacity="0.85"/>
+  <circle cx="288.1" cy="214.2" r="3.5" fill="#F2645A" opacity="0.85"/>
+  <circle cx="152.4" cy="185.0" r="3" fill="#F2645A" opacity="0.85"/>
+  <circle cx="183.6" cy="303.7" r="4.4" fill="#2E9BEA" opacity="0.85"/>
+  <circle cx="159.3" cy="263.9" r="4.6" fill="#F2645A" opacity="0.85"/>
+  <circle cx="246.4" cy="228.3" r="6.6" fill="#F2645A" opacity="0.85"/>
+  <circle cx="229.1" cy="175.7" r="3.7" fill="#F2645A" opacity="0.85"/>
+  <circle cx="136.3" cy="200.0" r="3" fill="#F2645A" opacity="0.85"/>
+  <circle cx="254.3" cy="237.7" r="6.4" fill="#F2645A" opacity="0.85"/>
+  <circle cx="184.7" cy="264.5" r="6.3" fill="#2E9BEA" opacity="0.85"/>
+  <circle cx="211.1" cy="216.0" r="6.5" fill="#F2645A" opacity="0.85"/>
+  <circle cx="275.9" cy="283.8" r="4.3" fill="#2E9BEA" opacity="0.85"/>
+  <circle cx="171.4" cy="262.7" r="5.4" fill="#F2645A" opacity="0.85"/>
+  <circle cx="224.8" cy="313.8" r="4.4" fill="#2E9BEA" opacity="0.85"/>
+  <line x1="100" y1="289.6" x2="340" y2="210.4" stroke="#12A594" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M 220 236 L 224 246 L 234 246 L 226 253 L 229 263 L 220 257 L 211 263 L 214 253 L 206 246 L 216 246 Z" fill="#1F2A5C"/>
+  <text x="60" y="406" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="start">★ 説明したい1件　点線：近くでの直線</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="416" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">手順</text>
+  <circle cx="444" cy="140" r="14" fill="#4F5BD5"/>
+  <text x="444" y="145.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="468" y="146" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">少しずつ変えたデータを作る</text>
+  <text x="468" y="174" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">画像：区画を隠す／文章：単語を消す</text>
+  <circle cx="444" cy="224" r="14" fill="#4F5BD5"/>
+  <text x="444" y="229.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="468" y="230" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">元のモデルに予測させる</text>
+  <text x="468" y="258" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">中身は見ない（ブラックボックス）</text>
+  <circle cx="444" cy="308" r="14" fill="#4F5BD5"/>
+  <text x="444" y="313.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="468" y="314" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">近いものほど重くして</text>
+  <text x="468" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">線形回帰など単純なモデルで近似</text>
+  <circle cx="444" cy="392" r="14" fill="#4F5BD5"/>
+  <text x="444" y="397.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="468" y="398" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">その係数を「説明」にする</text>
+  <text x="468" y="426" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">どの区画・単語が効いたか</text>
+  <rect x="30" y="502" width="740" height="58" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="536.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">リベイロら 2016年。Local Interpretable Model-agnostic Explanations の略</text>
+</svg>

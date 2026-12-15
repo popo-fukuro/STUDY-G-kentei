@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">クラウドAIとエッジAI：推論をどこで行うかの違いと長所・短所</title>
+  <desc id="d">左のカード：クラウドAI。スマホやカメラがデータをインターネットでクラウドのサーバに送り、サーバで推論して結果を返す。長所：大きなモデルを使える、更新が簡単。短所：通信の遅れ、通信できないと使えない、データが外に出る。右のカード：エッジAI。スマホ、カメラ、車、工場の機械などの端末の中で推論する。長所：速い（遅れが小さい）、オフラインでも動く、データを外に出さない（プライバシー）、通信の量と費用が少ない。短所：計算・メモリ・電力が限られるので軽量化が必要、更新に手間。下の帯：学習はクラウド、推論はエッジ、と分担することが多い。端末にはAI用の計算回路（NPU）がのっている。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">エッジAI：推論を「端末の中」で行う</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="450" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">クラウドAI</text>
+  <rect x="50" y="128" width="120" height="56" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="110.0" y="149.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">端末</text>
+  <text x="110.0" y="173.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">スマホなど</text>
+  <rect x="250" y="128" width="120" height="56" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="310.0" y="149.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">サーバ</text>
+  <text x="310.0" y="173.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">で推論</text>
+  <line x1="174" y1="146" x2="246" y2="146" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="246" y1="168" x2="174" y2="168" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <text x="210" y="208" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">データを送り、結果が返る</text>
+  <text x="50" y="250" font-size="15" font-weight="700" fill="#12A594" text-anchor="start">○ 大きなモデルを使える</text>
+  <text x="50" y="282" font-size="15" font-weight="700" fill="#12A594" text-anchor="start">○ 更新が簡単</text>
+  <text x="50" y="338" font-size="15" font-weight="700" fill="#F2645A" text-anchor="start">△ 通信の分だけ遅れる</text>
+  <text x="50" y="370" font-size="15" font-weight="700" fill="#F2645A" text-anchor="start">△ 通信できないと使えない</text>
+  <text x="50" y="402" font-size="15" font-weight="700" fill="#F2645A" text-anchor="start">△ データが外へ出る</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="450" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">エッジAI</text>
+  <rect x="430" y="128" width="320" height="56" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="149.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">端末の中で推論</text>
+  <text x="590.0" y="173.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">スマホ・カメラ・車・工場の機械</text>
+  <text x="590" y="208" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">データは端末の外に出さなくてよい</text>
+  <text x="430" y="250" font-size="15" font-weight="700" fill="#12A594" text-anchor="start">○ 速い（遅れが小さい）</text>
+  <text x="430" y="282" font-size="15" font-weight="700" fill="#12A594" text-anchor="start">○ オフラインでも動く</text>
+  <text x="430" y="314" font-size="15" font-weight="700" fill="#12A594" text-anchor="start">○ プライバシーを守りやすい</text>
+  <text x="430" y="346" font-size="15" font-weight="700" fill="#12A594" text-anchor="start">○ 通信の量・費用が少ない</text>
+  <text x="430" y="400" font-size="15" font-weight="700" fill="#F2645A" text-anchor="start">△ 計算・メモリ・電力が限られる</text>
+  <text x="430" y="432" font-size="15" font-weight="700" fill="#F2645A" text-anchor="start">　→ モデルの軽量化が必要</text>
+  <rect x="30" y="536" width="740" height="68" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="563.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">学習はクラウド、推論はエッジ、と分担することが多い</text>
+  <text x="400.0" y="587.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">端末には AI 用の計算回路（NPU など）がのっている</text>
+</svg>

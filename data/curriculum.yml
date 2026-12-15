@@ -175,8 +175,8 @@ lectures:
     items: [T32, T33, T34]
     minutes: 90
     focus: CLIP/DALL-E と基盤モデル、Grad-CAM/LIME/SHAP、蒸留・量子化・プルーニング
-    status: planned
-    page: null
+    status: published
+    page: lectures/19-multimodal-interpretability-compression.md
   - number: 20
     part: P6
     title: AIプロジェクトの進め方とデータ
