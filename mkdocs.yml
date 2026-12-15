@@ -130,6 +130,7 @@ nav:
           - 第15回 自然言語処理と大規模言語モデル: lectures/15-natural-language-processing.md
           - 第16回 音声処理: lectures/16-speech-processing.md
           - 第17回 深層強化学習: lectures/17-deep-reinforcement-learning.md
+          - 第18回 データ生成と転移学習: lectures/18-generative-models-transfer-learning.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

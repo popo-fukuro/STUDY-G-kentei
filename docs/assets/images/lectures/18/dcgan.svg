@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">DCGAN：GANの2つの役を畳み込みで作り、学習を安定させる</title>
+  <desc id="d">上：DCGANの生成器。100個の乱数zから始め、転置畳み込みで4×4×1024、8×8×512、16×16×256、32×32×128と縦横を2倍ずつ大きくし、最後に64×64×3のカラー画像を出す。左下：安定させるための4つの決まり。プーリングの代わりにストライド付きの畳み込みを使う。全結合の隠れ層をなくす。生成器と識別器の両方にバッチ正規化を使う。活性化関数は生成器がReLU（出力はtanh）、識別器がLeakyReLU。右下：潜在空間でのベクトルの足し算。眼鏡の男性から男性を引いて女性を足すと、眼鏡の女性の画像になる。下の帯：ラドフォードら2015年。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">DCGAN：GAN を畳み込みで安定させる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="236" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">生成器：乱数から、少しずつ大きな画像へ</text>
+  <rect x="83.0" y="141.0" width="14" height="110" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="90" y="278" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">z（100個）</text>
+  <rect x="180.0" y="179.0" width="40" height="34" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="200" y="278" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">4×4×1024</text>
+  <rect x="294.0" y="168.0" width="32" height="56" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="310" y="278" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">8×8×512</text>
+  <rect x="408.0" y="156.0" width="24" height="80" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="420" y="278" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">16×16×256</text>
+  <rect x="522.0" y="144.0" width="16" height="104" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="530" y="278" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">32×32×128</text>
+  <line x1="112" y1="196" x2="174" y2="196" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="222" y1="196" x2="284" y2="196" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="332" y1="196" x2="394" y2="196" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="442" y1="196" x2="504" y2="196" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="552" y1="196" x2="614" y2="196" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="602" y="138" width="116" height="116" rx="8" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <circle cx="660" cy="188" r="26" fill="#FFFFFF" stroke="#F5A524" stroke-width="3"/>
+  <path d="M 626 246 Q 660 210 694 246" fill="#FFFFFF" stroke="#F5A524" stroke-width="3"/>
+  <text x="660" y="278" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">64×64×3 画像</text>
+  <text x="310" y="132" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">転置畳み込みで、縦横を2倍ずつ大きく</text>
+  <g filter="url(#shadow)"><rect x="30" y="320" width="420" height="206" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="320" width="420" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="364" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">安定させる4つの決まり</text>
+  <circle cx="58" cy="387" r="11" fill="#F2645A"/>
+  <text x="58" y="392" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="78" y="392" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">プーリング → ストライド付き畳み込み</text>
+  <circle cx="58" cy="421" r="11" fill="#F2645A"/>
+  <text x="58" y="426" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="78" y="426" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">全結合の隠れ層をなくす</text>
+  <circle cx="58" cy="455" r="11" fill="#F2645A"/>
+  <text x="58" y="460" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="78" y="460" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">G と D の両方にバッチ正規化</text>
+  <circle cx="58" cy="489" r="11" fill="#F2645A"/>
+  <text x="58" y="494" font-size="13" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="78" y="494" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">G は ReLU（出力 tanh）、D は LeakyReLU</text>
+  <g filter="url(#shadow)"><rect x="470" y="320" width="300" height="206" rx="16" fill="#FFFFFF"/></g>
+  <rect x="470" y="320" width="300" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="490" y="364" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">z の足し算で意味が変わる</text>
+  <rect x="490" y="384" width="260" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="620.0" y="409.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">眼鏡の男性 − 男性 ＋ 女性</text>
+  <text x="620" y="452" font-size="20" font-weight="800" fill="#4F5BD5" text-anchor="middle">↓</text>
+  <rect x="490" y="466" width="260" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="620.0" y="491.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">＝ 眼鏡の女性の画像</text>
+  <rect x="30" y="538" width="740" height="50" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="568.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">ラドフォードら 2015年（ICLR 2016）。GAN の画像生成を一気に実用的にした</text>
+</svg>

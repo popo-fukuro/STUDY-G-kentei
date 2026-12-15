@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">321</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">65%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">337</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">68%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:65%"><span></span></div>
+<div class="g-progress" style="--p:68%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -37,7 +37,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | 機械学習の概要（技術分野） | 4 | 62 | 62 | 100% |
 | ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 60 | 100% |
-| ディープラーニングの応用例（技術分野） | 9 | 131 | 93 | 71% |
+| ディープラーニングの応用例（技術分野） | 9 | 131 | 109 | 83% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 0 | 0% |
@@ -397,22 +397,22 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | 報酬成形 | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
 |  | マルチエージェント強化学習 (MARL) | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
 |  | 連続値制御 | [第17回](../lectures/17-deep-reinforcement-learning.md) | ✅ |  |
-| `T30` データ生成 | CycleGAN | 第18回 | ⬜ |  |
-|  | DCGAN | 第18回 | ⬜ |  |
-|  | Diffusion Model | 第18回 | ⬜ |  |
-|  | NeRF | 第18回 | ⬜ |  |
-|  | Pix2Pix | 第18回 | ⬜ |  |
-|  | 音声生成 | 第18回 | ⬜ |  |
-|  | 画像生成 | 第18回 | ⬜ |  |
-|  | 敵対的生成ネットワーク (GAN) | 第18回 | ⬜ |  |
-|  | 文章生成 | 第18回 | ⬜ |  |
-| `T31` 転移学習・ファインチューニング | Few-shot | 第18回 | ⬜ |  |
-|  | One-shot | 第18回 | ⬜ |  |
-|  | 自己教師あり学習 | 第18回 | ⬜ |  |
-|  | 事前学習 | 第18回 | ⬜ |  |
-|  | 事前学習済みモデル | 第18回 | ⬜ |  |
-|  | 破滅的忘却 | 第18回 | ⬜ |  |
-|  | 半教師あり学習 | 第18回 | ⬜ |  |
+| `T30` データ生成 | CycleGAN | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | DCGAN | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | Diffusion Model | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | NeRF | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | Pix2Pix | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | 音声生成 | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | 画像生成 | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | 敵対的生成ネットワーク (GAN) | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | 文章生成 | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+| `T31` 転移学習・ファインチューニング | Few-shot | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | One-shot | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | 自己教師あり学習 | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | 事前学習 | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | 事前学習済みモデル | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | 破滅的忘却 | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
+|  | 半教師あり学習 | [第18回](../lectures/18-generative-models-transfer-learning.md) | ✅ |  |
 | `T32` マルチモーダル | CLIP | 第19回 | ⬜ |  |
 |  | DALL-E | 第19回 | ⬜ |  |
 |  | Flamingo | 第19回 | ⬜ |  |
