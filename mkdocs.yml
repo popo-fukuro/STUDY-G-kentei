@@ -131,6 +131,7 @@ nav:
           - 第16回 音声処理: lectures/16-speech-processing.md
           - 第17回 深層強化学習: lectures/17-deep-reinforcement-learning.md
           - 第18回 データ生成と転移学習: lectures/18-generative-models-transfer-learning.md
+          - 第19回 マルチモーダル・解釈性・軽量化: lectures/19-multimodal-interpretability-compression.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">マルチタスク学習：共有する層と課題ごとの頭で、複数の課題を同時に学ぶ</title>
+  <desc id="d">左のカード：ハードな共有。1枚の画像を共有する層（特徴を取り出す）に入れ、その先を3つの頭に分ける。物体の種類（分類）、位置（四角の回帰）、領域（セグメンテーション）。右のカード：誤差は各課題の誤差の重みつきの和。L＝λ1×L1＋λ2×L2＋λ3×L3。右下：長所は、データを有効に使える、共通の特徴を学ぶので過学習しにくい、1つのモデルで済む。注意は、課題どうしがぶつかると性能が下がる（負の転移）、重みλの決め方。下の帯：カルアナ 1997年。Faster R-CNNの分類と位置の同時学習、BERTやT5も同じ考え方。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">マルチタスク学習：複数の課題を1つのモデルで同時に学ぶ</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="400" height="420" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="400" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">形：共有する層＋課題ごとの頭</text>
+  <rect x="50" y="120" width="360" height="46" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="230.0" y="148.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力（例：道路の画像）</text>
+  <line x1="230" y1="168" x2="230" y2="188" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="192" width="360" height="70" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="230.0" y="220.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">共有する層</text>
+  <text x="230.0" y="244.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">どの課題にも役立つ特徴</text>
+  <line x1="230" y1="264" x2="106" y2="304" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="308" width="112" height="64" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="106.0" y="333.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">頭1</text>
+  <text x="106.0" y="357.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">種類</text>
+  <line x1="230" y1="264" x2="230" y2="304" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="174" y="308" width="112" height="64" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="230.0" y="333.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">頭2</text>
+  <text x="230.0" y="357.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">位置</text>
+  <line x1="230" y1="264" x2="354" y2="304" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="298" y="308" width="112" height="64" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="354.0" y="333.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">頭3</text>
+  <text x="354.0" y="357.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">領域</text>
+  <text x="50" y="414" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">種類＝分類、位置＝四角の回帰、</text>
+  <text x="50" y="440" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">領域＝セグメンテーション</text>
+  <text x="50" y="470" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（ハードな共有。いちばん一般的）</text>
+  <g filter="url(#shadow)"><rect x="450" y="70" width="320" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="70" width="320" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="470" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">誤差は足し合わせる</text>
+  <text x="610" y="140" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">L ＝ λ1・L1 ＋ λ2・L2</text>
+  <text x="610" y="170" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">　　＋ λ3・L3</text>
+  <text x="610" y="202" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">λ：課題ごとの重み</text>
+  <g filter="url(#shadow)"><rect x="450" y="236" width="320" height="254" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="236" width="320" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="470" y="272" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">長所と注意</text>
+  <text x="470" y="300" font-size="14" font-weight="700" fill="#12A594" text-anchor="start">○ データを有効に使える</text>
+  <text x="470" y="328" font-size="14" font-weight="700" fill="#12A594" text-anchor="start">○ 過学習しにくい</text>
+  <text x="470" y="356" font-size="14" font-weight="700" fill="#12A594" text-anchor="start">○ 1つで済み、速い</text>
+  <text x="470" y="396" font-size="14" font-weight="700" fill="#F2645A" text-anchor="start">△ 課題がぶつかると悪化</text>
+  <text x="470" y="424" font-size="14" font-weight="700" fill="#F2645A" text-anchor="start">　（負の転移）</text>
+  <text x="470" y="452" font-size="14" font-weight="700" fill="#F2645A" text-anchor="start">△ 重み λ の調整</text>
+  <rect x="30" y="506" width="740" height="78" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="538.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">カルアナ 1997年。Faster R-CNN の「分類＋位置」の同時学習も、</text>
+  <text x="400.0" y="562.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">多くの課題を1つの形式で学ぶ T5・Unified-IO も同じ考え方</text>
+</svg>

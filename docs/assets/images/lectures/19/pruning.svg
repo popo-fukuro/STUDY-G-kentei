@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 656" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">プルーニング：重要でない重みやニューロンを取り除き、再学習で精度を戻す</title>
+  <desc id="d">左のカード：プルーニング前。4・4・2個のニューロンが全部つながっている。右のカード：プルーニング後。絶対値の小さい重み（つながり）を取り除き、まばら（疎）になった。点線は取り除いたつながり。下の左のカード：重みのプルーニング。1本ずつ0にする。細かく削れるが、まばらな計算に対応した仕組みがないと速くなりにくい。下の右のカード：ニューロンやチャネルのプルーニング。構造ごと取り除くので、ふつうの計算機でもそのまま速くなる。下の帯：刈る、再学習（ファインチューニング）で精度を戻す、をくり返す。ルカンら 1989年のOptimal Brain Damageが古い例。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="656" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">プルーニング：重要でない「つながり」を刈る</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="276" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#6B7280"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">刈る前（密）</text>
+  <line x1="100" y1="142" x2="210" y2="142" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="142" x2="210" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="142" x2="210" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="142" x2="210" y2="298" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="194" x2="210" y2="142" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="194" x2="210" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="194" x2="210" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="194" x2="210" y2="298" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="246" x2="210" y2="142" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="246" x2="210" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="246" x2="210" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="246" x2="210" y2="298" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="298" x2="210" y2="142" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="298" x2="210" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="298" x2="210" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="100" y1="298" x2="210" y2="298" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="210" y1="142" x2="320" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="210" y1="142" x2="320" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="210" y1="194" x2="320" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="210" y1="194" x2="320" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="210" y1="246" x2="320" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="210" y1="246" x2="320" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="210" y1="298" x2="320" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="210" y1="298" x2="320" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="100" cy="142" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="100" cy="194" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="100" cy="246" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="100" cy="298" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="210" cy="142" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="210" cy="194" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="210" cy="246" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="210" cy="298" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="320" cy="194" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="320" cy="246" r="14" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="276" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">刈った後（疎）</text>
+  <line x1="480" y1="142" x2="590" y2="142" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="480" y1="142" x2="590" y2="194" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="142" x2="590" y2="246" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="142" x2="590" y2="298" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="480" y1="194" x2="590" y2="142" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="194" x2="590" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="480" y1="194" x2="590" y2="246" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="194" x2="590" y2="298" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="246" x2="590" y2="142" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="480" y1="246" x2="590" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="480" y1="246" x2="590" y2="246" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="246" x2="590" y2="298" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="298" x2="590" y2="142" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="298" x2="590" y2="194" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="298" x2="590" y2="246" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="480" y1="298" x2="590" y2="298" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="590" y1="142" x2="700" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="590" y1="142" x2="700" y2="246" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="590" y1="194" x2="700" y2="194" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="590" y1="194" x2="700" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="590" y1="246" x2="700" y2="194" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="590" y1="246" x2="700" y2="246" stroke="#E3E6EF" stroke-width="1" stroke-dasharray="4 4"/>
+  <line x1="590" y1="298" x2="700" y2="194" stroke="#9AA2CC" stroke-width="2"/>
+  <line x1="590" y1="298" x2="700" y2="246" stroke="#9AA2CC" stroke-width="2"/>
+  <circle cx="480" cy="142" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="480" cy="194" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="480" cy="246" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="480" cy="298" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="590" cy="142" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="590" cy="194" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="590" cy="246" r="14" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <circle cx="590" cy="298" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="700" cy="194" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="700" cy="246" r="14" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="700" y="334" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">点線：取り除いたもの</text>
+  <g filter="url(#shadow)"><rect x="30" y="362" width="360" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="362" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="398" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">重みのプルーニング</text>
+  <text x="50" y="424" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="start">小さい重みを1本ずつ 0 にする</text>
+  <text x="50" y="454" font-size="14" font-weight="600" fill="#12A594" text-anchor="start">○ 細かく、たくさん削れる</text>
+  <text x="50" y="484" font-size="14" font-weight="600" fill="#F2645A" text-anchor="start">△ 疎な計算に対応した仕組みが</text>
+  <text x="50" y="510" font-size="14" font-weight="600" fill="#F2645A" text-anchor="start">　 ないと速くなりにくい</text>
+  <g filter="url(#shadow)"><rect x="410" y="362" width="360" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="362" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="398" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ニューロン・チャネル単位</text>
+  <text x="430" y="424" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="start">構造ごと取り除く</text>
+  <text x="430" y="454" font-size="14" font-weight="600" fill="#12A594" text-anchor="start">○ ふつうの計算機でもそのまま速い</text>
+  <text x="430" y="484" font-size="14" font-weight="600" fill="#F2645A" text-anchor="start">△ 削りすぎると精度が落ちやすい</text>
+  <rect x="30" y="568" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="597.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">刈る → 再学習で精度を戻す、をくり返す（反復プルーニング）</text>
+  <text x="400.0" y="621.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">古い例：ルカンら「Optimal Brain Damage」（1989年）</text>
+</svg>

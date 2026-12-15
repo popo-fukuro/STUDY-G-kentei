@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 626" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Text-To-Image：文章を条件にして画像を作るしくみと3つの方式</title>
+  <desc id="d">上のカード：文章を条件にした拡散モデルの流れ。プロンプト「夕焼けの海辺で本を読む猫、水彩画」をテキストエンコーダ（CLIPやT5）でベクトルにする。ノイズから始め、ノイズを取り除くネットワークが、クロスアテンションで文章のベクトルを参照しながら何十回もくり返し、画像を作る。下の3枚のカード：GAN（2016年〜、StackGANなど）、自己回帰（DALL-E 2021年、Parti 2022年）、拡散モデル（DALL·E 2・Imagen・Stable Diffusion 2022年）。下の帯：評価には、画質のFIDと、文章と画像の合い具合のCLIPスコアを使う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="626" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Text-To-Image：文章を「条件」にして画像を作る</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="276" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">拡散モデルで作るときの流れ</text>
+  <rect x="50" y="124" width="700" height="44" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="400.0" y="151.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">プロンプト「夕焼けの海辺で本を読む猫、水彩画」</text>
+  <line x1="160" y1="170" x2="160" y2="190" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="50" y="194" width="220" height="60" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="160.0" y="217.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">テキストエンコーダ</text>
+  <text x="160.0" y="241.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">CLIP や T5</text>
+  <line x1="274" y1="224" x2="296" y2="224" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="300" y="194" width="120" height="60" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="360.0" y="217.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">文章の</text>
+  <text x="360.0" y="241.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">ベクトル</text>
+  <line x1="424" y1="224" x2="446" y2="224" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="450" y="194" width="300" height="60" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="600.0" y="217.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ノイズを取り除くネットワーク</text>
+  <text x="600.0" y="241.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">クロスアテンションで文章を参照</text>
+  <rect x="450" y="276" width="90" height="44" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="495.0" y="303.4" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">ノイズ</text>
+  <line x1="544" y1="298" x2="566" y2="298" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <text x="618" y="303" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">×何十回</text>
+  <line x1="668" y1="298" x2="690" y2="298" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="694" y="276" width="56" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="722.0" y="303.4" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">画像</text>
+  <text x="50" y="296" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">文章が「何を描くか」を</text>
+  <text x="50" y="320" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">毎回の手順で教える</text>
+  <g filter="url(#shadow)"><rect x="30" y="362" width="240" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="362" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="398" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">GAN</text>
+  <text x="50" y="428" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">2016年〜</text>
+  <text x="50" y="456" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">StackGAN など</text>
+  <text x="50" y="484" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">小さな画像が中心</text>
+  <g filter="url(#shadow)"><rect x="280" y="362" width="240" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="362" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="300" y="398" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">自己回帰</text>
+  <text x="300" y="428" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">トークンを順に予測</text>
+  <text x="300" y="456" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">DALL-E（2021年）</text>
+  <text x="300" y="484" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">Parti（2022年）</text>
+  <g filter="url(#shadow)"><rect x="530" y="362" width="240" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="362" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="550" y="398" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">拡散モデル</text>
+  <text x="550" y="428" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">今の主流</text>
+  <text x="550" y="456" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">DALL·E 2・Imagen</text>
+  <text x="550" y="484" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">Stable Diffusion</text>
+  <rect x="30" y="538" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="567.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">評価：画質は FID（小さいほどよい）</text>
+  <text x="400.0" y="591.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">文章と画像の合い具合は CLIP スコア（大きいほどよい）</text>
+</svg>

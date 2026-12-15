@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">蒸留：大きな先生モデルの柔らかい出力をまねて、小さな生徒モデルを学習する</title>
+  <desc id="d">上：大きな先生モデルと小さな生徒モデル。同じ画像（犬）を入れる。中央の3つの棒グラフ：正解ラベル（ハードターゲット）は犬1、猫0、車0。先生の出力（温度1）は犬0.90、猫0.09、車0.01。温度を上げた先生の出力（温度4）は犬0.53、猫0.30、車0.17で、「犬だが猫にも少し似ている」という情報が見えやすくなる（ソフトターゲット）。下：生徒の誤差は、先生のソフトターゲットとの差と、正解ラベルとの差の重みつきの和。下の帯：ヒントンら 2015年。DistilBERT（2019年）はBERTより40%小さく60%速く、性能の97%を保った。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="660" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">蒸留：先生の「柔らかい答え」を生徒がまねる</text>
+  <rect x="40" y="76" width="200" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="140.0" y="99.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">先生モデル</text>
+  <text x="140.0" y="123.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">大きい・学習ずみ</text>
+  <rect x="560" y="76" width="200" height="60" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="660.0" y="99.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">生徒モデル</text>
+  <text x="660.0" y="123.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">小さい・これから学習</text>
+  <rect x="300" y="82" width="200" height="48" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="400.0" y="111.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">同じ画像（犬）</text>
+  <line x1="296" y1="106" x2="244" y2="106" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="504" y1="106" x2="556" y2="106" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="30" y="156" width="240" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="156" width="240" height="8" rx="4" fill="#6B7280"/>
+  <text x="50" y="192" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">正解ラベル</text>
+  <text x="50" y="215" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ハードターゲット</text>
+  <rect x="70" y="260.0" width="40" height="120.0" rx="4" fill="#6B7280"/>
+  <text x="90" y="404" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">犬</text>
+  <text x="90" y="252.0" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">1</text>
+  <rect x="134" y="380.0" width="40" height="2" rx="4" fill="#6B7280"/>
+  <text x="154" y="404" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">猫</text>
+  <text x="154" y="372.0" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <rect x="198" y="380.0" width="40" height="2" rx="4" fill="#6B7280"/>
+  <text x="218" y="404" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">車</text>
+  <text x="218" y="372.0" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">0</text>
+  <g filter="url(#shadow)"><rect x="280" y="156" width="240" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="156" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="300" y="192" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">先生（温度1）</text>
+  <text x="300" y="215" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ほぼ犬だけ</text>
+  <rect x="320" y="272.0" width="40" height="108.0" rx="4" fill="#4F5BD5"/>
+  <text x="340" y="404" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">犬</text>
+  <text x="340" y="264.0" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">0.9</text>
+  <rect x="384" y="369.2" width="40" height="10.799999999999999" rx="4" fill="#4F5BD5"/>
+  <text x="404" y="404" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">猫</text>
+  <text x="404" y="361.2" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">0.09</text>
+  <rect x="448" y="378.8" width="40" height="2" rx="4" fill="#4F5BD5"/>
+  <text x="468" y="404" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">車</text>
+  <text x="468" y="370.8" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">0.01</text>
+  <g filter="url(#shadow)"><rect x="530" y="156" width="240" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="156" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="550" y="192" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">先生（温度4）</text>
+  <text x="550" y="215" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ソフトターゲット</text>
+  <rect x="570" y="316.4" width="40" height="63.6" rx="4" fill="#4F5BD5"/>
+  <text x="590" y="404" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">犬</text>
+  <text x="590" y="308.4" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">0.53</text>
+  <rect x="634" y="344.0" width="40" height="36.0" rx="4" fill="#4F5BD5"/>
+  <text x="654" y="404" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">猫</text>
+  <text x="654" y="336.0" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">0.3</text>
+  <rect x="698" y="359.6" width="40" height="20.400000000000002" rx="4" fill="#4F5BD5"/>
+  <text x="718" y="404" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">車</text>
+  <text x="718" y="351.6" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">0.17</text>
+  <g filter="url(#shadow)"><rect x="30" y="442" width="740" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="442" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="478" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">生徒の誤差 ＝ α ×（先生との差）＋（1 − α）×（正解との差）</text>
+  <text x="50" y="512" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="start">「犬だが猫にも少し似ている」という先生の知識まで受けつぐ</text>
+  <text x="50" y="540" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">温度 T：ソフトマックスを T で割ってなだらかにする（T が大きいほど平ら）</text>
+  <rect x="30" y="578" width="740" height="66" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="604.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">ヒントンら 2015年。DistilBERT（2019年）は BERT より</text>
+  <text x="400.0" y="628.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">40% 小さく 60% 速く、性能の 97% を保った</text>
+</svg>

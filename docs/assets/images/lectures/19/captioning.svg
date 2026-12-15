@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 632" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Image Captioning：CNNで画像を読み、RNNで説明文を1語ずつ作る</title>
+  <desc id="d">上のカード：画像キャプション生成の基本形。画像をCNN（エンコーダ）に入れて特徴のベクトルにし、LSTM（デコーダ）が「開始」の記号から「犬が」「芝生を」「走る」「終了」と1語ずつ説明文を作る。下の左のカード：Attentionつき。単語を作るたびに、画像の別の場所に注目する。「犬が」では犬の場所、「芝生を」では地面を見る。下の右のカード：評価。人が書いた正解の文と比べるBLEUやCIDEr。データセットはMS COCO（1枚に5つの説明文）。下の帯：Show and Tell（ビニャルスら Google、2014年発表）とShow, Attend and Tell（シューら 2015年）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="632" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Image Captioning：画像を見て説明文を作る</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="232" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">基本形：CNN で読んで、LSTM で書く</text>
+  <rect x="50" y="138" width="100" height="60" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="100.0" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">画像</text>
+  <line x1="154" y1="168" x2="176" y2="168" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="180" y="132" width="130" height="72" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="245.0" y="161.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">CNN</text>
+  <text x="245.0" y="185.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">エンコーダ</text>
+  <line x1="314" y1="168" x2="336" y2="168" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="340" y="132" width="130" height="72" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="405.0" y="161.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">LSTM</text>
+  <text x="405.0" y="185.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">デコーダ</text>
+  <line x1="474" y1="168" x2="496" y2="168" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="500" y="146" width="70" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="535.0" y="173.4" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬が</text>
+  <line x1="572" y1="168" x2="586" y2="168" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="588" y="146" width="70" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="623.0" y="173.4" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">芝生を</text>
+  <line x1="660" y1="168" x2="674" y2="168" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="676" y="146" width="70" height="44" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="711.0" y="173.4" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">走る</text>
+  <text x="50" y="246" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">画像の特徴をベクトルにし、そこから文章を1語ずつ作る</text>
+  <text x="50" y="274" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（機械翻訳の「エンコーダ・デコーダ」の入力を画像にしたもの）</text>
+  <g filter="url(#shadow)"><rect x="30" y="318" width="360" height="226" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="318" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="354" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">Attention つき（2015年）</text>
+  <rect x="50" y="376" width="150" height="110" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <rect x="62" y="388" width="70" height="50" rx="8" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="97" y="419" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">犬</text>
+  <rect x="56" y="450" width="138" height="28" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="125" y="469" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">芝生</text>
+  <text x="214" y="418" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">「犬が」→ 犬を見る</text>
+  <text x="214" y="470" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">「芝生を」→ 地面</text>
+  <text x="50" y="520" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">単語ごとに見る場所を変える</text>
+  <g filter="url(#shadow)"><rect x="410" y="318" width="360" height="226" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="318" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="354" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">評価とデータ</text>
+  <text x="430" y="392" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">正解の文との重なりで評価</text>
+  <text x="430" y="420" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="start">BLEU・CIDEr など</text>
+  <text x="430" y="466" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">データセット：MS COCO</text>
+  <text x="430" y="494" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">1枚の画像に5つの説明文</text>
+  <rect x="30" y="558" width="740" height="60" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="593.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">Show and Tell（ビニャルスら Google、2014年）→ Show, Attend and Tell（2015年）</text>
+</svg>

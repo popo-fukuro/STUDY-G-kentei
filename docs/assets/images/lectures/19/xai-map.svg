@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">説明可能AIの手法の地図：局所的と大域的、モデル固有とモデルに依存しない</title>
+  <desc id="d">説明の手法を2つの軸で分けた表。縦の軸：局所的な説明（1件の予測の理由）と、大域的な説明（モデル全体の傾向）。横の軸：モデル固有（そのモデルの中身や勾配を使う）と、モデルに依存しない（どんなモデルでも、入力と出力だけで使える）。局所的でモデル固有：CAM、Grad-CAM（CNNの特徴マップと勾配）。局所的でモデルに依存しない：LIME、SHAP。大域的でモデル固有：線形回帰の係数、決定木のルール、決定木の不純度による重要度。大域的でモデルに依存しない：Permutation Importance、SHAPの値の平均。下の帯：説明可能AI（XAI）は、予測の理由を人が理解できるようにする技術。米国DARPAのXAIプログラム（2017年開始）で広まった。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">説明可能AI (XAI)：手法を2つの軸で整理する</text>
+  <rect x="250" y="80" width="250" height="66" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="375.0" y="106.4" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">モデル固有</text>
+  <text x="375.0" y="130.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">中身・勾配を使う</text>
+  <rect x="520" y="80" width="250" height="66" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="645.0" y="106.4" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">モデルに依存しない</text>
+  <text x="645.0" y="130.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">入力と出力だけで使う</text>
+  <rect x="30" y="162" width="200" height="140" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="130.0" y="213.4" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">局所的</text>
+  <text x="130.0" y="237.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">1件の予測の</text>
+  <text x="130.0" y="261.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">理由</text>
+  <rect x="30" y="318" width="200" height="140" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="130.0" y="369.4" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">大域的</text>
+  <text x="130.0" y="393.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">モデル全体の</text>
+  <text x="130.0" y="417.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">傾向</text>
+  <g filter="url(#shadow)"><rect x="250" y="162" width="250" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="250" y="162" width="250" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="375" y="212" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">CAM</text>
+  <text x="375" y="242" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Grad-CAM</text>
+  <text x="375" y="272" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">（CNN の画像の説明）</text>
+  <g filter="url(#shadow)"><rect x="520" y="162" width="250" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="520" y="162" width="250" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="645" y="212" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">LIME</text>
+  <text x="645" y="242" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">SHAP</text>
+  <text x="645" y="272" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">（1件ずつの貢献度）</text>
+  <g filter="url(#shadow)"><rect x="250" y="318" width="250" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="250" y="318" width="250" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="375" y="368" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">線形回帰の係数</text>
+  <text x="375" y="398" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">決定木のルール</text>
+  <text x="375" y="428" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">（はじめから読める）</text>
+  <g filter="url(#shadow)"><rect x="520" y="318" width="250" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="520" y="318" width="250" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="645" y="368" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Permutation Importance</text>
+  <text x="645" y="398" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">SHAP の平均</text>
+  <text x="645" y="428" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">（特徴の重要度）</text>
+  <rect x="30" y="476" width="740" height="68" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="503.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">XAI＝予測の理由を人が理解できるようにする技術</text>
+  <text x="400.0" y="527.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">米国 DARPA の XAI プログラム（2017年開始）で広まった</text>
+</svg>

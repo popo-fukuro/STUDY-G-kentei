@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1044" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第19回の地図：マルチモーダル・解釈性・軽量化の22語を9つのまとまりで</title>
+  <desc id="d">第19回の22語を9枚のカードで整理した図。左の列はT32マルチモーダル。A 画像と文章をつなぐ（2語）：CLIPとZero-shot。B 文章から画像を作る（2語）：DALL-EとText-To-Image。C 画像について語る（2語）：Image CaptioningとVisual Question Answering。D 1つのモデルで何でもこなす（4語）：Flamingo、Unified-IO、マルチタスク学習、基盤モデル。右の列の上はT33モデルの解釈性。E 判断の理由を示す（1語）：説明可能AI (XAI)。F 画像のどこを見たか（2語）：CAMとGrad-CAM。G どの特徴が効いたか（3語）：LIME、SHAP、Permutation Importance。右の列の下はT34モデルの軽量化。H 小さく軽くする（5語）：モデル圧縮、プルーニング、宝くじ仮説、量子化、蒸留。I 現場で動かす（1語）：エッジAI。左下のカード：つながり。大きな基盤モデルを作り、中身を説明し、小さくして手元で動かす。下の帯：T32は画像・文章・音声をまとめて扱う、T33は判断の理由を見える化する、T34は小さく速くして手元で動かす。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="1044" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第19回の地図：マルチモーダル・解釈性・軽量化</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A 画像と文章をつなぐ</text>
+  <text x="50" y="129" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">同じ空間に置く（2語）</text>
+  <rect x="46.0" y="148" width="158.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="125.0" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">CLIP</text>
+  <rect x="216.0" y="148" width="158.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="295.0" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Zero-shot</text>
+  <g filter="url(#shadow)"><rect x="30" y="218" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="218" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="254" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B 文章から画像を作る</text>
+  <text x="50" y="277" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">言葉で指示して描く（2語）</text>
+  <rect x="46.0" y="296" width="158.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="125.0" y="321.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">DALL-E</text>
+  <rect x="216.0" y="296" width="158.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="295.0" y="321.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Text-To-Image</text>
+  <g filter="url(#shadow)"><rect x="30" y="366" width="360" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="366" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="402" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">C 画像について語る</text>
+  <text x="50" y="425" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">説明する・質問に答える（2語）</text>
+  <rect x="46.0" y="444" width="328.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="469.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Image Captioning</text>
+  <rect x="46.0" y="492" width="328.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="210.0" y="517.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Visual Question Answering</text>
+  <g filter="url(#shadow)"><rect x="30" y="562" width="360" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="562" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="598" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">D 1つで何でもこなす</text>
+  <text x="50" y="621" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">大きく学んで使い回す（4語）</text>
+  <rect x="46.0" y="640" width="158.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="125.0" y="665.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Flamingo</text>
+  <rect x="216.0" y="640" width="158.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="295.0" y="665.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Unified-IO</text>
+  <rect x="46.0" y="688" width="158.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="125.0" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">マルチタスク学習</text>
+  <rect x="216.0" y="688" width="158.0" height="40" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="295.0" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">基盤モデル</text>
+  <g filter="url(#shadow)"><rect x="30" y="758" width="360" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="758" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="794" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">つながり</text>
+  <text x="50" y="830" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">① 大きな基盤モデルを作る（T32）</text>
+  <text x="50" y="860" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">② 判断の理由を説明する（T33）</text>
+  <text x="50" y="890" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">③ 小さくして手元で動かす（T34）</text>
+  <text x="50" y="918" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（例：スマホの中で動く画像AI）</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">E 判断の理由を示す</text>
+  <text x="430" y="129" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ブラックボックスを開く（1語）</text>
+  <rect x="426.0" y="148" width="328.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">説明可能AI (XAI)</text>
+  <g filter="url(#shadow)"><rect x="410" y="218" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="218" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="254" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">F 画像のどこを見た？</text>
+  <text x="430" y="277" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">ヒートマップで示す（2語）</text>
+  <rect x="426.0" y="296" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="505.0" y="321.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">CAM</text>
+  <rect x="596.0" y="296" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="675.0" y="321.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Grad-CAM</text>
+  <g filter="url(#shadow)"><rect x="410" y="366" width="360" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="366" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="402" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">G どの特徴が効いた？</text>
+  <text x="430" y="425" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">特徴ごとの貢献度（3語）</text>
+  <rect x="426.0" y="444" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="505.0" y="469.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">LIME</text>
+  <rect x="596.0" y="444" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="675.0" y="469.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">SHAP</text>
+  <rect x="426.0" y="492" width="328.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590.0" y="517.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">Permutation Importance</text>
+  <g filter="url(#shadow)"><rect x="410" y="562" width="360" height="230" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="562" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="598" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">H 小さく軽くする</text>
+  <text x="430" y="621" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">精度を保って縮める（5語）</text>
+  <rect x="426.0" y="640" width="328.0" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="665.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">モデル圧縮</text>
+  <rect x="426.0" y="688" width="158.0" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="505.0" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">プルーニング</text>
+  <rect x="596.0" y="688" width="158.0" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="675.0" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">宝くじ仮説</text>
+  <rect x="426.0" y="736" width="158.0" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="505.0" y="761.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">量子化</text>
+  <rect x="596.0" y="736" width="158.0" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="675.0" y="761.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">蒸留</text>
+  <g filter="url(#shadow)"><rect x="410" y="806" width="360" height="134" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="806" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="842" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">I 現場で動かす</text>
+  <text x="430" y="865" font-size="14" font-weight="500" fill="#6B7280" text-anchor="start">端末の中で推論する（1語）</text>
+  <rect x="426.0" y="884" width="328.0" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="909.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">エッジAI</text>
+  <rect x="30" y="956" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="985.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">T32：画像・文章・音声をまとめて扱う ／ T33：判断の理由を見える化</text>
+  <text x="400.0" y="1009.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">T34：小さく速くして、スマホや機械の中で動かす</text>
+</svg>
