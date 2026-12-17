@@ -183,8 +183,8 @@ lectures:
     items: [T35, T36]
     minutes: 90
     focus: CRISP-DM/CRISP-ML の工程、PoC と MLOps、データリーケージ
-    status: planned
-    page: null
+    status: published
+    page: lectures/20-ai-projects-and-data.md
   - number: 21
     part: P6
     title: AIに必要な数理・統計知識

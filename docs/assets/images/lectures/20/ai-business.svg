@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 566" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AIのビジネス活用の2つの方向：守り（効率化）と攻め（新しい価値）</title>
+  <desc id="d">上の帯：AIは目的ではなく手段。まず解きたい課題を決める。左のカード「守り：今の仕事を速く安く」：検品や書類の読み取りを自動化する、問い合わせにチャットで答える、需要を予測して在庫を減らす。指標はコストや時間の削減。右のカード「攻め：新しい価値を生む」：一人ひとりに合わせたおすすめ、故障を予測する保守サービス、データを使った新しい商品。指標は売上や顧客の満足。下の3つの箱：課題を決める、AIで解けるか確かめる、費用に見合う効果があるか確かめる。下の帯：AIが得意なのは、大量のデータからパターンを見つけて予測・分類・生成すること。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="566" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AIのビジネス活用：守りと攻めの2つの方向</text>
+  <rect x="30" y="70" width="740" height="46" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="98.4" font-size="15" font-weight="700" fill="#F5A524" text-anchor="middle">AIは目的ではなく手段。まず「解きたい課題」を決める</text>
+  <g filter="url(#shadow)"><rect x="30" y="134" width="360" height="214" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="134" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="170" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">守り：今の仕事を速く安く</text>
+  <text x="50" y="204" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">業務の効率化・コスト削減</text>
+  <text x="50" y="232" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・検品や書類の読み取りを自動化</text>
+  <text x="50" y="260" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・問い合わせにチャットで答える</text>
+  <text x="50" y="288" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・需要を予測して在庫を減らす</text>
+  <text x="50" y="316" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">指標：時間・費用の削減</text>
+  <g filter="url(#shadow)"><rect x="410" y="134" width="360" height="214" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="134" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="170" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">攻め：新しい価値を生む</text>
+  <text x="430" y="204" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">新しい製品・サービス・売り方</text>
+  <text x="430" y="232" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・一人ひとりに合うおすすめ</text>
+  <text x="430" y="260" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・故障を予測する保守サービス</text>
+  <text x="430" y="288" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・データから生まれる新商品</text>
+  <text x="430" y="316" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">指標：売上・顧客の満足</text>
+  <text x="400" y="384" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">始める前の3つの確認</text>
+  <rect x="30" y="402" width="226" height="72" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="143.0" y="431.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">① 課題を決める</text>
+  <text x="143.0" y="455.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">何に困っている？</text>
+  <line x1="258" y1="438" x2="285" y2="438" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="287" y="402" width="226" height="72" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="431.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">② AIで解けるか</text>
+  <text x="400.0" y="455.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">データはある？</text>
+  <line x1="515" y1="438" x2="542" y2="438" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="544" y="402" width="226" height="72" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="657.0" y="431.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">③ 効果は見合うか</text>
+  <text x="657.0" y="455.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">費用対効果は？</text>
+  <rect x="30" y="492" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="524.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">AIが得意なこと：大量のデータからパターンを見つけ、予測・分類・生成する</text>
+</svg>

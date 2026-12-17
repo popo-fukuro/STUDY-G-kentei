@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">コーパス：集めて整理した大量の文章のデータ</title>
+  <desc id="d">左から右への流れ。1 集める：新聞・本・ウェブ・話し言葉の書き起こし。2 整える：重複や不要な部分を除き、形式をそろえる。3 情報を付ける：品詞や読み、文の構造などのタグ（注釈）。できあがったものがコーパス。下の3枚のカード。均衡コーパス：さまざまな種類の文章をバランスよく集めたもの（例：国立国語研究所の現代日本語書き言葉均衡コーパス、約1億語）。対訳コーパス：同じ内容の2つの言語の文の組。機械翻訳の学習に使う。ウェブ由来の大規模なコーパス：大規模言語モデルの事前学習に使う。下の帯：コーパスは自然言語処理の教科書。品質と偏りがモデルの性能と偏りを決める。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">コーパス：言葉のAIの「教科書」</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="234" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="234" height="8" rx="4" fill="#12A594"/>
+  <circle cx="64" cy="100" r="15" fill="#12A594"/>
+  <text x="64" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">集める</text>
+  <text x="50" y="148" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">新聞・本・ウェブ</text>
+  <text x="50" y="174" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">話し言葉の書き起こし</text>
+  <line x1="266" y1="145" x2="281" y2="145" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="283" y="70" width="234" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="283" y="70" width="234" height="8" rx="4" fill="#12A594"/>
+  <circle cx="317" cy="100" r="15" fill="#12A594"/>
+  <text x="317" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="341" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">整える</text>
+  <text x="303" y="148" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">重複や不要部分を</text>
+  <text x="303" y="174" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">除き、形式をそろえる</text>
+  <line x1="519" y1="145" x2="534" y2="145" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="536" y="70" width="234" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="536" y="70" width="234" height="8" rx="4" fill="#12A594"/>
+  <circle cx="570" cy="100" r="15" fill="#12A594"/>
+  <text x="570" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="594" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">情報を付ける</text>
+  <text x="556" y="148" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">品詞・読み・</text>
+  <text x="556" y="174" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">文の構造などのタグ</text>
+  <text x="400" y="256" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">↓ できあがり＝コーパス</text>
+  <g filter="url(#shadow)"><rect x="30" y="278" width="234" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="278" width="234" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="314" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">均衡コーパス</text>
+  <text x="50" y="346" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">いろいろな文章を</text>
+  <text x="50" y="372" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">バランスよく</text>
+  <text x="50" y="398" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">例：BCCWJ（約1億語）</text>
+  <g filter="url(#shadow)"><rect x="283" y="278" width="234" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="283" y="278" width="234" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="303" y="314" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">対訳コーパス</text>
+  <text x="303" y="346" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">2つの言語の</text>
+  <text x="303" y="372" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">同じ内容の文の組</text>
+  <text x="303" y="398" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">機械翻訳の学習に</text>
+  <g filter="url(#shadow)"><rect x="536" y="278" width="234" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="536" y="278" width="234" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="556" y="314" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">ウェブ由来の巨大コーパス</text>
+  <text x="556" y="346" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">ウェブを集めて</text>
+  <text x="556" y="372" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">大規模言語モデルの</text>
+  <text x="556" y="398" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">事前学習に</text>
+  <rect x="30" y="468" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="497.4" font-size="15" font-weight="700" fill="#F5A524" text-anchor="middle">コーパスの質と偏りが、モデルの性能と偏りを決める</text>
+  <text x="400.0" y="521.4" font-size="15" font-weight="600" fill="#F5A524" text-anchor="middle">（BCCWJ＝現代日本語書き言葉均衡コーパス、国立国語研究所）</text>
+</svg>

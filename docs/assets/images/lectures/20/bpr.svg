@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 610" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">BPR：今の業務にAIを足すのではなく、業務の流れそのものを作り直す</title>
+  <desc id="d">上のカード「今のまま、一部だけ自動化」：紙の申込書を受け付ける、人が入力する（ここだけAIの文字読み取りに置きかえる）、上司が確認する、別の部署が承認する。手順も待ち時間もほとんど変わらない。下のカード「BPR：流れごと作り直す」：スマホから申し込む、AIが内容を読んで審査する、迷う例外だけ人が確認する。手順が減り、待ち時間が大きく減る。下の帯：ハマー（1990年）、ハマーとチャンピー（1993年）が提唱。合言葉は「自動化するな、消し去れ」。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="610" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">BPR：AIを足すのでなく、業務の流れを作り直す</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">今のまま、一部だけ自動化</text>
+  <rect x="50" y="130" width="150" height="46" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="125.0" y="158.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">紙で受付</text>
+  <line x1="202" y1="153" x2="226" y2="153" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="230" y="130" width="150" height="46" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="305.0" y="158.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">人が入力</text>
+  <line x1="382" y1="153" x2="406" y2="153" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="410" y="130" width="150" height="46" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="485.0" y="158.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">上司が確認</text>
+  <line x1="562" y1="153" x2="586" y2="153" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="590" y="130" width="150" height="46" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="665.0" y="158.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">別部署が承認</text>
+  <text x="125" y="204" font-size="14" font-weight="700" fill="#B86E00" text-anchor="start">↑ここだけAIの文字読み取り</text>
+  <text x="50" y="244" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">手順も待ち時間も、ほとんど変わらない</text>
+  <g filter="url(#shadow)"><rect x="30" y="286" width="740" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="286" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="322" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">BPR：流れごと作り直す</text>
+  <rect x="50" y="346" width="200" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="150.0" y="374.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">スマホで申込</text>
+  <line x1="252" y1="369" x2="286" y2="369" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="290" y="346" width="200" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="390.0" y="374.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">AIが読んで審査</text>
+  <line x1="492" y1="369" x2="526" y2="369" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="530" y="346" width="200" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="630.0" y="374.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">例外だけ人が確認</text>
+  <text x="50" y="420" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">手順が減り、待ち時間が大きく減る</text>
+  <text x="50" y="452" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">「どうすれば速く正確になるか」から流れを設計する</text>
+  <rect x="30" y="502" width="740" height="84" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="525.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">BPR：ビジネス・プロセス・リエンジニアリング</text>
+  <text x="400.0" y="549.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">ハマー（1990年）、ハマーとチャンピー（1993年）が提唱</text>
+  <text x="400.0" y="573.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">合言葉は「自動化するな、消し去れ」</text>
+</svg>

@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 532" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">データサイエンティストに求められる3つの力</title>
+  <desc id="d">3枚のカード。1 ビジネス力：課題の背景を理解し、ビジネスの課題を整理して解決する力。2 データサイエンス力：統計や機械学習などの情報処理、人工知能の知識を理解し使う力。3 データエンジニアリング力：データを集め、ためて、加工し、使える形にして、システムとして動かす力。中央：3つの力でデータから価値を生む。下の帯：データサイエンティスト協会の定義。1人で全部を極めるのは難しいので、データエンジニアや機械学習エンジニア、業務の担当者とチームで補い合う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="532" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">データサイエンティスト：3つの力でデータを価値に</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="234" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="234" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ビジネス力</text>
+  <text x="50" y="148" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">課題の背景を理解し、</text>
+  <text x="50" y="174" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">整理して解決する</text>
+  <g filter="url(#shadow)"><rect x="283" y="70" width="234" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="283" y="70" width="234" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="303" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">データサイエンス力</text>
+  <text x="303" y="148" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">統計・機械学習・AIを</text>
+  <text x="303" y="174" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">理解して使う</text>
+  <g filter="url(#shadow)"><rect x="536" y="70" width="234" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="536" y="70" width="234" height="8" rx="4" fill="#12A594"/>
+  <text x="556" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">データエンジニアリング力</text>
+  <text x="556" y="148" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">データを集め・ためて</text>
+  <text x="556" y="174" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">加工し、システムで動かす</text>
+  <rect x="250" y="250" width="300" height="70" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="400.0" y="277.1" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">3つの力を合わせて</text>
+  <text x="400.0" y="305.1" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle">データから価値を生む</text>
+  <line x1="147" y1="214" x2="311.45" y2="246" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="400" y1="214" x2="400.0" y2="246" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="653" y1="214" x2="488.55" y2="246" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="30" y="344" width="740" height="86" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="368.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">データサイエンティスト協会の定義（3つのスキルセット）</text>
+  <text x="400.0" y="392.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">1人で全部を極めるのは難しい。データエンジニアや</text>
+  <text x="400.0" y="416.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">機械学習エンジニア、業務の担当者とチームで補い合う</text>
+  <rect x="30" y="450" width="740" height="60" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="485.4" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">例：「来月の売れ行き」を予測して、仕入れの量を決める仕組みを作る</text>
+</svg>

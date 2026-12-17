@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">アノテーション：データに正解の情報を付ける作業の種類と品質の守り方</title>
+  <desc id="d">上の4枚のカード。1 画像分類：画像全体に「猫」などのラベルを付ける。2 物体検出：物を四角い枠（バウンディングボックス）で囲み、名前を付ける。3 セグメンテーション：画素ごとに何が写っているかを塗り分ける。4 文章・音声：感情（ポジティブ・ネガティブ）、固有表現（人名・地名）、書き起こしを付ける。後ろほど手間がかかる。下のカード「品質を守る」：作業の基準書（ガイドライン）を作る、複数人で付けて一致の度合いを確かめる、迷う例を話し合って基準を直す。下の帯：人手が多くかかるので、クラウドソーシングや専門の会社に頼むことも多い。ラベルの誤りや偏りは、そのままモデルの誤りや偏りになる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">アノテーション：データに「正解」を付ける</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <circle cx="64" cy="100" r="15" fill="#12A594"/>
+  <text x="64" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">画像分類</text>
+  <text x="50" y="146" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">画像全体に</text>
+  <text x="50" y="174" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">「猫」とラベル</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <circle cx="444" cy="100" r="15" fill="#12A594"/>
+  <text x="444" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="468" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">物体検出</text>
+  <text x="430" y="146" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">物を四角い枠で</text>
+  <text x="430" y="174" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">囲んで名前を付ける</text>
+  <g filter="url(#shadow)"><rect x="30" y="240" width="360" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="240" width="360" height="8" rx="4" fill="#12A594"/>
+  <circle cx="64" cy="270" r="15" fill="#12A594"/>
+  <text x="64" y="276" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="88" y="276" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">セグメンテーション</text>
+  <text x="50" y="316" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">画素ごとに</text>
+  <text x="50" y="344" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">塗り分ける</text>
+  <g filter="url(#shadow)"><rect x="410" y="240" width="360" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="240" width="360" height="8" rx="4" fill="#12A594"/>
+  <circle cx="444" cy="270" r="15" fill="#12A594"/>
+  <text x="444" y="276" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="468" y="276" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">文章・音声</text>
+  <text x="430" y="316" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">感情・固有表現・</text>
+  <text x="430" y="344" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">書き起こし</text>
+  <rect x="300" y="100" width="70" height="56" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <rect x="680" y="100" width="70" height="56" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/><rect x="692" y="110" width="36" height="34" fill="none" stroke="#F2645A" stroke-width="3"/>
+  <rect x="300" y="270" width="70" height="56" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/><path d="M 312 320 Q 322 282 345 288 Q 362 296 360 320 Z" fill="#12A594" opacity="0.6"/>
+  <rect x="680" y="270" width="70" height="56" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <text x="715" y="304" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">Aa</text>
+  <text x="400" y="410" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">→ 下ほど手間がかかる（分類 ＜ 検出 ＜ 塗り分け）</text>
+  <g filter="url(#shadow)"><rect x="30" y="428" width="740" height="112" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="428" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="464" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">品質を守る3つの工夫</text>
+  <text x="50" y="496" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">① 基準書（ガイドライン）を作る　② 複数人で付けて一致度を見る</text>
+  <text x="50" y="524" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">③ 迷う例を話し合い、基準を直す</text>
+  <rect x="30" y="558" width="740" height="66" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="584.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">クラウドソーシングや専門の会社に頼むことも多い</text>
+  <text x="400.0" y="608.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">ラベルの誤りや偏りは、そのままモデルの誤りや偏りになる</text>
+</svg>

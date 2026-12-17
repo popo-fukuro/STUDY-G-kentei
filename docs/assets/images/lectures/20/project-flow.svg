@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AIプロジェクトの進め方：構想・PoC・開発・運用の4段階</title>
+  <desc id="d">4つの段階のカードが上から下に並ぶ。1 構想（企画）：課題とゴール、成功の基準を決める。AIでなくてもよいかも考える。2 PoC（概念実証）：少量のデータで試し、精度と効果を確かめる。だめなら引き返す。3 開発（実装）：本番のシステムに組み込み、使う人の画面や業務の手順も作る。4 運用（改善）：精度を監視し、データが変わったら再学習する。右側の縦の帯：どの段階でもデータが中心。下から上への破線の矢印：運用で見つかった課題を次の構想や再学習に戻す。下の帯：AIは作って終わりではなく、使いながら育てるもの。一度で正しい答えが出るとは限らないので、段階ごとに続けるかを決める。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="700" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AIプロジェクトの進め方：4つの段階</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="610" height="112" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="610" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="64" cy="100" r="15" fill="#F5A524"/>
+  <text x="64" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">構想（企画）</text>
+  <text x="50" y="140" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">課題・ゴール・成功の基準を決める</text>
+  <text x="50" y="168" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">AIでなくても解けないかも考える</text>
+  <line x1="330" y1="184" x2="330" y2="202" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="30" y="206" width="610" height="112" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="206" width="610" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="64" cy="236" r="15" fill="#F5A524"/>
+  <text x="64" y="242" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="88" y="242" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">PoC（概念実証）</text>
+  <text x="50" y="276" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">少量のデータで小さく試す</text>
+  <text x="50" y="304" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">精度と効果を確かめ、だめなら引き返す</text>
+  <line x1="330" y1="320" x2="330" y2="338" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="30" y="342" width="610" height="112" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="342" width="610" height="8" rx="4" fill="#12A594"/>
+  <circle cx="64" cy="372" r="15" fill="#12A594"/>
+  <text x="64" y="378" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="88" y="378" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">開発（実装）</text>
+  <text x="50" y="412" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">本番のシステムに組み込む</text>
+  <text x="50" y="440" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">画面・業務の手順・運用の体制も作る</text>
+  <line x1="330" y1="456" x2="330" y2="474" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="30" y="478" width="610" height="112" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="478" width="610" height="8" rx="4" fill="#12A594"/>
+  <circle cx="64" cy="508" r="15" fill="#12A594"/>
+  <text x="64" y="514" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="88" y="514" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">運用（改善）</text>
+  <text x="50" y="548" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">精度を監視し、必要なら再学習</text>
+  <text x="50" y="576" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">使いながら育てる（MLOps）</text>
+  <rect x="690" y="70" width="80" height="520" rx="16" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="730" y="280" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">どの</text>
+  <text x="730" y="306" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">段階</text>
+  <text x="730" y="332" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">でも</text>
+  <text x="730" y="358" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">データ</text>
+  <text x="730" y="384" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">が中心</text>
+  <path d="M 644 520 C 684 520, 684 130, 644 130" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#m-arrow)"/>
+  <rect x="30" y="612" width="740" height="70" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="640.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">AIは作って終わりではなく、使いながら育てるもの</text>
+  <text x="400.0" y="664.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">段階ごとに「続けるか・やめるか」を決めて進む</text>
+</svg>

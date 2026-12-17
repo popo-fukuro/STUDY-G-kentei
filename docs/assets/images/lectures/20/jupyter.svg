@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Jupyter Notebook：説明の文章・コード・実行結果を1つのノートにまとめる</title>
+  <desc id="d">ノートの画面を模した図。いちばん上は説明の文章のセル（マークダウン）：売上データを読み込んで傾向を見る。次はコードのセル：表を読み込み、先頭の5行を表示するコード。その下に実行結果の表。次のコードのセル：月ごとの売上をグラフにするコード。その下に実行結果の棒グラフ。右の注釈：セルごとに実行して、すぐ結果を確かめられる。ファイルの拡張子は.ipynb。下の帯：2014年にIPythonから独立したProject Jupyterの道具。名前はJulia、Python、Rに由来。Google Colaboratoryなどブラウザで使えるサービスもある。試行錯誤に向くが、本番のシステムには整理したコードに書き直すことが多い。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Jupyter Notebook：試して、見て、書きとめる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="520" height="400" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="520" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="104" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">sales.ipynb</text>
+  <text x="50" y="140" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">## 売上の傾向を見る</text>
+  <rect x="50" y="156" width="480" height="58" rx="8" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="1.5"/>
+  <text x="62" y="180" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">In [1]: df = pd.read_csv("sales.csv")</text>
+  <text x="62" y="202" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">        df.head()</text>
+  <rect x="50" y="222" width="480" height="70" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <text x="70" y="244" font-size="14" font-weight="800" fill="#2B2F3A" text-anchor="start">月　　売上</text>
+  <text x="70" y="264" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">1月　120</text>
+  <text x="70" y="284" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">2月　135</text>
+  <rect x="50" y="304" width="480" height="40" rx="8" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="1.5"/>
+  <text x="62" y="330" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">In [2]: df.plot.bar(x="月")</text>
+  <rect x="50" y="352" width="480" height="104" rx="8" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="1.5"/>
+  <rect x="90" y="406" width="36" height="40" rx="4" fill="#12A594"/>
+  <rect x="156" y="394" width="36" height="52" rx="4" fill="#12A594"/>
+  <rect x="222" y="400" width="36" height="46" rx="4" fill="#12A594"/>
+  <rect x="288" y="380" width="36" height="66" rx="4" fill="#12A594"/>
+  <rect x="354" y="372" width="36" height="74" rx="4" fill="#12A594"/>
+  <rect x="420" y="386" width="36" height="60" rx="4" fill="#12A594"/>
+  <text x="568" y="110" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">説明の文章</text>
+  <text x="568" y="134" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（マークダウン）</text>
+  <text x="568" y="196" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">コードのセル</text>
+  <text x="568" y="220" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">1つずつ実行</text>
+  <text x="568" y="268" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">結果がすぐ下に</text>
+  <text x="568" y="292" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">表やグラフ</text>
+  <text x="568" y="396" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">拡張子</text>
+  <text x="568" y="420" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">.ipynb</text>
+  <rect x="30" y="490" width="740" height="88" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="515.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">Project Jupyter：2014年に IPython から独立。名前は Julia・Python・R</text>
+  <text x="400.0" y="539.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">Google Colaboratory などブラウザで使えるサービスも</text>
+  <text x="400.0" y="563.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">試行錯誤に向く。本番用は整理したコードに直すことが多い</text>
+</svg>

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">MLOps：機械学習モデルを作って終わりにせず、運用しながら回し続ける</title>
+  <desc id="d">6つの箱が輪になっている。1 データを集める、2 学習する、3 評価する、4 デプロイ（本番に載せる）、5 監視する、6 再学習する。6から1へ戻り、輪が回り続ける。中央：自動化と記録（データ・コード・モデルの版を管理）。右上の吹き出し：データドリフト（世の中が変わって入力の傾向が変わる）で精度が下がる。下の帯：グーグルの成熟度の3段階。レベル0は手作業、レベル1は学習の流れ（パイプライン）を自動化して継続的に学習、レベル2はパイプライン自体の変更もCI/CDで自動化。由来：スカリーら（2015年）が機械学習システムの隠れた技術的負債を指摘。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">MLOps：作る・載せる・見張る・直すを回し続ける</text>
+  <rect x="80" y="90" width="180" height="76" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="170.0" y="120.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">① データを集める</text>
+  <text x="170.0" y="146.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">前処理も</text>
+  <rect x="310" y="90" width="180" height="76" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="120.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">② 学習する</text>
+  <text x="400.0" y="146.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">モデルを作る</text>
+  <rect x="540" y="90" width="180" height="76" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="630.0" y="120.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">③ 評価する</text>
+  <text x="630.0" y="146.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">本番に出せる？</text>
+  <rect x="540" y="290" width="180" height="76" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="630.0" y="320.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">④ デプロイ</text>
+  <text x="630.0" y="346.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">本番に載せる</text>
+  <rect x="310" y="290" width="180" height="76" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="320.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">⑤ 監視する</text>
+  <text x="400.0" y="346.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">精度・入力の変化</text>
+  <rect x="80" y="290" width="180" height="76" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="170.0" y="320.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">⑥ 再学習する</text>
+  <text x="170.0" y="346.8" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">新しいデータで</text>
+  <line x1="262" y1="128" x2="306" y2="128" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="492" y1="128" x2="536" y2="128" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="630" y1="168" x2="630" y2="286" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="538" y1="328" x2="494" y2="328" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="308" y1="328" x2="264" y2="328" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="170" y1="286" x2="170" y2="170" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="270" y="196" width="260" height="60" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="400.0" y="220.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">自動化と記録</text>
+  <text x="400.0" y="242.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">データ・コード・モデルの版</text>
+  <rect x="30" y="386" width="740" height="56" rx="12" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="400" y="420" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">世の中が変わると入力の傾向がずれ（ドリフト）、精度が下がる</text>
+  <g filter="url(#shadow)"><rect x="30" y="460" width="740" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="460" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="496" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">グーグルの成熟度（MLOps の3段階）</text>
+  <text x="50" y="530" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">レベル0：すべて手作業（いちばん多い出発点）</text>
+  <text x="50" y="560" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">レベル1：学習の流れ（パイプライン）を自動化 → 継続的に学習</text>
+  <text x="50" y="590" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">レベル2：パイプラインの変更も CI/CD で自動化</text>
+</svg>

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">PoC（概念実証）で確かめる3つのことと、PoC貧乏</title>
+  <desc id="d">上の帯：PoCは本格的に作る前に、小さく試して本当に役に立つかを確かめること。3枚のカード。1 技術：求める精度が出るか、データは足りるか。2 効果：費用に見合う効果があるか、業務がどれだけ変わるか。3 運用：現場で使えるか、続けて動かせるか。下の左のカード「よいPoC」：目的と合格ラインを先に決める、期間と費用を区切る、結果で続けるかやめるかを決める。下の右のカード「PoC貧乏（PoC疲れ）」：試すだけで本番に進まず、費用と時間だけがかかる。原因は目的や合格ラインがあいまいなこと。下の帯：経済産業省の契約ガイドラインの探索的段階型：アセスメント、PoC、開発、追加学習。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">PoC（概念実証）：作る前に小さく試す</text>
+  <rect x="30" y="70" width="740" height="46" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="98.4" font-size="15" font-weight="700" fill="#F5A524" text-anchor="middle">PoC = Proof of Concept。「本当に役に立つか」を小さく確かめる</text>
+  <g filter="url(#shadow)"><rect x="30" y="134" width="234" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="134" width="234" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="64" cy="164" r="15" fill="#F5A524"/>
+  <text x="64" y="170" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="170" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">技術</text>
+  <text x="50" y="212" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">求める精度が出る？</text>
+  <text x="50" y="240" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">データは足りる？</text>
+  <g filter="url(#shadow)"><rect x="283" y="134" width="234" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="283" y="134" width="234" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="317" cy="164" r="15" fill="#F5A524"/>
+  <text x="317" y="170" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="341" y="170" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">効果</text>
+  <text x="303" y="212" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">費用に見合う？</text>
+  <text x="303" y="240" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">業務はどう変わる？</text>
+  <g filter="url(#shadow)"><rect x="536" y="134" width="234" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="536" y="134" width="234" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="570" cy="164" r="15" fill="#F5A524"/>
+  <text x="570" y="170" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="594" y="170" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">運用</text>
+  <text x="556" y="212" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">現場で使える？</text>
+  <text x="556" y="240" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">続けて動かせる？</text>
+  <g filter="url(#shadow)"><rect x="30" y="304" width="360" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="304" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="340" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">よいPoC</text>
+  <text x="50" y="374" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・目的と合格ラインを先に決める</text>
+  <text x="50" y="402" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・期間と費用を区切る</text>
+  <text x="50" y="430" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・続けるか、やめるかを決める</text>
+  <text x="50" y="458" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">やめるのも立派な成果</text>
+  <g filter="url(#shadow)"><rect x="410" y="304" width="360" height="200" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="304" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="340" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">PoC貧乏（PoC疲れ）</text>
+  <text x="430" y="374" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・試すだけで本番に進まない</text>
+  <text x="430" y="402" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・費用と時間だけがかかる</text>
+  <text x="430" y="430" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・原因：目的と基準があいまい</text>
+  <text x="430" y="458" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">「とりあえずAI」は危ない</text>
+  <rect x="30" y="524" width="740" height="96" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="553.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">経済産業省「AI・データの利用に関する契約ガイドライン」</text>
+  <text x="400.0" y="577.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">探索的段階型：アセスメント → PoC → 開発 → 追加学習</text>
+  <text x="400.0" y="601.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">段階ごとに契約し、続けるかを決める（第24回）</text>
+</svg>

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">CRISP-ML(Q)：CRISP-DMを機械学習向けに広げた6つの段階と品質保証</title>
+  <desc id="d">左の列にCRISP-ML(Q)の6つの段階。1 ビジネスとデータの理解（CRISP-DMの2つを1つにまとめた）、2 データの準備、3 モデリング、4 評価、5 展開、6 監視と保守（新しく追加）。6から1や3へ戻る破線の矢印。右のカード「Q：品質保証」：どの段階でも、要件と制約を決める、起こりうるリスクを洗い出す、リスクへの対策を決めて確かめる。例：データの偏り、学習と本番のデータのずれ、精度の低下。下の帯：シュトゥーダーら（メルセデス・ベンツとベルリン工科大学）が2020年に提案、2021年に論文誌に掲載。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="650" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">CRISP-ML(Q)：機械学習のための進め方</text>
+  <rect x="30" y="70" width="400" height="66" rx="12" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="62" cy="103" r="15" fill="#4F5BD5"/>
+  <text x="62" y="109" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="90" y="99" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">ビジネスとデータの理解</text>
+  <text x="90" y="123" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">2つを1つにまとめた</text>
+  <rect x="30" y="148" width="400" height="66" rx="12" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="62" cy="181" r="15" fill="#4F5BD5"/>
+  <text x="62" y="187" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="90" y="177" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">データの準備</text>
+  <text x="90" y="201" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">データエンジニアリング</text>
+  <rect x="30" y="226" width="400" height="66" rx="12" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="62" cy="259" r="15" fill="#4F5BD5"/>
+  <text x="62" y="265" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="90" y="255" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">モデリング</text>
+  <text x="90" y="279" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">機械学習モデルを作る</text>
+  <rect x="30" y="304" width="400" height="66" rx="12" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="62" cy="337" r="15" fill="#4F5BD5"/>
+  <text x="62" y="343" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="90" y="333" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">評価</text>
+  <text x="90" y="357" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">精度・頑健さ・説明しやすさ</text>
+  <rect x="30" y="382" width="400" height="66" rx="12" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <circle cx="62" cy="415" r="15" fill="#4F5BD5"/>
+  <text x="62" y="421" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="90" y="411" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">展開</text>
+  <text x="90" y="435" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">本番の環境に載せる</text>
+  <rect x="30" y="460" width="400" height="66" rx="12" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <circle cx="62" cy="493" r="15" fill="#F2645A"/>
+  <text x="62" y="499" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+  <text x="90" y="489" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">監視と保守</text>
+  <text x="90" y="513" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">新しく追加された段階</text>
+  <path d="M 432 503 C 470 503, 470 103, 432 103" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#m-arrow)"/>
+  <text x="476" y="310" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">戻る</text>
+  <g filter="url(#shadow)"><rect x="520" y="70" width="250" height="456" rx="16" fill="#FFFFFF"/></g>
+  <rect x="520" y="70" width="250" height="8" rx="4" fill="#F5A524"/>
+  <text x="540" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">Q：品質保証</text>
+  <text x="540" y="140" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">どの段階でも</text>
+  <text x="540" y="174" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">① 要件と制約を決める</text>
+  <text x="540" y="208" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">② リスクを洗い出す</text>
+  <text x="540" y="242" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">③ 対策を決め、確かめる</text>
+  <text x="540" y="276" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">リスクの例</text>
+  <text x="540" y="310" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・データの偏り</text>
+  <text x="540" y="344" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・本番データとのずれ</text>
+  <text x="540" y="378" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・精度の低下</text>
+  <text x="540" y="412" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・説明できない判断</text>
+  <rect x="30" y="548" width="740" height="82" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="570.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">シュトゥーダーら（メルセデス・ベンツとベルリン工科大学）</text>
+  <text x="400.0" y="594.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">2020年に提案、2021年に論文誌に掲載</text>
+  <text x="400.0" y="618.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">CRISP-DM との違い：「理解」を1つに、「監視と保守」を追加</text>
+</svg>
