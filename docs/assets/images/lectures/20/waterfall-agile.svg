@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ウォーターフォールとアジャイルの進め方の違い</title>
+  <desc id="d">左のカード「ウォーターフォール」：要件定義、設計、実装、テスト、運用の5つの工程が、滝のように階段状に上から下へ進む。前の工程に原則戻らない。向いているのは、作るものが最初にはっきり決まっている開発。右のカード「アジャイル」：計画、開発、確認、改善の輪を、1〜4週間ほどの短い期間（スプリント、イテレーション）で何度もくり返す。少しずつ動くものを作り、利用者の意見を取り入れる。向いているのは、やってみないとわからないAI開発。下の帯：アジャイルソフトウェア開発宣言（2001年、17人）。ウォーターフォールの説明でよく引かれるのはロイス（1970年）の論文。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">ウォーターフォールとアジャイル</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="430" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ウォーターフォール</text>
+  <rect x="50" y="124" width="150" height="40" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="125.0" y="149.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">要件定義</text>
+  <path d="M 202 144 L 225 144 L 225 176" fill="none" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="90" y="180" width="150" height="40" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="165.0" y="205.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">設計</text>
+  <path d="M 242 200 L 265 200 L 265 232" fill="none" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="130" y="236" width="150" height="40" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="205.0" y="261.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">実装</text>
+  <path d="M 282 256 L 305 256 L 305 288" fill="none" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="170" y="292" width="150" height="40" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="245.0" y="317.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">テスト</text>
+  <path d="M 322 312 L 345 312 L 345 344" fill="none" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="210" y="348" width="150" height="40" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="285.0" y="373.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">運用</text>
+  <text x="50" y="432" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">工程を順に進め、原則戻らない</text>
+  <text x="50" y="462" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">向く：作るものが最初に決まる</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="430" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">アジャイル</text>
+  <circle cx="590" cy="260" r="92" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="2 0"/>
+  <rect x="544" y="148" width="92" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">計画</text>
+  <rect x="636" y="240" width="92" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="682.0" y="265.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">開発</text>
+  <rect x="544" y="332" width="92" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="590.0" y="357.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">確認</text>
+  <rect x="452" y="240" width="92" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="498.0" y="265.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">改善</text>
+  <text x="590" y="256" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1〜4週間</text>
+  <text x="590" y="280" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">をくり返す</text>
+  <text x="430" y="432" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">小さく作って、意見を取り入れる</text>
+  <text x="430" y="462" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">向く：やってみないとわからない</text>
+  <rect x="30" y="520" width="740" height="82" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="542.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">アジャイルソフトウェア開発宣言（2001年、17人）</text>
+  <text x="400.0" y="566.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">短い期間＝スプリント／イテレーション（スクラムなど）</text>
+  <text x="400.0" y="590.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">AI開発は結果が読めないので、アジャイルと相性がよい</text>
+</svg>

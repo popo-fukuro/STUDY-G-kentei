@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">CRISP-DMの6つの段階</title>
+  <desc id="d">CRISP-DMの6つの段階を、上の段に左から1 ビジネスの理解、2 データの理解、3 データの準備、下の段に右から4 モデリング、5 評価、6 展開と並べた図。1と2、3と4は行ったり来たりする両向きの矢印。2から3、3から4、4から5は一方向。5の評価で目標に届かなければ1のビジネスの理解へ戻る破線の矢印。5から6の展開へ進む。中央にデータ。下の帯：1996年に構想され、2000年にCRISP-DM 1.0が公開。NCR、SPSS、ダイムラー・クライスラー、OHRAの共同事業。業種や道具を問わないデータ分析の標準的な進め方。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">CRISP-DM：データ分析の6つの段階</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="220" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="220" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="64" cy="106" r="15" fill="#F5A524"/>
+  <text x="64" y="112" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="112" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">ビジネスの理解</text>
+  <text x="50" y="166" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">目的・成功の基準</text>
+  <g filter="url(#shadow)"><rect x="290" y="76" width="220" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="290" y="76" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="324" cy="106" r="15" fill="#4F5BD5"/>
+  <text x="324" y="112" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="348" y="112" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">データの理解</text>
+  <text x="310" y="166" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">集める・眺める</text>
+  <g filter="url(#shadow)"><rect x="550" y="76" width="220" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="550" y="76" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="584" cy="106" r="15" fill="#4F5BD5"/>
+  <text x="584" y="112" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="608" y="112" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">データの準備</text>
+  <text x="570" y="166" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">整える・特徴を作る</text>
+  <g filter="url(#shadow)"><rect x="30" y="316" width="220" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="316" width="220" height="8" rx="4" fill="#12A594"/>
+  <circle cx="64" cy="346" r="15" fill="#12A594"/>
+  <text x="64" y="352" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+  <text x="88" y="352" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">展開</text>
+  <text x="50" y="406" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">業務で使う・報告</text>
+  <g filter="url(#shadow)"><rect x="290" y="316" width="220" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="290" y="316" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="324" cy="346" r="15" fill="#4F5BD5"/>
+  <text x="324" y="352" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="348" y="352" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">評価</text>
+  <text x="310" y="406" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">目的を達成した？</text>
+  <g filter="url(#shadow)"><rect x="550" y="316" width="220" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="550" y="316" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="584" cy="346" r="15" fill="#4F5BD5"/>
+  <text x="584" y="352" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="608" y="352" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">モデリング</text>
+  <text x="570" y="406" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">手法を選び学習</text>
+  <line x1="254" y1="136" x2="286" y2="136" stroke="#9AA2CC" stroke-width="3" marker-start="url(#m-arrow)" marker-end="url(#m-arrow)"/>
+  <line x1="514" y1="136" x2="546" y2="136" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="660" y1="200" x2="660" y2="312" stroke="#9AA2CC" stroke-width="3" marker-start="url(#m-arrow)" marker-end="url(#m-arrow)"/>
+  <line x1="546" y1="376" x2="514" y2="376" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <line x1="286" y1="376" x2="254" y2="376" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <path d="M 400 312 C 400 262, 140 262, 140 202" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="6 5" marker-end="url(#m-arrow)"/>
+  <rect x="500" y="228" width="120" height="44" rx="10" fill="#FFFFFF" stroke="#6B7280" stroke-width="2"/>
+  <text x="560.0" y="256.1" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">データ</text>
+  <text x="416" y="300" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">届かなければ戻る</text>
+  <rect x="30" y="458" width="740" height="82" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="480.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">1996年に構想 → 2000年に CRISP-DM 1.0 を公開</text>
+  <text x="400.0" y="504.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">NCR・SPSS・ダイムラー・クライスラー・OHRA の共同事業</text>
+  <text x="400.0" y="528.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">業種や道具を問わない「データ分析の標準の進め方」</text>
+</svg>

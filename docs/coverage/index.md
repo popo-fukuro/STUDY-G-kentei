@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">359</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">73%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">382</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">77%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:73%"><span></span></div>
+<div class="g-progress" style="--p:77%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -38,7 +38,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | ディープラーニングの概要（技術分野） | 6 | 52 | 52 | 100% |
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 60 | 100% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 131 | 100% |
-| AIの社会実装に向けて（技術分野） | 2 | 23 | 0 | 0% |
+| AIの社会実装に向けて（技術分野） | 2 | 23 | 23 | 100% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 0 | 0% |
 | AI倫理・AIガバナンス（法律・倫理分野） | 11 | 45 | 0 | 0% |
@@ -440,29 +440,29 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 
 | 項目 | キーワード | 担当 | 講義 | Q&Aノート |
 |---|---|:-:|:-:|---|
-| `T35` AIプロジェクトの進め方 | AIのビジネス活用 | 第20回 | ⬜ |  |
-|  | AIプロジェクトの進め方 | 第20回 | ⬜ |  |
-|  | BPR | 第20回 | ⬜ |  |
-|  | CRISP-DM | 第20回 | ⬜ |  |
-|  | CRISP-ML | 第20回 | ⬜ |  |
-|  | Docker | 第20回 | ⬜ |  |
-|  | Jupyter Notebook | 第20回 | ⬜ |  |
-|  | MLOps | 第20回 | ⬜ |  |
-|  | PoC | 第20回 | ⬜ |  |
-|  | Python | 第20回 | ⬜ |  |
-|  | Web API | 第20回 | ⬜ |  |
-|  | アジャイル | 第20回 | ⬜ |  |
-|  | ウォーターフォール | 第20回 | ⬜ |  |
-|  | オープン・イノベーション | 第20回 | ⬜ |  |
-|  | クラウド | 第20回 | ⬜ |  |
-|  | 産学連携 | 第20回 | ⬜ |  |
-|  | ステークホルダーのニーズ | 第20回 | ⬜ |  |
-|  | データサイエンティスト | 第20回 | ⬜ |  |
-|  | 他企業や他業種との連携 | 第20回 | ⬜ |  |
-| `T36` データの収集・加工・分析・学習 | アノテーション | 第20回 | ⬜ |  |
-|  | オープンデータセット | 第20回 | ⬜ |  |
-|  | コーパス | 第20回 | ⬜ |  |
-|  | データリーケージ | 第20回 | ⬜ |  |
+| `T35` AIプロジェクトの進め方 | AIのビジネス活用 | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | AIプロジェクトの進め方 | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | BPR | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | CRISP-DM | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | CRISP-ML | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | Docker | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | Jupyter Notebook | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | MLOps | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | PoC | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | Python | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | Web API | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | アジャイル | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | ウォーターフォール | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | オープン・イノベーション | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | クラウド | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | 産学連携 | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | ステークホルダーのニーズ | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | データサイエンティスト | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | 他企業や他業種との連携 | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+| `T36` データの収集・加工・分析・学習 | アノテーション | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | オープンデータセット | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | コーパス | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
+|  | データリーケージ | [第20回](../lectures/20-ai-projects-and-data.md) | ✅ |  |
 
 ### AIに必要な数理・統計知識
 

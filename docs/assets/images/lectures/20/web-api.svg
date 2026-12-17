@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">Web API：ネットワーク越しにAIの機能を呼び出す</title>
+  <desc id="d">左にスマホのアプリや社内のシステム（呼び出す側）。右にサーバの上のAIモデル（提供する側）。上の矢印：リクエスト。HTTPで、決まった住所（URL）に画像や文章のデータをJSONなどの形式で送る。下の矢印：レスポンス。結果（例：猫、確率0.97）がJSONで返ってくる。中央の注釈：中の仕組みを知らなくても、決まった約束（仕様）どおりに呼べば使える。下の帯：自分でモデルを作らずに、翻訳・画像認識・大規模言語モデルなどを組み込める。キー（APIキー）で利用者を見分け、使った量に応じて料金を払うことが多い。REST という設計の考え方が広く使われる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">Web API：AIの機能を「窓口」から呼び出す</text>
+  <g filter="url(#shadow)"><rect x="30" y="80" width="230" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="80" width="230" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">呼び出す側</text>
+  <text x="50" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">スマホのアプリ</text>
+  <text x="50" y="180" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">社内のシステム</text>
+  <text x="50" y="210" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（クライアント）</text>
+  <g filter="url(#shadow)"><rect x="540" y="80" width="230" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="540" y="80" width="230" height="8" rx="4" fill="#12A594"/>
+  <text x="560" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">提供する側</text>
+  <text x="560" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">サーバの上の</text>
+  <text x="560" y="180" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">AIモデル</text>
+  <text x="560" y="210" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（サーバ）</text>
+  <line x1="268" y1="140" x2="532" y2="140" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <text x="400" y="120" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">リクエスト（HTTP）</text>
+  <text x="400" y="166" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">画像・文章を JSON で送る</text>
+  <line x1="532" y1="240" x2="268" y2="240" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <text x="400" y="222" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">レスポンス</text>
+  <text x="400" y="268" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">{"label":"猫", "score":0.97}</text>
+  <rect x="30" y="318" width="740" height="48" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="347.4" font-size="15" font-weight="700" fill="#F5A524" text-anchor="middle">中身を知らなくても、決まった約束（仕様）どおりに呼べば使える</text>
+  <rect x="30" y="384" width="740" height="110" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="408.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">翻訳・画像認識・大規模言語モデルを自分の製品に組み込める</text>
+  <text x="400.0" y="432.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">API キーで利用者を見分け、使った量で払うことが多い</text>
+  <text x="400.0" y="456.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">設計の考え方 REST が広く使われる</text>
+  <text x="400.0" y="480.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">API＝Application Programming Interface</text>
+</svg>

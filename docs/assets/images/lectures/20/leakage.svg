@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 668" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">データリーケージ：本番では使えない情報が学習にもれこむ3つの型</title>
+  <desc id="d">上の帯：検証の成績はとても高いのに、本番では成績が出ない。3枚のカード。1 正解のもれ（ターゲットリーケージ）：予測する時点ではまだわからない情報が特徴に入っている。例：病気を予測するのに、診断後に出される薬の記録を使う。2 テストのもれ：前処理（標準化や欠損値の穴うめ）を、分ける前の全データで計算した。同じ人のデータが学習とテストの両方に入った。3 未来のもれ（時系列）：時系列のデータをランダムに分け、未来のデータで学習して過去を予測した。下のカード「防ぎ方」：先に分けてから前処理する（学習データだけで計算）、予測の時点で手に入る情報だけを使う、時系列は時間の順に分ける、同じ人やグループは同じ側にまとめる、成績がよすぎたら疑う。下の帯：過学習は学習データに合わせすぎて検証でも成績が落ちる。データリーケージは検証まで成績がよく見えてしまう。原因も見え方も違う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="668" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">データリーケージ：答えがもれた「カンニング」</text>
+  <rect x="30" y="70" width="740" height="56" rx="12" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="400" y="105" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">検証の成績はとても高いのに、本番では成績が出ない</text>
+  <g filter="url(#shadow)"><rect x="30" y="144" width="234" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="144" width="234" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="64" cy="174" r="15" fill="#F2645A"/>
+  <text x="64" y="180" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="180" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">正解のもれ</text>
+  <text x="50" y="212" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">予測の時点で</text>
+  <text x="50" y="240" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">まだない情報</text>
+  <text x="50" y="268" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">例：診断後の</text>
+  <text x="50" y="296" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">薬の記録で予測</text>
+  <g filter="url(#shadow)"><rect x="283" y="144" width="234" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="283" y="144" width="234" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="317" cy="174" r="15" fill="#F2645A"/>
+  <text x="317" y="180" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="341" y="180" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">テストのもれ</text>
+  <text x="303" y="212" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">分ける前の全体で</text>
+  <text x="303" y="240" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">前処理した</text>
+  <text x="303" y="268" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">同じ人が学習と</text>
+  <text x="303" y="296" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">テストの両方に</text>
+  <g filter="url(#shadow)"><rect x="536" y="144" width="234" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="536" y="144" width="234" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="570" cy="174" r="15" fill="#F2645A"/>
+  <text x="570" y="180" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="594" y="180" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">未来のもれ</text>
+  <text x="556" y="212" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">時系列を</text>
+  <text x="556" y="240" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">ランダムに分けた</text>
+  <text x="556" y="268" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">未来で学び</text>
+  <text x="556" y="296" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">過去を当てる</text>
+  <g filter="url(#shadow)"><rect x="30" y="358" width="740" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="358" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="394" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">防ぎ方</text>
+  <text x="50" y="430" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・先に分けてから前処理する（学習データだけで計算）</text>
+  <text x="50" y="460" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・予測の時点で手に入る情報だけを特徴にする</text>
+  <text x="50" y="490" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・時系列は時間の順に分ける／同じ人は同じ側にまとめる</text>
+  <text x="50" y="520" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・成績がよすぎたら、まず疑う</text>
+  <rect x="30" y="572" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400.0" y="603.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">過学習：学習データに合わせすぎ → 検証で成績が落ちる</text>
+  <text x="400.0" y="627.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">リーケージ：情報がもれる → 検証まで成績がよく見える</text>
+</svg>

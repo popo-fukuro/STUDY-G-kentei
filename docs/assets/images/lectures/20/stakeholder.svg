@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ステークホルダーのニーズ：立場ごとに求めるものが違う</title>
+  <desc id="d">中央にAIプロジェクト。まわりに6つの立場。経営者：投資に見合う効果と期限。現場の利用者：仕事が楽になり、使いやすいこと。顧客：サービスがよくなること、データが正しく扱われること。データサイエンティストと開発者：使えるデータと、達成できる目標。法務と情報システム：法律やルール、安全。データを持つ部署：データを出す手間と範囲。下の帯：最初に、解決したい課題と成功の基準（KPI）を全員ですり合わせ、合意を文書に残す。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">ステークホルダーのニーズ：立場ごとに求めるものが違う</text>
+  <rect x="290" y="250" width="220" height="84" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="284.5" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">AIプロジェクト</text>
+  <text x="400.0" y="312.5" font-size="17" font-weight="600" fill="#2B2F3A" text-anchor="middle">何を・どこまで？</text>
+  <g filter="url(#shadow)"><rect x="30" y="74" width="220" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="74" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="110" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">経営者</text>
+  <text x="50" y="154" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">投資に見合う効果・期限</text>
+  <g filter="url(#shadow)"><rect x="290" y="74" width="220" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="290" y="74" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="310" y="110" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">現場の利用者</text>
+  <text x="310" y="154" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">仕事が楽に・使いやすい</text>
+  <g filter="url(#shadow)"><rect x="550" y="74" width="220" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="550" y="74" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="570" y="110" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">顧客</text>
+  <text x="570" y="154" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">よいサービス・安心</text>
+  <g filter="url(#shadow)"><rect x="30" y="418" width="220" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="418" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="454" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">分析・開発の担当</text>
+  <text x="50" y="498" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">使えるデータ・現実的な目標</text>
+  <g filter="url(#shadow)"><rect x="290" y="418" width="220" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="290" y="418" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="310" y="454" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">法務・情報システム</text>
+  <text x="310" y="498" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">法律・ルール・安全</text>
+  <g filter="url(#shadow)"><rect x="550" y="418" width="220" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="550" y="418" width="220" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="570" y="454" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">データを持つ部署</text>
+  <text x="570" y="498" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">出す手間・出せる範囲</text>
+  <line x1="140" y1="180" x2="300" y2="248" stroke="#9AA2CC" stroke-width="3" marker-start="url(#m-arrow)" marker-end="url(#m-arrow)"/>
+  <line x1="400" y1="180" x2="400" y2="246" stroke="#9AA2CC" stroke-width="3" marker-start="url(#m-arrow)" marker-end="url(#m-arrow)"/>
+  <line x1="660" y1="180" x2="500" y2="248" stroke="#9AA2CC" stroke-width="3" marker-start="url(#m-arrow)" marker-end="url(#m-arrow)"/>
+  <line x1="140" y1="414" x2="300" y2="336" stroke="#9AA2CC" stroke-width="3" marker-start="url(#m-arrow)" marker-end="url(#m-arrow)"/>
+  <line x1="400" y1="414" x2="400" y2="338" stroke="#9AA2CC" stroke-width="3" marker-start="url(#m-arrow)" marker-end="url(#m-arrow)"/>
+  <line x1="660" y1="414" x2="500" y2="336" stroke="#9AA2CC" stroke-width="3" marker-start="url(#m-arrow)" marker-end="url(#m-arrow)"/>
+  <rect x="30" y="536" width="740" height="48" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="565.4" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">最初に「解決したい課題」と「成功の基準（KPI）」を全員ですり合わせる</text>
+</svg>

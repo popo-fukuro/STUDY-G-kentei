@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">オープンデータセット：代表例と、使う前に確かめること</title>
+  <desc id="d">上の左のカード「画像」：MNIST（手書き数字7万枚）、CIFAR-10、ImageNet（約1400万枚）、MS COCO（物体検出）。上の中央のカード「文章・音声」：Wikipedia、Common Crawl、GLUE（言語理解のベンチマーク）、音声のコーパス。上の右のカード「行政のデータ」：国や自治体が公開するオープンデータ（人口・地図・気象など）。下のカード「使う前に確かめる4つ」：1 ライセンス（商用で使えるか、表示の義務）、2 偏り（集め方による偏り）、3 個人情報や権利（写っている人、著作物）、4 データの品質と目的に合っているか。下の帯：自分で集める手間が省け、手法を同じデータで比べられる（ベンチマーク）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">オープンデータセット：だれでも使える公開データ</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="234" height="210" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="234" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">画像</text>
+  <text x="50" y="136" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">MNIST（手書き数字）</text>
+  <text x="50" y="166" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">CIFAR-10</text>
+  <text x="50" y="196" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">ImageNet</text>
+  <text x="50" y="226" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">MS COCO</text>
+  <g filter="url(#shadow)"><rect x="283" y="70" width="234" height="210" rx="16" fill="#FFFFFF"/></g>
+  <rect x="283" y="70" width="234" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="303" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">文章・音声</text>
+  <text x="303" y="136" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">Wikipedia</text>
+  <text x="303" y="166" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">Common Crawl</text>
+  <text x="303" y="196" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">GLUE（評価用）</text>
+  <text x="303" y="226" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">音声のコーパス</text>
+  <g filter="url(#shadow)"><rect x="536" y="70" width="234" height="210" rx="16" fill="#FFFFFF"/></g>
+  <rect x="536" y="70" width="234" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="556" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">行政のデータ</text>
+  <text x="556" y="136" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">国・自治体の</text>
+  <text x="556" y="166" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">オープンデータ</text>
+  <text x="556" y="196" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">（人口・地図・</text>
+  <text x="556" y="226" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">　気象など）</text>
+  <g filter="url(#shadow)"><rect x="30" y="300" width="740" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="300" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="336" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">使う前に確かめる4つ</text>
+  <rect x="50" y="356" width="340" height="54" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="220.0" y="377.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">① ライセンス</text>
+  <text x="220.0" y="399.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">商用で使える？表示は？</text>
+  <rect x="410" y="356" width="340" height="54" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="580.0" y="377.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">② 偏り</text>
+  <text x="580.0" y="399.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">集め方による偏り</text>
+  <rect x="50" y="420" width="340" height="54" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="220.0" y="441.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">③ 個人情報・権利</text>
+  <text x="220.0" y="463.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">写る人・著作物</text>
+  <rect x="410" y="420" width="340" height="54" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="580.0" y="441.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">④ 品質と目的</text>
+  <text x="580.0" y="463.4" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">目的に合っている？</text>
+  <rect x="30" y="510" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="539.4" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">自分で集める手間が省け、同じデータで手法を比べられる</text>
+  <text x="400.0" y="563.4" font-size="15" font-weight="600" fill="#12A594" text-anchor="middle">（ベンチマーク）。ImageNet など研究目的に限るものもある</text>
+</svg>

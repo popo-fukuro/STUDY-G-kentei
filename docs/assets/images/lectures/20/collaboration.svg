@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">産学連携と、他企業や他業種との連携</title>
+  <desc id="d">左のカード「産学連携」：企業と大学・研究機関が組む。共同研究（いっしょに研究する）、受託研究（大学が企業から研究を引き受ける）、技術移転（大学の特許などを企業が使う）、人材の育成やインターンシップ。企業は最新の研究と人材、大学は現実の課題とデータと資金を得る。右のカード「他企業や他業種との連携」：データや技術を持ち寄る。例：小売の購買データとメーカーの商品データを合わせて需要を予測する。交通と天気のデータを合わせる。注意点：データの権利、個人情報、競争のルール、成果の分け方を先に決める。下の帯：連携の前に、目的・役割・データと成果の扱いを契約で決める。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">外と組む2つの形：産学連携と他業種連携</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">産学連携</text>
+  <text x="50" y="140" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">企業 × 大学・研究機関</text>
+  <text x="50" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・共同研究（いっしょに研究）</text>
+  <text x="50" y="212" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・受託研究（研究を引き受ける）</text>
+  <text x="50" y="248" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・技術移転（大学の特許を使う）</text>
+  <text x="50" y="284" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・人材の育成・インターン</text>
+  <text x="50" y="320" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="start">企業：最新の研究と人材</text>
+  <text x="50" y="356" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="start">大学：現実の課題とデータ</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">他企業・他業種との連携</text>
+  <text x="430" y="140" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">データや技術を持ち寄る</text>
+  <text x="430" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・小売の購買データ ×</text>
+  <text x="430" y="212" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　メーカーの商品データ</text>
+  <text x="430" y="248" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・交通のデータ × 天気のデータ</text>
+  <text x="430" y="284" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">先に決めること</text>
+  <text x="430" y="320" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・データの権利と個人情報</text>
+  <text x="430" y="356" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・競争のルール・成果の分け方</text>
+  <rect x="30" y="470" width="740" height="110" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="494.4" font-size="15" font-weight="700" fill="#F5A524" text-anchor="middle">連携の前に契約で決める</text>
+  <text x="400.0" y="518.4" font-size="15" font-weight="600" fill="#F5A524" text-anchor="middle">目的・役割分担・データの扱い・成果（知的財産）の帰属</text>
+  <text x="400.0" y="542.4" font-size="15" font-weight="600" fill="#F5A524" text-anchor="middle">個人情報は第22回、知的財産は第23回、</text>
+  <text x="400.0" y="566.4" font-size="15" font-weight="600" fill="#F5A524" text-anchor="middle">契約は第24回でくわしく学ぶ</text>
+</svg>
