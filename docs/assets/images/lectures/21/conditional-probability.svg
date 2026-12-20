@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">条件付き確率：陽性のときに本当に病気である確率</title>
+  <desc id="d">10,000人に検査をする木の図。病気の人は1%の100人、健康な人は9,900人。病気の100人のうち検査で陽性になるのは90%の90人、陰性は10人。健康な9,900人のうち陽性になるのは5%の495人、陰性は9,405人。下のカード：陽性の人だけを見ると90＋495＝585人で、そのうち本当に病気なのは90人。つまり陽性という条件のもとで病気である確率は90÷585で約15%。陽性のときに病気である確率（約15%）と、病気のときに陽性になる確率（90%）は別もの。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">条件付き確率：「〜のとき」に絞って数える</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="360" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#12A594"/>
+  <rect x="50" y="222" width="120" height="56" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="110" y="246" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">検査した人</text>
+  <text x="110" y="267" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">10,000人</text>
+  <rect x="250" y="132" width="160" height="56" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="330" y="156" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">病気</text>
+  <text x="330" y="177" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">100人</text>
+  <rect x="250" y="312" width="160" height="56" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="330" y="336" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">健康</text>
+  <text x="330" y="357" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">9,900人</text>
+  <rect x="530" y="90" width="200" height="56" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="630" y="114" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">陽性</text>
+  <text x="630" y="135" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">90人</text>
+  <rect x="530" y="170" width="200" height="56" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="630" y="194" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">陰性</text>
+  <text x="630" y="215" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">10人</text>
+  <rect x="530" y="270" width="200" height="56" rx="10" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="630" y="294" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">陽性（まちがい）</text>
+  <text x="630" y="315" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">495人</text>
+  <rect x="530" y="350" width="200" height="56" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="630" y="374" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">陰性</text>
+  <text x="630" y="395" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">9,405人</text>
+  <line x1="170" y1="250" x2="248" y2="160" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="200" y="192" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">1%</text>
+  <line x1="170" y1="250" x2="248" y2="340" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="196" y="318" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">99%</text>
+  <line x1="410" y1="160" x2="528" y2="118" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="470" y="124" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">90%</text>
+  <line x1="410" y1="160" x2="528" y2="198" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="470" y="206" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">10%</text>
+  <line x1="410" y1="340" x2="528" y2="298" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="470" y="304" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">5%</text>
+  <line x1="410" y1="340" x2="528" y2="378" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="470" y="386" font-size="14" font-weight="800" fill="#6B7280" text-anchor="middle">95%</text>
+  <g filter="url(#shadow)"><rect x="30" y="450" width="740" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="450" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="486" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">陽性の人だけに絞る</text>
+  <text x="50" y="522" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">陽性は 90 ＋ 495 ＝ 585人。そのうち本当に病気は 90人</text>
+  <text x="50" y="556" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">P(病気｜陽性) ＝ 90 ÷ 585 ≈ 15%</text>
+  <text x="420" y="556" font-size="18" font-weight="800" fill="#F2645A" text-anchor="start">≠  P(陽性｜病気) ＝ 90%</text>
+</svg>

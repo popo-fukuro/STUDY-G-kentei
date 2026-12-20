@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">仮説検定：帰無仮説と対立仮説、p値と有意水準</title>
+  <desc id="d">上の2枚のカード：帰無仮説H₀「コインは公平（表の確率0.5）」と、対立仮説H₁「公平ではない（0.5ではない）」。中のカード：H₀が正しいとしたときの、10回中の表の回数の分布（二項分布）。5回が最も起こりやすい。0回・1回・9回・10回の両はしは赤く塗られ、合わせて約2.1%。実際の結果は9回で、赤い部分に入る。p値は約0.021で、有意水準0.05より小さいので、H₀を棄却してH₁を採択する。下の帯：p値は、H₀が正しいとしたときに、今の結果と同じかそれ以上にかたよった結果が出る確率。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">仮説検定：「偶然では説明しにくいか」を確かめる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="110" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">帰無仮説 H₀</text>
+  <text x="50" y="150" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="start">コインは公平（p ＝ 0.5）</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="110" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">対立仮説 H₁</text>
+  <text x="430" y="150" font-size="16" font-weight="800" fill="#2B2F3A" text-anchor="start">公平ではない（p ≠ 0.5）</text>
+  <g filter="url(#shadow)"><rect x="30" y="196" width="740" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="196" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="232" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">H₀ が正しいとしたら、10回中の表の回数は？</text>
+  <line x1="80" y1="460" x2="728" y2="460" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <rect x="90" y="459.3" width="42" height="1.5" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="111" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="148" y="452.6" width="42" height="7.4" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="169" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1</text>
+  <rect x="206" y="426.6" width="42" height="33.4" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="227" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">2</text>
+  <rect x="264" y="370.9" width="42" height="89.1" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="285" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3</text>
+  <rect x="322" y="304.1" width="42" height="155.9" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="343" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">4</text>
+  <rect x="380" y="273.0" width="42" height="187.0" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="401" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5</text>
+  <rect x="438" y="304.1" width="42" height="155.9" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="459" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">6</text>
+  <rect x="496" y="370.9" width="42" height="89.1" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="517" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">7</text>
+  <rect x="554" y="426.6" width="42" height="33.4" rx="4" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="575" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">8</text>
+  <rect x="612" y="452.6" width="42" height="7.4" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="633" y="482" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">9</text>
+  <rect x="670" y="459.3" width="42" height="1.5" rx="4" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="691" y="482" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">10</text>
+  <text x="401" y="506" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">表の回数</text>
+  <text x="633" y="410" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">実際は 9回</text>
+  <line x1="633" y1="418" x2="633" y2="444" stroke="#F2645A" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="500" y="262" font-size="17" font-weight="800" fill="#F2645A" text-anchor="start">p値 ＝ 赤い部分 ≈ 0.021</text>
+  <text x="500" y="290" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">0.021 ＜ 0.05（有意水準）</text>
+  <text x="500" y="318" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">→ H₀ を棄却、H₁ を採択</text>
+  <rect x="30" y="544" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="575.4" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">p値：H₀ が正しいとしたとき、今と同じかそれ以上にかたよった結果が出る確率</text>
+  <text x="400" y="599.4" font-size="15" font-weight="600" fill="#12A594" text-anchor="middle">p値は「H₀ が正しい確率」ではない。棄却できなくても H₀ が正しいとは言えない</text>
+</svg>

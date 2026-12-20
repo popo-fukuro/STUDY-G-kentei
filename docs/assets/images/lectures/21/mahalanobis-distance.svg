@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">マハラノビス距離：データの広がり方を考えた距離</title>
+  <desc id="d">左のカード：右上がりの細長い楕円の形に集まった点の群れ（正の相関がある2つの特徴量）と、中心からのマハラノビス距離が1・2・3になる楕円の線。点Aは群れの長い向きに、点Bは短い向きにあり、中心からのユークリッド距離はどちらも1.5。でもマハラノビス距離はAが約1.1、Bが約3.4で、Bのほうがずっと「離れている」。右のカード：ユークリッド距離は同じでも、マハラノビス距離はデータの広がり方（分散と相関）を考えるので、Bを「ふつうではない」と見分けられる。下の帯：データの広がり方を考えて測る距離。異常検知に使う。分散が1で相関がなければユークリッド距離と同じになる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">マハラノビス距離：広がり方を考えて測る</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="460" height="440" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="460" height="8" rx="4" fill="#4F5BD5"/>
+  <ellipse cx="260" cy="300" rx="249.5" ry="83.2" transform="rotate(-45 260 300)" fill="none" stroke="#F2645A" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <ellipse cx="260" cy="300" rx="166.4" ry="55.5" transform="rotate(-45 260 300)" fill="none" stroke="#F5A524" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <ellipse cx="260" cy="300" rx="83.2" ry="27.7" transform="rotate(-45 260 300)" fill="none" stroke="#12A594" stroke-width="2.5" stroke-dasharray="7 5"/>
+  <circle cx="254.1" cy="294.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="293.6" cy="301.3" r="3.6" fill="#4F5BD5"/>
+  <circle cx="306.2" cy="292.7" r="3.6" fill="#4F5BD5"/>
+  <circle cx="230.2" cy="277.3" r="3.6" fill="#4F5BD5"/>
+  <circle cx="301.1" cy="283.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="224.2" cy="321.8" r="3.6" fill="#4F5BD5"/>
+  <circle cx="272" cy="324.4" r="3.6" fill="#4F5BD5"/>
+  <circle cx="248.1" cy="284.6" r="3.6" fill="#4F5BD5"/>
+  <circle cx="348" cy="229.9" r="3.6" fill="#4F5BD5"/>
+  <circle cx="397.1" cy="213.5" r="3.6" fill="#4F5BD5"/>
+  <circle cx="372.9" cy="196.3" r="3.6" fill="#4F5BD5"/>
+  <circle cx="329.2" cy="220.1" r="3.6" fill="#4F5BD5"/>
+  <circle cx="254.4" cy="312.9" r="3.6" fill="#4F5BD5"/>
+  <circle cx="418.6" cy="162.5" r="3.6" fill="#4F5BD5"/>
+  <circle cx="260.6" cy="294.9" r="3.6" fill="#4F5BD5"/>
+  <circle cx="359.4" cy="219.4" r="3.6" fill="#4F5BD5"/>
+  <circle cx="333.4" cy="258.3" r="3.6" fill="#4F5BD5"/>
+  <circle cx="213.4" cy="378.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="244.6" cy="280.7" r="3.6" fill="#4F5BD5"/>
+  <circle cx="296.5" cy="267.9" r="3.6" fill="#4F5BD5"/>
+  <circle cx="252.3" cy="305.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="330.6" cy="226.5" r="3.6" fill="#4F5BD5"/>
+  <circle cx="210.4" cy="410.3" r="3.6" fill="#4F5BD5"/>
+  <circle cx="207.1" cy="348.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="258.5" cy="223" r="3.6" fill="#4F5BD5"/>
+  <circle cx="238.7" cy="368.3" r="3.6" fill="#4F5BD5"/>
+  <circle cx="244.3" cy="293.1" r="3.6" fill="#4F5BD5"/>
+  <circle cx="257.7" cy="275.5" r="3.6" fill="#4F5BD5"/>
+  <circle cx="250.8" cy="283" r="3.6" fill="#4F5BD5"/>
+  <circle cx="188.6" cy="397.9" r="3.6" fill="#4F5BD5"/>
+  <circle cx="257.1" cy="321" r="3.6" fill="#4F5BD5"/>
+  <circle cx="275.8" cy="330.8" r="3.6" fill="#4F5BD5"/>
+  <circle cx="297.9" cy="269.8" r="3.6" fill="#4F5BD5"/>
+  <circle cx="184.7" cy="330.4" r="3.6" fill="#4F5BD5"/>
+  <circle cx="353.4" cy="237.7" r="3.6" fill="#4F5BD5"/>
+  <circle cx="261" cy="377.1" r="3.6" fill="#4F5BD5"/>
+  <circle cx="289.2" cy="274.7" r="3.6" fill="#4F5BD5"/>
+  <circle cx="172.5" cy="360.4" r="3.6" fill="#4F5BD5"/>
+  <circle cx="286.5" cy="288" r="3.6" fill="#4F5BD5"/>
+  <circle cx="244.8" cy="255.4" r="3.6" fill="#4F5BD5"/>
+  <circle cx="291.1" cy="280.8" r="3.6" fill="#4F5BD5"/>
+  <circle cx="241.6" cy="323.1" r="3.6" fill="#4F5BD5"/>
+  <circle cx="293.4" cy="310.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="269.4" cy="308" r="3.6" fill="#4F5BD5"/>
+  <circle cx="178.6" cy="355.8" r="3.6" fill="#4F5BD5"/>
+  <circle cx="248.3" cy="285.5" r="3.6" fill="#4F5BD5"/>
+  <circle cx="259.4" cy="259.4" r="3.6" fill="#4F5BD5"/>
+  <circle cx="248.9" cy="288.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="329.1" cy="217.3" r="3.6" fill="#4F5BD5"/>
+  <circle cx="399.2" cy="240.6" r="3.6" fill="#4F5BD5"/>
+  <circle cx="295.6" cy="299.7" r="3.6" fill="#4F5BD5"/>
+  <circle cx="206.3" cy="265.6" r="3.6" fill="#4F5BD5"/>
+  <circle cx="321.2" cy="263.3" r="3.6" fill="#4F5BD5"/>
+  <circle cx="238.3" cy="302.4" r="3.6" fill="#4F5BD5"/>
+  <circle cx="274.4" cy="293.7" r="3.6" fill="#4F5BD5"/>
+  <circle cx="208.5" cy="331.1" r="3.6" fill="#4F5BD5"/>
+  <circle cx="322.4" cy="240.8" r="3.6" fill="#4F5BD5"/>
+  <circle cx="278.6" cy="322.7" r="3.6" fill="#4F5BD5"/>
+  <circle cx="261.5" cy="332.1" r="3.6" fill="#4F5BD5"/>
+  <circle cx="199" cy="353.4" r="3.6" fill="#4F5BD5"/>
+  <circle cx="266.3" cy="316.8" r="3.6" fill="#4F5BD5"/>
+  <circle cx="306.1" cy="332.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="319.4" cy="226.3" r="3.6" fill="#4F5BD5"/>
+  <circle cx="368.6" cy="158.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="347.9" cy="182.5" r="3.6" fill="#4F5BD5"/>
+  <circle cx="294.5" cy="235" r="3.6" fill="#4F5BD5"/>
+  <circle cx="282.4" cy="337.8" r="3.6" fill="#4F5BD5"/>
+  <circle cx="158.3" cy="345.2" r="3.6" fill="#4F5BD5"/>
+  <circle cx="269.2" cy="301.5" r="3.6" fill="#4F5BD5"/>
+  <circle cx="288.5" cy="309.7" r="3.6" fill="#4F5BD5"/>
+  <circle cx="260" cy="300" r="6" fill="#1F2A5C"/>
+  <line x1="260" y1="300" x2="325.8" y2="234.2" stroke="#1F2A5C" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="325.8" cy="234.2" r="10" fill="#12A594" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="339.8" y="224.2" font-size="18" font-weight="800" fill="#12A594" text-anchor="start">A</text>
+  <line x1="260" y1="300" x2="194.2" y2="234.2" stroke="#1F2A5C" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="194.2" cy="234.2" r="10" fill="#F2645A" stroke="#FFFFFF" stroke-width="3"/>
+  <text x="180.2" y="224.2" font-size="18" font-weight="800" fill="#F2645A" text-anchor="end">B</text>
+  <text x="50" y="104" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">楕円の線：マハラノビス距離 1・2・3</text>
+  <g filter="url(#shadow)"><rect x="510" y="70" width="260" height="440" rx="16" fill="#FFFFFF"/></g>
+  <rect x="510" y="70" width="260" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="530" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">中心からの距離</text>
+  <text x="530" y="136" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">ユークリッド距離</text>
+  <text x="530" y="166" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">A ＝ 1.5、B ＝ 1.5</text>
+  <text x="530" y="194" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（同じ）</text>
+  <text x="530" y="250" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">マハラノビス距離</text>
+  <text x="530" y="280" font-size="18" font-weight="800" fill="#12A594" text-anchor="start">A ≈ 1.1</text>
+  <text x="530" y="312" font-size="18" font-weight="800" fill="#F2645A" text-anchor="start">B ≈ 3.4</text>
+  <text x="530" y="368" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">B は群れの「細い向き」</text>
+  <text x="530" y="394" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">に外れている</text>
+  <text x="530" y="420" font-size="15" font-weight="800" fill="#F2645A" text-anchor="start">→ ふつうではない</text>
+  <text x="530" y="470" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">分散と相関を考える</text>
+  <rect x="30" y="528" width="740" height="64" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="553.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">データの広がり方（分散・相関）を考えて測る距離。異常検知でよく使う</text>
+  <text x="400" y="577.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">各特徴の分散が1で相関がなければ、ユークリッド距離と同じになる</text>
+</svg>

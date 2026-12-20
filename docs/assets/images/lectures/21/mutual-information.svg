@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">相互情報量：片方を知ると、もう片方のあいまいさがどれだけ減るか</title>
+  <desc id="d">左のカード：2つの円が一部重なった図。左の円はXのあいまいさH(X)、右の円はYのあいまいさH(Y)。重なった部分が相互情報量I(X;Y)で、片方を知ったときに減る、もう片方のあいまいさを表す。右のカード「相関係数との違い」：相関係数は直線的な関係だけを−1〜1で表す。相互情報量はどんな形の関係もとらえ、0以上で、独立のときだけ0。下の帯：単位はビット（対数の底が2のとき）。特徴量の選択、決定木の情報利得、info VAEで使われる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">相互情報量：知ると減る「あいまいさ」</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="400" height="350" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="400" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">2つの円の重なり</text>
+  <circle cx="180" cy="250" r="110" fill="#12A594" fill-opacity="0.16" stroke="#12A594" stroke-width="3"/>
+  <circle cx="290" cy="250" r="110" fill="#4F5BD5" fill-opacity="0.14" stroke="#4F5BD5" stroke-width="3"/>
+  <text x="122" y="245" font-size="17" font-weight="800" fill="#12A594" text-anchor="middle">H(X)</text>
+  <text x="122" y="268" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">X の</text>
+  <text x="122" y="288" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">あいまいさ</text>
+  <text x="350" y="245" font-size="17" font-weight="800" fill="#4F5BD5" text-anchor="middle">H(Y)</text>
+  <text x="350" y="268" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">Y の</text>
+  <text x="350" y="288" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">あいまいさ</text>
+  <text x="235" y="255" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">I(X;Y)</text>
+  <text x="235" y="396" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">重なり ＝ 相互情報量</text>
+  <g filter="url(#shadow)"><rect x="450" y="70" width="320" height="350" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="70" width="320" height="8" rx="4" fill="#12A594"/>
+  <text x="470" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">相関係数との違い</text>
+  <text x="470" y="138" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="start">相関係数</text>
+  <text x="470" y="166" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・直線的な関係だけ</text>
+  <text x="470" y="194" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・−1〜1（向きがわかる）</text>
+  <text x="470" y="248" font-size="16" font-weight="800" fill="#12A594" text-anchor="start">相互情報量</text>
+  <text x="470" y="276" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・どんな形の関係もとらえる</text>
+  <text x="470" y="304" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・0以上（向きはない）</text>
+  <text x="470" y="332" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・独立のときだけ 0</text>
+  <text x="470" y="386" font-size="14" font-weight="700" fill="#F2645A" text-anchor="start">例：y ＝ x² は r ≈ 0 でも I ＞ 0</text>
+  <rect x="30" y="440" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="471.4" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">片方を知ったとき、もう片方のあいまいさ（エントロピー）がどれだけ減るか</text>
+  <text x="400" y="495.4" font-size="15" font-weight="600" fill="#12A594" text-anchor="middle">単位はビット（log の底が2）。特徴量の選択、決定木の情報利得、info VAE（第13回）</text>
+</svg>

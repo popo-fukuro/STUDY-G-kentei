@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">382</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">77%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">411</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">83%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:77%"><span></span></div>
+<div class="g-progress" style="--p:83%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -39,7 +39,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | ディープラーニングの要素技術（技術分野） | 9 | 60 | 60 | 100% |
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 131 | 100% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 23 | 100% |
-| AIに必要な数理・統計知識（技術分野） | 1 | 29 | 0 | 0% |
+| AIに必要な数理・統計知識（技術分野） | 1 | 29 | 29 | 100% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 0 | 0% |
 | AI倫理・AIガバナンス（法律・倫理分野） | 11 | 45 | 0 | 0% |
 
@@ -468,35 +468,35 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 
 | 項目 | キーワード | 担当 | 講義 | Q&Aノート |
 |---|---|:-:|:-:|---|
-| `T37` AIに必要な数理・統計知識 | 移動平均 | 第21回 | ⬜ |  |
-|  | 確率分布 | 第21回 | ⬜ |  |
-|  | 確率変数 | 第21回 | ⬜ |  |
-|  | 確率密度 | 第21回 | ⬜ |  |
-|  | 疑似相関 | 第21回 | ⬜ |  |
-|  | 期待値 | 第21回 | ⬜ |  |
-|  | 帰無仮説 | 第21回 | ⬜ |  |
-|  | 共分散 | 第21回 | ⬜ |  |
-|  | コサイン類似度 | 第21回 | ⬜ |  |
-|  | 最小二乗法 | 第21回 | ⬜ |  |
-|  | 最頻値 | 第21回 | ⬜ |  |
-|  | 最尤法 | 第21回 | ⬜ |  |
-|  | 条件付き確率 | 第21回 | ⬜ |  |
-|  | 正規分布 | 第21回 | ⬜ |  |
-|  | 相関係数 | 第21回 | ⬜ |  |
-|  | 相互情報量 | 第21回 | ⬜ |  |
-|  | 対立仮説 | 第21回 | ⬜ |  |
-|  | 中央値 | 第21回 | ⬜ |  |
-|  | 度数分布 | 第21回 | ⬜ |  |
-|  | 二項分布 | 第21回 | ⬜ |  |
-|  | 外れ値 | 第21回 | ⬜ |  |
-|  | 標準偏差 | 第21回 | ⬜ |  |
-|  | 平均 | 第21回 | ⬜ |  |
-|  | 分散 | 第21回 | ⬜ |  |
-|  | 偏相関係数 | 第21回 | ⬜ |  |
-|  | ベルヌーイ分布 | 第21回 | ⬜ |  |
-|  | ポアソン分布 | 第21回 | ⬜ |  |
-|  | マハラノビス距離 | 第21回 | ⬜ |  |
-|  | ユークリッド距離 | 第21回 | ⬜ |  |
+| `T37` AIに必要な数理・統計知識 | 移動平均 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 確率分布 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 確率変数 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 確率密度 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 疑似相関 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 期待値 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 帰無仮説 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 共分散 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | コサイン類似度 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 最小二乗法 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 最頻値 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 最尤法 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 条件付き確率 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 正規分布 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 相関係数 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 相互情報量 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 対立仮説 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 中央値 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 度数分布 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 二項分布 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 外れ値 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 標準偏差 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 平均 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 分散 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | 偏相関係数 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | ベルヌーイ分布 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | ポアソン分布 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | マハラノビス距離 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
+|  | ユークリッド距離 | [第21回](../lectures/21-math-and-statistics.md) | ✅ |  |
 
 ## 法律・倫理分野
 

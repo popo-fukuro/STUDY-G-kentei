@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">確率密度：連続した値では、曲線の下の面積が確率</title>
+  <desc id="d">身長（平均170cm、標準偏差6cm）の分布を表すなめらかな曲線。縦軸は確率密度。165cmから175cmの間の曲線の下の面積に色がついていて、その面積が約60%で、これがその範囲に入る確率。曲線の下の面積の合計は1。ちょうど170.000…cmの確率は、幅がないので0。下の2枚のカード：離散（サイコロなど）は棒の高さが確率。連続（身長など）は面積が確率で、高さ（確率密度）そのものは確率ではない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">確率密度：連続する値は「面積」で確率を表す</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#12A594"/>
+  <path d="M322.5 320 L322.5 185.7 L326.4 181.1 L330.2 176.6 L334.1 172.2 L338.0 167.9 L341.9 163.7 L345.8 159.7 L349.6 155.9 L353.5 152.3 L357.4 148.9 L361.2 145.8 L365.1 142.9 L369.0 140.3 L372.9 137.9 L376.8 135.8 L380.6 134.1 L384.5 132.6 L388.4 131.5 L392.2 130.7 L396.1 130.2 L400.0 130.0 L403.9 130.2 L407.8 130.7 L411.6 131.5 L415.5 132.6 L419.4 134.1 L423.2 135.8 L427.1 137.9 L431.0 140.3 L434.9 142.9 L438.8 145.8 L442.6 148.9 L446.5 152.3 L450.4 155.9 L454.2 159.7 L458.1 163.7 L462.0 167.9 L465.9 172.2 L469.8 176.6 L473.6 181.1 L477.5 185.7 L477.5 320 Z" fill="#E3F7F4" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M322.5 320 L322.5 185.7 L326.4 181.1 L330.2 176.6 L334.1 172.2 L338.0 167.9 L341.9 163.7 L345.8 159.7 L349.6 155.9 L353.5 152.3 L357.4 148.9 L361.2 145.8 L365.1 142.9 L369.0 140.3 L372.9 137.9 L376.8 135.8 L380.6 134.1 L384.5 132.6 L388.4 131.5 L392.2 130.7 L396.1 130.2 L400.0 130.0 L403.9 130.2 L407.8 130.7 L411.6 131.5 L415.5 132.6 L419.4 134.1 L423.2 135.8 L427.1 137.9 L431.0 140.3 L434.9 142.9 L438.8 145.8 L442.6 148.9 L446.5 152.3 L450.4 155.9 L454.2 159.7 L458.1 163.7 L462.0 167.9 L465.9 172.2 L469.8 176.6 L473.6 181.1 L477.5 185.7 L477.5 320 Z" fill="#12A594" fill-opacity="0.28" stroke="none"/>
+  <path d="M90.0 319.3 L93.9 319.2 L97.8 319.0 L101.6 318.9 L105.5 318.7 L109.4 318.6 L113.2 318.4 L117.1 318.1 L121.0 317.9 L124.9 317.6 L128.8 317.3 L132.6 317.0 L136.5 316.6 L140.4 316.1 L144.2 315.7 L148.1 315.1 L152.0 314.6 L155.9 313.9 L159.8 313.2 L163.6 312.5 L167.5 311.7 L171.4 310.7 L175.2 309.8 L179.1 308.7 L183.0 307.5 L186.9 306.2 L190.8 304.9 L194.6 303.4 L198.5 301.8 L202.4 300.1 L206.2 298.3 L210.1 296.4 L214.0 294.3 L217.9 292.1 L221.8 289.7 L225.6 287.2 L229.5 284.6 L233.4 281.8 L237.2 278.9 L241.1 275.8 L245.0 272.6 L248.9 269.3 L252.8 265.8 L256.6 262.1 L260.5 258.3 L264.4 254.4 L268.2 250.3 L272.1 246.2 L276.0 241.9 L279.9 237.5 L283.8 233.0 L287.6 228.4 L291.5 223.8 L295.4 219.1 L299.2 214.3 L303.1 209.6 L307.0 204.8 L310.9 200.0 L314.8 195.2 L318.6 190.4 L322.5 185.7 L326.4 181.1 L330.2 176.6 L334.1 172.2 L338.0 167.9 L341.9 163.7 L345.8 159.7 L349.6 155.9 L353.5 152.3 L357.4 148.9 L361.2 145.8 L365.1 142.9 L369.0 140.3 L372.9 137.9 L376.8 135.8 L380.6 134.1 L384.5 132.6 L388.4 131.5 L392.2 130.7 L396.1 130.2 L400.0 130.0 L403.9 130.2 L407.8 130.7 L411.6 131.5 L415.5 132.6 L419.4 134.1 L423.2 135.8 L427.1 137.9 L431.0 140.3 L434.9 142.9 L438.8 145.8 L442.6 148.9 L446.5 152.3 L450.4 155.9 L454.2 159.7 L458.1 163.7 L462.0 167.9 L465.9 172.2 L469.8 176.6 L473.6 181.1 L477.5 185.7 L481.4 190.4 L485.2 195.2 L489.1 200.0 L493.0 204.8 L496.9 209.6 L500.8 214.3 L504.6 219.1 L508.5 223.8 L512.4 228.4 L516.2 233.0 L520.1 237.5 L524.0 241.9 L527.9 246.2 L531.8 250.3 L535.6 254.4 L539.5 258.3 L543.4 262.1 L547.2 265.8 L551.1 269.3 L555.0 272.6 L558.9 275.8 L562.8 278.9 L566.6 281.8 L570.5 284.6 L574.4 287.2 L578.2 289.7 L582.1 292.1 L586.0 294.3 L589.9 296.4 L593.8 298.3 L597.6 300.1 L601.5 301.8 L605.4 303.4 L609.2 304.9 L613.1 306.2 L617.0 307.5 L620.9 308.7 L624.8 309.8 L628.6 310.7 L632.5 311.7 L636.4 312.5 L640.2 313.2 L644.1 313.9 L648.0 314.6 L651.9 315.1 L655.8 315.7 L659.6 316.1 L663.5 316.6 L667.4 317.0 L671.2 317.3 L675.1 317.6 L679.0 317.9 L682.9 318.1 L686.8 318.4 L690.6 318.6 L694.5 318.7 L698.4 318.9 L702.2 319.0 L706.1 319.2 L710.0 319.3" fill="none" stroke="#12A594" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="90" y1="320" x2="710" y2="320" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="90" y="344" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">150</text>
+  <text x="167.5" y="344" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">155</text>
+  <text x="245" y="344" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">160</text>
+  <text x="322.5" y="344" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">165</text>
+  <text x="400" y="344" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">170</text>
+  <text x="477.5" y="344" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">175</text>
+  <text x="555" y="344" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">180</text>
+  <text x="632.5" y="344" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">185</text>
+  <text x="710" y="344" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">190</text>
+  <text x="710" y="276" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">身長（cm）</text>
+  <text x="400" y="268" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">面積 ≈ 60%</text>
+  <text x="400" y="292" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">165〜175cm の確率</text>
+  <text x="60" y="108" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">縦軸：確率密度</text>
+  <text x="60" y="132" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">曲線の下の面積の合計 ＝ 1</text>
+  <text x="560" y="132" font-size="14" font-weight="700" fill="#F2645A" text-anchor="middle">170.000…cm ちょうどの確率は 0</text>
+  <g filter="url(#shadow)"><rect x="30" y="390" width="360" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="390" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="426" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">離散（サイコロなど）</text>
+  <text x="50" y="460" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・とびとびの値</text>
+  <text x="50" y="490" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">・棒の高さ ＝ 確率</text>
+  <text x="50" y="520" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・確率質量関数</text>
+  <g filter="url(#shadow)"><rect x="410" y="390" width="360" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="390" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="426" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">連続（身長・時間など）</text>
+  <text x="430" y="460" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・切れ目のない値</text>
+  <text x="430" y="490" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">・面積 ＝ 確率（高さは密度）</text>
+  <text x="430" y="520" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・確率密度関数</text>
+</svg>

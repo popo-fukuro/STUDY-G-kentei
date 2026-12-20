@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">外れ値：1つの極端な値で平均は大きく動き、中央値は動かない</title>
+  <desc id="d">上のカード：データ3、4、4、5、9の数直線。平均は5、中央値は4。中のカード：9を49に変えたデータ3、4、4、5、49。平均は13に大きく動くが、中央値は4のまま。下のカード「見つけ方と扱い方」：箱ひげ図で四分位範囲の1.5倍より外に出た値、平均から標準偏差の3倍以上離れた値を目安にする。消す前に、入力ミスか本当に珍しいできごとかを確かめる。外れ値に強い道具として、中央値、平均絶対値誤差（MAE）、外れ値を除いてから学習する方法がある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="650" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">外れ値：1つだけ離れた値の影響</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">データ：3, 4, 4, 5, 9</text>
+  <line x1="70" y1="170" x2="690" y2="170" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="70" y1="165" x2="70" y2="175" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="70" y="196" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <line x1="194" y1="165" x2="194" y2="175" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="194" y="196" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">10</text>
+  <line x1="318" y1="165" x2="318" y2="175" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="318" y="196" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">20</text>
+  <line x1="442" y1="165" x2="442" y2="175" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="442" y="196" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">30</text>
+  <line x1="566" y1="165" x2="566" y2="175" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="566" y="196" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">40</text>
+  <line x1="690" y1="165" x2="690" y2="175" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="690" y="196" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">50</text>
+  <circle cx="107.2" cy="158" r="6.5" fill="#4F5BD5"/>
+  <circle cx="119.6" cy="158" r="6.5" fill="#4F5BD5"/>
+  <circle cx="119.6" cy="143" r="6.5" fill="#4F5BD5"/>
+  <circle cx="132" cy="158" r="6.5" fill="#4F5BD5"/>
+  <circle cx="181.6" cy="158" r="6.5" fill="#4F5BD5"/>
+  <path d="M132.0 176 l-9 15 h18 z" fill="#F5A524"/>
+  <text x="132" y="220" font-size="15" font-weight="800" fill="#B97700" text-anchor="middle">平均 5</text>
+  <text x="470" y="106" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">平均 5 ／ 中央値 4</text>
+  <g filter="url(#shadow)"><rect x="30" y="256" width="740" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="256" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="292" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">9 を 49 に変えると</text>
+  <line x1="70" y1="356" x2="690" y2="356" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="70" y1="351" x2="70" y2="361" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="70" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <line x1="194" y1="351" x2="194" y2="361" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="194" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">10</text>
+  <line x1="318" y1="351" x2="318" y2="361" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="318" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">20</text>
+  <line x1="442" y1="351" x2="442" y2="361" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="442" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">30</text>
+  <line x1="566" y1="351" x2="566" y2="361" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="566" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">40</text>
+  <line x1="690" y1="351" x2="690" y2="361" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="690" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">50</text>
+  <circle cx="107.2" cy="344" r="6.5" fill="#4F5BD5"/>
+  <circle cx="119.6" cy="344" r="6.5" fill="#4F5BD5"/>
+  <circle cx="119.6" cy="329" r="6.5" fill="#4F5BD5"/>
+  <circle cx="132" cy="344" r="6.5" fill="#4F5BD5"/>
+  <circle cx="677.6" cy="344" r="6.5" fill="#F2645A"/>
+  <text x="677.6" y="326" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">外れ値</text>
+  <path d="M231.2 362 l-9 15 h18 z" fill="#F5A524"/>
+  <text x="231.2" y="406" font-size="15" font-weight="800" fill="#B97700" text-anchor="middle">平均 13</text>
+  <text x="470" y="292" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">平均 13 ／ 中央値 4</text>
+  <g filter="url(#shadow)"><rect x="30" y="442" width="740" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="442" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="478" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">見つけ方と扱い方</text>
+  <text x="50" y="514" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・箱ひげ図：四分位範囲（IQR）の1.5倍より外に出た値を目安にする</text>
+  <text x="50" y="544" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・平均から標準偏差の3倍以上離れた値を目安にする</text>
+  <text x="50" y="574" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・消す前に原因を確かめる（入力ミス？ 本当に珍しいできごと？）</text>
+  <text x="50" y="604" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・外れ値に強い道具：中央値、MAE（第7回）、外れ値を除いてから学習</text>
+</svg>

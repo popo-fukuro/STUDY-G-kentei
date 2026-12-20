@@ -134,6 +134,7 @@ nav:
           - 第19回 マルチモーダル・解釈性・軽量化: lectures/19-multimodal-interpretability-compression.md
       - 社会実装と数理・統計:
           - 第20回 AIプロジェクトの進め方とデータ: lectures/20-ai-projects-and-data.md
+          - 第21回 AIに必要な数理・統計知識: lectures/21-math-and-statistics.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

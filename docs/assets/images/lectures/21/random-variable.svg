@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">確率変数と確率分布：コインを2回投げたときの表の回数</title>
+  <desc id="d">左のカード「コインを2回投げる」：起こりうる結果は表表、表裏、裏表、裏裏の4通りで、どれも確率1/4。表の回数をXとすると、表表はX＝2、表裏と裏表はX＝1、裏裏はX＝0。このように結果に数を割り当てたものが確率変数。右のカード「Xの確率分布」：X＝0が1/4、X＝1が1/2、X＝2が1/4の棒グラフ。合計は1。下の帯：確率変数は、とる値が確率で決まる変数。確率分布は、どの値がどの確率で出るかの一覧。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">確率変数と確率分布：結果に数を割り当てる</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="340" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="340" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">コインを2回投げる</text>
+  <rect x="50" y="124" width="120" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="110" y="152.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">表 表</text>
+  <line x1="180" y1="147" x2="236" y2="147" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="246" y="124" width="104" height="46" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="298" y="152.8" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">X ＝ 2</text>
+  <rect x="50" y="186" width="120" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="110" y="214.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">表 裏</text>
+  <line x1="180" y1="209" x2="236" y2="209" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="246" y="186" width="104" height="46" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="298" y="214.8" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">X ＝ 1</text>
+  <rect x="50" y="248" width="120" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="110" y="276.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">裏 表</text>
+  <line x1="180" y1="271" x2="236" y2="271" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="246" y="248" width="104" height="46" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="298" y="276.8" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">X ＝ 1</text>
+  <rect x="50" y="310" width="120" height="46" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="110" y="338.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">裏 裏</text>
+  <line x1="180" y1="333" x2="236" y2="333" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <rect x="246" y="310" width="104" height="46" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="298" y="338.8" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">X ＝ 0</text>
+  <text x="50" y="386" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">どの結果も確率は 1/4</text>
+  <g filter="url(#shadow)"><rect x="390" y="70" width="380" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="390" y="70" width="380" height="8" rx="4" fill="#12A594"/>
+  <text x="410" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">X（表の回数）の確率分布</text>
+  <line x1="440" y1="350" x2="750" y2="350" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <rect x="470" y="250.0" width="60" height="100.0" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="500" y="240" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">1/4</text>
+  <text x="500" y="374" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="middle">X＝0</text>
+  <rect x="570" y="150.0" width="60" height="200.0" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="600" y="140" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">1/2</text>
+  <text x="600" y="374" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="middle">X＝1</text>
+  <rect x="670" y="250.0" width="60" height="100.0" rx="6" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="700" y="240" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">1/4</text>
+  <text x="700" y="374" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="middle">X＝2</text>
+  <text x="438" y="136" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">確率</text>
+  <rect x="30" y="420" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="451.4" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">確率変数：とる値が確率で決まる変数（ここでは「表の回数」X）</text>
+  <text x="400" y="475.4" font-size="15" font-weight="600" fill="#12A594" text-anchor="middle">確率分布：どの値がどの確率で出るかの一覧。確率の合計は必ず1</text>
+</svg>
