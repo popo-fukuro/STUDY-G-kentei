@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 656" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第22回の地図：個人情報保護法の11語を5つのまとまりで</title>
+  <desc id="d">第22回の11語を5枚のカードで整理した図。左上のA どんな情報が守られる？（3語）：個人情報、個人識別符号、要配慮個人情報。左下のB データの3段階（2語）：個人データ、保有個人データ。右上のC 使い方のルール（3語）：利用目的、第三者提供、委託。右下のD 加工して活かす（2語）：仮名加工情報、匿名加工情報。下のE 海外のルール（1語）：GDPR（EUの一般データ保護規則、2018年から適用）。下の帯：個人の権利利益を守りながら、データの有用性にも配慮する（法律の目的、第1条）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="656" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第22回の地図：個人情報保護法の11語</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="186" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A どんな情報が守られる？</text>
+  <text x="50" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">守られる情報の種類（3語）</text>
+  <rect x="46" y="152" width="158" height="40" rx="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="125.0" y="177.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">個人情報</text>
+  <rect x="216" y="152" width="158" height="40" rx="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="295.0" y="177.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">個人識別符号</text>
+  <rect x="46" y="200" width="158" height="40" rx="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="125.0" y="225.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">要配慮個人情報</text>
+  <g filter="url(#shadow)"><rect x="30" y="270" width="360" height="142" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="270" width="360" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="50" y="306" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B データの3段階</text>
+  <text x="50" y="332" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">名簿になると義務が増える（2語）</text>
+  <rect x="46" y="352" width="158" height="40" rx="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="125.0" y="377.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">個人データ</text>
+  <rect x="216" y="352" width="158" height="40" rx="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="295.0" y="377.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">保有個人データ</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="186" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">C 使い方のルール</text>
+  <text x="430" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">取得・利用・渡すとき（3語）</text>
+  <rect x="426" y="152" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="505.0" y="177.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">利用目的</text>
+  <rect x="596" y="152" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="675.0" y="177.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">第三者提供</text>
+  <rect x="426" y="200" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="505.0" y="225.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">委託</text>
+  <g filter="url(#shadow)"><rect x="410" y="270" width="360" height="142" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="270" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="306" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">D 加工して活かす</text>
+  <text x="430" y="332" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">だれのデータか隠して使う（2語）</text>
+  <rect x="426" y="352" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="505.0" y="377.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">仮名加工情報</text>
+  <rect x="596" y="352" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="675.0" y="377.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">匿名加工情報</text>
+  <g filter="url(#shadow)"><rect x="30" y="426" width="740" height="136" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="426" width="740" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="50" y="462" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">E 海外のルール</text>
+  <text x="50" y="488" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">EUの一般データ保護規則（1語）</text>
+  <rect x="46" y="508" width="158" height="40" rx="10" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="125.0" y="533.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">GDPR</text>
+  <text x="224" y="534" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">2018年から適用。EUの外の会社にも及び、制裁金がとても重い</text>
+  <rect x="30" y="582" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="614.4" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">守りながら活かす：個人の権利利益を守りつつ、データの有用性にも配慮する</text>
+</svg>

@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">委託：業務を任せるために個人データを渡すこと。委託元は委託先を監督し、委託先は任された業務にしか使えない</title>
+  <desc id="d">左の箱：委託元（例：通販会社）。右の箱：委託先（例：配送会社、データ入力会社、AI開発会社）。矢印：利用目的の範囲内で、業務に必要な個人データを渡す。委託は第三者提供に当たらないので、本人の同意はいらない。左下のカード「委託元の義務」：委託先を選ぶ、契約で安全管理を決める、扱いの状況を確かめる。右下のカード「委託先がしてはいけないこと」：任された業務以外に使う（例：自社のAIの学習に流用する）。そうすると委託の範囲を超え、本人の同意が必要になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="580" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">委託：業務を任せるために個人データを渡す</text>
+  <rect x="30" y="76" width="260" height="90" rx="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="160.0" y="117.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">委託元</text>
+  <text x="160.0" y="139.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">例：通販会社</text>
+  <rect x="510" y="76" width="260" height="90" rx="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="640.0" y="117.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">委託先</text>
+  <text x="640.0" y="139.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">例：配送会社・AI開発会社</text>
+  <line x1="294" y1="121" x2="506" y2="121" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <text x="400" y="108" font-size="14" font-weight="700" fill="#3B6E8F" text-anchor="middle">業務に必要な</text>
+  <text x="400" y="146" font-size="14" font-weight="700" fill="#3B6E8F" text-anchor="middle">個人データを渡す</text>
+  <rect x="30" y="186" width="740" height="46" rx="10" fill="#FFFFFF" stroke="#12A594" stroke-width="2"/>
+  <text x="400.0" y="214.4" font-size="15" font-weight="700" fill="#12A594" text-anchor="middle">委託は「第三者提供」に当たらない → 本人の同意はいらない</text>
+  <g filter="url(#shadow)"><rect x="30" y="252" width="360" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="252" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="288" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">委託元の義務</text>
+  <text x="50" y="314" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">委託先の必要かつ適切な監督</text>
+  <text x="50" y="344" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">① 安全に扱える委託先を選ぶ</text>
+  <text x="50" y="372" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">② 契約で安全管理を決める</text>
+  <text x="50" y="400" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">③ 扱いの状況を確かめる</text>
+  <g filter="url(#shadow)"><rect x="410" y="252" width="360" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="252" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="288" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">委託先がしてはいけない</text>
+  <text x="430" y="314" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">任された業務以外に使う</text>
+  <text x="430" y="344" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・自社のAIの学習に流用</text>
+  <text x="430" y="372" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・ほかの客のデータと混ぜて</text>
+  <text x="430" y="400" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　自社のために分析する</text>
+  <rect x="30" y="492" width="740" height="70" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="400.0" y="522.0" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">任された範囲を超えると「委託」ではなくなる</text>
+  <text x="400.0" y="546.0" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">→ 第三者提供として、本人の同意が必要になる</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">個人情報とは：生きている個人を識別できる情報。2つの型と、当たらない例</title>
+  <desc id="d">上の帯：前提は、生存する個人に関する情報であること。左のカード「① 氏名などで識別できる」：氏名、顔写真、本人とわかる防犯カメラの映像、氏名と会社名を含むメールアドレス。ほかの情報と簡単に照らし合わせて識別できるものも含む（容易照合性）。右のカード「② 個人識別符号を含む」：顔認証用のデータや指紋のデータ、マイナンバーや旅券番号。それだけで個人情報になる。下のカード「個人情報に当たらない例」：亡くなった人だけの情報、会社（法人）そのものの情報、個人と結びつかない統計の数字。下の帯：SNSなどで公開されている氏名も個人情報に当たる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">個人情報：生きている個人を識別できる情報</text>
+  <rect x="30" y="70" width="740" height="46" rx="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="400.0" y="98.4" font-size="15" font-weight="700" fill="#3B6E8F" text-anchor="middle">前提：生存する個人に関する情報であること</text>
+  <g filter="url(#shadow)"><rect x="30" y="134" width="360" height="232" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="134" width="360" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="50" y="170" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">① 氏名などで識別できる</text>
+  <text x="50" y="196" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">記述などで特定の個人がわかる</text>
+  <text x="50" y="226" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・氏名、顔写真</text>
+  <text x="50" y="254" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・本人とわかる防犯カメラの映像</text>
+  <text x="50" y="282" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・氏名＋会社名のメールアドレス</text>
+  <text x="50" y="310" font-size="15" font-weight="700" fill="#3B6E8F" text-anchor="start">＋ほかの情報と簡単に照合できる</text>
+  <g filter="url(#shadow)"><rect x="410" y="134" width="360" height="232" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="134" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="170" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">② 個人識別符号を含む</text>
+  <text x="430" y="196" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">それ単体で個人情報になる</text>
+  <text x="430" y="226" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・顔認証用のデータ、指紋のデータ</text>
+  <text x="430" y="254" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・マイナンバー、旅券番号</text>
+  <text x="430" y="282" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・運転免許証の番号</text>
+  <text x="430" y="310" font-size="15" font-weight="700" fill="#12A594" text-anchor="start">→ 次の「個人識別符号」でくわしく</text>
+  <g filter="url(#shadow)"><rect x="30" y="384" width="740" height="136" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="384" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="420" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">個人情報に当たらない例</text>
+  <text x="50" y="462" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・亡くなった人だけの情報　・会社（法人）そのものの情報</text>
+  <text x="50" y="490" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・個人と結びつかない統計の数字（例：40代の平均年収）</text>
+  <rect x="30" y="536" width="740" height="46" rx="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="400.0" y="564.4" font-size="15" font-weight="700" fill="#3B6E8F" text-anchor="middle">SNSなどで公開されている氏名も、個人情報に当たる</text>
+</svg>

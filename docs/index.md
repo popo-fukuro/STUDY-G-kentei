@@ -25,10 +25,10 @@ hide:
 <!-- progress:start -->
 <!-- この部分は scripts/build_tables.py が自動生成する。手で編集しない。 -->
 <div class="g-progress-card" markdown>
-<div class="g-progress-card__row"><span>講義</span><strong>21 / 28 回</strong></div>
-<div class="g-progress" style="--p:75%"><span></span></div>
-<div class="g-progress-card__row"><span>キーワード網羅</span><strong>411 / 495 語（83%）</strong></div>
-<div class="g-progress" style="--p:83%"><span></span></div>
+<div class="g-progress-card__row"><span>講義</span><strong>22 / 28 回</strong></div>
+<div class="g-progress" style="--p:79%"><span></span></div>
+<div class="g-progress-card__row"><span>キーワード網羅</span><strong>422 / 495 語（85%）</strong></div>
+<div class="g-progress" style="--p:85%"><span></span></div>
 <div class="g-progress-card__row"><span>Q&Aノート</span><strong>0 ページ</strong></div>
 </div>
 <!-- progress:end -->
@@ -82,6 +82,7 @@ hide:
 ## 最近の更新
 
 <!-- 新しいものを一番上に追加する -->
+- 2026-12-20　講義 [第22回 個人情報保護法](lectures/22-personal-information-protection.md)を公開（E01の11語）
 - 2026-12-20　講義 [第21回 AIに必要な数理・統計知識](lectures/21-math-and-statistics.md)を公開（T37の29語）
 - 2026-12-17　講義 [第20回 AIプロジェクトの進め方とデータ](lectures/20-ai-projects-and-data.md)を公開（T35・T36の23語）
 - 2026-12-15　講義 [第19回 マルチモーダル・モデルの解釈性・軽量化](lectures/19-multimodal-interpretability-compression.md)を公開（T32・T33・T34の22語）

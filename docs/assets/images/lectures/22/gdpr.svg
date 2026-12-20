@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">GDPR（EU一般データ保護規則）の要点</title>
+  <desc id="d">上の3つの箱：2016年4月に採択、2018年5月25日に適用開始、制裁金は最大2000万ユーロか全世界の年間売上高の4%の高いほう。左のカード「特徴」：EUの外の会社にも適用される（域外適用）、EEAの外への個人データの移転には厳しい条件がある（十分性認定や標準契約条項など）、漏えいは72時間以内に監督機関へ通知、IPアドレスやCookieのIDも個人データ。右のカード「本人の権利」：消去の権利（忘れられる権利）、データポータビリティの権利、自動化された決定だけで判断されない権利、アクセス権と訂正の権利。下の帯：日本は2019年1月23日にEUから十分性認定を受け、EUから日本へ個人データを移しやすくなった。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="580" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">GDPR：EUの一般データ保護規則</text>
+  <rect x="30" y="72" width="226" height="78" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="143.0" y="107.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">2016年4月</text>
+  <text x="143.0" y="129.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">採択</text>
+  <rect x="287" y="72" width="226" height="78" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="107.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">2018年5月25日</text>
+  <text x="400.0" y="129.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">適用開始</text>
+  <rect x="544" y="72" width="226" height="78" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="657.0" y="107.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">最大2000万ユーロ</text>
+  <text x="657.0" y="129.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">か世界売上高の4%</text>
+  <g filter="url(#shadow)"><rect x="30" y="170" width="360" height="236" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="170" width="360" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="50" y="206" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">特徴</text>
+  <text x="50" y="232" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">日本の法律より広く・厳しい</text>
+  <text x="50" y="262" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・EUの外の会社にも適用</text>
+  <text x="50" y="292" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　（EUの人に売る・追跡する）</text>
+  <text x="50" y="322" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・EEAの外への移転に厳しい条件</text>
+  <text x="50" y="352" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・漏えいは72時間以内に通知</text>
+  <text x="50" y="382" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・IPアドレス・Cookieも対象</text>
+  <g filter="url(#shadow)"><rect x="410" y="170" width="360" height="236" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="170" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="206" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">本人の権利</text>
+  <text x="430" y="232" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">本人が自分のデータを動かす</text>
+  <text x="430" y="262" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・消去の権利</text>
+  <text x="430" y="292" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　（忘れられる権利）</text>
+  <text x="430" y="322" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・データポータビリティの権利</text>
+  <text x="430" y="352" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・自動化された決定だけで</text>
+  <text x="430" y="382" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　判断されない権利</text>
+  <rect x="30" y="424" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="457.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">日本は2019年1月23日、EUから「十分性認定」を受けた</text>
+  <text x="400.0" y="481.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">→ EUから日本へ、個人データを移しやすくなった</text>
+  <rect x="30" y="514" width="740" height="46" rx="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="400.0" y="542.4" font-size="15" font-weight="700" fill="#3B6E8F" text-anchor="middle">日本の会社でも、EUの人に商品を売るならGDPRがかかる</text>
+</svg>

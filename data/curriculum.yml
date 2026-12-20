@@ -199,8 +199,8 @@ lectures:
     items: [E01]
     minutes: 60
     focus: 個人情報/個人データ/保有個人データの違い、仮名加工と匿名加工、GDPR
-    status: planned
-    page: null
+    status: published
+    page: lectures/22-personal-information-protection.md
   - number: 23
     part: P7
     title: 知的財産と競争のルール（著作権・特許・不正競争防止・独占禁止）
