@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 456" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">期待値：値×確率を全部足した、平均的な値</title>
+  <desc id="d">左のカード「サイコロの期待値」：1から6の棒が同じ高さで並び、3.5の位置に支点の三角形がある。期待値は（1＋2＋3＋4＋5＋6）×1/6＝3.5で、分布のつり合う点。右のカード「くじの期待値」：1000円が確率0.1、100円が確率0.3、0円が確率0.6。期待値は1000×0.1＋100×0.3＋0×0.6＝130円。下の帯：期待値は何回もくり返したときの平均に近づく（大数の法則）。くじの値段が130円より高ければ、くり返すほど損をする。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="456" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">期待値：くり返したときの平均の見込み</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="280" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">サイコロの期待値</text>
+  <rect x="68" y="176" width="34" height="90" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="85" y="168" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1</text>
+  <rect x="118" y="176" width="34" height="90" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="135" y="168" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2</text>
+  <rect x="168" y="176" width="34" height="90" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="185" y="168" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <rect x="218" y="176" width="34" height="90" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="235" y="168" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">4</text>
+  <rect x="268" y="176" width="34" height="90" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="285" y="168" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">5</text>
+  <rect x="318" y="176" width="34" height="90" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="335" y="168" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">6</text>
+  <line x1="60" y1="266" x2="360" y2="266" stroke="#1F2A5C" stroke-width="4" stroke-linecap="round"/>
+  <path d="M210 268 L196 292 L224 292 Z" fill="#4F5BD5" stroke="#4F5BD5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="210" y="316" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">3.5 でつり合う</text>
+  <text x="50" y="140" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">(1+2+3+4+5+6) × 1/6 = 3.5</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="280" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">くじの期待値</text>
+  <text x="470" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">もらえる額</text>
+  <text x="590" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">確率</text>
+  <text x="700" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">額×確率</text>
+  <text x="470" y="182" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1000円</text>
+  <text x="590" y="182" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.1</text>
+  <text x="700" y="182" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">100</text>
+  <text x="470" y="214" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">100円</text>
+  <text x="590" y="214" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.3</text>
+  <text x="700" y="214" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">30</text>
+  <text x="470" y="246" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">0円</text>
+  <text x="590" y="246" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">0.6</text>
+  <text x="700" y="246" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">0</text>
+  <line x1="426" y1="266" x2="754" y2="266" stroke="#E3E6EF" stroke-width="2" stroke-linecap="round"/>
+  <text x="590" y="306" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">期待値 = 100 + 30 + 0 = 130円</text>
+  <rect x="30" y="368" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="396" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">何回もくり返すと、平均は期待値に近づく（大数の法則）</text>
+  <text x="400" y="420" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">くじが130円より高ければ、くり返すほど損をする</text>
+</svg>

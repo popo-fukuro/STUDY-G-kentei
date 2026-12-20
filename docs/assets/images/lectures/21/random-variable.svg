@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 476" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">確率変数と確率分布：結果を数にし、その数の出やすさを表す</title>
+  <desc id="d">左のカード「確率変数：結果を数にする」。離散型（とびとびの値）：サイコロの目1〜6、1日の来客数0、1、2…、コインの表を1・裏を0。連続型（切れ目のない値）：身長、気温、待ち時間。右のカード「確率分布：サイコロの目X」。1から6までの6本の棒がすべて同じ高さ1/6。棒の高さを全部足すと1になる。下の帯：確率変数は大文字のX、実際にとる値は小文字のxで書く。P（X＝3）＝1/6は「Xが3になる確率は6分の1」と読む。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="476" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">確率変数と確率分布</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="350" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="350" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">確率変数：結果を数にする</text>
+  <text x="50" y="140" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="start">離散型（とびとびの値）</text>
+  <text x="62" y="170" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">サイコロの目：1〜6</text>
+  <text x="62" y="198" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">1日の来客数：0, 1, 2, …</text>
+  <text x="62" y="226" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">コイン：表＝1、裏＝0</text>
+  <text x="50" y="274" font-size="15" font-weight="800" fill="#12A594" text-anchor="start">連続型（切れ目のない値）</text>
+  <text x="62" y="304" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">身長・気温・待ち時間</text>
+  <text x="62" y="332" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">（170.3cm、12.8℃ …）</text>
+  <g filter="url(#shadow)"><rect x="400" y="70" width="370" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="400" y="70" width="370" height="8" rx="4" fill="#F5A524"/>
+  <text x="420" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">確率分布：サイコロの目 X</text>
+  <line x1="454" y1="170" x2="742" y2="170" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="450" y="175" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">1/6</text>
+  <text x="450" y="325" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">0</text>
+  <rect x="466" y="170" width="34" height="150" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="483" y="342" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">1</text>
+  <rect x="512" y="170" width="34" height="150" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="529" y="342" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">2</text>
+  <rect x="558" y="170" width="34" height="150" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="575" y="342" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">3</text>
+  <rect x="604" y="170" width="34" height="150" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="621" y="342" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">4</text>
+  <rect x="650" y="170" width="34" height="150" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="667" y="342" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">5</text>
+  <rect x="696" y="170" width="34" height="150" rx="4" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="713" y="342" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">6</text>
+  <line x1="460" y1="320" x2="736" y2="320" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="460" y1="130" x2="460" y2="320" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="598" y="150" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">6本の高さを足すと 1</text>
+  <rect x="30" y="388" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="416" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">確率変数は大文字 X、実際にとる値は小文字 x</text>
+  <text x="400" y="440" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">P(X = 3) = 1/6 は「Xが3になる確率は6分の1」</text>
+</svg>

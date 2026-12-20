@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 536" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">最小二乗法：予測と実測の差の2乗の合計を最小にする直線</title>
+  <desc id="d">左のカード：勉強時間と点数の5点の散布図に、直線y＝11x＋37を引いた図。各点から直線までの縦の差（残差）が線で示され、その長さを1辺とする正方形が描かれている。右のカード：表。x＝1は実測50・予測48・差＋2・差の2乗4、x＝2は60・59・＋1・1、x＝3は65・70・−5・25、x＝4は80・81・−1・1、x＝5は95・92・＋3・9。差の2乗の合計は40で、これがいちばん小さくなる直線を選ぶ。下の帯：傾き＝共分散÷xの分散＝22÷2＝11、切片＝70−11×3＝37。ルジャンドルが1805年に発表。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="536" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">最小二乗法：差の2乗の合計を最小に</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="400" height="360" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="400" height="8" rx="4" fill="#F5A524"/>
+  <line x1="90" y1="360" x2="400" y2="360" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="82" y="365" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">40</text>
+  <line x1="90" y1="280" x2="400" y2="280" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="82" y="285" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">60</text>
+  <line x1="90" y1="200" x2="400" y2="200" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="82" y="205" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">80</text>
+  <line x1="90" y1="120" x2="400" y2="120" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="82" y="125" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">100</text>
+  <line x1="90" y1="360" x2="400" y2="360" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="90" y1="120" x2="90" y2="360" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="141.667" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1</text>
+  <text x="193.333" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">2</text>
+  <text x="245" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3</text>
+  <text x="296.667" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">4</text>
+  <text x="348.333" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5</text>
+  <text x="400" y="404" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">勉強時間 x（時間）</text>
+  <text x="50" y="106" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">点数 y</text>
+  <line x1="105.5" y1="358.8" x2="384.5" y2="121.2" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <rect x="141.667" y="320" width="8" height="8" rx="0" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <line x1="141.667" y1="320" x2="141.667" y2="328" stroke="#F2645A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="141.667" cy="320" r="7" fill="#1F2A5C"/>
+  <rect x="193.333" y="280" width="4" height="4" rx="0" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <line x1="193.333" y1="280" x2="193.333" y2="284" stroke="#F2645A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="193.333" cy="280" r="7" fill="#1F2A5C"/>
+  <rect x="245" y="240" width="20" height="20" rx="0" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <line x1="245" y1="260" x2="245" y2="240" stroke="#F2645A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="245" cy="260" r="7" fill="#1F2A5C"/>
+  <rect x="296.667" y="196" width="4" height="4" rx="0" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <line x1="296.667" y1="200" x2="296.667" y2="196" stroke="#F2645A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="296.667" cy="200" r="7" fill="#1F2A5C"/>
+  <rect x="348.333" y="140" width="12" height="12" rx="0" fill="#FFEDEB" stroke="#F2645A" stroke-width="1.5"/>
+  <line x1="348.333" y1="140" x2="348.333" y2="152" stroke="#F2645A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="348.333" cy="140" r="7" fill="#1F2A5C"/>
+  <text x="141.667" y="140" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="start">y = 11x + 37</text>
+  <g filter="url(#shadow)"><rect x="450" y="70" width="320" height="360" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="70" width="320" height="8" rx="4" fill="#F5A524"/>
+  <text x="470" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">差（残差）を2乗して足す</text>
+  <text x="480" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">x</text>
+  <text x="540" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">実測</text>
+  <text x="605" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">予測</text>
+  <text x="665" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">差</text>
+  <text x="728" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">差²</text>
+  <line x1="466" y1="158" x2="754" y2="158" stroke="#E3E6EF" stroke-width="2" stroke-linecap="round"/>
+  <text x="480" y="186" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">1</text>
+  <text x="540" y="186" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">50</text>
+  <text x="605" y="186" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">48</text>
+  <text x="665" y="186" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">+2</text>
+  <text x="728" y="186" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">4</text>
+  <text x="480" y="216" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">2</text>
+  <text x="540" y="216" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">60</text>
+  <text x="605" y="216" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">59</text>
+  <text x="665" y="216" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">+1</text>
+  <text x="728" y="216" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">1</text>
+  <text x="480" y="246" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">3</text>
+  <text x="540" y="246" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">65</text>
+  <text x="605" y="246" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">70</text>
+  <text x="665" y="246" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">−5</text>
+  <text x="728" y="246" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">25</text>
+  <text x="480" y="276" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">4</text>
+  <text x="540" y="276" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">80</text>
+  <text x="605" y="276" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">81</text>
+  <text x="665" y="276" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">−1</text>
+  <text x="728" y="276" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">1</text>
+  <text x="480" y="306" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">5</text>
+  <text x="540" y="306" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">95</text>
+  <text x="605" y="306" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">92</text>
+  <text x="665" y="306" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">+3</text>
+  <text x="728" y="306" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">9</text>
+  <line x1="466" y1="322" x2="754" y2="322" stroke="#E3E6EF" stroke-width="2" stroke-linecap="round"/>
+  <text x="480" y="350" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">合計</text>
+  <text x="728" y="350" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">40</text>
+  <text x="470" y="400" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">これが最小になる直線を選ぶ</text>
+  <rect x="30" y="448" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="476" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">傾き = 共分散 ÷ xの分散 = 22 ÷ 2 = 11　切片 = 70 − 11×3 = 37</text>
+  <text x="400" y="500" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">2乗するので、プラスとマイナスの差が打ち消し合わない（ルジャンドル 1805年）</text>
+</svg>

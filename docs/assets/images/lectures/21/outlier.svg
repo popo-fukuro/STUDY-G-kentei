@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 590" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">外れ値：箱ひげ図で見つけ、原因を調べてから扱う</title>
+  <desc id="d">上のカード：通勤時間の箱ひげ図。第1四分位数20分、中央値30分、第3四分位数40分で、箱の長さ（四分位範囲）は20分。上の柵は40＋1.5×20＝70分で、それより外の95分の点が外れ値として示されている。左下のカード「見つけ方」：箱ひげ図で四分位範囲の1.5倍より外、平均から標準偏差の3倍より外、グラフに描いて目で見る。右下のカード「扱い方」：まず原因を調べる（入力ミスか本物か）、除く・上限の値に置きかえる、外れ値に強い指標（中央値・MAE）を使う。下の帯：外れ値はほかから極端に離れた値で、間違いとは限らない。不正検知では外れ値こそ見つけたいもの。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="590" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">外れ値：ほかから極端に離れた値</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">箱ひげ図で見つける（通勤時間・分）</text>
+  <line x1="90" y1="252" x2="710" y2="252" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="90" y1="247" x2="90" y2="257" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="90" y="276" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <line x1="214" y1="247" x2="214" y2="257" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="214" y="276" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">20</text>
+  <line x1="338" y1="247" x2="338" y2="257" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="338" y="276" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">40</text>
+  <line x1="462" y1="247" x2="462" y2="257" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="462" y="276" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">60</text>
+  <line x1="586" y1="247" x2="586" y2="257" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="586" y="276" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">80</text>
+  <line x1="710" y1="247" x2="710" y2="257" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="710" y="276" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">100</text>
+  <line x1="152" y1="176" x2="214" y2="176" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="338" y1="176" x2="462" y2="176" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="152" y1="162" x2="152" y2="190" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round"/>
+  <line x1="462" y1="162" x2="462" y2="190" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round"/>
+  <rect x="214" y="150" width="124" height="52" rx="4" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3"/>
+  <line x1="276" y1="150" x2="276" y2="202" stroke="#4F5BD5" stroke-width="4" stroke-linecap="round"/>
+  <text x="214" y="140" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">Q1</text>
+  <text x="276" y="140" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">中央値</text>
+  <text x="338" y="140" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">Q3</text>
+  <line x1="524" y1="120" x2="524" y2="236" stroke="#F2645A" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <text x="532" y="132" font-size="14" font-weight="700" fill="#F2645A" text-anchor="start">柵 = Q3 + 1.5×IQR = 70</text>
+  <circle cx="679" cy="176" r="10" fill="#F2645A"/>
+  <text x="679" y="210" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">95 外れ値</text>
+  <text x="276" y="226" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">箱の長さ IQR = 40 − 20 = 20</text>
+  <g filter="url(#shadow)"><rect x="30" y="308" width="360" height="176" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="308" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="350" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">見つけ方</text>
+  <circle cx="58" cy="383" r="12" fill="#4F5BD5"/>
+  <text x="58" y="388" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="78" y="388" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">箱ひげ図：IQR×1.5 より外</text>
+  <circle cx="58" cy="415" r="12" fill="#4F5BD5"/>
+  <text x="58" y="420" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="78" y="420" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">平均 ± 3×標準偏差 より外</text>
+  <circle cx="58" cy="447" r="12" fill="#4F5BD5"/>
+  <text x="58" y="452" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="78" y="452" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">グラフに描いて目で見る</text>
+  <g filter="url(#shadow)"><rect x="410" y="308" width="360" height="176" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="308" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="350" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">扱い方</text>
+  <circle cx="438" cy="383" r="12" fill="#12A594"/>
+  <text x="438" y="388" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="458" y="388" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">まず原因を調べる（ミス？本物？）</text>
+  <circle cx="438" cy="415" r="12" fill="#12A594"/>
+  <text x="438" y="420" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="458" y="420" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">除く・上限の値に置きかえる</text>
+  <circle cx="438" cy="447" r="12" fill="#12A594"/>
+  <text x="438" y="452" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="458" y="452" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">外れ値に強い中央値・MAEを使う</text>
+  <rect x="30" y="502" width="740" height="68" rx="12" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="400" y="530" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">外れ値は「間違い」とは限らない</text>
+  <text x="400" y="554" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">不正検知・故障の発見では、外れ値こそ見つけたいもの</text>
+</svg>

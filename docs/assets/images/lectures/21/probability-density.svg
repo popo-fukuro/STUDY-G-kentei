@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 476" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">離散型と連続型：棒の高さが確率か、曲線の下の面積が確率か</title>
+  <desc id="d">左のカード「離散型：棒の高さ＝確率」：2つのサイコロの目の合計2〜12の確率分布。7がいちばん高く6/36。右のカード「連続型：面積＝確率」：身長の確率密度関数の釣り鐘型の曲線。165cmから175cmのあいだが塗られていて、その面積が「身長が165〜175cmになる確率」。曲線の下の面積の合計は1。下の帯：連続型では1点ちょうどの確率は0。確率密度は確率そのものではなく、範囲で積分（面積に）すると確率になる。密度の値は1を超えることもある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="476" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">確率密度：連続した値の「なりやすさ」</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">離散型：棒の高さ＝確率</text>
+  <rect x="73" y="276" width="22" height="24" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="84" y="322" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">2</text>
+  <rect x="101" y="252" width="22" height="48" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="129" y="228" width="22" height="72" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="140" y="322" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">4</text>
+  <rect x="157" y="204" width="22" height="96" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="185" y="180" width="22" height="120" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="196" y="322" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">6</text>
+  <rect x="213" y="156" width="22" height="144" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="224" y="322" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">7</text>
+  <rect x="241" y="180" width="22" height="120" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="252" y="322" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">8</text>
+  <rect x="269" y="204" width="22" height="96" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="297" y="228" width="22" height="72" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="308" y="322" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">10</text>
+  <rect x="325" y="252" width="22" height="48" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <rect x="353" y="276" width="22" height="24" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="364" y="322" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">12</text>
+  <line x1="70" y1="300" x2="378" y2="300" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="70" y1="130" x2="70" y2="300" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="224" y="146" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">合計が7：6/36</text>
+  <text x="378" y="344" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">2つのサイコロの合計</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">連続型：面積＝確率</text>
+  <path d="M560.0 316.0 L560.0 193.8 L561.5 189.6 L563.0 185.5 L564.5 181.5 L566.0 177.6 L567.5 173.8 L569.0 170.2 L570.5 166.7 L572.0 163.4 L573.5 160.4 L575.0 157.5 L576.5 154.9 L578.0 152.5 L579.5 150.3 L581.0 148.4 L582.5 146.8 L584.0 145.5 L585.5 144.5 L587.0 143.7 L588.5 143.3 L590.0 143.1 L591.5 143.3 L593.0 143.7 L594.5 144.5 L596.0 145.5 L597.5 146.8 L599.0 148.4 L600.5 150.3 L602.0 152.5 L603.5 154.9 L605.0 157.5 L606.5 160.4 L608.0 163.4 L609.5 166.7 L611.0 170.2 L612.5 173.8 L614.0 177.6 L615.5 181.5 L617.0 185.5 L618.5 189.6 L620.0 193.8 L620.0 316.0 Z" fill="#E3F7F4" stroke="none" stroke-width="0" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M440.0 316.0 L443.0 316.0 L446.0 315.9 L449.0 315.9 L452.0 315.9 L455.0 315.8 L458.0 315.8 L461.0 315.7 L464.0 315.6 L467.0 315.5 L470.0 315.3 L473.0 315.1 L476.0 314.9 L479.0 314.5 L482.0 314.1 L485.0 313.5 L488.0 312.9 L491.0 312.1 L494.0 311.1 L497.0 309.9 L500.0 308.4 L503.0 306.7 L506.0 304.6 L509.0 302.2 L512.0 299.5 L515.0 296.3 L518.0 292.6 L521.0 288.5 L524.0 283.8 L527.0 278.6 L530.0 272.9 L533.0 266.6 L536.0 259.9 L539.0 252.6 L542.0 244.9 L545.0 236.9 L548.0 228.5 L551.0 219.9 L554.0 211.1 L557.0 202.4 L560.0 193.8 L563.0 185.5 L566.0 177.6 L569.0 170.2 L572.0 163.4 L575.0 157.5 L578.0 152.5 L581.0 148.4 L584.0 145.5 L587.0 143.7 L590.0 143.1 L593.0 143.7 L596.0 145.5 L599.0 148.4 L602.0 152.5 L605.0 157.5 L608.0 163.4 L611.0 170.2 L614.0 177.6 L617.0 185.5 L620.0 193.8 L623.0 202.4 L626.0 211.1 L629.0 219.9 L632.0 228.5 L635.0 236.9 L638.0 244.9 L641.0 252.6 L644.0 259.9 L647.0 266.6 L650.0 272.9 L653.0 278.6 L656.0 283.8 L659.0 288.5 L662.0 292.6 L665.0 296.3 L668.0 299.5 L671.0 302.2 L674.0 304.6 L677.0 306.7 L680.0 308.4 L683.0 309.9 L686.0 311.1 L689.0 312.1 L692.0 312.9 L695.0 313.5 L698.0 314.1 L701.0 314.5 L704.0 314.9 L707.0 315.1 L710.0 315.3 L713.0 315.5 L716.0 315.6 L719.0 315.7 L722.0 315.8 L725.0 315.8 L728.0 315.9 L731.0 315.9 L734.0 315.9 L737.0 316.0 L740.0 316.0" fill="none" stroke="#12A594" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="440" y1="316" x2="740" y2="316" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="440" y1="130" x2="440" y2="316" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="470" y="338" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">150</text>
+  <text x="530" y="338" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">160</text>
+  <text x="590" y="338" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">170</text>
+  <text x="650" y="338" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">180</text>
+  <text x="710" y="338" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">190</text>
+  <text x="590" y="270" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">面積</text>
+  <text x="590" y="292" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">＝確率</text>
+  <text x="740" y="150" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">身長（cm）</text>
+  <rect x="30" y="378" width="740" height="68" rx="12" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="400" y="406" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">連続型では「ちょうど170.000…cm」の確率は0。範囲の面積で考える</text>
+  <text x="400" y="430" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">曲線の下の面積の合計は1。密度の値は1を超えることもある</text>
+</svg>

@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 476" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">偏相関係数：第3の変数の影響を除いた相関</title>
+  <desc id="d">左のカード：アイスの売上と水の事故の散布図。右上がりで相関係数は約0.59。中央の矢印「気温の影響を除く」。右のカード：気温では説明できない部分（残り）どうしの散布図。点はばらばらで、偏相関係数はほぼ0。下の帯：アイスと事故の相関0.60、アイスと気温0.80、事故と気温0.75のとき、偏相関係数は（0.60−0.80×0.75）÷√（（1−0.80²）（1−0.75²））＝0。気温をそろえると、アイスと事故には関係がない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="476" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">偏相関係数：第3の変数をそろえて見る</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="320" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="320" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">アイス × 事故</text>
+  <rect x="60" y="128" width="260" height="178" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <circle cx="153.877" cy="215.273" r="4.5" fill="#F2645A"/>
+  <circle cx="186.533" cy="221.909" r="4.5" fill="#F2645A"/>
+  <circle cx="227.506" cy="152.611" r="4.5" fill="#F2645A"/>
+  <circle cx="205.248" cy="246.818" r="4.5" fill="#F2645A"/>
+  <circle cx="72" cy="296" r="4.5" fill="#F2645A"/>
+  <circle cx="142.075" cy="268.821" r="4.5" fill="#F2645A"/>
+  <circle cx="266.546" cy="170.448" r="4.5" fill="#F2645A"/>
+  <circle cx="222.626" cy="163.253" r="4.5" fill="#F2645A"/>
+  <circle cx="246.022" cy="202.814" r="4.5" fill="#F2645A"/>
+  <circle cx="239.15" cy="219.039" r="4.5" fill="#F2645A"/>
+  <circle cx="98.3619" cy="239.642" r="4.5" fill="#F2645A"/>
+  <circle cx="276.445" cy="153.375" r="4.5" fill="#F2645A"/>
+  <circle cx="227.745" cy="147.35" r="4.5" fill="#F2645A"/>
+  <circle cx="239.536" cy="197.335" r="4.5" fill="#F2645A"/>
+  <circle cx="147.003" cy="220.513" r="4.5" fill="#F2645A"/>
+  <circle cx="211.351" cy="210.183" r="4.5" fill="#F2645A"/>
+  <circle cx="197.238" cy="180.907" r="4.5" fill="#F2645A"/>
+  <circle cx="270.9" cy="182.086" r="4.5" fill="#F2645A"/>
+  <circle cx="73.2294" cy="234.828" r="4.5" fill="#F2645A"/>
+  <circle cx="189.813" cy="162.819" r="4.5" fill="#F2645A"/>
+  <circle cx="270.06" cy="198.472" r="4.5" fill="#F2645A"/>
+  <circle cx="286.045" cy="220.49" r="4.5" fill="#F2645A"/>
+  <circle cx="273.169" cy="138" r="4.5" fill="#F2645A"/>
+  <circle cx="141.161" cy="217.242" r="4.5" fill="#F2645A"/>
+  <circle cx="269.411" cy="198.742" r="4.5" fill="#F2645A"/>
+  <circle cx="237.714" cy="162.372" r="4.5" fill="#F2645A"/>
+  <circle cx="239.693" cy="228.103" r="4.5" fill="#F2645A"/>
+  <circle cx="278.903" cy="209.352" r="4.5" fill="#F2645A"/>
+  <circle cx="229.396" cy="197.971" r="4.5" fill="#F2645A"/>
+  <circle cx="169.174" cy="214.843" r="4.5" fill="#F2645A"/>
+  <circle cx="142.033" cy="218.742" r="4.5" fill="#F2645A"/>
+  <circle cx="172.164" cy="184.131" r="4.5" fill="#F2645A"/>
+  <circle cx="194.458" cy="259.524" r="4.5" fill="#F2645A"/>
+  <circle cx="116.349" cy="228.122" r="4.5" fill="#F2645A"/>
+  <circle cx="179.256" cy="207.655" r="4.5" fill="#F2645A"/>
+  <circle cx="185.408" cy="202.973" r="4.5" fill="#F2645A"/>
+  <circle cx="260.562" cy="144.399" r="4.5" fill="#F2645A"/>
+  <circle cx="192.907" cy="222.593" r="4.5" fill="#F2645A"/>
+  <circle cx="163.535" cy="215.043" r="4.5" fill="#F2645A"/>
+  <circle cx="308" cy="202.993" r="4.5" fill="#F2645A"/>
+  <text x="190" y="330" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">相関係数 r ≈ 0.59</text>
+  <g filter="url(#shadow)"><rect x="450" y="70" width="320" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="70" width="320" height="8" rx="4" fill="#12A594"/>
+  <text x="470" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">気温で説明できない残り</text>
+  <rect x="480" y="128" width="260" height="178" rx="6" fill="#FFFFFF" stroke="#E3E6EF" stroke-width="2"/>
+  <circle cx="576.581" cy="201.986" r="4.5" fill="#12A594"/>
+  <circle cx="585.471" cy="243.186" r="4.5" fill="#12A594"/>
+  <circle cx="548.343" cy="188.181" r="4.5" fill="#12A594"/>
+  <circle cx="638.861" cy="270.788" r="4.5" fill="#12A594"/>
+  <circle cx="547.415" cy="280.504" r="4.5" fill="#12A594"/>
+  <circle cx="602.431" cy="268.079" r="4.5" fill="#12A594"/>
+  <circle cx="598.653" cy="227.2" r="4.5" fill="#12A594"/>
+  <circle cx="568.717" cy="187.723" r="4.5" fill="#12A594"/>
+  <circle cx="663.052" cy="217.899" r="4.5" fill="#12A594"/>
+  <circle cx="608.874" cy="278.469" r="4.5" fill="#12A594"/>
+  <circle cx="496.409" cy="243.017" r="4.5" fill="#12A594"/>
+  <circle cx="614.581" cy="195.592" r="4.5" fill="#12A594"/>
+  <circle cx="541.577" cy="183.694" r="4.5" fill="#12A594"/>
+  <circle cx="701.727" cy="173.38" r="4.5" fill="#12A594"/>
+  <circle cx="535.881" cy="233.002" r="4.5" fill="#12A594"/>
+  <circle cx="585.467" cy="248.837" r="4.5" fill="#12A594"/>
+  <circle cx="608.719" cy="163.764" r="4.5" fill="#12A594"/>
+  <circle cx="662.087" cy="207.941" r="4.5" fill="#12A594"/>
+  <circle cx="492" cy="210.111" r="4.5" fill="#12A594"/>
+  <circle cx="587.401" cy="138" r="4.5" fill="#12A594"/>
+  <circle cx="672.781" cy="229.194" r="4.5" fill="#12A594"/>
+  <circle cx="701.194" cy="266.351" r="4.5" fill="#12A594"/>
+  <circle cx="634.528" cy="149.902" r="4.5" fill="#12A594"/>
+  <circle cx="587.325" cy="184.107" r="4.5" fill="#12A594"/>
+  <circle cx="590.98" cy="287.185" r="4.5" fill="#12A594"/>
+  <circle cx="580.092" cy="194.414" r="4.5" fill="#12A594"/>
+  <circle cx="728" cy="210.766" r="4.5" fill="#12A594"/>
+  <circle cx="700.426" cy="238.899" r="4.5" fill="#12A594"/>
+  <circle cx="610.224" cy="228.63" r="4.5" fill="#12A594"/>
+  <circle cx="655.63" cy="161.572" r="4.5" fill="#12A594"/>
+  <circle cx="576.946" cy="195.165" r="4.5" fill="#12A594"/>
+  <circle cx="532.364" cy="196.72" r="4.5" fill="#12A594"/>
+  <circle cx="721.381" cy="223.441" r="4.5" fill="#12A594"/>
+  <circle cx="510.586" cy="231.532" r="4.5" fill="#12A594"/>
+  <circle cx="577.931" cy="214.747" r="4.5" fill="#12A594"/>
+  <circle cx="608.584" cy="191.11" r="4.5" fill="#12A594"/>
+  <circle cx="629.259" cy="151.586" r="4.5" fill="#12A594"/>
+  <circle cx="578.639" cy="256.214" r="4.5" fill="#12A594"/>
+  <circle cx="575.846" cy="212.581" r="4.5" fill="#12A594"/>
+  <circle cx="648.35" cy="296" r="4.5" fill="#12A594"/>
+  <text x="610" y="330" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">偏相関係数 ≈ 0.00</text>
+  <line x1="362" y1="200" x2="438" y2="200" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="400" y="180" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">気温の</text>
+  <text x="400" y="232" font-size="14" font-weight="800" fill="#4F5BD5" text-anchor="middle">影響を除く</text>
+  <rect x="30" y="358" width="740" height="98" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="388" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">例：アイス×事故 0.60、アイス×気温 0.80、事故×気温 0.75</text>
+  <text x="400" y="414" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">偏相関 = (0.60 − 0.80×0.75) ÷ √((1−0.80²)(1−0.75²)) = 0</text>
+  <text x="400" y="440" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">→ 気温をそろえると、アイスと事故には関係がない</text>
+</svg>

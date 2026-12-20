@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 476" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ポアソン分布：一定の時間に、まれな出来事が何回起きるか</title>
+  <desc id="d">左のカード「ポアソン分布（λ＝2）」：1時間に平均2件の問い合わせが来るときの件数0〜7の確率。0件0.14、1件0.27、2件0.27、3件0.18、4件0.09、5件0.04で、右に裾をひく形。右のカード「こんな数に使う」：1時間の問い合わせの件数、1日の交通事故の件数、1ページの誤字の数、馬に蹴られて亡くなった兵士の数（ボルトキエヴィッチ、1898年）。下の帯：P（X＝k）＝λ^k×e^（−λ）÷k!。平均も分散もλ。二項分布でnが大きくpが小さい（np＝λ）ときの近似になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="476" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">ポアソン分布：まれな出来事の回数</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="460" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="460" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ポアソン分布（λ = 2）</text>
+  <text x="50" y="130" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">1時間に平均2件の問い合わせ</text>
+  <rect x="76" y="244.212" width="40" height="75.7878" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="96" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <text x="96" y="236.212" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.14</text>
+  <rect x="128" y="168.424" width="40" height="151.576" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="148" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1</text>
+  <text x="148" y="160.424" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.27</text>
+  <rect x="180" y="168.424" width="40" height="151.576" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="200" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">2</text>
+  <text x="200" y="160.424" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.27</text>
+  <rect x="232" y="218.95" width="40" height="101.05" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="252" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3</text>
+  <text x="252" y="210.95" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.18</text>
+  <rect x="284" y="269.475" width="40" height="50.5252" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="304" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">4</text>
+  <text x="304" y="261.475" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.09</text>
+  <rect x="336" y="299.79" width="40" height="20.2101" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="356" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5</text>
+  <rect x="388" y="313.263" width="40" height="6.73669" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="408" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">6</text>
+  <rect x="440" y="318.075" width="40" height="1.92477" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="460" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">7</text>
+  <line x1="66" y1="320" x2="486" y2="320" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="486" y="362" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">件数</text>
+  <g filter="url(#shadow)"><rect x="510" y="70" width="260" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="510" y="70" width="260" height="8" rx="4" fill="#12A594"/>
+  <text x="530" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">こんな数に使う</text>
+  <text x="530" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">1時間の問い合わせ件数</text>
+  <text x="530" y="186" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">1日の交通事故の件数</text>
+  <text x="530" y="222" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">1ページの誤字の数</text>
+  <text x="530" y="258" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">馬に蹴られた兵士の数</text>
+  <text x="530" y="294" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">（1898年の有名な例）</text>
+  <rect x="30" y="388" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="416" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">P(X = k) = λ^k × e^(−λ) ÷ k!　平均も分散も λ</text>
+  <text x="400" y="440" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">二項分布で n が大きく p が小さい（np = λ）ときの近似</text>
+</svg>

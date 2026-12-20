@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 532" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">分散と標準偏差：平均が同じでもばらつきが違う2つのグループ</title>
+  <desc id="d">上のカード：グループAは4、5、5、5、6。平均5、偏差は−1、0、0、0、＋1、分散は（1＋0＋0＋0＋1）÷5＝0.4、標準偏差は約0.63。下のカード：グループBは1、3、5、7、9。平均5、偏差は−4、−2、0、＋2、＋4、分散は（16＋4＋0＋4＋16）÷5＝8、標準偏差は約2.83。数直線の上に点と平均の線、平均からの矢印（偏差）が描かれている。下の帯：分散は偏差の2乗の平均で、単位も2乗になる。標準偏差は分散の平方根で、元の単位にもどる。標本から母集団を推定するときはn−1で割る（不偏分散）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="532" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">分散と標準偏差：平均からのばらつき</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">グループA：4, 5, 5, 5, 6（平均 5）</text>
+  <line x1="60" y1="210" x2="440" y2="210" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="206" x2="60" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="60" y="232" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <line x1="98" y1="206" x2="98" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="98" y="232" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1</text>
+  <line x1="136" y1="206" x2="136" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="174" y1="206" x2="174" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="174" y="232" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3</text>
+  <line x1="212" y1="206" x2="212" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="250" y1="206" x2="250" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="250" y="232" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5</text>
+  <line x1="288" y1="206" x2="288" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="326" y1="206" x2="326" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="326" y="232" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">7</text>
+  <line x1="364" y1="206" x2="364" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="402" y1="206" x2="402" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="402" y="232" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">9</text>
+  <line x1="440" y1="206" x2="440" y2="214" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="440" y="232" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">10</text>
+  <line x1="250" y1="130" x2="250" y2="210" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <text x="250" y="126" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start"></text>
+  <line x1="250" y1="192" x2="220" y2="192" stroke="#12A594" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="212" cy="192" r="9" fill="#1F2A5C"/>
+  <circle cx="250" cy="192" r="9" fill="#1F2A5C"/>
+  <circle cx="250" cy="170" r="9" fill="#1F2A5C"/>
+  <circle cx="250" cy="148" r="9" fill="#1F2A5C"/>
+  <line x1="250" y1="192" x2="280" y2="192" stroke="#12A594" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="288" cy="192" r="9" fill="#1F2A5C"/>
+  <text x="470" y="156" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">偏差：−1, 0, 0, 0, +1</text>
+  <text x="470" y="184" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">分散 = (1+0+0+0+1) ÷ 5 = 0.4</text>
+  <text x="470" y="212" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">標準偏差 = √0.4 ≈ 0.63</text>
+  <g filter="url(#shadow)"><rect x="30" y="256" width="740" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="256" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="298" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">グループB：1, 3, 5, 7, 9（平均 5）</text>
+  <line x1="60" y1="396" x2="440" y2="396" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="60" y1="392" x2="60" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="60" y="418" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <line x1="98" y1="392" x2="98" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="98" y="418" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1</text>
+  <line x1="136" y1="392" x2="136" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="174" y1="392" x2="174" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="174" y="418" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3</text>
+  <line x1="212" y1="392" x2="212" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="250" y1="392" x2="250" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="250" y="418" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5</text>
+  <line x1="288" y1="392" x2="288" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="326" y1="392" x2="326" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="326" y="418" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">7</text>
+  <line x1="364" y1="392" x2="364" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="402" y1="392" x2="402" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="402" y="418" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">9</text>
+  <line x1="440" y1="392" x2="440" y2="400" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="440" y="418" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">10</text>
+  <line x1="250" y1="316" x2="250" y2="396" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <text x="250" y="312" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start"></text>
+  <line x1="250" y1="378" x2="106" y2="378" stroke="#F2645A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="98" cy="378" r="9" fill="#1F2A5C"/>
+  <line x1="250" y1="378" x2="182" y2="378" stroke="#F2645A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="174" cy="378" r="9" fill="#1F2A5C"/>
+  <circle cx="250" cy="378" r="9" fill="#1F2A5C"/>
+  <line x1="250" y1="378" x2="318" y2="378" stroke="#F2645A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="326" cy="378" r="9" fill="#1F2A5C"/>
+  <line x1="250" y1="378" x2="394" y2="378" stroke="#F2645A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="402" cy="378" r="9" fill="#1F2A5C"/>
+  <text x="470" y="342" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">偏差：−4, −2, 0, +2, +4</text>
+  <text x="470" y="370" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">分散 = (16+4+0+4+16) ÷ 5 = 8</text>
+  <text x="470" y="398" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">標準偏差 = √8 ≈ 2.83</text>
+  <rect x="30" y="444" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="472" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">分散＝偏差の2乗の平均（単位も2乗）／標準偏差＝分散の平方根（元の単位）</text>
+  <text x="400" y="496" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">標本から母集団のばらつきを推定するときは n−1 で割る（不偏分散）</text>
+</svg>

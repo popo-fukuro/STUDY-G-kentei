@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">仮説検定：帰無仮説を立て、データがそれと合わないほど珍しいかを確かめる</title>
+  <desc id="d">左のカード：帰無仮説「コインは公平（p＝0.5）」が正しいとしたときの、10回中の表の回数の二項分布。9回と10回の棒が赤く塗られ、その確率の合計（p値）は11/1024で約1.1％。右のカード：手順。①帰無仮説H0：表と裏は半々。②対立仮説H1：表が出やすい。③データ：10回中9回が表。④H0のもとで9回以上が出る確率（p値）は約1.1％。⑤有意水準5％より小さいのでH0を棄却し、H1を採択する。下のカード：2種類の誤り。第1種の誤りはH0が正しいのに棄却すること（あわてんぼう）、確率は有意水準。第2種の誤りはH0がまちがっているのに棄却しないこと（ぼんやり）。下の帯：棄却できなくても、H0が正しいと証明されたわけではない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">仮説検定：帰無仮説と対立仮説</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="430" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="430" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">H0（公平）のもとでの表の回数</text>
+  <rect x="64" y="339.316" width="28" height="1" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="78" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <rect x="100" y="333.164" width="28" height="6.83594" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="114" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1</text>
+  <rect x="136" y="309.238" width="28" height="30.7617" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="150" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">2</text>
+  <rect x="172" y="257.969" width="28" height="82.0312" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="186" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3</text>
+  <rect x="208" y="196.445" width="28" height="143.555" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="222" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">4</text>
+  <rect x="244" y="167.734" width="28" height="172.266" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="258" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5</text>
+  <rect x="280" y="196.445" width="28" height="143.555" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="294" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">6</text>
+  <rect x="316" y="257.969" width="28" height="82.0312" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="330" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">7</text>
+  <rect x="352" y="309.238" width="28" height="30.7617" rx="3" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="366" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">8</text>
+  <rect x="388" y="333.164" width="28" height="6.83594" rx="3" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="402" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">9</text>
+  <rect x="424" y="339.316" width="28" height="1" rx="3" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="438" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">10</text>
+  <line x1="56" y1="340" x2="456" y2="340" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="420" y="250" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">p値</text>
+  <text x="420" y="272" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">≈1.1%</text>
+  <line x1="420" y1="282" x2="402" y2="318" stroke="#F2645A" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="456" y="384" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">表の回数（10回中）</text>
+  <g filter="url(#shadow)"><rect x="480" y="70" width="290" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="480" y="70" width="290" height="8" rx="4" fill="#F5A524"/>
+  <text x="500" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">手順</text>
+  <circle cx="508" cy="141" r="12" fill="#F5A524"/>
+  <text x="508" y="146" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="528" y="146" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">H0：表と裏は半々</text>
+  <circle cx="508" cy="175" r="12" fill="#F5A524"/>
+  <text x="508" y="180" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="528" y="180" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">H1：表が出やすい</text>
+  <circle cx="508" cy="209" r="12" fill="#F5A524"/>
+  <text x="508" y="214" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="528" y="214" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">データ：10回中9回表</text>
+  <circle cx="508" cy="243" r="12" fill="#F5A524"/>
+  <text x="508" y="248" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="528" y="248" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">H0のもとで9回以上の</text>
+  <text x="528" y="282" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">確率（p値）≈ 1.1%</text>
+  <circle cx="508" cy="311" r="12" fill="#F5A524"/>
+  <text x="508" y="316" font-size="14" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="528" y="316" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">有意水準5%より小さい</text>
+  <text x="528" y="350" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">→ H0を棄却、H1を採択</text>
+  <g filter="url(#shadow)"><rect x="30" y="418" width="740" height="116" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="418" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="460" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">2種類の誤り</text>
+  <text x="50" y="486" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">第1種の誤り：H0が正しいのに棄却する（あわてんぼう）。確率＝有意水準</text>
+  <text x="50" y="516" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">第2種の誤り：H0がまちがっているのに棄却しない（見のがし）</text>
+  <rect x="30" y="552" width="740" height="44" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="580" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">「棄却できない」は「H0が正しいと証明された」ではない</text>
+</svg>

@@ -191,8 +191,8 @@ lectures:
     items: [T37]
     minutes: 120
     focus: 代表値とばらつき、確率分布、相関と疑似相関、検定、距離と類似度
-    status: planned
-    page: null
+    status: published
+    page: lectures/21-math-and-statistics.md
   - number: 22
     part: P7
     title: 個人情報保護法

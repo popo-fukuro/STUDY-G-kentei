@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 508" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">度数分布表とヒストグラム：20人のテストの点数</title>
+  <desc id="d">左のカード：度数分布表。階級（点）と度数（人数）と相対度数。40〜50点が2人（0.10）、50〜60点が4人（0.20）、60〜70点が7人（0.35）、70〜80点が5人（0.25）、80〜90点が2人（0.10）、合計20人（1.00）。右のカード：同じデータのヒストグラム。横軸は点数、縦軸は人数で、60〜70点の棒がいちばん高い。下の帯：ヒストグラムは階級が切れ目なく続くので、棒の間をあけない。階級の幅を変えると形の見え方が変わる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="508" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">度数分布：区間に分けて数える</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="300" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="300" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">度数分布表</text>
+  <text x="50" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">階級（点）</text>
+  <text x="200" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">度数</text>
+  <text x="280" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">相対度数</text>
+  <line x1="46" y1="158" x2="314" y2="158" stroke="#E3E6EF" stroke-width="2" stroke-linecap="round"/>
+  <text x="50" y="186" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">40〜50</text>
+  <text x="200" y="186" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">2人</text>
+  <text x="280" y="186" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.10</text>
+  <text x="50" y="220" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">50〜60</text>
+  <text x="200" y="220" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">4人</text>
+  <text x="280" y="220" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.20</text>
+  <text x="50" y="254" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">60〜70</text>
+  <text x="200" y="254" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">7人</text>
+  <text x="280" y="254" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.35</text>
+  <text x="50" y="288" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">70〜80</text>
+  <text x="200" y="288" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">5人</text>
+  <text x="280" y="288" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.25</text>
+  <text x="50" y="322" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">80〜90</text>
+  <text x="200" y="322" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">2人</text>
+  <text x="280" y="322" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.10</text>
+  <line x1="46" y1="346" x2="314" y2="346" stroke="#E3E6EF" stroke-width="2" stroke-linecap="round"/>
+  <text x="50" y="374" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">合計</text>
+  <text x="200" y="374" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">20人</text>
+  <text x="280" y="374" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1.00</text>
+  <g filter="url(#shadow)"><rect x="350" y="70" width="420" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="350" y="70" width="420" height="8" rx="4" fill="#F5A524"/>
+  <text x="370" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ヒストグラム</text>
+  <text x="372" y="150" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">人数</text>
+  <line x1="410" y1="350" x2="740" y2="350" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="400" y="355" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">0</text>
+  <line x1="410" y1="300" x2="740" y2="300" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="400" y="305" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">2</text>
+  <line x1="410" y1="250" x2="740" y2="250" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="400" y="255" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">4</text>
+  <line x1="410" y1="200" x2="740" y2="200" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="400" y="205" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">6</text>
+  <rect x="410" y="300" width="66" height="50" rx="0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="443" y="292" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2</text>
+  <rect x="476" y="250" width="66" height="100" rx="0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="509" y="242" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">4</text>
+  <rect x="542" y="175" width="66" height="175" rx="0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="575" y="167" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">7</text>
+  <rect x="608" y="225" width="66" height="125" rx="0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="641" y="217" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">5</text>
+  <rect x="674" y="300" width="66" height="50" rx="0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="707" y="292" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">2</text>
+  <line x1="410" y1="350" x2="740" y2="350" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="410" y1="158" x2="410" y2="350" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="410" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">40</text>
+  <text x="476" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">50</text>
+  <text x="542" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">60</text>
+  <text x="608" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">70</text>
+  <text x="674" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">80</text>
+  <text x="740" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">90</text>
+  <text x="748" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">点</text>
+  <rect x="30" y="418" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="446" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">ヒストグラムは階級が切れ目なく続くので、棒の間をあけない</text>
+  <text x="400" y="470" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">階級の幅を変えると、形の見え方が変わる</text>
+</svg>

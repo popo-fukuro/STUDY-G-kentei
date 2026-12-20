@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 506" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">マハラノビス距離：データのばらつきと相関を考えた距離</title>
+  <desc id="d">左のカード：右上がりに細長く広がった点の集まりと、その中心から1、2、3倍の標準偏差の楕円の等高線。中心から同じ長さだけ離れた2つの点Pと点Q。Pは細長い方向（ばらつきの大きい方向）にあり、楕円の内側でふつうの点。Qは細い方向にあり、3の等高線の上で珍しい点。右のカード：ユークリッド距離ではPもQも同じ。マハラノビス距離ではPは1.5、Qは3.0で、Qの方が遠い（異常）。下の帯：マハラノビスが1936年に発表。異常検知に使う。共分散行列が単位行列なら、ユークリッド距離と同じになる。1次元なら|x−μ|÷σ。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="506" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">マハラノビス距離：ばらつきを考えた距離</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="440" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="440" height="8" rx="4" fill="#4F5BD5"/>
+  <ellipse cx="250" cy="238" rx="180" ry="90" transform="rotate(-35 250 238)" fill="none" stroke="#4F5BD5" stroke-width="2" stroke-dasharray="6 5" opacity="0.9"/>
+  <ellipse cx="250" cy="238" rx="120" ry="60" transform="rotate(-35 250 238)" fill="none" stroke="#4F5BD5" stroke-width="2" stroke-dasharray="6 5" opacity="0.9"/>
+  <ellipse cx="250" cy="238" rx="60" ry="30" transform="rotate(-35 250 238)" fill="none" stroke="#4F5BD5" stroke-width="2" stroke-dasharray="6 5" opacity="0.9"/>
+  <circle cx="233.145" cy="204.022" r="3.5" fill="#9AA2CC"/>
+  <circle cx="187.147" cy="245.666" r="3.5" fill="#9AA2CC"/>
+  <circle cx="241.763" cy="253.345" r="3.5" fill="#9AA2CC"/>
+  <circle cx="340.659" cy="168.75" r="3.5" fill="#9AA2CC"/>
+  <circle cx="235.338" cy="221.55" r="3.5" fill="#9AA2CC"/>
+  <circle cx="305.915" cy="199.978" r="3.5" fill="#9AA2CC"/>
+  <circle cx="295.655" cy="241.693" r="3.5" fill="#9AA2CC"/>
+  <circle cx="239.512" cy="261.39" r="3.5" fill="#9AA2CC"/>
+  <circle cx="210.477" cy="320.921" r="3.5" fill="#9AA2CC"/>
+  <circle cx="174.145" cy="299.854" r="3.5" fill="#9AA2CC"/>
+  <circle cx="247.038" cy="251.806" r="3.5" fill="#9AA2CC"/>
+  <circle cx="276.379" cy="268.442" r="3.5" fill="#9AA2CC"/>
+  <circle cx="241.997" cy="234.884" r="3.5" fill="#9AA2CC"/>
+  <circle cx="301.474" cy="232.949" r="3.5" fill="#9AA2CC"/>
+  <circle cx="265.022" cy="301.283" r="3.5" fill="#9AA2CC"/>
+  <circle cx="263.045" cy="309.316" r="3.5" fill="#9AA2CC"/>
+  <circle cx="161.284" cy="259.778" r="3.5" fill="#9AA2CC"/>
+  <circle cx="128.051" cy="294.144" r="3.5" fill="#9AA2CC"/>
+  <circle cx="271.49" cy="234.391" r="3.5" fill="#9AA2CC"/>
+  <circle cx="263.5" cy="209.23" r="3.5" fill="#9AA2CC"/>
+  <circle cx="305.346" cy="207.684" r="3.5" fill="#9AA2CC"/>
+  <circle cx="231.297" cy="273.239" r="3.5" fill="#9AA2CC"/>
+  <circle cx="202.29" cy="273.052" r="3.5" fill="#9AA2CC"/>
+  <circle cx="192.993" cy="238.781" r="3.5" fill="#9AA2CC"/>
+  <circle cx="176.94" cy="329.214" r="3.5" fill="#9AA2CC"/>
+  <circle cx="239.165" cy="322.234" r="3.5" fill="#9AA2CC"/>
+  <circle cx="245.114" cy="260.656" r="3.5" fill="#9AA2CC"/>
+  <circle cx="315.265" cy="219.087" r="3.5" fill="#9AA2CC"/>
+  <circle cx="253.916" cy="259.831" r="3.5" fill="#9AA2CC"/>
+  <circle cx="301.055" cy="243.915" r="3.5" fill="#9AA2CC"/>
+  <circle cx="240.041" cy="232.03" r="3.5" fill="#9AA2CC"/>
+  <circle cx="308.645" cy="162.215" r="3.5" fill="#9AA2CC"/>
+  <circle cx="220.985" cy="247.149" r="3.5" fill="#9AA2CC"/>
+  <circle cx="198.761" cy="213.57" r="3.5" fill="#9AA2CC"/>
+  <circle cx="264.01" cy="236.084" r="3.5" fill="#9AA2CC"/>
+  <circle cx="242.23" cy="250.761" r="3.5" fill="#9AA2CC"/>
+  <circle cx="256.444" cy="265.679" r="3.5" fill="#9AA2CC"/>
+  <circle cx="236.388" cy="233.892" r="3.5" fill="#9AA2CC"/>
+  <circle cx="242.497" cy="248.678" r="3.5" fill="#9AA2CC"/>
+  <circle cx="249.671" cy="202.764" r="3.5" fill="#9AA2CC"/>
+  <circle cx="234.398" cy="262.579" r="3.5" fill="#9AA2CC"/>
+  <circle cx="336.255" cy="158.193" r="3.5" fill="#9AA2CC"/>
+  <circle cx="298.27" cy="225.772" r="3.5" fill="#9AA2CC"/>
+  <circle cx="187.145" cy="271.086" r="3.5" fill="#9AA2CC"/>
+  <circle cx="227.295" cy="292.628" r="3.5" fill="#9AA2CC"/>
+  <circle cx="195.013" cy="295.04" r="3.5" fill="#9AA2CC"/>
+  <circle cx="311.895" cy="210.538" r="3.5" fill="#9AA2CC"/>
+  <circle cx="167.253" cy="271.445" r="3.5" fill="#9AA2CC"/>
+  <circle cx="238.708" cy="215.001" r="3.5" fill="#9AA2CC"/>
+  <circle cx="311.968" cy="200.79" r="3.5" fill="#9AA2CC"/>
+  <circle cx="243.664" cy="244.102" r="3.5" fill="#9AA2CC"/>
+  <circle cx="182.724" cy="260.607" r="3.5" fill="#9AA2CC"/>
+  <circle cx="314.452" cy="186.505" r="3.5" fill="#9AA2CC"/>
+  <circle cx="242.802" cy="252.558" r="3.5" fill="#9AA2CC"/>
+  <circle cx="225.467" cy="284.621" r="3.5" fill="#9AA2CC"/>
+  <circle cx="244.787" cy="272.485" r="3.5" fill="#9AA2CC"/>
+  <circle cx="255.645" cy="291.812" r="3.5" fill="#9AA2CC"/>
+  <circle cx="266.362" cy="224.745" r="3.5" fill="#9AA2CC"/>
+  <circle cx="230.621" cy="211.139" r="3.5" fill="#9AA2CC"/>
+  <circle cx="222.257" cy="275.115" r="3.5" fill="#9AA2CC"/>
+  <circle cx="210.822" cy="241.506" r="3.5" fill="#9AA2CC"/>
+  <circle cx="188.019" cy="245.295" r="3.5" fill="#9AA2CC"/>
+  <circle cx="219.193" cy="225.705" r="3.5" fill="#9AA2CC"/>
+  <circle cx="250" cy="238" r="6" fill="#1F2A5C"/>
+  <text x="258" y="258" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="start">中心</text>
+  <line x1="250" y1="238" x2="323.724" y2="186.378" stroke="#12A594" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="323.724" cy="186.378" r="9" fill="#12A594"/>
+  <text x="337.724" y="178.378" font-size="18" font-weight="800" fill="#12A594" text-anchor="start">P</text>
+  <line x1="250" y1="238" x2="198.378" y2="164.276" stroke="#F2645A" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="198.378" cy="164.276" r="9" fill="#F2645A"/>
+  <text x="184.378" y="156.276" font-size="18" font-weight="800" fill="#F2645A" text-anchor="end">Q</text>
+  <text x="110" y="386" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">点線の楕円：標準偏差の1・2・3倍</text>
+  <g filter="url(#shadow)"><rect x="490" y="70" width="280" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="490" y="70" width="280" height="8" rx="4" fill="#12A594"/>
+  <text x="510" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">PとQ、どちらが遠い？</text>
+  <text x="510" y="148" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">ユークリッド距離</text>
+  <text x="510" y="178" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">P も Q も同じ長さ</text>
+  <text x="510" y="226" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">マハラノビス距離</text>
+  <text x="510" y="256" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">P ＝ 1.5（ふつう）</text>
+  <text x="510" y="286" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">Q ＝ 3.0（珍しい）</text>
+  <text x="510" y="316" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">ばらつきの小さい方向へ</text>
+  <text x="510" y="346" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">のずれを重く数える</text>
+  <rect x="30" y="418" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="446" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">マハラノビス（1936年）。異常検知に使う。1次元なら |x − μ| ÷ σ</text>
+  <text x="400" y="470" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">共分散行列が単位行列（相関なし・ばらつき1）ならユークリッド距離と同じ</text>
+</svg>

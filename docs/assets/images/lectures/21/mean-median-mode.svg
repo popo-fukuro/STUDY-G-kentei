@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 534" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">平均・中央値・最頻値：7人の1か月の読書冊数</title>
+  <desc id="d">上のカード：7人の読書冊数1、2、2、3、4、5、11冊を数直線上に点で並べた図。最頻値2、中央値3、平均4の位置に縦の線がある。11冊の人が平均を右に引っ張っている。下の3枚のカード。平均：合計÷個数＝28÷7＝4。中央値：小さい順に並べて真ん中（4番目）＝3。最頻値：いちばん多く現れる値＝2。下の帯：11冊の人を除くと、平均は4から約2.8に大きく下がるが、中央値は3から2.5へ少ししか動かない。平均は外れ値に引っ張られやすい。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="534" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">平均・中央値・最頻値：「ふつう」の3つの測り方</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="210" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="102" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">7人の読書冊数：1, 2, 2, 3, 4, 5, 11</text>
+  <line x1="178" y1="122" x2="178" y2="238" stroke="#F5A524" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <text x="184" y="136" font-size="15" font-weight="800" fill="#F5A524" text-anchor="start">最頻値 2</text>
+  <line x1="232" y1="146" x2="232" y2="238" stroke="#12A594" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <text x="238" y="160" font-size="15" font-weight="800" fill="#12A594" text-anchor="start">中央値 3</text>
+  <line x1="286" y1="170" x2="286" y2="238" stroke="#4F5BD5" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <text x="292" y="184" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="start">平均 4</text>
+  <line x1="60" y1="238" x2="728" y2="238" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="70" y1="233" x2="70" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="70" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <line x1="124" y1="233" x2="124" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="124" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1</text>
+  <line x1="178" y1="233" x2="178" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="178" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">2</text>
+  <line x1="232" y1="233" x2="232" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="232" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3</text>
+  <line x1="286" y1="233" x2="286" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="286" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">4</text>
+  <line x1="340" y1="233" x2="340" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="340" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5</text>
+  <line x1="394" y1="233" x2="394" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="394" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">6</text>
+  <line x1="448" y1="233" x2="448" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="448" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">7</text>
+  <line x1="502" y1="233" x2="502" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="502" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">8</text>
+  <line x1="556" y1="233" x2="556" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="556" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">9</text>
+  <line x1="610" y1="233" x2="610" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="610" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">10</text>
+  <line x1="664" y1="233" x2="664" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="664" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">11</text>
+  <line x1="718" y1="233" x2="718" y2="243" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="718" y="262" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">12</text>
+  <circle cx="124" cy="222" r="10" fill="#1F2A5C"/>
+  <circle cx="178" cy="222" r="10" fill="#1F2A5C"/>
+  <circle cx="178" cy="198" r="10" fill="#1F2A5C"/>
+  <circle cx="232" cy="222" r="10" fill="#1F2A5C"/>
+  <circle cx="286" cy="222" r="10" fill="#1F2A5C"/>
+  <circle cx="340" cy="222" r="10" fill="#1F2A5C"/>
+  <circle cx="664" cy="222" r="10" fill="#1F2A5C"/>
+  <text x="664" y="198" font-size="14" font-weight="800" fill="#F2645A" text-anchor="middle">外れ値</text>
+  <g filter="url(#shadow)"><rect x="30" y="298" width="232" height="130" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="298" width="232" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="340" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">平均</text>
+  <text x="50" y="372" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">合計 ÷ 個数</text>
+  <text x="50" y="400" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">28 ÷ 7 = 4</text>
+  <g filter="url(#shadow)"><rect x="284" y="298" width="232" height="130" rx="16" fill="#FFFFFF"/></g>
+  <rect x="284" y="298" width="232" height="8" rx="4" fill="#12A594"/>
+  <text x="304" y="340" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">中央値</text>
+  <text x="304" y="372" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">並べて真ん中（4番目）</text>
+  <text x="304" y="400" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">1,2,2,[3],4,5,11 → 3</text>
+  <g filter="url(#shadow)"><rect x="538" y="298" width="232" height="130" rx="16" fill="#FFFFFF"/></g>
+  <rect x="538" y="298" width="232" height="8" rx="4" fill="#F5A524"/>
+  <text x="558" y="340" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">最頻値</text>
+  <text x="558" y="372" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">いちばん多い値</text>
+  <text x="558" y="400" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">2 が2回 → 2</text>
+  <rect x="30" y="446" width="740" height="68" rx="12" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+  <text x="400" y="474" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">11冊の人を除くと　平均 4 → 約2.8　／　中央値 3 → 2.5</text>
+  <text x="400" y="498" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">平均は外れ値に引っ張られやすく、中央値は動きにくい</text>
+</svg>

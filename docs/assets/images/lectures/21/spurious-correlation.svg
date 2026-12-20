@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 616" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">疑似相関：第3の変数（気温）がつくる見かけの相関</title>
+  <desc id="d">上のカード：上に「気温」、左下に「アイスの売上」、右下に「水の事故」の箱。気温から両方へ「原因」の矢印がある。アイスの売上と水の事故のあいだは点線で、見かけの相関（r＝0.60）と書かれている。アイスが水の事故を起こすわけではない。下のカード「ほかの例」：消防車がたくさん来た火事ほど被害が大きい（本当の原因は火事の大きさ）。小学生の靴のサイズと計算の速さ（本当の原因は学年）。下の帯：見かけの相関を生む第3の変数を交絡因子という。その影響を除いて確かめるには、偏相関係数やランダム化した実験を使う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="616" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">疑似相関：因果がないのに相関が見える</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="290" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F2645A"/>
+  <rect x="300" y="96" width="200" height="60" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2.5"/>
+  <text x="400" y="133" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">気温</text>
+  <rect x="70" y="250" width="200" height="60" rx="12" fill="#FFF5E0" stroke="#F5A524" stroke-width="2.5"/>
+  <text x="170" y="287" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">アイスの売上</text>
+  <rect x="530" y="250" width="200" height="60" rx="12" fill="#FFF5E0" stroke="#F5A524" stroke-width="2.5"/>
+  <text x="630" y="287" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">水の事故</text>
+  <line x1="330" y1="158" x2="205" y2="244" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="470" y1="158" x2="595" y2="244" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="220" y="196" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">原因</text>
+  <text x="580" y="196" font-size="15" font-weight="800" fill="#4F5BD5" text-anchor="middle">原因</text>
+  <line x1="276" y1="280" x2="524" y2="280" stroke="#F2645A" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <text x="400" y="268" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">見かけの相関 r = 0.60</text>
+  <text x="400" y="304" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">アイスが事故を起こすわけではない</text>
+  <text x="400" y="340" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">気温が上がると、どちらも増えるだけ</text>
+  <g filter="url(#shadow)"><rect x="30" y="378" width="740" height="132" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="378" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="420" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ほかの例</text>
+  <text x="50" y="456" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">消防車がたくさん来た火事ほど被害が大きい（本当の原因：火事の大きさ）</text>
+  <text x="50" y="486" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">小学生の靴のサイズと計算の速さ（本当の原因：学年）</text>
+  <rect x="30" y="528" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="556" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">見かけの相関を生む第3の変数＝交絡因子</text>
+  <text x="400" y="580" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">影響を除いて確かめる → 偏相関係数・ランダム化した実験</text>
+</svg>

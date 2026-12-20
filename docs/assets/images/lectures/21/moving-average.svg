@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">移動平均：毎日の売上の上下をならして流れを見る</title>
+  <desc id="d">上のカード：28日分の毎日の売上の折れ線（曜日によって大きく上下する）と、7日移動平均の太い線（なめらかに右上がり）。7日分を平均すると曜日の波が消え、売上が少しずつ増えている流れが見える。下の3枚のカード。単純移動平均：直近n個を同じ重みで平均。加重移動平均：新しい値ほど重くして平均。指数移動平均：古い値ほど指数的に軽くする。Adamなどの最適化手法でも使う。下の帯：例 10、12、14、13、16の3日移動平均は12、13、約14.3。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">移動平均：期間をずらしながら平均してならす</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">毎日の売上（28日）と 7日移動平均</text>
+  <line x1="80" y1="323.846" x2="740" y2="323.846" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="72" y="328.846" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">90</text>
+  <line x1="80" y1="259.231" x2="740" y2="259.231" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="72" y="264.231" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">110</text>
+  <line x1="80" y1="194.615" x2="740" y2="194.615" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="72" y="199.615" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">130</text>
+  <line x1="80" y1="130" x2="740" y2="130" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="72" y="135" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">150</text>
+  <line x1="80" y1="340" x2="740" y2="340" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="80" y1="130" x2="80" y2="340" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="80" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1日</text>
+  <text x="251.111" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">8日</text>
+  <text x="422.222" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">15日</text>
+  <text x="593.333" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">22日</text>
+  <text x="740" y="362" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">28日</text>
+  <path d="M80.0 307.7 L104.4 314.2 L128.9 285.1 L153.3 291.5 L177.8 262.5 L202.2 236.6 L226.7 226.9 L251.1 298.0 L275.6 275.4 L300.0 281.8 L324.4 259.2 L348.9 230.2 L373.3 210.8 L397.8 204.3 L422.2 285.1 L446.7 259.2 L471.1 243.1 L495.6 243.1 L520.0 214.0 L544.4 188.2 L568.9 175.2 L593.3 252.8 L617.8 239.8 L642.2 220.5 L666.7 220.5 L691.1 194.6 L715.6 165.5 L740.0 159.1" fill="none" stroke="#F5A524" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="80" cy="307.692" r="3.5" fill="#F5A524"/>
+  <circle cx="104.444" cy="314.154" r="3.5" fill="#F5A524"/>
+  <circle cx="128.889" cy="285.077" r="3.5" fill="#F5A524"/>
+  <circle cx="153.333" cy="291.538" r="3.5" fill="#F5A524"/>
+  <circle cx="177.778" cy="262.462" r="3.5" fill="#F5A524"/>
+  <circle cx="202.222" cy="236.615" r="3.5" fill="#F5A524"/>
+  <circle cx="226.667" cy="226.923" r="3.5" fill="#F5A524"/>
+  <circle cx="251.111" cy="298" r="3.5" fill="#F5A524"/>
+  <circle cx="275.556" cy="275.385" r="3.5" fill="#F5A524"/>
+  <circle cx="300" cy="281.846" r="3.5" fill="#F5A524"/>
+  <circle cx="324.444" cy="259.231" r="3.5" fill="#F5A524"/>
+  <circle cx="348.889" cy="230.154" r="3.5" fill="#F5A524"/>
+  <circle cx="373.333" cy="210.769" r="3.5" fill="#F5A524"/>
+  <circle cx="397.778" cy="204.308" r="3.5" fill="#F5A524"/>
+  <circle cx="422.222" cy="285.077" r="3.5" fill="#F5A524"/>
+  <circle cx="446.667" cy="259.231" r="3.5" fill="#F5A524"/>
+  <circle cx="471.111" cy="243.077" r="3.5" fill="#F5A524"/>
+  <circle cx="495.556" cy="243.077" r="3.5" fill="#F5A524"/>
+  <circle cx="520" cy="214" r="3.5" fill="#F5A524"/>
+  <circle cx="544.444" cy="188.154" r="3.5" fill="#F5A524"/>
+  <circle cx="568.889" cy="175.231" r="3.5" fill="#F5A524"/>
+  <circle cx="593.333" cy="252.769" r="3.5" fill="#F5A524"/>
+  <circle cx="617.778" cy="239.846" r="3.5" fill="#F5A524"/>
+  <circle cx="642.222" cy="220.462" r="3.5" fill="#F5A524"/>
+  <circle cx="666.667" cy="220.462" r="3.5" fill="#F5A524"/>
+  <circle cx="691.111" cy="194.615" r="3.5" fill="#F5A524"/>
+  <circle cx="715.556" cy="165.538" r="3.5" fill="#F5A524"/>
+  <circle cx="740" cy="159.077" r="3.5" fill="#F5A524"/>
+  <path d="M226.7 274.9 L251.1 273.5 L275.6 268.0 L300.0 267.5 L324.4 262.9 L348.9 258.3 L373.3 254.6 L397.8 251.4 L422.2 249.5 L446.7 247.2 L471.1 241.7 L495.6 239.4 L520.0 237.1 L544.4 233.8 L568.9 229.7 L593.3 225.1 L617.8 222.3 L642.2 219.1 L666.7 215.8 L691.1 213.1 L715.6 209.8 L740.0 207.5" fill="none" stroke="#4F5BD5" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="470" y="90" width="18" height="6" rx="3" fill="#F5A524"/>
+  <text x="494" y="98" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">毎日の売上</text>
+  <rect x="600" y="90" width="18" height="6" rx="3" fill="#4F5BD5"/>
+  <text x="624" y="98" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">7日移動平均</text>
+  <g filter="url(#shadow)"><rect x="30" y="388" width="232" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="388" width="232" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="430" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">単純移動平均</text>
+  <text x="50" y="462" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">直近n個を</text>
+  <text x="50" y="490" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">同じ重みで平均</text>
+  <g filter="url(#shadow)"><rect x="284" y="388" width="232" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="284" y="388" width="232" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="304" y="430" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">加重移動平均</text>
+  <text x="304" y="462" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">新しい値ほど</text>
+  <text x="304" y="490" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">重くして平均</text>
+  <g filter="url(#shadow)"><rect x="538" y="388" width="232" height="140" rx="16" fill="#FFFFFF"/></g>
+  <rect x="538" y="388" width="232" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="558" y="430" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">指数移動平均</text>
+  <text x="558" y="462" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">古い値ほど</text>
+  <text x="558" y="490" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">指数的に軽く（Adam）</text>
+  <rect x="30" y="546" width="740" height="44" rx="12" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="400" y="574" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">例：10, 12, 14, 13, 16 の3日移動平均 → 12, 13, 約14.3</text>
+</svg>

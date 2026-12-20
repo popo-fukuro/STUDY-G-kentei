@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 536" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">共分散：平均からのずれの積を平均する</title>
+  <desc id="d">左のカード：勉強時間xと点数yの5人の散布図（1時間50点、2時間60点、3時間65点、4時間80点、5時間95点）。xの平均3とyの平均70で4つの区画に分け、右上と左下は偏差の積がプラス、左上と右下はマイナス。点は右上と左下に集まっている。右のカード：偏差の表。xの偏差−2、−1、0、1、2、yの偏差−20、−10、−5、10、25、積40、10、0、10、50、合計110。110÷5＝22が共分散。下の帯：共分散が正なら一緒に増える、負なら片方が増えると片方が減る。単位を時間から分に変えると22が1320になるので、関係の強さを比べるには相関係数を使う。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="536" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">共分散：一緒に増えるか、逆に動くか</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="400" height="360" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="400" height="8" rx="4" fill="#F5A524"/>
+  <line x1="90" y1="360" x2="400" y2="360" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="82" y="365" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">40</text>
+  <line x1="90" y1="280" x2="400" y2="280" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="82" y="285" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">60</text>
+  <line x1="90" y1="200" x2="400" y2="200" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="82" y="205" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">80</text>
+  <line x1="90" y1="120" x2="400" y2="120" stroke="#E3E6EF" stroke-width="1" stroke-linecap="round"/>
+  <text x="82" y="125" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">100</text>
+  <line x1="90" y1="360" x2="400" y2="360" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <line x1="90" y1="120" x2="90" y2="360" stroke="#6B7280" stroke-width="2" stroke-linecap="round"/>
+  <text x="141.667" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1</text>
+  <text x="193.333" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">2</text>
+  <text x="245" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3</text>
+  <text x="296.667" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">4</text>
+  <text x="348.333" y="382" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5</text>
+  <text x="400" y="404" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">勉強時間 x（時間）</text>
+  <text x="50" y="106" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">点数 y</text>
+  <rect x="245" y="120" width="155" height="120" rx="0" fill="#E3F7F4"/>
+  <rect x="90" y="240" width="155" height="120" rx="0" fill="#E3F7F4"/>
+  <rect x="90" y="120" width="155" height="120" rx="0" fill="#FFEDEB"/>
+  <rect x="245" y="240" width="155" height="120" rx="0" fill="#FFEDEB"/>
+  <line x1="245" y1="120" x2="245" y2="360" stroke="#4F5BD5" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <line x1="90" y1="240" x2="400" y2="240" stroke="#4F5BD5" stroke-width="2" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <text x="270.833" y="212" font-size="24" font-weight="800" fill="#12A594" text-anchor="middle">＋</text>
+  <text x="121" y="345" font-size="24" font-weight="800" fill="#12A594" text-anchor="middle">＋</text>
+  <text x="121" y="150" font-size="24" font-weight="800" fill="#F2645A" text-anchor="middle">−</text>
+  <text x="369" y="345" font-size="24" font-weight="800" fill="#F2645A" text-anchor="middle">−</text>
+  <text x="239" y="140" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="end">xの平均 3</text>
+  <text x="322.5" y="260" font-size="14" font-weight="700" fill="#4F5BD5" text-anchor="middle">yの平均 70</text>
+  <circle cx="141.667" cy="320" r="8" fill="#1F2A5C"/>
+  <circle cx="193.333" cy="280" r="8" fill="#1F2A5C"/>
+  <circle cx="245" cy="260" r="8" fill="#1F2A5C"/>
+  <circle cx="296.667" cy="200" r="8" fill="#1F2A5C"/>
+  <circle cx="348.333" cy="140" r="8" fill="#1F2A5C"/>
+  <g filter="url(#shadow)"><rect x="450" y="70" width="320" height="360" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="70" width="320" height="8" rx="4" fill="#F5A524"/>
+  <text x="470" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">偏差の積を足す</text>
+  <text x="500" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">xの偏差</text>
+  <text x="590" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">yの偏差</text>
+  <text x="690" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">積</text>
+  <line x1="466" y1="158" x2="754" y2="158" stroke="#E3E6EF" stroke-width="2" stroke-linecap="round"/>
+  <text x="500" y="186" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">−2</text>
+  <text x="590" y="186" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">−20</text>
+  <text x="690" y="186" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">40</text>
+  <text x="500" y="216" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">−1</text>
+  <text x="590" y="216" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">−10</text>
+  <text x="690" y="216" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">10</text>
+  <text x="500" y="246" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">0</text>
+  <text x="590" y="246" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">−5</text>
+  <text x="690" y="246" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">0</text>
+  <text x="500" y="276" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">+1</text>
+  <text x="590" y="276" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">+10</text>
+  <text x="690" y="276" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">10</text>
+  <text x="500" y="306" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">+2</text>
+  <text x="590" y="306" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">+25</text>
+  <text x="690" y="306" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">50</text>
+  <line x1="466" y1="322" x2="754" y2="322" stroke="#E3E6EF" stroke-width="2" stroke-linecap="round"/>
+  <text x="470" y="350" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">合計</text>
+  <text x="690" y="350" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">110</text>
+  <text x="470" y="400" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">共分散 = 110 ÷ 5 = 22</text>
+  <rect x="30" y="448" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="476" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">正：一緒に増える　負：片方が増えると片方が減る　0付近：直線の関係なし</text>
+  <text x="400" y="500" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">時間を「分」で測ると 22 → 1320。大きさが単位で変わるので比べにくい</text>
+</svg>

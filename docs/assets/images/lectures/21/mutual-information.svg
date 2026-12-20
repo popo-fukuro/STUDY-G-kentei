@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 456" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">相互情報量：一方を知ると、もう一方の不確かさがどれだけ減るか</title>
+  <desc id="d">左のカード：2つの重なる円。左の円がXのエントロピーH（X）、右の円がYのエントロピーH（Y）で、重なった部分が相互情報量I（X;Y）。例としてXは天気、Yは傘を持っているか。右のカード：一方を知るともう一方の不確かさがどれだけ減るか。独立なら0、0以上の値。相関係数とちがい曲線の関係もとらえる。特徴量の選択やInfoGAN（第13回）で使う。下の帯：I（X;Y）＝H（Y）−H（Y｜X）。単位はビット。シャノンの情報理論（1948年）のエントロピーをもとにする。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="456" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">相互情報量：共有している情報の量</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="400" height="280" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="400" height="8" rx="4" fill="#8B5CF6"/>
+  <circle cx="175" cy="214" r="100" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="3" fill-opacity="0.85"/>
+  <circle cx="285" cy="214" r="100" fill="#E3F7F4" stroke="#12A594" stroke-width="3" fill-opacity="0.7"/>
+  <text x="120" y="210" font-size="16" font-weight="800" fill="#4F5BD5" text-anchor="middle">H(X)</text>
+  <text x="120" y="234" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">天気</text>
+  <text x="340" y="210" font-size="16" font-weight="800" fill="#12A594" text-anchor="middle">H(Y)</text>
+  <text x="340" y="234" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">傘</text>
+  <text x="230" y="210" font-size="16" font-weight="800" fill="#8B5CF6" text-anchor="middle">I(X;Y)</text>
+  <text x="230" y="234" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">重なり</text>
+  <g filter="url(#shadow)"><rect x="450" y="70" width="320" height="280" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="70" width="320" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="470" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ポイント</text>
+  <text x="470" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">天気を知ると、傘を持つか</text>
+  <text x="470" y="184" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">の不確かさが減る</text>
+  <text x="470" y="218" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">独立なら 0（0以上の値）</text>
+  <text x="470" y="252" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">曲線の関係もとらえられる</text>
+  <text x="470" y="286" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">特徴量の選択・InfoGAN</text>
+  <rect x="30" y="368" width="740" height="68" rx="12" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="396" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">I(X;Y) = H(Y) − H(Y｜X)　単位はビット</text>
+  <text x="400" y="420" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">もとになるエントロピーはシャノンの情報理論（1948年）</text>
+</svg>
