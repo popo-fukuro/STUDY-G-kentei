@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">要配慮個人情報：差別や偏見につながりうる情報と、その特別なルール</title>
+  <desc id="d">左のカード「法律に書かれたもの」：人種、信条、社会的身分、病歴、犯罪の経歴、犯罪により害を被った事実。右のカード「政令で加えられたもの」：障害があること、健康診断などの結果、医師などの診療・調剤、本人が被疑者・被告人として逮捕などの刑事手続を受けたこと、少年保護事件の手続。下のカード「特別なルール」：1 取得するには原則として本人の同意が必要。2 オプトアウトによる第三者提供はできない。3 漏えいしたら1件でも個人情報保護委員会に報告する。下の帯：当たらない例は、国籍だけの情報、宗教の本を買った履歴のように推測させるだけの情報。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">要配慮個人情報：差別や偏見につながりうる情報</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="260" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">法律に書かれたもの</text>
+  <text x="50" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">個人情報保護法 第2条3項</text>
+  <text x="50" y="162" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・人種</text>
+  <text x="50" y="190" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・信条</text>
+  <text x="50" y="218" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・社会的身分</text>
+  <text x="50" y="246" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・病歴</text>
+  <text x="50" y="274" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・犯罪の経歴</text>
+  <text x="50" y="302" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・犯罪により害を被った事実</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="260" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">政令で加えられたもの</text>
+  <text x="430" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">施行令 第2条</text>
+  <text x="430" y="162" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・障害があること</text>
+  <text x="430" y="190" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・健康診断などの結果</text>
+  <text x="430" y="218" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・医師などの診療・調剤</text>
+  <text x="430" y="246" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・逮捕などの刑事手続</text>
+  <text x="430" y="274" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・少年保護事件の手続</text>
+  <g filter="url(#shadow)"><rect x="30" y="346" width="740" height="180" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="346" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="382" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">特別なルール</text>
+  <circle cx="66" cy="430" r="16" fill="#F5A524"/>
+  <text x="66" y="435.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="92" y="436" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">取得</text>
+  <text x="50" y="482" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">原則、本人の同意が必要</text>
+  <circle cx="308" cy="430" r="16" fill="#F5A524"/>
+  <text x="308" y="435.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="334" y="436" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">渡す</text>
+  <text x="292" y="482" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">オプトアウトでは不可</text>
+  <circle cx="550" cy="430" r="16" fill="#F5A524"/>
+  <text x="550" y="435.4" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="576" y="436" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">漏えい</text>
+  <text x="534" y="482" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">1件でも委員会に報告</text>
+  <rect x="30" y="546" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="400.0" y="578.4" font-size="15" font-weight="700" fill="#3B6E8F" text-anchor="middle">当たらない例：国籍だけの情報、宗教の本を買った履歴（推測させるだけ）</text>
+</svg>

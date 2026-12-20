@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">利用目的のルール：特定する、知らせる、範囲内で使う</title>
+  <desc id="d">上の3つの箱：1 特定する（できる限り具体的に）、2 知らせる（取得したら通知または公表。本人から直接書面で取るときはあらかじめ明示）、3 範囲内で使う（超えるなら本人の同意）。左下のカード「NG：あいまい」：事業活動に使うため、マーケティングのため。右下のカード「OK：具体的」：新商品のお知らせメールを送るため、購入履歴を分析しておすすめを表示するため。下の帯：変更は、元の目的と関連性がある範囲ならできる（変更後に通知・公表）。関連性がなければ本人の同意が必要。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">利用目的：特定する → 知らせる → 範囲内で使う</text>
+  <rect x="30" y="76" width="226" height="84" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="143.0" y="114.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">1 特定する</text>
+  <text x="143.0" y="136.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">できる限り具体的に</text>
+  <line x1="258" y1="118" x2="285" y2="118" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="287" y="76" width="226" height="84" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="114.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">2 知らせる</text>
+  <text x="400.0" y="136.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">通知・公表・明示</text>
+  <line x1="515" y1="118" x2="542" y2="118" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="544" y="76" width="226" height="84" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="657.0" y="114.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">3 範囲内で使う</text>
+  <text x="657.0" y="136.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">超えるなら同意</text>
+  <g filter="url(#shadow)"><rect x="30" y="186" width="360" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="186" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="50" y="222" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">NG：あいまい</text>
+  <text x="50" y="248" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">何に使うのか本人にわからない</text>
+  <text x="50" y="278" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・「事業活動に使うため」</text>
+  <text x="50" y="306" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・「マーケティングのため」</text>
+  <g filter="url(#shadow)"><rect x="410" y="186" width="360" height="196" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="186" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="430" y="222" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">OK：具体的</text>
+  <text x="430" y="248" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">本人が予想できる書き方</text>
+  <text x="430" y="278" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・新商品のお知らせメールを</text>
+  <text x="430" y="304" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　送るため</text>
+  <text x="430" y="330" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・購入履歴を分析して</text>
+  <text x="430" y="356" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　おすすめを表示するため</text>
+  <rect x="30" y="404" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400.0" y="437.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">変更：元の目的と関連性がある範囲ならできる（変更後に通知・公表）</text>
+  <text x="400.0" y="461.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">関連性がなければ、本人の同意が必要</text>
+  <rect x="30" y="494" width="740" height="46" rx="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="400.0" y="522.4" font-size="15" font-weight="700" fill="#3B6E8F" text-anchor="middle">生成AIに個人情報を入力するときも、利用目的の範囲内か確かめる</text>
+</svg>

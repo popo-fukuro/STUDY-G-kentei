@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">個人情報・個人データ・保有個人データの3段階と、それぞれにかかる義務</title>
+  <desc id="d">左は入れ子の図。いちばん外側が個人情報（例：整理していない名刺1枚）。その内側が個人データ（検索できるように整理したデータベースの1件1件）。いちばん内側が保有個人データ（開示・訂正・削除などをする権限を持っている個人データ）。右は義務。個人情報には、利用目的の特定・通知、適正な取得。個人データには、安全管理、従業者と委託先の監督、漏えい等の報告、第三者提供の制限。保有個人データには、本人からの開示・訂正・利用停止などの請求に応じること。下の帯：内側ほど義務が増え、外側の義務も全部かかる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">個人情報 ⊃ 個人データ ⊃ 保有個人データ</text>
+  <rect x="30" y="70" width="380" height="450" rx="18" fill="#E8F0F5" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="50" y="102" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="start">個人情報</text>
+  <text x="50" y="128" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">例：整理していない名刺1枚</text>
+  <rect x="50" y="150" width="340" height="350" rx="16" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="70" y="182" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="start">個人データ</text>
+  <text x="70" y="208" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">検索できる名簿（データベース）の1件</text>
+  <rect x="70" y="232" width="300" height="200" rx="14" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="90" y="264" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="start">保有個人データ</text>
+  <text x="90" y="292" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">開示・訂正・削除などの</text>
+  <text x="90" y="314" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">権限を持っている個人データ</text>
+  <text x="90" y="350" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">例：自社の会員名簿</text>
+  <text x="90" y="376" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">×：委託で預かっているだけ</text>
+  <text x="90" y="398" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">　のデータ（委託元のもの）</text>
+  <g filter="url(#shadow)"><rect x="430" y="70" width="340" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="430" y="70" width="340" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="450" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">個人情報の義務</text>
+  <text x="450" y="134" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・利用目的の特定・通知</text>
+  <text x="450" y="162" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・適正な取得</text>
+  <g filter="url(#shadow)"><rect x="430" y="204" width="340" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="430" y="204" width="340" height="8" rx="4" fill="#12A594"/>
+  <text x="450" y="240" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">個人データの義務</text>
+  <text x="450" y="268" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・安全管理、委託先の監督</text>
+  <text x="450" y="296" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・漏えい等の報告</text>
+  <text x="450" y="324" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・第三者提供の制限</text>
+  <g filter="url(#shadow)"><rect x="430" y="378" width="340" height="142" rx="16" fill="#FFFFFF"/></g>
+  <rect x="430" y="378" width="340" height="8" rx="4" fill="#F5A524"/>
+  <text x="450" y="414" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">保有個人データの義務</text>
+  <text x="450" y="442" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・本人からの開示・訂正・</text>
+  <text x="450" y="470" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　利用停止などの請求に応じる</text>
+  <rect x="30" y="544" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#3B6E8F" stroke-width="2"/>
+  <text x="400.0" y="576.4" font-size="15" font-weight="700" fill="#3B6E8F" text-anchor="middle">内側ほど義務が増える（外側の義務も全部かかる）</text>
+</svg>

@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">411</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">83%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">422</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">85%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:83%"><span></span></div>
+<div class="g-progress" style="--p:85%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -40,7 +40,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 131 | 100% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 23 | 100% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 29 | 100% |
-| AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 0 | 0% |
+| AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 11 | 28% |
 | AI倫理・AIガバナンス（法律・倫理分野） | 11 | 45 | 0 | 0% |
 
 
@@ -505,17 +505,17 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 
 | 項目 | キーワード | 担当 | 講義 | Q&Aノート |
 |---|---|:-:|:-:|---|
-| `E01` 個人情報保護法 | GDPR | 第22回 | ⬜ |  |
-|  | 仮名加工情報 | 第22回 | ⬜ |  |
-|  | 個人識別符号 | 第22回 | ⬜ |  |
-|  | 個人データ | 第22回 | ⬜ |  |
-|  | 個人情報 | 第22回 | ⬜ |  |
-|  | 第三者提供 | 第22回 | ⬜ |  |
-|  | 匿名加工情報 | 第22回 | ⬜ |  |
-|  | 保有個人データ | 第22回 | ⬜ |  |
-|  | 要配慮個人情報 | 第22回 | ⬜ |  |
-|  | 利用目的 | 第22回 | ⬜ |  |
-|  | 委託 | 第22回 | ⬜ |  |
+| `E01` 個人情報保護法 | GDPR | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 仮名加工情報 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 個人識別符号 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 個人データ | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 個人情報 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 第三者提供 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 匿名加工情報 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 保有個人データ | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 要配慮個人情報 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 利用目的 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
+|  | 委託 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
 | `E02` 著作権法 | 創作性 | 第23回 | ⬜ |  |
 |  | 著作物 | 第23回 | ⬜ |  |
 |  | AI生成物 | 第23回 | ⬜ |  |
