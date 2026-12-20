@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">共分散と相関係数：偏差の積の平均と、それを−1〜1にそろえたもの</title>
+  <desc id="d">左のカード：5人の勉強時間（1〜5時間）とテストの点（50、60、55、70、75点）の散布図。平均の線（3時間、62点）で4つに分けると、右上と左下は偏差の積がプラス、左上と右下はマイナス。点は右上と左下に多い。右のカード「計算」：偏差の積は24、2、0、8、26で合計60、5で割って共分散12。相関係数は共分散12を、2つの標準偏差（約1.41と約9.27）の積で割って約0.91。下の帯：共分散は単位で大きさが変わる。相関係数は−1〜1にそろえたもの。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">共分散：2つの「平均からのずれ」の掛け算</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="460" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="460" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">勉強時間とテストの点</text>
+  <line x1="100" y1="400" x2="469.6" y2="400" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="100" y1="400" x2="100" y2="140" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="166" y="422" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1</text>
+  <text x="232" y="422" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">2</text>
+  <text x="298" y="422" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3</text>
+  <text x="364" y="422" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">4</text>
+  <text x="430" y="422" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5</text>
+  <text x="90" y="340" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">50</text>
+  <text x="90" y="275" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">60</text>
+  <text x="90" y="210" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">70</text>
+  <text x="90" y="145" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">80</text>
+  <text x="469.6" y="422" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">時間</text>
+  <text x="106" y="134" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">点</text>
+  <line x1="298" y1="400" x2="298" y2="140" stroke="#F5A524" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <line x1="100" y1="257" x2="469.6" y2="257" stroke="#F5A524" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <rect x="298" y="140.0" width="171.59999999999997" height="117.0" fill="#12A594" fill-opacity="0.08"/>
+  <rect x="100" y="257.0" width="198" height="143.0" fill="#12A594" fill-opacity="0.08"/>
+  <text x="353" y="167" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">＋×＋＝＋</text>
+  <text x="190" y="384" font-size="15" font-weight="800" fill="#12A594" text-anchor="middle">−×−＝＋</text>
+  <text x="190" y="167" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">−×＋＝−</text>
+  <text x="398" y="384" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">＋×−＝−</text>
+  <circle cx="166" cy="335" r="8" fill="#4F5BD5" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="232" cy="270" r="8" fill="#4F5BD5" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="298" cy="302.5" r="8" fill="#4F5BD5" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="364" cy="205" r="8" fill="#4F5BD5" stroke="#FFFFFF" stroke-width="2"/>
+  <circle cx="430" cy="172.5" r="8" fill="#4F5BD5" stroke="#FFFFFF" stroke-width="2"/>
+  <text x="304" y="356" font-size="14" font-weight="700" fill="#B97700" text-anchor="start">平均 3時間</text>
+  <text x="106" y="249" font-size="14" font-weight="700" fill="#B97700" text-anchor="start">平均 62点</text>
+  <g filter="url(#shadow)"><rect x="510" y="70" width="260" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="510" y="70" width="260" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="530" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">計算</text>
+  <text x="530" y="132" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">偏差の積</text>
+  <text x="530" y="161" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">(−2)(−12)＝24</text>
+  <text x="530" y="190" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">(−1)(−2)＝2</text>
+  <text x="530" y="219" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">0×(−7)＝0</text>
+  <text x="530" y="248" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">1×8＝8</text>
+  <text x="530" y="277" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">2×13＝26</text>
+  <text x="530" y="306" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">合計60 ÷ 5 ＝ 12</text>
+  <text x="530" y="335" font-size="17" font-weight="800" fill="#4F5BD5" text-anchor="start">共分散 ＝ 12</text>
+  <text x="530" y="364" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">相関係数</text>
+  <text x="530" y="393" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">12 ÷ (1.41 × 9.27)</text>
+  <text x="530" y="422" font-size="17" font-weight="800" fill="#4F5BD5" text-anchor="start">≈ 0.91</text>
+  <rect x="30" y="470" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="499.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">共分散：＋なら一緒に増える、−なら片方が増えると片方が減る。単位で大きさが変わる</text>
+  <text x="400" y="523.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">相関係数：共分散を2つの標準偏差の積で割り、−1〜1にそろえたもの</text>
+</svg>

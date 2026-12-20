@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">偏相関係数：第3の変数の影響を取り除いた相関</title>
+  <desc id="d">左のカード：3つの変数の三角形。アイスの売上と水の事故の相関係数は0.6、気温とアイスは0.8、気温と事故は0.75。右のカード「気温の影響を取り除く」：偏相関係数＝(0.6−0.8×0.75)÷√((1−0.8²)(1−0.75²))＝0÷0.40＝0。見かけの相関0.6は、すべて気温を通したものだった。下の帯：偏相関係数は、第3の変数の影響を取り除いたあとの2つの変数の相関。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">偏相関係数：第3の変数の影響を取り除く</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">3つの相関係数</text>
+  <line x1="210" y1="150" x2="110" y2="330" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round"/>
+  <line x1="210" y1="150" x2="310" y2="330" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round"/>
+  <line x1="110" y1="330" x2="310" y2="330" stroke="#F2645A" stroke-width="3" stroke-linecap="round" stroke-dasharray="7 5"/>
+  <rect x="140" y="128" width="140" height="44" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="210" y="155.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">気温 z</text>
+  <rect x="46" y="310" width="130" height="44" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="111" y="337.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">アイス x</text>
+  <rect x="246" y="310" width="130" height="44" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="311" y="337.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">事故 y</text>
+  <text x="130" y="240" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.8</text>
+  <text x="290" y="240" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">0.75</text>
+  <text x="210" y="296" font-size="18" font-weight="800" fill="#F2645A" text-anchor="middle">0.6</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">気温の影響を取り除く</text>
+  <text x="430" y="136" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">偏相関係数 ＝</text>
+  <text x="430" y="172" font-size="17" font-weight="800" fill="#2B2F3A" text-anchor="start">(0.6 − 0.8 × 0.75)</text>
+  <line x1="430" y1="186" x2="750" y2="186" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <text x="430" y="214" font-size="17" font-weight="800" fill="#2B2F3A" text-anchor="start">√((1 − 0.8²)(1 − 0.75²))</text>
+  <text x="430" y="260" font-size="20" font-weight="800" fill="#4F5BD5" text-anchor="start">＝ 0 ÷ 0.40 ＝ 0</text>
+  <text x="430" y="306" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">見かけの相関 0.6 は、</text>
+  <text x="430" y="334" font-size="15" font-weight="800" fill="#F2645A" text-anchor="start">すべて気温を通したものだった</text>
+  <text x="430" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">※分子の 0.8×0.75 ＝ 0.6</text>
+  <rect x="30" y="420" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="451.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">偏相関係数：第3の変数（z）の影響を取り除いたあとの、x と y の相関</text>
+  <text x="400" y="475.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">疑似相関を見抜く道具。z で説明できる部分を引いた「残り」どうしの相関と考える</text>
+</svg>

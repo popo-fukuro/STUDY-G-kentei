@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 908" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第21回の地図：AIに必要な数理・統計知識の29語を6つのまとまりで</title>
+  <desc id="d">第21回の29語を6枚のカードで整理した図。左の列は、A データを数で要約する（記述統計）：度数分布、平均、中央値、最頻値、外れ値、分散、標準偏差、移動平均。B 確率のことば：確率変数、確率分布、確率密度、期待値、条件付き確率。C 代表的な確率分布：ベルヌーイ分布、二項分布、ポアソン分布、正規分布。右の列は、D 2つの変数の関係：共分散、相関係数、疑似相関、偏相関係数、相互情報量。E 推定と検定：最小二乗法、最尤法、帰無仮説、対立仮説。F 距離と類似度：ユークリッド距離、マハラノビス距離、コサイン類似度。下の帯：データを要約し、確率で不確かさを表し、関係・推定・距離でAIの中身につなげる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="908" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第21回の地図：AIに必要な数理・統計知識</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="360" height="280" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="360" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A データを数で要約する</text>
+  <text x="50" y="129" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">記述統計（8語）</text>
+  <rect x="46" y="148" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="125" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">度数分布</text>
+  <rect x="216" y="148" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="295" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">平均</text>
+  <rect x="46" y="196" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="125" y="221.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">中央値</text>
+  <rect x="216" y="196" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="295" y="221.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">最頻値</text>
+  <rect x="46" y="244" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="125" y="269.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">外れ値</text>
+  <rect x="216" y="244" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="295" y="269.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">分散</text>
+  <rect x="46" y="292" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="125" y="317.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">標準偏差</text>
+  <rect x="216" y="292" width="158" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="295" y="317.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">移動平均</text>
+  <g filter="url(#shadow)"><rect x="30" y="364" width="360" height="232" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="364" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="400" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B 確率のことば</text>
+  <text x="50" y="423" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">不確かさを数で表す（5語）</text>
+  <rect x="46" y="442" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="125" y="467.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">確率変数</text>
+  <rect x="216" y="442" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="295" y="467.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">確率分布</text>
+  <rect x="46" y="490" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="125" y="515.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">確率密度</text>
+  <rect x="216" y="490" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="295" y="515.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">期待値</text>
+  <rect x="46" y="538" width="328" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="210" y="563.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">条件付き確率</text>
+  <g filter="url(#shadow)"><rect x="30" y="610" width="360" height="184" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="610" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="646" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">C 代表的な確率分布</text>
+  <text x="50" y="669" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">形と使いどころ（4語）</text>
+  <rect x="46" y="688" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="125" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ベルヌーイ分布</text>
+  <rect x="216" y="688" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="295" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">二項分布</text>
+  <rect x="46" y="736" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="125" y="761.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ポアソン分布</text>
+  <rect x="216" y="736" width="158" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+  <text x="295" y="761.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">正規分布</text>
+  <g filter="url(#shadow)"><rect x="410" y="70" width="360" height="232" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">D 2つの変数の関係</text>
+  <text x="430" y="129" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">いっしょに動くか（5語）</text>
+  <rect x="426" y="148" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="505" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">共分散</text>
+  <rect x="596" y="148" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="675" y="173.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">相関係数</text>
+  <rect x="426" y="196" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="505" y="221.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">疑似相関</text>
+  <rect x="596" y="196" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="675" y="221.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">偏相関係数</text>
+  <rect x="426" y="244" width="328" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590" y="269.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">相互情報量</text>
+  <g filter="url(#shadow)"><rect x="410" y="364.0" width="360" height="184" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="364.0" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="400" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">E 推定と検定</text>
+  <text x="430" y="423" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">データからモデルを決める（4語）</text>
+  <rect x="426" y="442" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="505" y="467.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">最小二乗法</text>
+  <rect x="596" y="442" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="675" y="467.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">最尤法</text>
+  <rect x="426" y="490" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="505" y="515.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">帰無仮説</text>
+  <rect x="596" y="490" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="675" y="515.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">対立仮説</text>
+  <g filter="url(#shadow)"><rect x="410" y="610.0" width="360" height="184" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="610.0" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="430" y="646" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">F 距離と類似度</text>
+  <text x="430" y="669" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">どれだけ近いか（3語）</text>
+  <rect x="426" y="688" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="505" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">ユークリッド距離</text>
+  <rect x="596" y="688" width="158" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="675" y="713.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">マハラノビス距離</text>
+  <rect x="426" y="736" width="328" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="590" y="761.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">コサイン類似度</text>
+  <rect x="30" y="812" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="843.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">A：データを数で要約 → B・C：確率で不確かさを表す</text>
+  <text x="400" y="867.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">D〜F：関係・推定・距離の考え方が、機械学習の中身（誤差・学習・類似度）につながる</text>
+</svg>

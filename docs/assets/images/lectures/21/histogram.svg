@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">度数分布表とヒストグラム：30人の通学時間</title>
+  <desc id="d">左のカード「度数分布表」：30人の通学時間を10分ごとの階級に分けて数えた表。0〜10分が3人（相対度数0.10）、10〜20分が8人（0.27）、20〜30分が10人（0.33）、30〜40分が6人（0.20）、40〜50分が3人（0.10）、合計30人。右のカード「ヒストグラム」：同じ度数を柱の高さで表した図。柱はすき間なく並び、20〜30分の柱がいちばん高い。下の帯：階級ごとに数えた表が度数分布表、柱で描いた図がヒストグラム。山の位置・広がり・かたよりがひと目でわかる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">度数分布：区切って数え、形を見る</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="300" height="360" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="300" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">度数分布表</text>
+  <rect x="46" y="124" width="268" height="34" rx="8" fill="#FFF5E0"/>
+  <text x="60" y="146" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="start">階級（分）</text>
+  <text x="190" y="146" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">度数</text>
+  <text x="268" y="146" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">相対度数</text>
+  <text x="60" y="186" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">0〜10</text>
+  <text x="190" y="186" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <text x="268" y="186" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.10</text>
+  <line x1="50" y1="200" x2="310" y2="200" stroke="#E3E6EF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="60" y="224" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">10〜20</text>
+  <text x="190" y="224" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">8</text>
+  <text x="268" y="224" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.27</text>
+  <line x1="50" y1="238" x2="310" y2="238" stroke="#E3E6EF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="60" y="262" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">20〜30</text>
+  <text x="190" y="262" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">10</text>
+  <text x="268" y="262" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.33</text>
+  <line x1="50" y1="276" x2="310" y2="276" stroke="#E3E6EF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="60" y="300" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">30〜40</text>
+  <text x="190" y="300" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">6</text>
+  <text x="268" y="300" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.20</text>
+  <line x1="50" y1="314" x2="310" y2="314" stroke="#E3E6EF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="60" y="338" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">40〜50</text>
+  <text x="190" y="338" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <text x="268" y="338" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">0.10</text>
+  <line x1="50" y1="352" x2="310" y2="352" stroke="#E3E6EF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="60" y="376" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">合計</text>
+  <text x="190" y="376" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">30</text>
+  <text x="268" y="376" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">1.00</text>
+  <text x="50" y="414" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">「0〜10」は0分以上10分未満</text>
+  <g filter="url(#shadow)"><rect x="350" y="70" width="420" height="360" rx="16" fill="#FFFFFF"/></g>
+  <rect x="350" y="70" width="420" height="8" rx="4" fill="#F5A524"/>
+  <text x="370" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ヒストグラム</text>
+  <line x1="410" y1="370" x2="750" y2="370" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="410" y1="370" x2="410" y2="140" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <rect x="410.0" y="307.0" width="66.0" height="63.0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="443" y="299" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <rect x="476.0" y="202.0" width="66.0" height="168.0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="509" y="194" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">8</text>
+  <rect x="542.0" y="160.0" width="66.0" height="210.0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="575" y="152" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">10</text>
+  <rect x="608.0" y="244.0" width="66.0" height="126.0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="641" y="236" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">6</text>
+  <rect x="674.0" y="307.0" width="66.0" height="63.0" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="707" y="299" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">3</text>
+  <text x="410" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">0</text>
+  <text x="476" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">10</text>
+  <text x="542" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">20</text>
+  <text x="608" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">30</text>
+  <text x="674" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">40</text>
+  <text x="740" y="392" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">50</text>
+  <text x="400" y="375" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">0</text>
+  <text x="400" y="270" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">5</text>
+  <text x="400" y="165" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">10</text>
+  <text x="400" y="128" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">人数</text>
+  <text x="575" y="416" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">通学時間（分）</text>
+  <rect x="30" y="450" width="740" height="70" rx="10" fill="#FFFFFF" stroke="#F5A524" stroke-width="2"/>
+  <text x="400" y="478.4" font-size="15" font-weight="700" fill="#F5A524" text-anchor="middle">区切り（階級）ごとに数えた表＝度数分布表、柱で描いた図＝ヒストグラム</text>
+  <text x="400" y="502.4" font-size="15" font-weight="600" fill="#F5A524" text-anchor="middle">山の位置・広がり・かたより、外れた値がひと目でわかる</text>
+</svg>

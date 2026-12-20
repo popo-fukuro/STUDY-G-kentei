@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">疑似相関：第3の変数が両方を動かすと、見かけの相関が出る</title>
+  <desc id="d">3つの箱。上に「気温（第3の変数）」、左下に「アイスの売上」、右下に「水の事故」。気温から両方へ矢印が出ていて「暑いと増える」。アイスの売上と水の事故の間は赤い破線で結ばれ「相関はある。でも原因と結果ではない」。下のカード：疑似相関の確かめ方。第3の変数をそろえて比べる（同じ気温の日どうし）、偏相関係数で第3の変数の影響を取り除く、ランダムに分けた実験で確かめる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">疑似相関：見かけだけの相関</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F2645A"/>
+  <rect x="300" y="96" width="200" height="60" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+  <text x="400" y="131.8" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">気温（第3の変数）</text>
+  <rect x="70" y="280" width="210" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="175" y="316.1" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">アイスの売上</text>
+  <rect x="520" y="280" width="210" height="60" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="625" y="316.1" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">水の事故</text>
+  <line x1="330" y1="158" x2="210" y2="274" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <line x1="470" y1="158" x2="590" y2="274" stroke="#9AA2CC" stroke-width="3" stroke-linecap="round" marker-end="url(#m-arrow)"/>
+  <text x="210" y="200" font-size="15" font-weight="800" fill="#B97700" text-anchor="middle">暑いと増える</text>
+  <text x="590" y="200" font-size="15" font-weight="800" fill="#B97700" text-anchor="middle">暑いと増える</text>
+  <line x1="286" y1="310" x2="514" y2="310" stroke="#F2645A" stroke-width="3" stroke-linecap="round" stroke-dasharray="8 6"/>
+  <text x="400" y="296" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">相関はある</text>
+  <text x="400" y="338" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">でも原因と結果ではない</text>
+  <g filter="url(#shadow)"><rect x="30" y="390" width="740" height="150" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="390" width="740" height="8" rx="4" fill="#12A594"/>
+  <text x="50" y="426" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">確かめ方</text>
+  <text x="50" y="460" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・第3の変数をそろえて比べる（同じ気温の日どうしで比べる）</text>
+  <text x="50" y="490" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・偏相関係数で、第3の変数の影響を取り除いた相関を見る</text>
+  <text x="50" y="520" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・ランダムに分けた実験（A/Bテストなど）で、原因かどうかを確かめる</text>
+</svg>

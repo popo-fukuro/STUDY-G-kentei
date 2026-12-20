@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">移動平均：窓をずらしながら平均して、ギザギザをならす</title>
+  <desc id="d">折れ線グラフ。8日間の売上（10、16、13、19、16、22、19、25）は上下にギザギザと動く。3日移動平均（直近3日の平均）は3日目から13、16、16、19、19、22となり、なめらかに右上がりになる。1〜3日目を囲む窓の平均が13で、窓を1日ずつずらしながら平均をとる。下の帯：短い上下の動きがならされ、流れ（トレンド）が見える。ただし動きが少し遅れる。最近の値ほど重くするのが加重移動平均・指数移動平均。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">移動平均：窓をずらしながら平均する</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="740" height="8" rx="4" fill="#F5A524"/>
+  <line x1="80" y1="400" x2="690" y2="400" stroke="#2B2F3A" stroke-width="2" stroke-linecap="round"/>
+  <line x1="80" y1="372" x2="690" y2="372" stroke="#E3E6EF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="72" y="377" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">10</text>
+  <line x1="80" y1="302" x2="690" y2="302" stroke="#E3E6EF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="72" y="307" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">15</text>
+  <line x1="80" y1="232" x2="690" y2="232" stroke="#E3E6EF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="72" y="237" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">20</text>
+  <line x1="80" y1="162" x2="690" y2="162" stroke="#E3E6EF" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="72" y="167" font-size="14" font-weight="600" fill="#6B7280" text-anchor="end">25</text>
+  <text x="100" y="424" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">1日</text>
+  <text x="180" y="424" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">2日</text>
+  <text x="260" y="424" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">3日</text>
+  <text x="340" y="424" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">4日</text>
+  <text x="420" y="424" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">5日</text>
+  <text x="500" y="424" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">6日</text>
+  <text x="580" y="424" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">7日</text>
+  <text x="660" y="424" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">8日</text>
+  <rect x="76" y="218" width="208" height="168" rx="12" fill="#FFF5E0" stroke="#F5A524" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="180" y="208" font-size="15" font-weight="800" fill="#B97700" text-anchor="middle">3日分の窓 → 平均 13</text>
+  <path d="M100,372 L180,288 L260,330 L340,246 L420,288 L500,204 L580,246 L660,162" fill="none" stroke="#4F5BD5" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="100" cy="372" r="5.5" fill="#4F5BD5"/>
+  <circle cx="180" cy="288" r="5.5" fill="#4F5BD5"/>
+  <circle cx="260" cy="330" r="5.5" fill="#4F5BD5"/>
+  <circle cx="340" cy="246" r="5.5" fill="#4F5BD5"/>
+  <circle cx="420" cy="288" r="5.5" fill="#4F5BD5"/>
+  <circle cx="500" cy="204" r="5.5" fill="#4F5BD5"/>
+  <circle cx="580" cy="246" r="5.5" fill="#4F5BD5"/>
+  <circle cx="660" cy="162" r="5.5" fill="#4F5BD5"/>
+  <path d="M260,330.0 L340,288.0 L420,288.0 L500,246.0 L580,246.0 L660,204.0" fill="none" stroke="#12A594" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="260" cy="330" r="6.5" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <circle cx="340" cy="288" r="6.5" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <circle cx="420" cy="288" r="6.5" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <circle cx="500" cy="246" r="6.5" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <circle cx="580" cy="246" r="6.5" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <circle cx="660" cy="204" r="6.5" fill="#FFFFFF" stroke="#12A594" stroke-width="3"/>
+  <line x1="470" y1="104" x2="500" y2="104" stroke="#4F5BD5" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="508" y="109" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">毎日の売上（ギザギザ）</text>
+  <line x1="470" y1="132" x2="500" y2="132" stroke="#12A594" stroke-width="5" stroke-linecap="round"/>
+  <text x="508" y="137" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="start">3日移動平均（なめらか）</text>
+  <rect x="30" y="470" width="740" height="72" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="499.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">短い上下の動きがならされ、流れ（トレンド）が見える。ただし動きは少し遅れる</text>
+  <text x="400" y="523.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">最近の値ほど重くする：加重移動平均・指数移動平均（第10回の RMSprop・Adam も使う）</text>
+</svg>

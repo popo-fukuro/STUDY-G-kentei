@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">相関係数：散布図の形と相関係数の値</title>
+  <desc id="d">4つの散布図。1つ目は右上がりに細長く並び、相関係数は約0.9（強い正の相関）。2つ目は丸く散らばり、約0.1（ほぼ無相関）。3つ目は右下がりで約-0.7（負の相関）。4つ目はU字形にきれいに並んでいるのに、相関係数は約0.0。下の帯：相関係数は−1から1の値で、直線的な関係の強さだけを表す。曲がった関係があっても0に近くなることがある。相関は因果ではない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="460" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">相関係数：直線的な関係の強さ（−1〜1）</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="175" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="70" width="175" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="117" y="104" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">r ≈ 0.9</text>
+  <text x="117" y="128" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">強い正の相関</text>
+  <rect x="48" y="146" width="140" height="176" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <circle cx="122.7" cy="235.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="156.3" cy="214.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="60" cy="310" r="4.2" fill="#4F5BD5"/>
+  <circle cx="161.5" cy="207.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="110.8" cy="252.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="88.8" cy="264.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="88.7" cy="286.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="80.6" cy="276.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="105.7" cy="278.3" r="4.2" fill="#4F5BD5"/>
+  <circle cx="136.6" cy="230.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="129.3" cy="256.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="130.9" cy="234.4" r="4.2" fill="#4F5BD5"/>
+  <circle cx="62.7" cy="309.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="66.3" cy="309.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="157.6" cy="206.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="140.5" cy="200" r="4.2" fill="#4F5BD5"/>
+  <circle cx="176" cy="158" r="4.2" fill="#4F5BD5"/>
+  <circle cx="147.6" cy="233.3" r="4.2" fill="#4F5BD5"/>
+  <circle cx="82.3" cy="269.3" r="4.2" fill="#4F5BD5"/>
+  <circle cx="149.8" cy="239" r="4.2" fill="#4F5BD5"/>
+  <circle cx="130.6" cy="245" r="4.2" fill="#4F5BD5"/>
+  <circle cx="118.5" cy="249.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="88.2" cy="279.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="112.3" cy="271" r="4.2" fill="#4F5BD5"/>
+  <circle cx="107.9" cy="270.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="138.3" cy="223" r="4.2" fill="#4F5BD5"/>
+  <circle cx="115.8" cy="261.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="158.5" cy="211.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="89.6" cy="269.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="126" cy="223.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="126.8" cy="238.4" r="4.2" fill="#4F5BD5"/>
+  <circle cx="86.9" cy="282.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="77.7" cy="293.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="141.8" cy="227.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="127.3" cy="245.1" r="4.2" fill="#4F5BD5"/>
+  <circle cx="107.5" cy="276.4" r="4.2" fill="#4F5BD5"/>
+  <g filter="url(#shadow)"><rect x="217" y="70" width="175" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="217" y="70" width="175" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="304" y="104" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">r ≈ 0.1</text>
+  <text x="304" y="128" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">ほぼ無相関</text>
+  <rect x="235" y="146" width="140" height="176" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <circle cx="342.5" cy="195.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="323" cy="158" r="4.2" fill="#4F5BD5"/>
+  <circle cx="321.5" cy="211.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="330.5" cy="260.1" r="4.2" fill="#4F5BD5"/>
+  <circle cx="339.3" cy="192.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="363" cy="228.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="317.9" cy="235.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="314.5" cy="227.1" r="4.2" fill="#4F5BD5"/>
+  <circle cx="330.5" cy="176.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="302.7" cy="264" r="4.2" fill="#4F5BD5"/>
+  <circle cx="359" cy="269" r="4.2" fill="#4F5BD5"/>
+  <circle cx="349.8" cy="230.4" r="4.2" fill="#4F5BD5"/>
+  <circle cx="343.7" cy="230.4" r="4.2" fill="#4F5BD5"/>
+  <circle cx="322" cy="260.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="344.9" cy="263.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="353.1" cy="212.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="338.5" cy="173.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="317.8" cy="199.1" r="4.2" fill="#4F5BD5"/>
+  <circle cx="280.4" cy="200.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="350.4" cy="177.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="315.8" cy="307.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="302.8" cy="288.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="348.9" cy="256.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="334.2" cy="275.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="287.5" cy="267.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="322.6" cy="225" r="4.2" fill="#4F5BD5"/>
+  <circle cx="318" cy="279.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="351.6" cy="245.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="274.8" cy="310" r="4.2" fill="#4F5BD5"/>
+  <circle cx="315" cy="267" r="4.2" fill="#4F5BD5"/>
+  <circle cx="321.5" cy="173.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="362.9" cy="249.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="296.4" cy="214.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="247" cy="199.3" r="4.2" fill="#4F5BD5"/>
+  <circle cx="288.4" cy="247.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="332.2" cy="204.5" r="4.2" fill="#4F5BD5"/>
+  <g filter="url(#shadow)"><rect x="404" y="70" width="175" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="404" y="70" width="175" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="491" y="104" font-size="18" font-weight="800" fill="#4F5BD5" text-anchor="middle">r ≈ −0.7</text>
+  <text x="491" y="128" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">負の相関</text>
+  <rect x="422" y="146" width="140" height="176" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <circle cx="499.8" cy="232.4" r="4.2" fill="#4F5BD5"/>
+  <circle cx="518.5" cy="234.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="466.8" cy="177.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="435.7" cy="173" r="4.2" fill="#4F5BD5"/>
+  <circle cx="451.8" cy="188.8" r="4.2" fill="#4F5BD5"/>
+  <circle cx="470" cy="232" r="4.2" fill="#4F5BD5"/>
+  <circle cx="512.2" cy="215.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="483.5" cy="224.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="476" cy="240.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="484.5" cy="250" r="4.2" fill="#4F5BD5"/>
+  <circle cx="534.1" cy="279" r="4.2" fill="#4F5BD5"/>
+  <circle cx="469.2" cy="158" r="4.2" fill="#4F5BD5"/>
+  <circle cx="550" cy="260.6" r="4.2" fill="#4F5BD5"/>
+  <circle cx="443.9" cy="226.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="468.5" cy="205.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="524.6" cy="250" r="4.2" fill="#4F5BD5"/>
+  <circle cx="511.5" cy="226.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="458.3" cy="182.1" r="4.2" fill="#4F5BD5"/>
+  <circle cx="487.2" cy="239.1" r="4.2" fill="#4F5BD5"/>
+  <circle cx="464" cy="185.8" r="4.2" fill="#4F5BD5"/>
+  <circle cx="524.4" cy="273.4" r="4.2" fill="#4F5BD5"/>
+  <circle cx="512.4" cy="310" r="4.2" fill="#4F5BD5"/>
+  <circle cx="463.8" cy="217.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="506.8" cy="259.8" r="4.2" fill="#4F5BD5"/>
+  <circle cx="477.2" cy="183.3" r="4.2" fill="#4F5BD5"/>
+  <circle cx="488.7" cy="191.7" r="4.2" fill="#4F5BD5"/>
+  <circle cx="494" cy="257.4" r="4.2" fill="#4F5BD5"/>
+  <circle cx="469.6" cy="198.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="507.9" cy="238.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="509.3" cy="283.8" r="4.2" fill="#4F5BD5"/>
+  <circle cx="507.9" cy="300.2" r="4.2" fill="#4F5BD5"/>
+  <circle cx="534.2" cy="269.9" r="4.2" fill="#4F5BD5"/>
+  <circle cx="480.9" cy="210.5" r="4.2" fill="#4F5BD5"/>
+  <circle cx="434" cy="185.1" r="4.2" fill="#4F5BD5"/>
+  <circle cx="472.5" cy="284.1" r="4.2" fill="#4F5BD5"/>
+  <circle cx="499.2" cy="233.4" r="4.2" fill="#4F5BD5"/>
+  <g filter="url(#shadow)"><rect x="591" y="70" width="175" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="591" y="70" width="175" height="8" rx="4" fill="#F2645A"/>
+  <text x="678" y="104" font-size="18" font-weight="800" fill="#F2645A" text-anchor="middle">r ≈ 0.0</text>
+  <text x="678" y="128" font-size="14" font-weight="700" fill="#1F2A5C" text-anchor="middle">曲がった関係</text>
+  <rect x="609" y="146" width="140" height="176" rx="8" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="1.5"/>
+  <circle cx="621" cy="158" r="4.2" fill="#F2645A"/>
+  <circle cx="625.8" cy="183.3" r="4.2" fill="#F2645A"/>
+  <circle cx="630.7" cy="199.2" r="4.2" fill="#F2645A"/>
+  <circle cx="635.5" cy="224.9" r="4.2" fill="#F2645A"/>
+  <circle cx="640.3" cy="227.2" r="4.2" fill="#F2645A"/>
+  <circle cx="645.2" cy="246.7" r="4.2" fill="#F2645A"/>
+  <circle cx="650" cy="264.4" r="4.2" fill="#F2645A"/>
+  <circle cx="654.8" cy="268.1" r="4.2" fill="#F2645A"/>
+  <circle cx="659.7" cy="279.6" r="4.2" fill="#F2645A"/>
+  <circle cx="664.5" cy="299.2" r="4.2" fill="#F2645A"/>
+  <circle cx="669.3" cy="292.4" r="4.2" fill="#F2645A"/>
+  <circle cx="674.2" cy="298.1" r="4.2" fill="#F2645A"/>
+  <circle cx="679" cy="310" r="4.2" fill="#F2645A"/>
+  <circle cx="683.8" cy="299.7" r="4.2" fill="#F2645A"/>
+  <circle cx="688.7" cy="287.6" r="4.2" fill="#F2645A"/>
+  <circle cx="693.5" cy="291.6" r="4.2" fill="#F2645A"/>
+  <circle cx="698.3" cy="267.4" r="4.2" fill="#F2645A"/>
+  <circle cx="703.2" cy="256" r="4.2" fill="#F2645A"/>
+  <circle cx="708" cy="262.2" r="4.2" fill="#F2645A"/>
+  <circle cx="712.8" cy="242.1" r="4.2" fill="#F2645A"/>
+  <circle cx="717.7" cy="215" r="4.2" fill="#F2645A"/>
+  <circle cx="722.5" cy="218.1" r="4.2" fill="#F2645A"/>
+  <circle cx="727.3" cy="204.1" r="4.2" fill="#F2645A"/>
+  <circle cx="732.2" cy="179.4" r="4.2" fill="#F2645A"/>
+  <circle cx="737" cy="164.8" r="4.2" fill="#F2645A"/>
+  <rect x="30" y="360" width="740" height="76" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+  <text x="400" y="391.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">相関係数は −1〜1。直線的な関係の強さだけを表す（曲がった関係は0に近く出ることも）</text>
+  <text x="400" y="415.4" font-size="15" font-weight="600" fill="#4F5BD5" text-anchor="middle">r が大きくても「原因と結果」とは限らない → 散布図を必ず見る</text>
+</svg>
