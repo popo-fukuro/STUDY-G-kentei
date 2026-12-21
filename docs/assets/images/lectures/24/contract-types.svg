@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">請負契約と準委任契約の違い</title>
+  <desc id="d">請負契約と準委任契約を比べた図。左のカード「請負契約（民法632条）」：約束するのは仕事の完成。報酬は完成した成果に対して払う。完成させる義務がある。成果に問題があれば契約不適合責任を負う。例：仕様が決まったシステムの開発。右のカード「準委任契約（民法656条）」：約束するのは事務（作業）をていねいに行うこと（善管注意義務）。報酬は作業した時間に応じて払う（履行割合型）か、成果に対して払う（成果完成型、2020年4月から明文化）。完成させる義務はない。例：PoC、学習済みモデルの開発。下の帯：経産省の契約ガイドラインは、結果が予測しにくい学習済みモデルの生成には準委任が親和的とした。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="580" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">請負契約と準委任契約 ― 何を約束するか</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="360" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="52" y="120" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">請負契約</text>
+  <text x="368" y="120" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">民法 第632条</text>
+  <rect x="48" y="150" width="324" height="46" rx="12" fill="#FFEDEB"/>
+  <text x="64" y="179" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">約束</text>
+  <text x="180" y="179" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#F2645A">仕事の完成</tspan></text>
+  <rect x="48" y="208" width="324" height="46" rx="12" fill="#FFEDEB"/>
+  <text x="64" y="237" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">報酬</text>
+  <text x="180" y="237" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">完成した成果に払う</text>
+  <rect x="48" y="266" width="324" height="46" rx="12" fill="#FFEDEB"/>
+  <text x="64" y="295" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">完成義務</text>
+  <text x="180" y="295" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#F2645A">ある</tspan></text>
+  <rect x="48" y="324" width="324" height="46" rx="12" fill="#FFEDEB"/>
+  <text x="64" y="353" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">問題があれば</text>
+  <text x="180" y="353" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">契約不適合責任</text>
+  <rect x="48" y="382" width="324" height="46" rx="12" fill="#FFEDEB"/>
+  <text x="64" y="411" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">向く仕事</text>
+  <text x="180" y="411" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">仕様が決まった開発</text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="360" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="76" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="432" y="120" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">準委任契約</text>
+  <text x="748" y="120" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">民法 第656条</text>
+  <rect x="428" y="150" width="324" height="46" rx="12" fill="#E3F7F4"/>
+  <text x="444" y="179" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">約束</text>
+  <text x="560" y="179" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#12A594">ていねいな作業</tspan></text>
+  <rect x="428" y="208" width="324" height="46" rx="12" fill="#E3F7F4"/>
+  <text x="444" y="237" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">報酬</text>
+  <text x="560" y="237" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">時間に払う／成果に払う</text>
+  <rect x="428" y="266" width="324" height="46" rx="12" fill="#E3F7F4"/>
+  <text x="444" y="295" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">完成義務</text>
+  <text x="560" y="295" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#12A594">ない</tspan></text>
+  <rect x="428" y="324" width="324" height="46" rx="12" fill="#E3F7F4"/>
+  <text x="444" y="353" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">守ること</text>
+  <text x="560" y="353" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">善管注意義務</text>
+  <rect x="428" y="382" width="324" height="46" rx="12" fill="#E3F7F4"/>
+  <text x="444" y="411" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">向く仕事</text>
+  <text x="560" y="411" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">PoC・モデルの学習</text>
+  <rect x="30" y="476" width="740" height="76" rx="16" fill="#E8F0F5"/>
+  <rect x="30" y="476" width="8" height="76" rx="4" fill="#3B6E8F"/>
+  <text x="56" y="505.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">結果が予測しにくい学習済みモデルの生成には、<tspan font-weight="800" fill="#3B6E8F">準委任</tspan>がなじむ</text>
+  <text x="56" y="533.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">（経産省 契約ガイドライン）。成果完成型の準委任は2020年4月から明文化</text>
+</svg>

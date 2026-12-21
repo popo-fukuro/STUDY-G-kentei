@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">保守契約で決めること</title>
+  <desc id="d">保守契約の図。上の流れ：運用を始める、世の中やデータの傾向が変わる（ドリフト）、精度が落ちる、再学習して直す。精度が落ちたところから再学習へ矢印があり、再学習から運用に戻る破線の矢印がある。下の4枚のカード（保守契約で決めること）。1 監視：精度や入力データの変化を見張る。2 再学習（追加学習）：新しいデータで学習し直す範囲と回数。3 障害対応：止まったときの対応時間と連絡方法。4 費用と権利：月額か都度か、再学習でできたモデルはだれが使えるか。下の帯：AIは作って終わりではない。普通のソフトの保守よりも、データの変化への対応が大切。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">保守契約 ― AIは作って終わりではない</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="164" height="72" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="164" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="112" y="122" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">運用開始</text>
+  <line x1="196" y1="112" x2="218" y2="112" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="222" y="76" width="164" height="72" rx="16" fill="#FFFFFF"/></g>
+  <rect x="222" y="76" width="164" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="304" y="122" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">データが変わる</text>
+  <line x1="388" y1="112" x2="410" y2="112" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="414" y="76" width="164" height="72" rx="16" fill="#FFFFFF"/></g>
+  <rect x="414" y="76" width="164" height="8" rx="4" fill="#F2645A"/>
+  <text x="496" y="122" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">精度が落ちる</text>
+  <line x1="580" y1="112" x2="602" y2="112" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="606" y="76" width="164" height="72" rx="16" fill="#FFFFFF"/></g>
+  <rect x="606" y="76" width="164" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="688" y="122" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">再学習で直す</text>
+  <path d="M 688 154 C 688 196, 112 196, 112 158" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="8 6" marker-end="url(#m-arrow)"/>
+  <text x="400" y="214" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">くり返す（データの傾向の変化＝ドリフト）</text>
+  <g filter="url(#shadow)"><rect x="30" y="236" width="364" height="102" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="236" width="364" height="8" rx="4" fill="#12A594"/>
+  <circle cx="62" cy="276" r="15" fill="#12A594"/>
+  <text x="62" y="282" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="282" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">監視</text>
+  <text x="52" y="318" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">精度や入力データの変化を見張る</text>
+  <g filter="url(#shadow)"><rect x="406" y="236" width="364" height="102" rx="16" fill="#FFFFFF"/></g>
+  <rect x="406" y="236" width="364" height="8" rx="4" fill="#12A594"/>
+  <circle cx="438" cy="276" r="15" fill="#12A594"/>
+  <text x="438" y="282" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="462" y="282" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">再学習（追加学習）</text>
+  <text x="428" y="318" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">新しいデータで学習し直す範囲と回数</text>
+  <g filter="url(#shadow)"><rect x="30" y="352" width="364" height="102" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="352" width="364" height="8" rx="4" fill="#12A594"/>
+  <circle cx="62" cy="392" r="15" fill="#12A594"/>
+  <text x="62" y="398" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="86" y="398" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">障害対応</text>
+  <text x="52" y="434" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">止まったときの対応時間と連絡方法</text>
+  <g filter="url(#shadow)"><rect x="406" y="352" width="364" height="102" rx="16" fill="#FFFFFF"/></g>
+  <rect x="406" y="352" width="364" height="8" rx="4" fill="#12A594"/>
+  <circle cx="438" cy="392" r="15" fill="#12A594"/>
+  <text x="438" y="398" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="462" y="398" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">費用と権利</text>
+  <text x="428" y="434" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">月額か都度か、新モデルをだれが使えるか</text>
+  <rect x="30" y="478" width="740" height="62" rx="16" fill="#E8F0F5"/>
+  <rect x="30" y="478" width="8" height="62" rx="4" fill="#3B6E8F"/>
+  <text x="56" y="500.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">ふつうのソフトの保守（不具合の修正）に加えて、</text>
+  <text x="56" y="528.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#3B6E8F">データの変化への対応（再学習）</tspan>を決めておくのがAIならでは</text>
+</svg>

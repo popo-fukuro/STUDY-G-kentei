@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">探索的段階型の開発方式：4つの段階と契約</title>
+  <desc id="d">探索的段階型の開発方式の図。4つの段階が左から右に並ぶ。1 アセスメント：少量のデータで、AIで解決できそうかをざっと確かめる。契約は秘密保持契約（NDA）。2 PoC：学習用データを一部使って試作し、精度と効果を検証する。契約は導入検証契約（準委任）。3 開発：本番で使う学習済みモデルとシステムを作る。契約はソフトウェア開発契約（モデル契約は準委任型）。4 追加学習：運用しながら、新しいデータで学習し直す。契約は保守運用・追加学習の契約。段階と段階の間で、続けるか、やめるかを判断する。下の帯：経済産業省 AI・データの利用に関する契約ガイドライン（AI編、2018年）。作ってみないとわからないので、段階ごとに契約を結び、続けるかを決める。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">探索的段階型 ― 段階ごとに契約し、続けるか決める</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="164" height="336" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="164" height="8" rx="4" fill="#3B6E8F"/>
+  <circle cx="60" cy="112" r="15" fill="#3B6E8F"/>
+  <text x="60" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="82" y="118" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">アセスメント</text>
+  <text x="46" y="156" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">AIで解決でき</text>
+  <text x="46" y="182" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">そうか、少量の</text>
+  <text x="46" y="208" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">データでざっと</text>
+  <text x="46" y="234" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">確かめる</text>
+  <rect x="42" y="300" width="140" height="96" rx="12" fill="#E8F0F5"/>
+  <text x="112" y="330" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">契約</text>
+  <text x="112" y="356" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">秘密保持契約</text>
+  <text x="112" y="382" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">（NDA）</text>
+  <line x1="196" y1="230" x2="220" y2="230" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="222" y="76" width="164" height="336" rx="16" fill="#FFFFFF"/></g>
+  <rect x="222" y="76" width="164" height="8" rx="4" fill="#3B6E8F"/>
+  <circle cx="252" cy="112" r="15" fill="#3B6E8F"/>
+  <text x="252" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="274" y="118" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">PoC</text>
+  <text x="238" y="156" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">データを使って</text>
+  <text x="238" y="182" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">試作し、精度と</text>
+  <text x="238" y="208" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">効果を検証する</text>
+  <text x="238" y="234" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start"></text>
+  <rect x="234" y="300" width="140" height="96" rx="12" fill="#E8F0F5"/>
+  <text x="304" y="330" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">契約</text>
+  <text x="304" y="356" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">導入検証契約</text>
+  <text x="304" y="382" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">（準委任）</text>
+  <line x1="388" y1="230" x2="412" y2="230" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="414" y="76" width="164" height="336" rx="16" fill="#FFFFFF"/></g>
+  <rect x="414" y="76" width="164" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="444" cy="112" r="15" fill="#4F5BD5"/>
+  <text x="444" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="466" y="118" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">開発</text>
+  <text x="430" y="156" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">本番で使う学習</text>
+  <text x="430" y="182" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">済みモデルと</text>
+  <text x="430" y="208" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">システムを作る</text>
+  <text x="430" y="234" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start"></text>
+  <rect x="426" y="300" width="140" height="96" rx="12" fill="#EEF0FF"/>
+  <text x="496" y="330" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">契約</text>
+  <text x="496" y="356" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">ソフトウェア開発</text>
+  <text x="496" y="382" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">契約（準委任型）</text>
+  <line x1="580" y1="230" x2="604" y2="230" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="606" y="76" width="164" height="336" rx="16" fill="#FFFFFF"/></g>
+  <rect x="606" y="76" width="164" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="636" cy="112" r="15" fill="#4F5BD5"/>
+  <text x="636" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="658" y="118" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">追加学習</text>
+  <text x="622" y="156" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">運用しながら</text>
+  <text x="622" y="182" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">新しいデータで</text>
+  <text x="622" y="208" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">学習し直す</text>
+  <text x="622" y="234" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start"></text>
+  <rect x="618" y="300" width="140" height="96" rx="12" fill="#EEF0FF"/>
+  <text x="688" y="330" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">契約</text>
+  <text x="688" y="356" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">保守運用・</text>
+  <text x="688" y="382" font-size="14" font-weight="800" fill="#1F2A5C" text-anchor="middle">追加学習の契約</text>
+  <text x="208" y="440" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">続ける？</text>
+  <text x="208" y="462" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">やめる？</text>
+  <text x="400" y="440" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">続ける？</text>
+  <text x="400" y="462" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">やめる？</text>
+  <text x="592" y="440" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">続ける？</text>
+  <text x="592" y="462" font-size="14" font-weight="700" fill="#F5A524" text-anchor="middle">やめる？</text>
+  <rect x="30" y="482" width="740" height="62" rx="16" fill="#E8F0F5"/>
+  <rect x="30" y="482" width="8" height="62" rx="4" fill="#3B6E8F"/>
+  <text x="56" y="504.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">経産省 契約ガイドライン（AI編、2018年）：作ってみないとわからない</text>
+  <text x="56" y="532.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">→ 段階ごとに契約を結び、結果を見て次に進むかを決める</text>
+</svg>
