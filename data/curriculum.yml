@@ -215,8 +215,8 @@ lectures:
     items: [E06, E07]
     minutes: 60
     focus: 請負と準委任、探索的段階型の開発、精度保証、利用規約とデータ利用権
-    status: planned
-    page: null
+    status: published
+    page: lectures/24-ai-contracts.md
   - number: 25
     part: P8
     title: AI倫理の原則・国内外のガイドライン・プライバシー・公平性

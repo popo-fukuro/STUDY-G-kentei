@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">439</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">89%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">450</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">91%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:89%"><span></span></div>
+<div class="g-progress" style="--p:91%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -40,7 +40,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 131 | 100% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 23 | 100% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 29 | 100% |
-| AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 28 | 72% |
+| AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 39 | 100% |
 | AI倫理・AIガバナンス（法律・倫理分野） | 11 | 45 | 0 | 0% |
 
 
@@ -533,17 +533,17 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | 限定提供データ | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
 | `E05` 独占禁止法 | 競争制限 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
 |  | 公正競争阻害性 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
-| `E06` AI開発委託契約 | AI・データの利用に関する契約ガイドライン | 第24回 | ⬜ |  |
-|  | NDA | 第24回 | ⬜ |  |
-|  | 請負契約 | 第24回 | ⬜ |  |
-|  | 準委任契約 | 第24回 | ⬜ |  |
-|  | 精度保証 | 第24回 | ⬜ |  |
-|  | PoC | 第24回 | ⬜ |  |
-|  | 保守契約 | 第24回 | ⬜ |  |
-| `E07` AIサービス提供契約 | SaaS | 第24回 | ⬜ |  |
-|  | データ利用権 | 第24回 | ⬜ |  |
-|  | 利用規約 | 第24回 | ⬜ |  |
-|  | 精度保証 | 第24回 | ⬜ |  |
+| `E06` AI開発委託契約 | AI・データの利用に関する契約ガイドライン | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+|  | NDA | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+|  | 請負契約 | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+|  | 準委任契約 | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+|  | 精度保証 | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+|  | PoC | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+|  | 保守契約 | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+| `E07` AIサービス提供契約 | SaaS | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+|  | データ利用権 | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+|  | 利用規約 | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
+|  | 精度保証 | [第24回](../lectures/24-ai-contracts.md) | ✅ |  |
 
 ### AI倫理・AIガバナンス
 

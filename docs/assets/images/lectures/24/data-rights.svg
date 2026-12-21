@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">データ利用権：だれが、何に、どこまで使えるか</title>
+  <desc id="d">データ利用権の図。上の流れ：生データ（ユーザーが持つ）から学習用データセット（加工・ラベル付け）、学習済みモデル、出力（予測・生成物）へと進む。どの段階のものについても、だれが・何の目的で・どこまで使えるかを契約で決める。左下のカード「データに所有権はない」：民法の所有権は形のある物が対象。データは物ではないので、だれのものかではなく、使ってよい範囲（利用権限）を契約で決める。右下のカード「決めておくこと」：目的外の利用をしてよいか、ほかの会社に渡してよいか、ベンダーがほかのお客さんのために再利用してよいか（再利用モデル）、契約が終わったらどうするか。下の帯：経産省の契約ガイドラインは、権利の帰属（だれのものか）より、利用条件を細かく決めることを勧める。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">データ利用権 ― だれのものか、より、どう使えるか</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="164" height="96" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="164" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="112" y="120" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">生データ</text>
+  <text x="112" y="148" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ユーザーが持つ</text>
+  <line x1="196" y1="124" x2="218" y2="124" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="222" y="76" width="164" height="96" rx="16" fill="#FFFFFF"/></g>
+  <rect x="222" y="76" width="164" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="304" y="120" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">学習用データ</text>
+  <text x="304" y="148" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">セット</text>
+  <line x1="388" y1="124" x2="410" y2="124" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="414" y="76" width="164" height="96" rx="16" fill="#FFFFFF"/></g>
+  <rect x="414" y="76" width="164" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="496" y="120" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">学習済み</text>
+  <text x="496" y="148" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">モデル</text>
+  <line x1="580" y1="124" x2="602" y2="124" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <g filter="url(#shadow)"><rect x="606" y="76" width="164" height="96" rx="16" fill="#FFFFFF"/></g>
+  <rect x="606" y="76" width="164" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="688" y="120" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力</text>
+  <text x="688" y="148" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">予測・生成物</text>
+  <rect x="30" y="186" width="740" height="48" rx="16" fill="#EEF0FF"/>
+  <text x="400" y="217" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">どれについても「<tspan font-weight="800" fill="#4F5BD5">だれが・何の目的で・どこまで使えるか</tspan>」を契約で決める</text>
+  <g filter="url(#shadow)"><rect x="30" y="252" width="360" height="252" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="252" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="52" y="292" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">データに所有権はない</text>
+  <text x="52" y="334" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">民法の所有権は形のある物が対象</text>
+  <text x="52" y="366" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">データは物ではない</text>
+  <text x="52" y="398" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">→「だれのものか」ではなく</text>
+  <text x="52" y="430" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　<tspan font-weight="800" fill="#F2645A">使ってよい範囲</tspan>を契約で決める</text>
+  <text x="52" y="462" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">（データ利用権・利用権限）</text>
+  <g filter="url(#shadow)"><rect x="410" y="252" width="360" height="252" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="252" width="360" height="8" rx="4" fill="#12A594"/>
+  <text x="432" y="292" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">決めておくこと</text>
+  <text x="432" y="334" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・目的外に使ってよいか</text>
+  <text x="432" y="366" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・ほかの会社に渡してよいか</text>
+  <text x="432" y="398" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・ベンダーが別のお客さん向け</text>
+  <text x="432" y="430" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　に再利用してよいか</text>
+  <text x="432" y="462" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・契約が終わったらどうするか</text>
+  <rect x="30" y="520" width="740" height="60" rx="16" fill="#E8F0F5"/>
+  <rect x="30" y="520" width="8" height="60" rx="4" fill="#3B6E8F"/>
+  <text x="56" y="541.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">経産省の契約ガイドライン：権利の帰属（だれのものか）よりも、</text>
+  <text x="56" y="569.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#3B6E8F">利用条件</tspan>を細かく決めることで双方が納得しやすくなる</text>
+</svg>

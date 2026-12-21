@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第24回の地図：AIを作ってもらう契約と、AIを使わせる契約</title>
+  <desc id="d">第24回の10語を3枚のカードで整理した図。左のカード A「AI開発委託契約（E06、AIを作ってもらう、7語）」：経済産業省のAI・データの利用に関する契約ガイドライン（2018年）が、段階ごとに契約を分ける進め方を示す。NDA（秘密保持）、PoC（小さく試す）、開発、保守契約（運用後の手入れ）の順に進む。開発の契約の型には、完成を約束する請負契約と、ていねいな作業を約束する準委任契約がある。右のカード B「AIサービス提供契約（E07、AIを使わせる、4語）」：SaaS（ネット経由でソフトを提供）、契約は利用規約で多くの利用者と同じ条件で結ぶ、データ利用権（入力・出力・学習済みモデルをだれが何に使えるか）。下のカード「両方に共通：精度保証」：AIの精度は作って・使ってみるまでわからないので保証しにくい。どこまで約束するかを契約で決める。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第24回の地図 ― 「作ってもらう」と「使わせる」</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="360" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="360" height="8" rx="4" fill="#3B6E8F"/>
+  <circle cx="64" cy="110" r="15" fill="#3B6E8F"/>
+  <text x="64" y="116" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">A</text>
+  <text x="90" y="116" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="start">AI開発委託契約</text>
+  <text x="50" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">E06 ・ AIを作ってもらう（7語）</text>
+  <text x="50" y="186" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#3B6E8F">AI・データの利用に関する</tspan></text>
+  <text x="50" y="214" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#3B6E8F">契約ガイドライン</tspan>（経産省 2018）</text>
+  <text x="50" y="242" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">→ 段階ごとに契約を分ける</text>
+  <rect x="50" y="280" width="320" height="56" rx="12" fill="#E8F0F5"/>
+  <text x="210" y="315" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle"><tspan font-weight="800" fill="#3B6E8F">NDA</tspan> → <tspan font-weight="800" fill="#3B6E8F">PoC</tspan> → 開発 → <tspan font-weight="800" fill="#3B6E8F">保守契約</tspan></text>
+  <text x="50" y="370" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">開発の契約の型は2つ</text>
+  <text x="50" y="398" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#3B6E8F">請負契約</tspan>：完成を約束</text>
+  <text x="50" y="426" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#3B6E8F">準委任契約</tspan>：ていねいな作業を約束</text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="360" height="380" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="76" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="444" cy="110" r="15" fill="#4F5BD5"/>
+  <text x="444" y="116" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">B</text>
+  <text x="470" y="116" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="start">AIサービス提供契約</text>
+  <text x="430" y="146" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">E07 ・ AIを使わせる（4語）</text>
+  <text x="430" y="186" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#4F5BD5">SaaS</tspan></text>
+  <text x="430" y="214" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">ネット経由でAIのソフトを提供</text>
+  <text x="430" y="262" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#4F5BD5">利用規約</tspan></text>
+  <text x="430" y="290" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">多くの利用者と同じ条件で結ぶ</text>
+  <text x="430" y="338" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#4F5BD5">データ利用権</tspan></text>
+  <text x="430" y="366" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">入力・出力・学習済みモデルを</text>
+  <text x="430" y="394" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">だれが何にどこまで使えるか</text>
+  <g filter="url(#shadow)"><rect x="30" y="476" width="740" height="116" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="476" width="740" height="8" rx="4" fill="#F5A524"/>
+  <text x="50" y="512" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">両方に共通：<tspan font-weight="800" fill="#F5A524">精度保証</tspan></text>
+  <text x="50" y="544" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">AIの精度は、作って・使ってみるまでわからない → 保証しにくい</text>
+  <text x="50" y="572" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">だから「どこまで約束するか」を契約で前もって決めておく</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">NDA（秘密保持契約）で決めること</title>
+  <desc id="d">NDA（秘密保持契約）の図。左にユーザー企業、右にAIベンダー。ユーザーからベンダーへ、データやノウハウなどの秘密情報を渡す矢印があり、その上にNDAの盾がある。下の4枚のカード。1 秘密情報の範囲：何を秘密とするか（データ、業務のノウハウなど）。2 目的外の使用禁止：検討の目的だけに使う。3 第三者への開示禁止：ほかの会社や人に見せない。4 期間と返還・破棄：いつまで守るか、終わったらデータを返す・消す。下の帯：アセスメントの前に結ぶ。NDAで管理していれば、渡した情報が営業秘密として守られやすい。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">NDA（秘密保持契約）― 話し合う前に結ぶ約束</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="220" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="220" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="140" y="124" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">ユーザー企業</text>
+  <text x="140" y="156" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">データ・業務の</text>
+  <text x="140" y="178" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ノウハウを持つ</text>
+  <g filter="url(#shadow)"><rect x="550" y="76" width="220" height="120" rx="16" fill="#FFFFFF"/></g>
+  <rect x="550" y="76" width="220" height="8" rx="4" fill="#3B6E8F"/>
+  <text x="660" y="124" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">AIベンダー</text>
+  <text x="660" y="156" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">AIの技術・</text>
+  <text x="660" y="178" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">ノウハウを持つ</text>
+  <line x1="258" y1="150" x2="540" y2="150" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+  <rect x="330" y="92" width="140" height="40" rx="20" fill="#3B6E8F"/>
+  <text x="400" y="118" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">NDA</text>
+  <text x="400" y="180" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">秘密情報を渡す</text>
+  <g filter="url(#shadow)"><rect x="30" y="216" width="364" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="216" width="364" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="62" cy="256" r="15" fill="#F5A524"/>
+  <text x="62" y="262" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="262" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">秘密情報の範囲</text>
+  <text x="52" y="298" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">何を秘密とするか（データ・ノウハウ）</text>
+  <g filter="url(#shadow)"><rect x="406" y="216" width="364" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="406" y="216" width="364" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="438" cy="256" r="15" fill="#F5A524"/>
+  <text x="438" y="262" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="462" y="262" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">目的外の使用禁止</text>
+  <text x="428" y="298" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">検討の目的だけに使う</text>
+  <g filter="url(#shadow)"><rect x="30" y="336" width="364" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="336" width="364" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="62" cy="376" r="15" fill="#F5A524"/>
+  <text x="62" y="382" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="86" y="382" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">第三者への開示禁止</text>
+  <text x="52" y="418" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">ほかの会社や人に見せない</text>
+  <g filter="url(#shadow)"><rect x="406" y="336" width="364" height="104" rx="16" fill="#FFFFFF"/></g>
+  <rect x="406" y="336" width="364" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="438" cy="376" r="15" fill="#F5A524"/>
+  <text x="438" y="382" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="462" y="382" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">期間と返還・破棄</text>
+  <text x="428" y="418" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">いつまで守るか、終了後に返す・消す</text>
+  <rect x="30" y="460" width="740" height="76" rx="16" fill="#E8F0F5"/>
+  <rect x="30" y="460" width="8" height="76" rx="4" fill="#3B6E8F"/>
+  <text x="56" y="489.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">アセスメントの前に結ぶ（Non-Disclosure Agreement）</text>
+  <text x="56" y="517.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">秘密として管理すれば、渡した情報が<tspan font-weight="800" fill="#3B6E8F">営業秘密</tspan>として守られやすい</text>
+</svg>
