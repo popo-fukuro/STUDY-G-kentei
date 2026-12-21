@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">生成AIサービスの利用規約で確かめる3つのこと</title>
+  <desc id="d">上の3枚のカード。1 生成物の権利：だれのものになるか（利用者に帰属・譲渡するとする規約が多い）。2 使い方の制限：商用利用してよいか、禁止されている使い方、出典の表示。3 入力データの扱い：入力した文章や画像がAIの学習に使われるか、使われないように設定できるか（オプトアウト）。下のカード「規約と著作権法の関係」：規約は契約なので、同意した当事者を縛る。規約で「権利はあなたのもの」と書いてあっても、著作物でなければ著作権は生まれない。また、ウェブサイトの規約で収集（スクレイピング）が禁止されていれば、第30条の4とは別に契約違反の問題になりうる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+　<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">利用規約 ― 生成AIを使う前に確かめる3つ</text>
+　<g filter="url(#shadow)"><rect x="30" y="70" width="236" height="200" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="70" width="236" height="8" rx="4" fill="#4F5BD5"/>
+　<circle cx="64" cy="100" r="15" fill="#4F5BD5"/>
+　<text x="64" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+　<text x="88" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">生成物の権利</text>
+　<text x="50" y="136" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">だれのものになる？</text>
+　<text x="50" y="164" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">利用者に帰属・譲渡</text>
+　<text x="50" y="192" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">とする規約が多い</text>
+　<g filter="url(#shadow)"><rect x="282" y="70" width="236" height="200" rx="16" fill="#FFFFFF"/></g>
+　<rect x="282" y="70" width="236" height="8" rx="4" fill="#4F5BD5"/>
+　<circle cx="316" cy="100" r="15" fill="#4F5BD5"/>
+　<text x="316" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+　<text x="340" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">使い方の制限</text>
+　<text x="302" y="136" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">商用利用してよい？</text>
+　<text x="302" y="164" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">禁止事項・表示の</text>
+　<text x="302" y="192" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">ルールはある？</text>
+　<g filter="url(#shadow)"><rect x="534" y="70" width="236" height="200" rx="16" fill="#FFFFFF"/></g>
+　<rect x="534" y="70" width="236" height="8" rx="4" fill="#4F5BD5"/>
+　<circle cx="568" cy="100" r="15" fill="#4F5BD5"/>
+　<text x="568" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+　<text x="592" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">入力データ</text>
+　<text x="554" y="136" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">学習に使われる？</text>
+　<text x="554" y="164" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">使わない設定</text>
+　<text x="554" y="192" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（オプトアウト）は？</text>
+　<g filter="url(#shadow)"><rect x="30" y="290" width="740" height="270" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="290" width="740" height="8" rx="4" fill="#F5A524"/>
+　<text x="50" y="326" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">規約と著作権法の関係</text>
+　<text x="50" y="356" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・規約は「契約」。同意した当事者どうしを縛る</text>
+　<text x="50" y="388" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・規約で「権利はあなたのもの」と書いてあっても、</text>
+　<text x="50" y="420" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　著作物でなければ著作権は生まれない</text>
+　<text x="50" y="452" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・サイトの規約で収集（スクレイピング）を禁止していれば、</text>
+　<text x="50" y="484" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　第30条の4とは別に、契約違反の問題になりうる</text>
+　<text x="50" y="516" font-size="15" font-weight="800" fill="#F5A524" text-anchor="start">→ 法律と規約の両方を確かめる</text>
+</svg>

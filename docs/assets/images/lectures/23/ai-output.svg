@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AI生成物は著作物になるか：人の創作的寄与で決まる</title>
+  <desc id="d">左のカード「著作物にならない」：短い指示を入れて出てきたものをそのまま使う。AIが自律的に作ったもの。右のカード「著作物になりうる」：人が思想や感情を表現するための道具としてAIを使い、創作的な寄与をした。下のカード「判断の4つの要素（文化庁の考え方、2024年）」：1 指示・入力（プロンプト）の分量と内容、2 生成の試行回数、3 複数の生成物からの選択、4 生成後の加筆・修正。下の帯：著作者になれるのは人だけ。米国でも、AIだけで作った作品は著作物と認められなかった（2026年3月に最高裁が上告を受け付けず確定）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+　<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AI生成物は著作物になる？</text>
+　<g filter="url(#shadow)"><rect x="30" y="70" width="360" height="200" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="70" width="360" height="8" rx="4" fill="#F2645A"/>
+　<text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">著作物にならない</text>
+　<text x="50" y="136" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・短い指示で出たものを</text>
+　<text x="50" y="164" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　そのまま使う</text>
+　<text x="50" y="192" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・AIが自律的に作ったもの</text>
+　<text x="50" y="220" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">→ 著作権では守られない</text>
+　<g filter="url(#shadow)"><rect x="410" y="70" width="360" height="200" rx="16" fill="#FFFFFF"/></g>
+　<rect x="410" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+　<text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">著作物になりうる</text>
+　<text x="430" y="136" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・人が「道具」としてAIを使い</text>
+　<text x="430" y="164" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・創作的寄与をした</text>
+　<text x="430" y="192" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">→ その人が著作者になる</text>
+　<g filter="url(#shadow)"><rect x="30" y="288" width="740" height="220" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="288" width="740" height="8" rx="4" fill="#4F5BD5"/>
+　<text x="50" y="324" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">判断の4つの要素</text>
+　<text x="50" y="350" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">文化庁「AIと著作権に関する考え方について」（2024年3月）</text>
+　<circle cx="64" cy="380" r="14" fill="#4F5BD5"/>
+　<text x="64" y="386" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+　<text x="90" y="385" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">指示・入力の分量と内容</text>
+　<text x="90" y="410" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">表現まで具体的に示す指示か</text>
+　<circle cx="424" cy="380" r="14" fill="#4F5BD5"/>
+　<text x="424" y="386" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+　<text x="450" y="385" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">生成の試行回数</text>
+　<text x="450" y="410" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">回数が多いだけでは不十分</text>
+　<circle cx="64" cy="444" r="14" fill="#4F5BD5"/>
+　<text x="64" y="450" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+　<text x="90" y="449" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">複数の生成物からの選択</text>
+　<text x="90" y="474" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">選ぶだけでは通常は不十分</text>
+　<circle cx="424" cy="444" r="14" fill="#4F5BD5"/>
+　<text x="424" y="450" font-size="15" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+　<text x="450" y="449" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">生成後の加筆・修正</text>
+　<text x="450" y="474" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">人が手を加えた部分</text>
+　<rect x="30" y="526" width="740" height="80" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="400.0" y="560.0" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">著作者になれるのは人だけ（AIは著作者にも発明者にもならない）</text>
+　<text x="400.0" y="584.0" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">米国：AIだけの作品は著作物でない → 2026年3月に確定</text>
+</svg>

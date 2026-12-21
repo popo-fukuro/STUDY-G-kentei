@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AIと著作権の2つの段階：開発・学習段階と生成・利用段階</title>
+  <desc id="d">左のカード「1 開発・学習段階」：学習用データとして著作物を集めて複製する。著作権法第30条の4により、思想や感情を味わう目的（享受目的）でなければ、原則として許可なく使える。例外は2つ。享受目的が同時にある場合（特定の作品の表現をそのまま出させるための追加学習など）と、著作権者の利益を不当に害する場合（情報解析用に売られているデータベースを無断で複製するなど）。右のカード「2 生成・利用段階」：生成した画像や文章を公開・販売する。第30条の4は使えず、ふつうの著作物と同じく、類似性と依拠性があれば著作権侵害になる。下の帯：学習してよいことと、似たものを出して使ってよいことは別の話。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+　<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AIと著作権 ― 2つの段階で分けて考える</text>
+　<g filter="url(#shadow)"><rect x="30" y="70" width="360" height="390" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="70" width="360" height="8" rx="4" fill="#12A594"/>
+　<circle cx="64" cy="100" r="15" fill="#12A594"/>
+　<text x="64" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+　<text x="88" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">開発・学習段階</text>
+　<text x="50" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">学習データとして著作物を複製する</text>
+　<text x="50" y="162" font-size="15" font-weight="800" fill="#12A594" text-anchor="start">第30条の4：原則OK</text>
+　<text x="50" y="192" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">享受（味わう）目的でない</text>
+　<text x="50" y="222" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">情報解析なら、許可なく使える</text>
+　<text x="50" y="252" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"></text>
+　<text x="50" y="282" font-size="15" font-weight="800" fill="#F2645A" text-anchor="start">例外（許可が必要）</text>
+　<text x="50" y="312" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・享受目的も同時にある</text>
+　<text x="50" y="342" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">　例：特定作品の表現をそのまま</text>
+　<text x="50" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">　出させるための追加学習</text>
+　<text x="50" y="402" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・権利者の利益を不当に害する</text>
+　<text x="50" y="432" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">　例：解析用に売られているDBの複製</text>
+　<g filter="url(#shadow)"><rect x="410" y="70" width="360" height="390" rx="16" fill="#FFFFFF"/></g>
+　<rect x="410" y="70" width="360" height="8" rx="4" fill="#F5A524"/>
+　<circle cx="444" cy="100" r="15" fill="#F5A524"/>
+　<text x="444" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+　<text x="468" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">生成・利用段階</text>
+　<text x="430" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">生成物を公開・販売する</text>
+　<text x="430" y="162" font-size="15" font-weight="800" fill="#F2645A" text-anchor="start">第30条の4は使えない</text>
+　<text x="430" y="192" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">ふつうの著作物と同じ判断</text>
+　<text x="430" y="222" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"></text>
+　<text x="430" y="252" font-size="15" font-weight="800" fill="#F5A524" text-anchor="start">類似性＋依拠性 → 侵害</text>
+　<text x="430" y="282" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・既存の作品の表現に似ている</text>
+　<text x="430" y="312" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・既存の作品をもとにした</text>
+　<text x="430" y="342" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"></text>
+　<text x="430" y="372" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">AIを使っても、使わなくても</text>
+　<text x="430" y="402" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">基準は同じ（文化庁の考え方）</text>
+　<line x1="392" y1="265" x2="408" y2="265" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m-arrow)"/>
+　<rect x="30" y="480" width="740" height="74" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="400.0" y="511.0" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">「学習してよい」と「似たものを出して使ってよい」は別の話</text>
+　<text x="400.0" y="535.0" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">第30条の4は2018年の改正で入り、2019年1月1日から施行</text>
+</svg>

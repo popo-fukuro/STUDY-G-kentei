@@ -25,10 +25,10 @@ hide:
 <!-- progress:start -->
 <!-- この部分は scripts/build_tables.py が自動生成する。手で編集しない。 -->
 <div class="g-progress-card" markdown>
-<div class="g-progress-card__row"><span>講義</span><strong>22 / 28 回</strong></div>
-<div class="g-progress" style="--p:79%"><span></span></div>
-<div class="g-progress-card__row"><span>キーワード網羅</span><strong>422 / 495 語（85%）</strong></div>
-<div class="g-progress" style="--p:85%"><span></span></div>
+<div class="g-progress-card__row"><span>講義</span><strong>23 / 28 回</strong></div>
+<div class="g-progress" style="--p:82%"><span></span></div>
+<div class="g-progress-card__row"><span>キーワード網羅</span><strong>439 / 495 語（89%）</strong></div>
+<div class="g-progress" style="--p:89%"><span></span></div>
 <div class="g-progress-card__row"><span>Q&Aノート</span><strong>0 ページ</strong></div>
 </div>
 <!-- progress:end -->
@@ -82,6 +82,7 @@ hide:
 ## 最近の更新
 
 <!-- 新しいものを一番上に追加する -->
+- 2026-12-21　講義 [第23回 知的財産と競争のルール（著作権・特許・不正競争防止・独占禁止）](lectures/23-intellectual-property-and-competition.md)を公開（E02〜E05の17語）
 - 2026-12-20　講義 [第22回 個人情報保護法](lectures/22-personal-information-protection.md)を公開（E01の11語）
 - 2026-12-20　講義 [第21回 AIに必要な数理・統計知識](lectures/21-math-and-statistics.md)を公開（T37の29語）
 - 2026-12-17　講義 [第20回 AIプロジェクトの進め方とデータ](lectures/20-ai-projects-and-data.md)を公開（T35・T36の23語）

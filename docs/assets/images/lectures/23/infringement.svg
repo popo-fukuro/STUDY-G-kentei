@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">著作権侵害の2つの要件と、侵害したときの責任</title>
+  <desc id="d">上の2枚のカード：類似性（既存の著作物の創作的な表現と似ている。アイデアや作風が似ているだけでは当たらない）と、依拠性（既存の著作物をもとにして作った。偶然似ただけなら当たらない）。2つがそろい、許可も例外もないと著作権侵害になる。生成AIでは、利用者が知らなくても、その作品が学習データに入っていれば依拠性があると推認されうる。下のカード「侵害するとどうなる」：差止請求（やめさせる）、損害賠償請求、刑事罰（10年以下の拘禁刑または1000万円以下の罰金、法人は3億円以下の罰金）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+　<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">著作権侵害 ― 2つの要件がそろうと侵害</text>
+　<g filter="url(#shadow)"><rect x="30" y="70" width="340" height="220" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="70" width="340" height="8" rx="4" fill="#4F5BD5"/>
+　<circle cx="64" cy="100" r="15" fill="#4F5BD5"/>
+　<text x="64" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+　<text x="88" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">類似性</text>
+　<text x="50" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">表現が似ているか</text>
+　<text x="50" y="162" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">既存の作品の「創作的な表現」</text>
+　<text x="50" y="190" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">と似ている</text>
+　<text x="50" y="218" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">アイデア・作風だけ → ×</text>
+　<g filter="url(#shadow)"><rect x="430" y="70" width="340" height="220" rx="16" fill="#FFFFFF"/></g>
+　<rect x="430" y="70" width="340" height="8" rx="4" fill="#4F5BD5"/>
+　<circle cx="464" cy="100" r="15" fill="#4F5BD5"/>
+　<text x="464" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+　<text x="488" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">依拠性</text>
+　<text x="450" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">もとにして作ったか</text>
+　<text x="450" y="162" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">既存の作品を見て（使って）</text>
+　<text x="450" y="190" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">作った</text>
+　<text x="450" y="218" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">偶然そっくりになった → ×</text>
+　<text x="400" y="190" font-size="34" font-weight="800" fill="#4F5BD5" text-anchor="middle">＋</text>
+　<rect x="30" y="308" width="740" height="74" rx="10" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+　<text x="400.0" y="339.0" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">2つがそろい、許可も例外もなければ著作権侵害</text>
+　<text x="400.0" y="363.0" font-size="15" font-weight="700" fill="#F2645A" text-anchor="middle">生成AI：学習データに入っていれば、依拠性が推認されうる</text>
+　<g filter="url(#shadow)"><rect x="30" y="400" width="740" height="170" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="400" width="740" height="8" rx="4" fill="#F5A524"/>
+　<text x="50" y="436" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">侵害するとどうなる</text>
+　<text x="50" y="466" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・差止請求（やめさせる・作ったものを捨てさせる）</text>
+　<text x="50" y="496" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・損害賠償請求（お金で償わせる）</text>
+　<text x="50" y="526" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・刑事罰：10年以下の拘禁刑か1,000万円以下の罰金（法人は3億円以下）</text>
+</svg>

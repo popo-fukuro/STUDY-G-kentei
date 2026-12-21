@@ -207,8 +207,8 @@ lectures:
     items: [E02, E03, E04, E05]
     minutes: 90
     focus: 著作権法30条の4とAI生成物、特許の要件、営業秘密と限定提供データ
-    status: planned
-    page: null
+    status: published
+    page: lectures/23-intellectual-property-and-competition.md
   - number: 24
     part: P7
     title: AI開発委託契約とAIサービス提供契約

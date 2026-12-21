@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">著作物に当たるかを決める4つの条件と、当たらないものの例</title>
+  <desc id="d">左のカード「著作物の4つの条件（著作権法第2条）」：1 思想または感情を、2 創作的に（創作性）、3 表現したもので、4 文芸・学術・美術・音楽の範囲に属するもの。右のカード「著作物に当たらない例」：事実やデータそのもの（富士山の高さ）、ありふれた表現（「おはようございます」）、アイデア・作風・画風、AIが人の創作的な関与なしに作ったもの。下のカード「創作性とは」：作者の個性が何かしら表れていればよく、芸術的に優れている必要はない。子どもの絵も著作物になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+　<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">著作物とは？ ― 4つの条件と創作性</text>
+　<g filter="url(#shadow)"><rect x="30" y="70" width="420" height="360" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="70" width="420" height="8" rx="4" fill="#4F5BD5"/>
+　<text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">著作物の4つの条件</text>
+　<text x="50" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">著作権法 第2条1項1号</text>
+　<circle cx="64" cy="160" r="15" fill="#4F5BD5"/>
+　<text x="64" y="166" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+　<text x="92" y="165" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">思想または感情を</text>
+　<text x="92" y="191" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">事実・データそのものは×</text>
+　<circle cx="64" cy="226" r="15" fill="#4F5BD5"/>
+　<text x="64" y="232" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+　<text x="92" y="231" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">創作的に</text>
+　<text x="92" y="257" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">＝創作性。ありふれた表現は×</text>
+　<circle cx="64" cy="292" r="15" fill="#4F5BD5"/>
+　<text x="64" y="298" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+　<text x="92" y="297" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">表現したもので</text>
+　<text x="92" y="323" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">アイデア・作風は×（表現だけ）</text>
+　<circle cx="64" cy="358" r="15" fill="#4F5BD5"/>
+　<text x="64" y="364" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+　<text x="92" y="363" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">文芸・学術・美術・音楽の範囲</text>
+　<text x="92" y="389" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">工業製品の多くは意匠権の世界</text>
+　<g filter="url(#shadow)"><rect x="470" y="70" width="300" height="360" rx="16" fill="#FFFFFF"/></g>
+　<rect x="470" y="70" width="300" height="8" rx="4" fill="#F2645A"/>
+　<text x="490" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">当たらない例</text>
+　<text x="490" y="136" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・事実やデータそのもの</text>
+　<text x="490" y="166" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">　例：富士山の高さ</text>
+　<text x="490" y="196" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・ありふれた表現</text>
+　<text x="490" y="226" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">　例：「おはようございます」</text>
+　<text x="490" y="256" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・アイデア・作風・画風</text>
+　<text x="490" y="286" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">　例：「水彩風の猫」という発想</text>
+　<text x="490" y="316" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・AIが人の関与なしに</text>
+　<text x="490" y="346" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　作ったもの</text>
+　<g filter="url(#shadow)"><rect x="30" y="448" width="740" height="140" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="448" width="740" height="8" rx="4" fill="#12A594"/>
+　<text x="50" y="484" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">創作性とは</text>
+　<text x="50" y="514" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">作者の個性が何かしら表れていればよい。上手さや芸術的な価値は問わない。</text>
+　<text x="50" y="544" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">子どもの絵も、短い文章も、個性が表れていれば著作物になりうる。</text>
+</svg>
