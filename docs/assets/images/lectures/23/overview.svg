@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第23回の地図：知的財産と競争のルールの17語を4つの法律で</title>
+  <desc id="d">第23回の17語を4枚のカードで整理した図。左上のA 著作権法（6語）：著作物、創作性、著作権、著作権侵害、AI生成物、利用規約。右上のB 特許法（7語）：知的財産権、発明、新規性、進歩性、特許権、発明者、職務発明。左下のC 不正競争防止法（2語）：営業秘密、限定提供データ。右下のD 独占禁止法（2語）：競争制限、公正競争阻害性。下の帯：作品・技術・データ・公正な競争を守るルールが、AIビジネスの土台になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+　<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第23回の地図：知的財産と競争のルールの17語</text>
+　<g filter="url(#shadow)"><rect x="30" y="70" width="360" height="290" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+　<text x="50" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">A 著作権法</text>
+　<text x="50" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">作品（表現）を守る（6語）</text>
+　<rect x="46.0" y="166" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="125.0" y="191.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">著作物</text>
+　<rect x="216.0" y="166" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="295.0" y="191.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">創作性</text>
+　<rect x="46.0" y="214" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="125.0" y="239.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">著作権</text>
+　<rect x="216.0" y="214" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="295.0" y="239.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">著作権侵害</text>
+　<rect x="46.0" y="262" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="125.0" y="287.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">AI生成物</text>
+　<rect x="216.0" y="262" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="295.0" y="287.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">利用規約</text>
+　<g filter="url(#shadow)"><rect x="410" y="70" width="360" height="290" rx="16" fill="#FFFFFF"/></g>
+　<rect x="410" y="70" width="360" height="8" rx="4" fill="#4F5BD5"/>
+　<text x="430" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">B 特許法</text>
+　<text x="430" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">技術（アイデア）を守る（7語）</text>
+　<rect x="426.0" y="166" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="505.0" y="191.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">知的財産権</text>
+　<rect x="596.0" y="166" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="675.0" y="191.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">発明</text>
+　<rect x="426.0" y="214" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="505.0" y="239.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">新規性</text>
+　<rect x="596.0" y="214" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="675.0" y="239.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">進歩性</text>
+　<rect x="426.0" y="262" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="505.0" y="287.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">特許権</text>
+　<rect x="596.0" y="262" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="675.0" y="287.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">発明者</text>
+　<rect x="426.0" y="310" width="158.0" height="40" rx="10" fill="#EEF0FF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="505.0" y="335.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">職務発明</text>
+　<g filter="url(#shadow)"><rect x="30" y="378" width="360" height="160" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="378" width="360" height="8" rx="4" fill="#12A594"/>
+　<text x="50" y="414" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">C 不正競争防止法</text>
+　<text x="50" y="440" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">秘密やデータの不正な持ち出しを防ぐ（2語）</text>
+　<rect x="46.0" y="474" width="158.0" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+　<text x="125.0" y="499.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">営業秘密</text>
+　<rect x="216.0" y="474" width="158.0" height="40" rx="10" fill="#E3F7F4" stroke="#12A594" stroke-width="2"/>
+　<text x="295.0" y="499.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">限定提供データ</text>
+　<g filter="url(#shadow)"><rect x="410" y="378" width="360" height="160" rx="16" fill="#FFFFFF"/></g>
+　<rect x="410" y="378" width="360" height="8" rx="4" fill="#F5A524"/>
+　<text x="430" y="414" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">D 独占禁止法</text>
+　<text x="430" y="440" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">公正で自由な競争を守る（2語）</text>
+　<rect x="426.0" y="474" width="158.0" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+　<text x="505.0" y="499.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">競争制限</text>
+　<rect x="596.0" y="474" width="158.0" height="40" rx="10" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+　<text x="675.0" y="499.4" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">公正競争阻害性</text>
+　<rect x="30" y="560" width="740" height="54" rx="10" fill="#FFFFFF" stroke="#4F5BD5" stroke-width="2"/>
+　<text x="400.0" y="592.4" font-size="15" font-weight="700" fill="#4F5BD5" text-anchor="middle">作品・技術・データ・公正な競争を守るルールが、AIビジネスの土台になる</text>
+</svg>

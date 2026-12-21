@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">独占禁止法の3本柱と、競争制限・公正競争阻害性</title>
+  <desc id="d">上の3枚のカード。1 私的独占：ほかの会社を締め出したり支配したりする。2 不当な取引制限：カルテル（ライバルどうしで価格を決める）や入札談合。3 不公正な取引方法：優越的地位の濫用、抱き合わせ販売、取引拒絶など。1と2が違反になるには、一定の取引分野における競争を実質的に制限すること（競争制限）が必要。3は、公正な競争を妨げるおそれ（公正競争阻害性）があれば違反になり、ハードルが低い。下の帯：公正取引委員会が調べ、排除措置命令や課徴金を出す。AIでは、価格を決めるアルゴリズムによるカルテルや、データやAIの基盤を持つ大企業の締め出しが問題になる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+　<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">独占禁止法 ― 3本柱と2つのものさし</text>
+　<g filter="url(#shadow)"><rect x="30" y="70" width="236" height="150" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="70" width="236" height="8" rx="4" fill="#F5A524"/>
+　<circle cx="64" cy="100" r="15" fill="#F5A524"/>
+　<text x="64" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+　<text x="88" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">私的独占</text>
+　<text x="50" y="136" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">ライバルを締め出す</text>
+　<text x="50" y="164" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">または支配する</text>
+　<g filter="url(#shadow)"><rect x="282" y="70" width="236" height="150" rx="16" fill="#FFFFFF"/></g>
+　<rect x="282" y="70" width="236" height="8" rx="4" fill="#F5A524"/>
+　<circle cx="316" cy="100" r="15" fill="#F5A524"/>
+　<text x="316" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+　<text x="340" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">不当な取引制限</text>
+　<text x="302" y="136" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">カルテル・入札談合</text>
+　<text x="302" y="164" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">（ライバルどうしで決める）</text>
+　<g filter="url(#shadow)"><rect x="534" y="70" width="236" height="150" rx="16" fill="#FFFFFF"/></g>
+　<rect x="534" y="70" width="236" height="8" rx="4" fill="#F2645A"/>
+　<circle cx="568" cy="100" r="15" fill="#F2645A"/>
+　<text x="568" y="106" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+　<text x="592" y="106" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">不公正な取引方法</text>
+　<text x="554" y="136" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">優越的地位の濫用</text>
+　<text x="554" y="164" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">抱き合わせ・取引拒絶など</text>
+　<rect x="30" y="242" width="488" height="120" rx="18" fill="#FFF5E0" stroke="#F5A524" stroke-width="2"/>
+　<text x="274" y="282" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">競争制限（競争の実質的制限）</text>
+　<text x="274" y="312" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">市場で価格などを左右できる状態</text>
+　<text x="274" y="340" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">になることが必要（1・2の要件）</text>
+　<rect x="534" y="242" width="236" height="120" rx="18" fill="#FFEDEB" stroke="#F2645A" stroke-width="2"/>
+　<text x="652" y="282" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">公正競争阻害性</text>
+　<text x="652" y="312" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">公正な競争を妨げる</text>
+　<text x="652" y="340" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">「おそれ」で足りる</text>
+　<g filter="url(#shadow)"><rect x="30" y="380" width="740" height="190" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="380" width="740" height="8" rx="4" fill="#4F5BD5"/>
+　<text x="50" y="416" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">AIとの関係</text>
+　<text x="50" y="442" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">執行するのは公正取引委員会（排除措置命令・課徴金など）</text>
+　<text x="50" y="472" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・価格を決めるアルゴリズムを使ったカルテル</text>
+　<text x="50" y="502" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・データ・計算資源・AIの基盤を持つ大企業による締め出し</text>
+　<text x="50" y="532" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・取引先からデータを不当に吸い上げる（優越的地位の濫用）</text>
+</svg>

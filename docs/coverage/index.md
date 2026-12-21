@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">422</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">85%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">439</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">89%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:85%"><span></span></div>
+<div class="g-progress" style="--p:89%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -40,7 +40,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | ディープラーニングの応用例（技術分野） | 9 | 131 | 131 | 100% |
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 23 | 100% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 29 | 100% |
-| AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 11 | 28% |
+| AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 28 | 72% |
 | AI倫理・AIガバナンス（法律・倫理分野） | 11 | 45 | 0 | 0% |
 
 
@@ -516,23 +516,23 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 |  | 要配慮個人情報 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
 |  | 利用目的 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
 |  | 委託 | [第22回](../lectures/22-personal-information-protection.md) | ✅ |  |
-| `E02` 著作権法 | 創作性 | 第23回 | ⬜ |  |
-|  | 著作物 | 第23回 | ⬜ |  |
-|  | AI生成物 | 第23回 | ⬜ |  |
-|  | 利用規約 | 第23回 | ⬜ |  |
-|  | 著作権侵害 | 第23回 | ⬜ |  |
-|  | 著作権 | 第23回 | ⬜ |  |
-| `E03` 特許法 | 発明 | 第23回 | ⬜ |  |
-|  | 新規性 | 第23回 | ⬜ |  |
-|  | 進歩性 | 第23回 | ⬜ |  |
-|  | 知的財産権 | 第23回 | ⬜ |  |
-|  | 発明者 | 第23回 | ⬜ |  |
-|  | 職務発明 | 第23回 | ⬜ |  |
-|  | 特許権 | 第23回 | ⬜ |  |
-| `E04` 不正競争防止法 | 営業秘密 | 第23回 | ⬜ |  |
-|  | 限定提供データ | 第23回 | ⬜ |  |
-| `E05` 独占禁止法 | 競争制限 | 第23回 | ⬜ |  |
-|  | 公正競争阻害性 | 第23回 | ⬜ |  |
+| `E02` 著作権法 | 創作性 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 著作物 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | AI生成物 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 利用規約 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 著作権侵害 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 著作権 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+| `E03` 特許法 | 発明 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 新規性 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 進歩性 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 知的財産権 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 発明者 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 職務発明 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 特許権 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+| `E04` 不正競争防止法 | 営業秘密 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 限定提供データ | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+| `E05` 独占禁止法 | 競争制限 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
+|  | 公正競争阻害性 | [第23回](../lectures/23-intellectual-property-and-competition.md) | ✅ |  |
 | `E06` AI開発委託契約 | AI・データの利用に関する契約ガイドライン | 第24回 | ⬜ |  |
 |  | NDA | 第24回 | ⬜ |  |
 |  | 請負契約 | 第24回 | ⬜ |  |

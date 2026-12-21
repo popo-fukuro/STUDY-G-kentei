@@ -137,6 +137,7 @@ nav:
           - 第21回 AIに必要な数理・統計知識: lectures/21-math-and-statistics.md
       - AIに関する法律と契約:
           - 第22回 個人情報保護法: lectures/22-personal-information-protection.md
+          - 第23回 知的財産と競争のルール: lectures/23-intellectual-property-and-competition.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

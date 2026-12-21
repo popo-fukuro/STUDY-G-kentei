@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 700" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">特許を受けるための関門と、特許権の中身</title>
+  <desc id="d">左の6つの関門を上から順に通ると特許になる。1 発明であること（自然法則を利用した技術的思想の創作のうち高度のもの）、2 産業上利用できる、3 新規性（出願の前に知られていない）、4 進歩性（その分野の専門家が簡単に思いつかない）、5 先願（いちばん先に出願した）、6 公序良俗に反しない。右のカード「特許権」：出願から20年、発明をひとり占めして実施できる。ほかの人に使わせて実施料を得られる。出願の1年6か月後に内容が公開される。右下のカード「発明に当たらない例」：自然法則そのもの、数学の公式、ゲームのルール、永久機関。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="700" rx="24" fill="url(#bg)"/>
+　<text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">特許を受けるまでの6つの関門</text>
+　<g filter="url(#shadow)"><rect x="30" y="72" width="420" height="74" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="72" width="420" height="8" rx="4" fill="#4F5BD5"/>
+　<circle cx="64" cy="112" r="15" fill="#4F5BD5"/>
+　<text x="64" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+　<text x="92" y="108" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">発明であること</text>
+　<text x="92" y="132" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">自然法則を利用した技術的思想の創作</text>
+　<g filter="url(#shadow)"><rect x="30" y="160" width="420" height="74" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="160" width="420" height="8" rx="4" fill="#4F5BD5"/>
+　<circle cx="64" cy="200" r="15" fill="#4F5BD5"/>
+　<text x="64" y="206" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+　<text x="92" y="196" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">産業上利用できる</text>
+　<text x="92" y="220" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">仕事として使える</text>
+　<g filter="url(#shadow)"><rect x="30" y="248" width="420" height="74" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="248" width="420" height="8" rx="4" fill="#8B5CF6"/>
+　<circle cx="64" cy="288" r="15" fill="#8B5CF6"/>
+　<text x="64" y="294" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+　<text x="92" y="284" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">新規性</text>
+　<text x="92" y="308" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">出願の前に知られていない</text>
+　<g filter="url(#shadow)"><rect x="30" y="336" width="420" height="74" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="336" width="420" height="8" rx="4" fill="#8B5CF6"/>
+　<circle cx="64" cy="376" r="15" fill="#8B5CF6"/>
+　<text x="64" y="382" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+　<text x="92" y="372" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">進歩性</text>
+　<text x="92" y="396" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">専門家が簡単に思いつかない</text>
+　<g filter="url(#shadow)"><rect x="30" y="424" width="420" height="74" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="424" width="420" height="8" rx="4" fill="#4F5BD5"/>
+　<circle cx="64" cy="464" r="15" fill="#4F5BD5"/>
+　<text x="64" y="470" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+　<text x="92" y="460" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">先願</text>
+　<text x="92" y="484" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">いちばん先に出願した</text>
+　<g filter="url(#shadow)"><rect x="30" y="512" width="420" height="74" rx="16" fill="#FFFFFF"/></g>
+　<rect x="30" y="512" width="420" height="8" rx="4" fill="#4F5BD5"/>
+　<circle cx="64" cy="552" r="15" fill="#4F5BD5"/>
+　<text x="64" y="558" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">6</text>
+　<text x="92" y="548" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">公序良俗に反しない</text>
+　<text x="92" y="572" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">社会の秩序や道徳を害さない</text>
+　<g filter="url(#shadow)"><rect x="470" y="72" width="300" height="300" rx="16" fill="#FFFFFF"/></g>
+　<rect x="470" y="72" width="300" height="8" rx="4" fill="#12A594"/>
+　<text x="490" y="108" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">特許権</text>
+　<text x="490" y="138" font-size="15" font-weight="800" fill="#12A594" text-anchor="start">出願から20年</text>
+　<text x="490" y="168" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・発明をひとり占めして</text>
+　<text x="490" y="198" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　実施できる</text>
+　<text x="490" y="228" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・ほかの人に使わせて</text>
+　<text x="490" y="258" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　実施料を得られる</text>
+　<text x="490" y="288" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">出願の1年6か月後に公開</text>
+　<text x="490" y="318" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">（技術を公開する代わりに独占）</text>
+　<g filter="url(#shadow)"><rect x="470" y="390" width="300" height="280" rx="16" fill="#FFFFFF"/></g>
+　<rect x="470" y="390" width="300" height="8" rx="4" fill="#F2645A"/>
+　<text x="490" y="426" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">発明に当たらない</text>
+　<text x="490" y="456" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・自然法則そのもの</text>
+　<text x="490" y="486" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">　例：万有引力の法則</text>
+　<text x="490" y="516" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・数学の公式そのもの</text>
+　<text x="490" y="546" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・ゲームのルール</text>
+　<text x="490" y="576" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・永久機関</text>
+　<text x="490" y="606" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">　（自然法則に反する）</text>
+</svg>
