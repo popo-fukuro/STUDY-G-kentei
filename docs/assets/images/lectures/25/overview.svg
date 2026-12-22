@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第25回の地図：AI倫理のルール・プライバシー・公平性</title>
+  <desc id="d">第25回の14語を3枚のカードで整理した図。上のカード A「国内外のガイドライン（E08、6語）」：AI倫理（何が正しいか）を価値原則として言葉にし、ハードロー（法律）とソフトロー（指針）で社会のルールにし、AIガバナンス（組織のしくみ）で実行する。強さはリスクベースアプローチで決める。左下のカード B「プライバシー（E09、2語）」：プライバシー・バイ・デザインは最初から守りを組み込む考え方。カメラ画像利活用ガイドブックは店や街のカメラの手引き。右下のカード C「公平性（E10、6語）」：データの偏りとサンプリングバイアスが原因になり、アルゴリズムバイアスが結果として起きる。センシティブ属性を外しても代理変数で残る。公平性の定義は1つではない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第25回の地図 ― 原則を、守れるしくみに変える</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="740" height="232" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="740" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="62" cy="109" r="15" fill="#2FA36B"/>
+  <text x="62" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">A</text>
+  <text x="86" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">国内外のガイドライン（E08・6語）</text>
+  <rect x="48" y="140" width="156" height="84" rx="12" fill="#E5F6ED"/>
+  <text x="126" y="174" font-size="17" font-weight="800" fill="#2FA36B" text-anchor="middle">AI倫理</text>
+  <text x="126" y="204" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">何が正しいか</text>
+  <line x1="206" y1="182" x2="225" y2="182" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="228" y="140" width="156" height="84" rx="12" fill="#E5F6ED"/>
+  <text x="306" y="174" font-size="17" font-weight="800" fill="#2FA36B" text-anchor="middle">価値原則</text>
+  <text x="306" y="204" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">大事な価値を言葉に</text>
+  <line x1="386" y1="182" x2="405" y2="182" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="408" y="140" width="156" height="84" rx="12" fill="#E5F6ED"/>
+  <text x="486" y="174" font-size="17" font-weight="800" fill="#2FA36B" text-anchor="middle">ハードロー</text>
+  <text x="486" y="204" font-size="17" font-weight="800" fill="#2FA36B" text-anchor="middle">ソフトロー</text>
+  <line x1="566" y1="182" x2="585" y2="182" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="588" y="140" width="156" height="84" rx="12" fill="#E5F6ED"/>
+  <text x="666" y="174" font-size="17" font-weight="800" fill="#2FA36B" text-anchor="middle">AIガバナンス</text>
+  <text x="666" y="204" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">組織で実行する</text>
+  <text x="400" y="262" font-size="16" font-weight="700" fill="#1F2A5C" text-anchor="middle">どれくらい厳しくする？ → <tspan font-weight="800" fill="#2FA36B">リスクベースアプローチ</tspan></text>
+  <text x="400" y="290" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">危ない使い方ほど厳しく、危なくないものは軽く</text>
+  <g filter="url(#shadow)"><rect x="30" y="328" width="360" height="282" rx="16" fill="#FFFFFF"/></g><rect x="30" y="328" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="62" cy="361" r="15" fill="#2E9BEA"/>
+  <text x="62" y="367" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">B</text>
+  <text x="86" y="368" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">プライバシー（E09・2語）</text>
+  <text x="48" y="402" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">プライバシー・バイ・デザイン</tspan></text>
+  <text x="48" y="430" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">企画・設計の最初から</text>
+  <text x="48" y="458" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">守りを組み込む考え方</text>
+  <text x="48" y="514" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">カメラ画像利活用ガイドブック</tspan></text>
+  <text x="48" y="542" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">店や街のカメラの手引き</text>
+  <g filter="url(#shadow)"><rect x="410" y="328" width="360" height="282" rx="16" fill="#FFFFFF"/></g><rect x="410" y="328" width="360" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="442" cy="361" r="15" fill="#F2645A"/>
+  <text x="442" y="367" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">C</text>
+  <text x="466" y="368" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">公平性（E10・6語）</text>
+  <text x="428" y="402" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">原因：<tspan font-weight="800" fill="#F2645A">データの偏り</tspan></text>
+  <text x="428" y="430" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　　　<tspan font-weight="800" fill="#F2645A">サンプリングバイアス</tspan></text>
+  <text x="428" y="458" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">結果：<tspan font-weight="800" fill="#F2645A">アルゴリズムバイアス</tspan></text>
+  <text x="428" y="486" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">落とし穴：<tspan font-weight="800" fill="#F2645A">センシティブ属性</tspan>を</text>
+  <text x="428" y="514" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　外しても<tspan font-weight="800" fill="#F2645A">代理変数</tspan>で残る</text>
+  <text x="428" y="542" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">ものさし：<tspan font-weight="800" fill="#F2645A">公平性の定義</tspan>は複数</text>
+</svg>

@@ -223,8 +223,8 @@ lectures:
     items: [E08, E09, E10]
     minutes: 90
     focus: ハードローとソフトロー、AI推進法・AI事業者ガイドライン・EU AI法、バイアス
-    status: planned
-    page: null
+    status: published
+    page: lectures/25-ai-ethics-guidelines-privacy-fairness.md
   - number: 26
     part: P8
     title: 安全性・悪用・透明性・民主主義

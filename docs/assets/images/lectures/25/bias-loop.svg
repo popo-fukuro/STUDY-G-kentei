@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">アルゴリズムバイアスが生まれる流れ</title>
+  <desc id="d">アルゴリズムバイアスが生まれて強まる流れの図。1 社会の偏り：過去に男性ばかり採用してきた。2 データの偏り：採用された人の記録が男性に偏る。3 学習：AIが男性らしい履歴書を高く評価するルールを覚える。4 アルゴリズムバイアス：女性の応募者が不利になる。4から1へ、AIの判断で採用された人が次のデータになる矢印が戻り、偏りが強まる。下の帯：AIに悪気はない。偏ったデータから偏りを正確に学んでしまう。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">アルゴリズムバイアス ― 偏りが回って強まる</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="340" height="140" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="340" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="62" cy="109" r="15" fill="#F5A524"/>
+  <text x="62" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">社会の偏り</text>
+  <text x="48" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">過去に、男性を</text>
+  <text x="48" y="178" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">多く採用してきた</text>
+  <g filter="url(#shadow)"><rect x="430" y="76" width="340" height="140" rx="16" fill="#FFFFFF"/></g><rect x="430" y="76" width="340" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="462" cy="109" r="15" fill="#F5A524"/>
+  <text x="462" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="486" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">データの偏り</text>
+  <text x="448" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">「採用された人」の</text>
+  <text x="448" y="178" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">記録が男性に偏る</text>
+  <g filter="url(#shadow)"><rect x="430" y="272" width="340" height="140" rx="16" fill="#FFFFFF"/></g><rect x="430" y="272" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="462" cy="305" r="15" fill="#4F5BD5"/>
+  <text x="462" y="311" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="486" y="312" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">学習</text>
+  <text x="448" y="346" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">男性に多い特徴を</text>
+  <text x="448" y="374" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">「良い」と覚える</text>
+  <g filter="url(#shadow)"><rect x="30" y="272" width="340" height="140" rx="16" fill="#FFFFFF"/></g><rect x="30" y="272" width="340" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="62" cy="305" r="15" fill="#F2645A"/>
+  <text x="62" y="311" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="86" y="312" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">アルゴリズムバイアス</text>
+  <text x="48" y="346" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">女性の応募者の</text>
+  <text x="48" y="374" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">点数が低くなる</text>
+  <line x1="376" y1="146" x2="424" y2="146" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="600" y1="222" x2="600" y2="264" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="424" y1="342" x2="376" y2="342" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="200" y1="264" x2="200" y2="226" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <text x="222" y="250" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">結果が次のデータになる</text>
+  <rect x="30" y="436" width="740" height="80" rx="16" fill="#FEECEA"/><rect x="30" y="436" width="8" height="80" rx="4" fill="#F2645A"/>
+  <text x="56" y="469" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">AIに悪気はない。偏ったデータの<tspan font-weight="800" fill="#F2645A">偏りまで正確に学ぶ</tspan></text>
+  <text x="56" y="497" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">放っておくと、<tspan font-weight="800" fill="#F2645A">回るたびに偏りが強まる</tspan>ことがある</text>
+  <text x="40" y="556" font-size="15" font-weight="600" fill="#6B7280" text-anchor="start">例：採用AI（Amazonが開発をやめたと2018年に報道）</text>
+</svg>

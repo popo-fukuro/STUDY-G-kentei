@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AI倫理とAIガバナンスの関係</title>
+  <desc id="d">AI倫理とAIガバナンスの関係を示す図。3段の流れ。1 AI倫理：何が正しく、何を守るべきかを考える。例は人を差別しないAIであるべき。2 価値原則：大事な価値を短い言葉にまとめる。例は公平性、透明性、プライバシー。3 AIガバナンス：だれが、いつ、どう確かめるかを決めて実行し、見直す。例は公開前に男女別の精度を点検する。3から1へ、うまくいったかを確かめて見直す破線の矢印が戻る。下の帯：倫理だけでは「言うだけ」になる。ガバナンスで「やる」に変える。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AI倫理とAIガバナンス ― 「考え」を「行動」にする</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="228" height="258" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="228" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="62" cy="109" r="15" fill="#2FA36B"/>
+  <text x="62" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">AI倫理</text>
+  <text x="48" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">何が正しいか、</text>
+  <text x="48" y="178" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">何を守るべきかを</text>
+  <text x="48" y="206" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">考える</text>
+  <text x="48" y="262" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例：人を差別</text>
+  <text x="48" y="290" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">しないAIにする</text>
+  <line x1="260" y1="205" x2="283" y2="205" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="286" y="76" width="228" height="258" rx="16" fill="#FFFFFF"/></g><rect x="286" y="76" width="228" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="318" cy="109" r="15" fill="#4F5BD5"/>
+  <text x="318" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="342" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">価値原則</text>
+  <text x="304" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">大事な価値を</text>
+  <text x="304" y="178" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">短い言葉に</text>
+  <text x="304" y="206" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">まとめる</text>
+  <text x="304" y="262" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例：公平性・</text>
+  <text x="304" y="290" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">透明性・安全性</text>
+  <line x1="516" y1="205" x2="539" y2="205" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="542" y="76" width="228" height="258" rx="16" fill="#FFFFFF"/></g><rect x="542" y="76" width="228" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="574" cy="109" r="15" fill="#F5A524"/>
+  <text x="574" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="598" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">AIガバナンス</text>
+  <text x="560" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">だれが、いつ、</text>
+  <text x="560" y="178" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">どう確かめるかを</text>
+  <text x="560" y="206" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">決めて実行する</text>
+  <text x="560" y="262" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例：公開前に</text>
+  <text x="560" y="290" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">男女別に点検</text>
+  <path d="M656 344 V372 H144 V344" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#m)"/>
+  <text x="400" y="394" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">結果を確かめて、見直す（くり返す）</text>
+  <rect x="30" y="414" width="740" height="52" rx="16" fill="#E5F6ED"/><rect x="30" y="414" width="8" height="52" rx="4" fill="#2FA36B"/>
+  <text x="56" y="447" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">倫理だけでは「言うだけ」になる。<tspan font-weight="800" fill="#2FA36B">ガバナンス</tspan>で「やる」に変える</text>
+</svg>

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">カメラ画像利活用ガイドブックの考え方</title>
+  <desc id="d">カメラ画像利活用ガイドブック（経済産業省・総務省など、2022年3月にver3.0）の図。上の2枚のカードは対象の区別。対象：店や街で、客の数や年代などを調べる商用目的の利用。対象外：防犯目的や、特定の個人を見分ける目的。下は事業の流れに沿った配慮の5つのまとまり。1 企画・設計：目的をはっきりさせ、影響を考える。2 事前告知：始める前に十分な期間をおいて知らせる。3 取得：カメラの場所で知らせる。4 取扱い：必要なデータだけ残し、元の画像は早く消す。5 管理・継続：安全に守り、見直す。全体を通して、生活者とのコミュニケーションを大切にする。下の帯：法律を守るだけでなく、生活者の不安を減らして信頼を得るためのソフトロー。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">カメラ画像利活用ガイドブック ― 生活者に配慮する</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="360" height="150" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="360" height="8" rx="4" fill="#2FA36B"/>
+  <text x="48" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">対象</text>
+  <text x="48" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">商用目的</tspan>の利用</text>
+  <text x="48" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例：来店客の数や年代を調べて</text>
+  <text x="48" y="202" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　　売り場づくりに役立てる</text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="360" height="150" rx="16" fill="#FFFFFF"/></g><rect x="410" y="76" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="428" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">対象外</text>
+  <text x="428" y="150" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">防犯目的</tspan></text>
+  <text x="428" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">特定の個人を見分ける</tspan>目的</text>
+  <text x="428" y="202" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">（別のルールで考える）</text>
+  <g filter="url(#shadow)"><rect x="30" y="246" width="140" height="196" rx="16" fill="#FFFFFF"/></g><rect x="30" y="246" width="140" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="62" cy="279" r="15" fill="#2E9BEA"/>
+  <text x="62" y="285" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="286" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">企画設計</text>
+  <text x="48" y="320" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">目的を</text>
+  <text x="48" y="347" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">はっきり、</text>
+  <text x="48" y="374" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">影響を</text>
+  <text x="48" y="401" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">考える</text>
+  <g filter="url(#shadow)"><rect x="180" y="246" width="140" height="196" rx="16" fill="#FFFFFF"/></g><rect x="180" y="246" width="140" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="212" cy="279" r="15" fill="#2E9BEA"/>
+  <text x="212" y="285" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="236" y="286" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">事前告知</text>
+  <text x="198" y="320" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">始める前に</text>
+  <text x="198" y="347" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">十分な期間</text>
+  <text x="198" y="374" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">をおいて</text>
+  <text x="198" y="401" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">知らせる</text>
+  <g filter="url(#shadow)"><rect x="330" y="246" width="140" height="196" rx="16" fill="#FFFFFF"/></g><rect x="330" y="246" width="140" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="362" cy="279" r="15" fill="#2E9BEA"/>
+  <text x="362" y="285" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="386" y="286" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">取得</text>
+  <text x="348" y="320" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">カメラの</text>
+  <text x="348" y="347" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">場所でも</text>
+  <text x="348" y="374" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">掲示して</text>
+  <text x="348" y="401" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">知らせる</text>
+  <g filter="url(#shadow)"><rect x="480" y="246" width="140" height="196" rx="16" fill="#FFFFFF"/></g><rect x="480" y="246" width="140" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="512" cy="279" r="15" fill="#2E9BEA"/>
+  <text x="512" y="285" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="536" y="286" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">取扱い</text>
+  <text x="498" y="320" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">必要な分</text>
+  <text x="498" y="347" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">だけ残し、</text>
+  <text x="498" y="374" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">元画像は</text>
+  <text x="498" y="401" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">早く消す</text>
+  <g filter="url(#shadow)"><rect x="630" y="246" width="140" height="196" rx="16" fill="#FFFFFF"/></g><rect x="630" y="246" width="140" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="662" cy="279" r="15" fill="#2E9BEA"/>
+  <text x="662" y="285" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="686" y="286" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">管理継続</text>
+  <text x="648" y="320" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">安全に</text>
+  <text x="648" y="347" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">守り、</text>
+  <text x="648" y="374" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">続けて</text>
+  <text x="648" y="401" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">見直す</text>
+  <rect x="30" y="456" width="740" height="40" rx="12" fill="#FFF5E0"/>
+  <text x="400" y="482" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">全体を通して：生活者とのコミュニケーション</text>
+  <rect x="30" y="508" width="740" height="52" rx="16" fill="#E5F6ED"/><rect x="30" y="508" width="8" height="52" rx="4" fill="#2FA36B"/>
+  <text x="56" y="541" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">法律を守るだけでなく、<tspan font-weight="800" fill="#2FA36B">生活者の不安を減らす</tspan>ための手引き</text>
+</svg>

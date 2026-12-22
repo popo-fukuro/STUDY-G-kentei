@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 620" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">データの偏りとサンプリングバイアス</title>
+  <desc id="d">データの偏りの種類を示す図。上段はサンプリングバイアス：本来の対象は丸と三角と四角が同じ数ずついる集団だが、集めたデータはほとんどが丸で、三角と四角が少ししかない。集め方が悪いので、全体を代表していない。下段は、集め方のほかにも起こるデータの偏り3つのカード。1 歴史の偏り：過去の差別が記録に残っている。2 ラベルの偏り：正解を付ける人の思いこみが入る。3 測り方の偏り：本当に知りたいことと違うものを測っている。下の帯：データの偏りは広い言葉で、サンプリングバイアスはその中の「集め方の偏り」。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="620" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">データの偏り ― サンプリングバイアスはその1つ</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="740" height="232" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="48" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">サンプリングバイアス ＝ 集め方の偏り</text>
+  <rect x="60" y="136" width="270" height="124" rx="14" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/><rect x="470" y="136" width="270" height="124" rx="14" fill="#F7F8FC" stroke="#E3E6EF" stroke-width="2"/>
+  <circle cx="90" cy="162" r="13" fill="#2E9BEA"/>
+  <path d="M132 148 L147 174 H117 Z" fill="#F5A524"/>
+  <rect x="162" y="150" width="24" height="24" rx="3" fill="#2FA36B"/>
+  <circle cx="216" cy="162" r="13" fill="#2E9BEA"/>
+  <path d="M258 148 L273 174 H243 Z" fill="#F5A524"/>
+  <rect x="288" y="150" width="24" height="24" rx="3" fill="#2FA36B"/>
+  <path d="M90 184 L105 210 H75 Z" fill="#F5A524"/>
+  <rect x="120" y="186" width="24" height="24" rx="3" fill="#2FA36B"/>
+  <circle cx="174" cy="198" r="13" fill="#2E9BEA"/>
+  <path d="M216 184 L231 210 H201 Z" fill="#F5A524"/>
+  <rect x="246" y="186" width="24" height="24" rx="3" fill="#2FA36B"/>
+  <circle cx="300" cy="198" r="13" fill="#2E9BEA"/>
+  <rect x="78" y="222" width="24" height="24" rx="3" fill="#2FA36B"/>
+  <circle cx="132" cy="234" r="13" fill="#2E9BEA"/>
+  <path d="M174 220 L189 246 H159 Z" fill="#F5A524"/>
+  <rect x="204" y="222" width="24" height="24" rx="3" fill="#2FA36B"/>
+  <circle cx="258" cy="234" r="13" fill="#2E9BEA"/>
+  <path d="M300 220 L315 246 H285 Z" fill="#F5A524"/>
+  <circle cx="500" cy="162" r="13" fill="#2E9BEA"/>
+  <circle cx="542" cy="162" r="13" fill="#2E9BEA"/>
+  <circle cx="584" cy="162" r="13" fill="#2E9BEA"/>
+  <circle cx="626" cy="162" r="13" fill="#2E9BEA"/>
+  <circle cx="668" cy="162" r="13" fill="#2E9BEA"/>
+  <circle cx="710" cy="162" r="13" fill="#2E9BEA"/>
+  <circle cx="500" cy="198" r="13" fill="#2E9BEA"/>
+  <path d="M542 184 L557 210 H527 Z" fill="#F5A524"/>
+  <circle cx="584" cy="198" r="13" fill="#2E9BEA"/>
+  <circle cx="626" cy="198" r="13" fill="#2E9BEA"/>
+  <circle cx="668" cy="198" r="13" fill="#2E9BEA"/>
+  <circle cx="710" cy="198" r="13" fill="#2E9BEA"/>
+  <circle cx="500" cy="234" r="13" fill="#2E9BEA"/>
+  <circle cx="542" cy="234" r="13" fill="#2E9BEA"/>
+  <circle cx="584" cy="234" r="13" fill="#2E9BEA"/>
+  <circle cx="626" cy="234" r="13" fill="#2E9BEA"/>
+  <rect x="656" y="222" width="24" height="24" rx="3" fill="#2FA36B"/>
+  <circle cx="710" cy="234" r="13" fill="#2E9BEA"/>
+  <line x1="346" y1="198" x2="454" y2="198" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <text x="400" y="184" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">集める</text>
+  <text x="195" y="288" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">本来の対象（みんな同じ数）</text>
+  <text x="605" y="288" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">集めたデータ（●ばかり）</text>
+  <text x="40" y="342" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">集め方のほかにも、データは偏る</text>
+  <g filter="url(#shadow)"><rect x="30" y="358" width="236" height="162" rx="16" fill="#FFFFFF"/></g><rect x="30" y="358" width="236" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="62" cy="391" r="15" fill="#F5A524"/>
+  <text x="62" y="397" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="398" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">歴史の偏り</text>
+  <text x="48" y="432" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">過去の差別や</text>
+  <text x="48" y="460" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">習慣が、記録に</text>
+  <text x="48" y="488" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">そのまま残る</text>
+  <g filter="url(#shadow)"><rect x="282" y="358" width="236" height="162" rx="16" fill="#FFFFFF"/></g><rect x="282" y="358" width="236" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="314" cy="391" r="15" fill="#F5A524"/>
+  <text x="314" y="397" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="338" y="398" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ラベルの偏り</text>
+  <text x="300" y="432" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">正解を付ける</text>
+  <text x="300" y="460" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">人の思いこみが</text>
+  <text x="300" y="488" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">入りこむ</text>
+  <g filter="url(#shadow)"><rect x="534" y="358" width="236" height="162" rx="16" fill="#FFFFFF"/></g><rect x="534" y="358" width="236" height="8" rx="4" fill="#F5A524"/>
+  <circle cx="566" cy="391" r="15" fill="#F5A524"/>
+  <text x="566" y="397" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="590" y="398" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">測り方の偏り</text>
+  <text x="552" y="432" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">知りたいことと</text>
+  <text x="552" y="460" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">ずれたものを</text>
+  <text x="552" y="488" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">測っている</text>
+  <rect x="30" y="538" width="740" height="52" rx="16" fill="#FEECEA"/><rect x="30" y="538" width="8" height="52" rx="4" fill="#F2645A"/>
+  <text x="56" y="571" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#F2645A">データの偏り</tspan>が広い言葉。<tspan font-weight="800" fill="#F2645A">サンプリングバイアス</tspan>はその中の1つ</text>
+</svg>

@@ -139,6 +139,8 @@ nav:
           - 第22回 個人情報保護法: lectures/22-personal-information-protection.md
           - 第23回 知的財産と競争のルール: lectures/23-intellectual-property-and-competition.md
           - 第24回 AI開発委託契約とAIサービス提供契約: lectures/24-ai-contracts.md
+      - AI倫理・AIガバナンス:
+          - 第25回 AI倫理・ガイドライン・プライバシー・公平性: lectures/25-ai-ethics-guidelines-privacy-fairness.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

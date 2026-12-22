@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">センシティブ属性を外しても、代理変数で残る</title>
+  <desc id="d">代理変数の図。左のカード「センシティブ属性」：人種・性別・宗教など。学習データから外してある（バツ印）。中央のカード「代理変数」：郵便番号、出身校、買い物の履歴など。一見ふつうの項目。左から中央へ、強い関係があるという破線の矢印。中央から右の「AIの判断」へ矢印。右のカード「AIの判断」：外したはずの属性による差が結果に出る。左から右へ直接の道は切れている。下の帯：外すだけでは足りない。結果をグループ別に比べて確かめる。確かめるには属性の情報が必要になることもある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">代理変数 ― 外したはずの属性が、裏口から入る</text>
+  <g filter="url(#shadow)"><rect x="30" y="170" width="224" height="216" rx="16" fill="#FFFFFF"/></g><rect x="30" y="170" width="224" height="8" rx="4" fill="#F2645A"/>
+  <text x="48" y="210" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">センシティブ属性</text>
+  <text x="48" y="244" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">人種・性別・</text>
+  <text x="48" y="272" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">宗教・障害など</text>
+  <text x="48" y="328" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">→ データから外す</text>
+  <g filter="url(#shadow)"><rect x="288" y="170" width="224" height="216" rx="16" fill="#FFFFFF"/></g><rect x="288" y="170" width="224" height="8" rx="4" fill="#F5A524"/>
+  <text x="306" y="210" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">代理変数</text>
+  <text x="306" y="244" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">郵便番号・</text>
+  <text x="306" y="272" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">出身校・</text>
+  <text x="306" y="300" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">買い物の履歴など</text>
+  <text x="306" y="328" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">一見ふつうの項目</text>
+  <g filter="url(#shadow)"><rect x="546" y="170" width="224" height="216" rx="16" fill="#FFFFFF"/></g><rect x="546" y="170" width="224" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="564" y="210" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">AIの判断</text>
+  <text x="564" y="244" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">外したはずの</text>
+  <text x="564" y="272" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">属性による差が</text>
+  <text x="564" y="300" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">結果に出る</text>
+  <line x1="256" y1="300" x2="284" y2="300" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)" stroke-dasharray="7 6"/>
+  <line x1="514" y1="300" x2="542" y2="300" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <path d="M142 162 V116 H658 V156" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#m)"/>
+  <circle cx="400" cy="116" r="17" fill="#F2645A"/><path d="M393 109 L407 123 M407 109 L393 123" stroke="#FFFFFF" stroke-width="4"/>
+  <text x="400" y="94" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">表の入口はふさいだ</text>
+  <text x="271" y="414" font-size="15" font-weight="700" fill="#F5A524" text-anchor="middle">強い関係がある</text>
+  <text x="528" y="414" font-size="15" font-weight="700" fill="#F5A524" text-anchor="middle">裏口から影響</text>
+  <rect x="30" y="438" width="740" height="80" rx="16" fill="#FEECEA"/><rect x="30" y="438" width="8" height="80" rx="4" fill="#F2645A"/>
+  <text x="56" y="471" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">外すだけでは足りない。<tspan font-weight="800" fill="#F2645A">結果をグループ別に比べて</tspan>確かめる</text>
+  <text x="56" y="499" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">（確かめるために、属性の情報が必要になることもある）</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 640" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">公平性の3つの定義とその衝突</title>
+  <desc id="d">公平性の定義を融資の審査で比べた図。前提：グループAは100人中60人、グループBは100人中30人が実際に返せる。3枚のカード。1 統計的パリティ：審査に通る割合をそろえる。Aが45%ならBも45%。2 機会の均等：本当に返せる人が通る割合をそろえる。Aの返せる人の90%が通るなら、Bも90%。3 予測の均等：通った人のうち実際に返せた割合をそろえる。下のカード「全部は満たせない」：完璧に当てるAIなら、Aは60人、Bは30人を通す。2と3は満たすが、通る割合は60%と30%で違うので1は満たさない。1に合わせて45人ずつ通すと、Bで返せない15人を通し、Aで返せる15人を落とすことになる。下の帯：どれを選ぶかは、使う場面と価値観で人が決める。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="640" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">公平性の定義 ― 「公平」は1つではない</text>
+  <text x="40" y="84" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">例：融資の審査。A は100人中60人、B は100人中30人が実際に返せる</text>
+  <g filter="url(#shadow)"><rect x="30" y="102" width="236" height="196" rx="16" fill="#FFFFFF"/></g><rect x="30" y="102" width="236" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="62" cy="135" r="15" fill="#2E9BEA"/>
+  <text x="62" y="141" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="142" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">統計的パリティ</text>
+  <text x="48" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">通る割合</tspan>をそろえる</text>
+  <text x="48" y="234" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">A も B も、応募した</text>
+  <text x="48" y="263" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">人の45%が通る</text>
+  <g filter="url(#shadow)"><rect x="282" y="102" width="236" height="196" rx="16" fill="#FFFFFF"/></g><rect x="282" y="102" width="236" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="314" cy="135" r="15" fill="#2FA36B"/>
+  <text x="314" y="141" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="338" y="142" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">機会の均等</text>
+  <text x="300" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">返せる人が通る割合</tspan></text>
+  <text x="300" y="205" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">をそろえる</text>
+  <text x="300" y="234" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">A も B も、返せる人の</text>
+  <text x="300" y="263" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">90%が通る</text>
+  <g filter="url(#shadow)"><rect x="534" y="102" width="236" height="196" rx="16" fill="#FFFFFF"/></g><rect x="534" y="102" width="236" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="566" cy="135" r="15" fill="#4F5BD5"/>
+  <text x="566" y="141" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="590" y="142" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">予測の均等</text>
+  <text x="552" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#4F5BD5">通った人が返せた割合</tspan></text>
+  <text x="552" y="205" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">をそろえる</text>
+  <text x="552" y="234" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">「合格」の意味が</text>
+  <text x="552" y="263" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">A と B で同じ</text>
+  <g filter="url(#shadow)"><rect x="30" y="318" width="740" height="206" rx="16" fill="#FFFFFF"/></g><rect x="30" y="318" width="740" height="8" rx="4" fill="#F2645A"/>
+  <text x="48" y="358" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">3つを同時に満たせない ― まったくまちがえないAIでも</text>
+  <text x="48" y="392" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">正しく当てる</tspan>：A は60人、B は30人を通す</text>
+  <text x="48" y="424" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　→ 2 と 3 は満たすが、通る割合が60%と30%で 1 を満たさない</text>
+  <text x="48" y="456" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">1 に合わせて45人ずつ通す</tspan>：</text>
+  <text x="48" y="488" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　→ A で返せる15人を落とし、B で返せない15人を通すことになる</text>
+  <rect x="30" y="542" width="740" height="52" rx="16" fill="#E5F6ED"/><rect x="30" y="542" width="8" height="52" rx="4" fill="#2FA36B"/>
+  <text x="56" y="575" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">どの公平性を選ぶかは、<tspan font-weight="800" fill="#2FA36B">使う場面と価値観</tspan>から人が決める</text>
+</svg>
