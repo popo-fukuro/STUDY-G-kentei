@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">EU AI法の4つのリスク段階</title>
+  <desc id="d">EU AI法のリスクベースアプローチを4段のピラミッドで示した図。上ほど危険で規制が厳しい。一番上、許容できないリスクは禁止。例は公的・民間の社会的スコアリング、人の弱みにつけこむ操作。2段目、高リスクは厳しい義務。例は採用、教育の評価、ローンの信用評価、重要インフラ。3段目、限定的なリスクは透明性の義務。例はチャットボットがAIだと知らせる、ディープフェイクの表示。一番下、最小リスクは新しい義務なし。例は迷惑メールフィルタ、ゲームのAI。下の帯：技術の種類ではなく、使い方の危なさで決まる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="600" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">リスクベースアプローチ ― EU AI法の4段階</text>
+  <path d="M173 76 H297 L331 168 H139 Z" fill="#F2645A"/>
+  <text x="235" y="118" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">許容できない</text>
+  <text x="235" y="144" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">リスク</text>
+  <g filter="url(#shadow)"><rect x="470" y="76" width="300" height="92" rx="14" fill="#FFFFFF"/></g><rect x="470" y="76" width="8" height="92" rx="4" fill="#F2645A"/>
+  <text x="494" y="104" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">禁止</text>
+  <text x="494" y="130" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">社会的スコアリング、</text>
+  <text x="494" y="153" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">弱みにつけこむ操作</text>
+  <path d="M135 176 H335 L369 268 H101 Z" fill="#F5A524"/>
+  <text x="235" y="218" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">高リスク</text>
+  <text x="235" y="244" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">（条件つき）</text>
+  <g filter="url(#shadow)"><rect x="470" y="176" width="300" height="92" rx="14" fill="#FFFFFF"/></g><rect x="470" y="176" width="8" height="92" rx="4" fill="#F5A524"/>
+  <text x="494" y="204" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">厳しい義務</text>
+  <text x="494" y="230" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">採用・教育の評価・</text>
+  <text x="494" y="253" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">信用評価・重要インフラ</text>
+  <path d="M97 276 H373 L407 368 H63 Z" fill="#4F5BD5"/>
+  <text x="235" y="318" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">限定的</text>
+  <text x="235" y="344" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">リスク</text>
+  <g filter="url(#shadow)"><rect x="470" y="276" width="300" height="92" rx="14" fill="#FFFFFF"/></g><rect x="470" y="276" width="8" height="92" rx="4" fill="#4F5BD5"/>
+  <text x="494" y="304" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">知らせる義務</text>
+  <text x="494" y="330" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">チャットボット、</text>
+  <text x="494" y="353" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">ディープフェイク</text>
+  <path d="M59 376 H411 L445 468 H25 Z" fill="#2FA36B"/>
+  <text x="235" y="418" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">最小</text>
+  <text x="235" y="444" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">リスク</text>
+  <g filter="url(#shadow)"><rect x="470" y="376" width="300" height="92" rx="14" fill="#FFFFFF"/></g><rect x="470" y="376" width="8" height="92" rx="4" fill="#2FA36B"/>
+  <text x="494" y="404" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">新しい義務なし</text>
+  <text x="494" y="430" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">迷惑メールフィルタ、</text>
+  <text x="494" y="453" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="start">ゲームのAI</text>
+  <rect x="30" y="490" width="740" height="80" rx="16" fill="#E5F6ED"/><rect x="30" y="490" width="8" height="80" rx="4" fill="#2FA36B"/>
+  <text x="56" y="523" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">技術の種類ではなく、<tspan font-weight="800" fill="#2FA36B">使い方の危なさ</tspan>で段階が決まる</text>
+  <text x="56" y="551" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">同じ顔認識でも、スマホのロック解除と街の監視では扱いが違う</text>
+</svg>

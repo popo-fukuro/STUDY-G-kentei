@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">価値原則の移り変わり</title>
+  <desc id="d">価値原則の図。左のカード「人間中心のAI社会原則（2019年3月、7つの原則）」：人間中心、教育・リテラシー、プライバシー確保、セキュリティ確保、公正競争確保、公平性・説明責任・透明性、イノベーション。右のカード「AI事業者ガイドラインの共通の指針（2024年から、10項目）」：人間中心、安全性、公平性、プライバシー保護、セキュリティ確保、透明性、アカウンタビリティ、教育・リテラシー、公正競争確保、イノベーション。間の矢印は、社会全体の原則を事業者の行動の指針に落とし込んだことを示す。下の帯：公平性・説明責任・透明性が3つに分かれ、安全性が加わって、7つが10になった。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">価値原則 ― 「社会の7原則」から「事業者の10指針」へ</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="340" height="372" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="340" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="48" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">人間中心のAI社会原則</text>
+  <text x="48" y="144" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">2019年3月 ・ 社会全体の7原則</text>
+  <text x="48" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">1 人間中心</text>
+  <text x="48" y="208" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">2 教育・リテラシー</text>
+  <text x="48" y="240" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">3 プライバシー確保</text>
+  <text x="48" y="272" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">4 セキュリティ確保</text>
+  <text x="48" y="304" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">5 公正競争確保</text>
+  <text x="48" y="336" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">6 <tspan font-weight="800" fill="#4F5BD5">公平性・説明責任・透明性</tspan></text>
+  <text x="48" y="368" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">7 イノベーション</text>
+  <g filter="url(#shadow)"><rect x="430" y="76" width="340" height="372" rx="16" fill="#FFFFFF"/></g><rect x="430" y="76" width="340" height="8" rx="4" fill="#2FA36B"/>
+  <text x="448" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">AI事業者ガイドライン</text>
+  <text x="448" y="144" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">2024年4月〜 ・ 共通の指針10項目</text>
+  <text x="448" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">1 人間中心　　2 <tspan font-weight="800" fill="#2FA36B">安全性</tspan></text>
+  <text x="448" y="205" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">3 <tspan font-weight="800" fill="#2FA36B">公平性</tspan></text>
+  <text x="448" y="234" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">4 プライバシー保護</text>
+  <text x="448" y="263" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">5 セキュリティ確保</text>
+  <text x="448" y="292" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">6 <tspan font-weight="800" fill="#2FA36B">透明性</tspan></text>
+  <text x="448" y="321" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">7 <tspan font-weight="800" fill="#2FA36B">アカウンタビリティ</tspan></text>
+  <text x="448" y="350" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">8 教育・リテラシー</text>
+  <text x="448" y="379" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">9 公正競争確保</text>
+  <text x="448" y="408" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">10 イノベーション</text>
+  <line x1="376" y1="262" x2="422" y2="262" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="30" y="464" width="740" height="80" rx="16" fill="#E5F6ED"/><rect x="30" y="464" width="8" height="80" rx="4" fill="#2FA36B"/>
+  <text x="56" y="497" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">6番が<tspan font-weight="800" fill="#2FA36B">3つに分かれ</tspan>（公平性・透明性・アカウンタビリティ）、</text>
+  <text x="56" y="525" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">安全性</tspan>が加わって、7つ → 10になった</text>
+</svg>

@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">プライバシー・バイ・デザインと後付けの違い</title>
+  <desc id="d">プライバシー・バイ・デザインの図。上段は後付けの場合：企画、開発、公開、問題が発生、あわてて直す、の順に進み、直す費用が大きく信頼も失う。下段はプライバシー・バイ・デザインの場合：企画で集めるデータをしぼる、設計で初期設定を守る側にする、開発で暗号化や匿名化を組み込む、公開で使い方をわかりやすく見せる、廃棄で使い終わったら消す、と全部の段階に守りが入っている。下の帯：カナダ・オンタリオ州の情報・プライバシーコミッショナーだったアン・カブキアンが1990年代に提唱。7つの基本原則がある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="580" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">プライバシー・バイ・デザイン ― 後付けにしない</text>
+  <text x="40" y="92" font-size="18" font-weight="800" fill="#F2645A" text-anchor="start">✕ 後付け</text>
+  <g filter="url(#shadow)"><rect x="30" y="108" width="128" height="58" rx="14" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/></g>
+  <text x="94" y="143" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">企画</text>
+  <line x1="160" y1="137" x2="178" y2="137" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="180" y="108" width="128" height="58" rx="14" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/></g>
+  <text x="244" y="143" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">開発</text>
+  <line x1="310" y1="137" x2="328" y2="137" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="330" y="108" width="128" height="58" rx="14" fill="#FFFFFF" stroke="#9AA2CC" stroke-width="2"/></g>
+  <text x="394" y="143" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">公開</text>
+  <line x1="460" y1="137" x2="478" y2="137" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="480" y="108" width="128" height="58" rx="14" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/></g>
+  <text x="544" y="143" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">問題が発生</text>
+  <line x1="610" y1="137" x2="628" y2="137" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="630" y="108" width="128" height="58" rx="14" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/></g>
+  <text x="694" y="143" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">あわてて直す</text>
+  <text x="400" y="196" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">直す費用が大きく、信頼も失う</text>
+  <text x="40" y="236" font-size="18" font-weight="800" fill="#2FA36B" text-anchor="start">○ プライバシー・バイ・デザイン</text>
+  <g filter="url(#shadow)"><rect x="30" y="252" width="140" height="162" rx="16" fill="#FFFFFF"/></g><rect x="30" y="252" width="140" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="62" cy="285" r="15" fill="#2FA36B"/>
+  <text x="62" y="291" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="292" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">企画</text>
+  <text x="48" y="326" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">集める</text>
+  <text x="48" y="353" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">データを</text>
+  <text x="48" y="380" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">しぼる</text>
+  <g filter="url(#shadow)"><rect x="180" y="252" width="140" height="162" rx="16" fill="#FFFFFF"/></g><rect x="180" y="252" width="140" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="212" cy="285" r="15" fill="#2FA36B"/>
+  <text x="212" y="291" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="236" y="292" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">設計</text>
+  <text x="198" y="326" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">初期設定を</text>
+  <text x="198" y="353" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">守る側に</text>
+  <text x="198" y="380" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">する</text>
+  <g filter="url(#shadow)"><rect x="330" y="252" width="140" height="162" rx="16" fill="#FFFFFF"/></g><rect x="330" y="252" width="140" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="362" cy="285" r="15" fill="#2FA36B"/>
+  <text x="362" y="291" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="386" y="292" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">開発</text>
+  <text x="348" y="326" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">暗号化・</text>
+  <text x="348" y="353" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">匿名化を</text>
+  <text x="348" y="380" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">組み込む</text>
+  <g filter="url(#shadow)"><rect x="480" y="252" width="140" height="162" rx="16" fill="#FFFFFF"/></g><rect x="480" y="252" width="140" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="512" cy="285" r="15" fill="#2FA36B"/>
+  <text x="512" y="291" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="536" y="292" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">公開</text>
+  <text x="498" y="326" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">使い方を</text>
+  <text x="498" y="353" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">わかりやすく</text>
+  <text x="498" y="380" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">見せる</text>
+  <g filter="url(#shadow)"><rect x="630" y="252" width="140" height="162" rx="16" fill="#FFFFFF"/></g><rect x="630" y="252" width="140" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="662" cy="285" r="15" fill="#2FA36B"/>
+  <text x="662" y="291" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="686" y="292" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">廃棄</text>
+  <text x="648" y="326" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">使い終わっ</text>
+  <text x="648" y="353" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">たら確実に</text>
+  <text x="648" y="380" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">消す</text>
+  <rect x="30" y="432" width="740" height="108" rx="16" fill="#E5F6ED"/><rect x="30" y="432" width="8" height="108" rx="4" fill="#2FA36B"/>
+  <text x="56" y="465" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">アン・カブキアン</tspan>（カナダ・オンタリオ州の情報・</text>
+  <text x="56" y="493" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">プライバシーコミッショナー）が<tspan font-weight="800" fill="#2FA36B">1990年代</tspan>に提唱</text>
+  <text x="56" y="521" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">7つの基本原則</tspan>：「事後ではなく事前に」「初期設定で守る」など</text>
+</svg>

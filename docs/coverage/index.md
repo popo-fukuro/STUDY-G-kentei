@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">450</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">91%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">464</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">94%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:91%"><span></span></div>
+<div class="g-progress" style="--p:94%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -41,7 +41,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 23 | 100% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 29 | 100% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 39 | 100% |
-| AI倫理・AIガバナンス（法律・倫理分野） | 11 | 45 | 0 | 0% |
+| AI倫理・AIガバナンス（法律・倫理分野） | 11 | 45 | 14 | 31% |
 
 
 ## 技術分野
@@ -549,20 +549,20 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 
 | 項目 | キーワード | 担当 | 講義 | Q&Aノート |
 |---|---|:-:|:-:|---|
-| `E08` 国内外のガイドライン | AI倫理 | 第25回 | ⬜ |  |
-|  | AIガバナンス | 第25回 | ⬜ |  |
-|  | 価値原則 | 第25回 | ⬜ |  |
-|  | ハードロー | 第25回 | ⬜ |  |
-|  | ソフトロー | 第25回 | ⬜ |  |
-|  | リスクベースアプローチ | 第25回 | ⬜ |  |
-| `E09` プライバシー | カメラ画像利活用ガイドブック | 第25回 | ⬜ |  |
-|  | プライバシー・バイ・デザイン | 第25回 | ⬜ |  |
-| `E10` 公平性 | アルゴリズムバイアス | 第25回 | ⬜ |  |
-|  | 公平性の定義 | 第25回 | ⬜ |  |
-|  | サンプリングバイアス | 第25回 | ⬜ |  |
-|  | センシティブ属性 | 第25回 | ⬜ |  |
-|  | 代理変数 | 第25回 | ⬜ |  |
-|  | データの偏り | 第25回 | ⬜ |  |
+| `E08` 国内外のガイドライン | AI倫理 | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | AIガバナンス | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | 価値原則 | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | ハードロー | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | ソフトロー | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | リスクベースアプローチ | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+| `E09` プライバシー | カメラ画像利活用ガイドブック | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | プライバシー・バイ・デザイン | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+| `E10` 公平性 | アルゴリズムバイアス | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | 公平性の定義 | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | サンプリングバイアス | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | センシティブ属性 | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | 代理変数 | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
+|  | データの偏り | [第25回](../lectures/25-ai-ethics-guidelines-privacy-fairness.md) | ✅ |  |
 | `E11` 安全性とセキュリティ | Adversarial Attack (Adversarial Examples) | 第26回 | ⬜ |  |
 |  | セキュリティ・バイ・デザイン | 第26回 | ⬜ |  |
 |  | データ汚染 | 第26回 | ⬜ |  |
