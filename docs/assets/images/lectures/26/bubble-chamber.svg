@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">フィルターバブルとエコーチェンバー</title>
+  <desc id="d">フィルターバブルとエコーチェンバーを比べた図。左のカード、フィルターバブル：1人の利用者が泡の中にいる。泡の中は、その人の好みと同じ青い情報だけ。おすすめのアルゴリズムが選別し、赤や緑や黄色の違う情報は泡の外ではじかれている。原因はアルゴリズムで、本人は気づきにくい。右のカード、エコーチェンバー：同じ意見の人が5人、輪になって「そうだ」「やっぱり」「絶対そう」と言い合っている。閉じた部屋で声が反響するように、意見が強まっていく。原因は似た者どうしの交流。下の帯：バブルは見る情報がしぼられること、チェンバーは意見が反響して強まること。同時に起こることも多い。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">フィルターバブルとエコーチェンバー</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="360" height="390" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="48" y="116" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="start">フィルターバブル</text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="360" height="390" rx="16" fill="#FFFFFF"/></g><rect x="410" y="76" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="428" y="116" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="start">エコーチェンバー</text>
+  <circle cx="210" cy="246" r="92" fill="#E6F4FD" stroke="#2E9BEA" stroke-width="4"/>
+  <circle cx="210" cy="236" r="14" fill="#1F2A5C"/><path d="M188 278 a22 24 0 0 1 45 0 z" fill="#1F2A5C"/>
+  <rect x="137" y="213" width="26" height="18" rx="4" fill="#2E9BEA"/>
+  <rect x="157" y="281" width="26" height="18" rx="4" fill="#2E9BEA"/>
+  <rect x="197" y="181" width="26" height="18" rx="4" fill="#2E9BEA"/>
+  <rect x="249" y="197" width="26" height="18" rx="4" fill="#2E9BEA"/>
+  <rect x="245" y="275" width="26" height="18" rx="4" fill="#2E9BEA"/>
+  <rect x="53" y="181" width="26" height="18" rx="4" fill="#F2645A"/>
+  <rect x="61" y="247" width="26" height="18" rx="4" fill="#2FA36B"/>
+  <rect x="53" y="309" width="26" height="18" rx="4" fill="#F5A524"/>
+  <rect x="339" y="181" width="26" height="18" rx="4" fill="#2FA36B"/>
+  <rect x="337" y="247" width="26" height="18" rx="4" fill="#F5A524"/>
+  <rect x="339" y="309" width="26" height="18" rx="4" fill="#F2645A"/>
+  <text x="210" y="146" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">泡の外の情報は、はじかれる</text>
+  <text x="48" y="376" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">原因</tspan>：おすすめのアルゴリズム</text>
+  <text x="48" y="406" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">何が起こる</tspan>：好みの情報しか見えない</text>
+  <text x="48" y="436" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">気づく？</tspan>：本人は気づきにくい</text>
+  <circle cx="590" cy="246" r="92" fill="#FEECEA" stroke="#F2645A" stroke-width="4" stroke-dasharray="4 6"/>
+  <circle cx="590" cy="184" r="10" fill="#F2645A"/><path d="M574 214 a16 17 0 0 1 32 0 z" fill="#F2645A"/>
+  <circle cx="643" cy="221" r="10" fill="#F2645A"/><path d="M627 251 a16 17 0 0 1 32 0 z" fill="#F2645A"/>
+  <circle cx="623" cy="282" r="10" fill="#F2645A"/><path d="M607 312 a16 17 0 0 1 32 0 z" fill="#F2645A"/>
+  <circle cx="557" cy="282" r="10" fill="#F2645A"/><path d="M541 312 a16 17 0 0 1 32 0 z" fill="#F2645A"/>
+  <circle cx="537" cy="221" r="10" fill="#F2645A"/><path d="M521 251 a16 17 0 0 1 32 0 z" fill="#F2645A"/>
+  <rect x="434" y="172" width="72" height="26" rx="13" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="470" y="190" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">そうだ！</text>
+  <rect x="669" y="172" width="86" height="26" rx="13" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="712" y="190" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">やっぱり！</text>
+  <rect x="415" y="304" width="86" height="26" rx="13" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="458" y="322" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">絶対そう！</text>
+  <rect x="666" y="304" width="100" height="26" rx="13" fill="#FFFFFF" stroke="#F2645A" stroke-width="2"/>
+  <text x="716" y="322" font-size="14" font-weight="700" fill="#2B2F3A" text-anchor="middle">みんな同じ！</text>
+  <text x="590" y="146" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">同じ意見が、部屋の中で反響する</text>
+  <text x="428" y="376" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">原因</tspan>：似た者どうしの交流</text>
+  <text x="428" y="406" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">何が起こる</tspan>：意見が強まり、極端になる</text>
+  <text x="428" y="436" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">気づく？</tspan>：「みんなそう言う」と思う</text>
+  <rect x="30" y="486" width="740" height="52" rx="16" fill="#E5F6ED"/><rect x="30" y="486" width="8" height="52" rx="4" fill="#2FA36B"/>
+  <text x="56" y="519" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">バブルは「見る情報がしぼられる」、チェンバーは「意見が反響して強まる」</text>
+</svg>

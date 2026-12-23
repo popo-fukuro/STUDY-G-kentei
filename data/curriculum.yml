@@ -231,8 +231,8 @@ lectures:
     items: [E11, E12, E13, E14]
     minutes: 60
     focus: 敵対的攻撃とデータ汚染、ディープフェイク、説明可能性、エコーチェンバー
-    status: planned
-    page: null
+    status: published
+    page: lectures/26-safety-misuse-transparency-democracy.md
   - number: 27
     part: P8
     title: 環境・労働・その他の価値とAIガバナンス

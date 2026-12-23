@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ディープフェイクの仕組み ― 顔の入れかえ</title>
+  <desc id="d">オートエンコーダを使った顔の入れかえの仕組みの図。上のカード、学習：Aさんの顔とBさんの顔を、どちらも同じ共通のエンコーダに通し、表情や向きを取り出す。Aさんの顔はA用のデコーダで、Bさんの顔はB用のデコーダで元の顔に戻す練習をする。下のカード、作る：Bさんの映像を共通のエンコーダに通し、B用ではなくA用のデコーダにつなぎかえる。すると、Bさんの表情と動きをしたAさんの顔ができる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">ディープフェイクの仕組み ― 顔の入れかえ</text>
+  <g filter="url(#shadow)"><rect x="30" y="72" width="740" height="218" rx="16" fill="#FFFFFF"/></g><rect x="30" y="72" width="740" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="62" cy="105" r="15" fill="#4F5BD5"/>
+  <text x="62" y="111" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">学習：同じエンコーダ、別々のデコーダ</text>
+  <g filter="url(#shadow)"><rect x="30" y="306" width="740" height="166" rx="16" fill="#FFFFFF"/></g><rect x="30" y="306" width="740" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="62" cy="339" r="15" fill="#F2645A"/>
+  <text x="62" y="345" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="86" y="346" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">作る：デコーダをつなぎかえる</text>
+  <circle cx="80" cy="162" r="26" fill="#FFDDB8"/><path d="M54 160 A26 26 0 0 1 106 160 Q80 142 54 160 z" fill="#1F2A5C"/><circle cx="71" cy="165" r="3" fill="#2B2F3A"/><circle cx="89" cy="165" r="3" fill="#2B2F3A"/>
+  <path d="M71 175 Q80 171 89 175" fill="none" stroke="#2B2F3A" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="116" y="168" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">A さん</text>
+  <line x1="170" y1="162" x2="204" y2="188" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="470" y="136" width="150" height="52" rx="12" fill="#EEF0FF"/>
+  <text x="545.0" y="168.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">A 用のデコーダ</text>
+  <line x1="378" y1="188" x2="464" y2="162" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="624" y1="162" x2="652" y2="162" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <circle cx="700" cy="162" r="26" fill="#FFDDB8"/><path d="M674 160 A26 26 0 0 1 726 160 Q700 142 674 160 z" fill="#1F2A5C"/><circle cx="691" cy="165" r="3" fill="#2B2F3A"/><circle cx="709" cy="165" r="3" fill="#2B2F3A"/>
+  <path d="M691 175 Q700 171 709 175" fill="none" stroke="#2B2F3A" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="80" cy="240" r="26" fill="#FBE6D4"/><path d="M54 238 A26 26 0 0 1 106 238 Q80 220 54 238 z" fill="#F5A524"/><circle cx="71" cy="243" r="3" fill="#2B2F3A"/><circle cx="89" cy="243" r="3" fill="#2B2F3A"/>
+  <path d="M71 253 Q80 261 89 253" fill="none" stroke="#2B2F3A" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="116" y="246" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">B さん</text>
+  <line x1="170" y1="240" x2="204" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="470" y="214" width="150" height="52" rx="12" fill="#E6F4FD"/>
+  <text x="545.0" y="246.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">B 用のデコーダ</text>
+  <line x1="378" y1="214" x2="464" y2="240" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="624" y1="240" x2="652" y2="240" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <circle cx="700" cy="240" r="26" fill="#FBE6D4"/><path d="M674 238 A26 26 0 0 1 726 238 Q700 220 674 238 z" fill="#F5A524"/><circle cx="691" cy="243" r="3" fill="#2B2F3A"/><circle cx="709" cy="243" r="3" fill="#2B2F3A"/>
+  <path d="M691 253 Q700 261 709 253" fill="none" stroke="#2B2F3A" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="210" y="166" width="164" height="70" rx="12" fill="#EEF0FF"/>
+  <text x="292.0" y="194.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">共通のエンコーダ</text>
+  <text x="292.0" y="220.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">表情・向きを取り出す</text>
+  <circle cx="80" cy="400" r="26" fill="#FBE6D4"/><path d="M54 398 A26 26 0 0 1 106 398 Q80 380 54 398 z" fill="#F5A524"/><circle cx="71" cy="403" r="3" fill="#2B2F3A"/><circle cx="89" cy="403" r="3" fill="#2B2F3A"/>
+  <path d="M71 413 Q80 421 89 413" fill="none" stroke="#2B2F3A" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="116" y="406" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">B さん</text>
+  <line x1="170" y1="400" x2="204" y2="400" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="210" y="370" width="164" height="60" rx="12" fill="#EEF0FF"/>
+  <text x="292.0" y="406.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">共通のエンコーダ</text>
+  <line x1="378" y1="400" x2="464" y2="400" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="470" y="374" width="150" height="52" rx="12" fill="#FEECEA"/>
+  <text x="545.0" y="406.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">A 用のデコーダ</text>
+  <line x1="624" y1="400" x2="652" y2="400" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <circle cx="700" cy="400" r="26" fill="#FFDDB8"/><path d="M674 398 A26 26 0 0 1 726 398 Q700 380 674 398 z" fill="#1F2A5C"/><circle cx="691" cy="403" r="3" fill="#2B2F3A"/><circle cx="709" cy="403" r="3" fill="#2B2F3A"/>
+  <path d="M691 413 Q700 421 709 413" fill="none" stroke="#2B2F3A" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="752" y="456" font-size="15" font-weight="800" fill="#F2645A" text-anchor="end">B さんの表情をした A さん</text>
+  <rect x="30" y="490" width="740" height="52" rx="16" fill="#FEECEA"/><rect x="30" y="490" width="8" height="52" rx="4" fill="#F2645A"/>
+  <text x="56" y="523" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">いまは GAN や拡散モデルでも作られ、<tspan font-weight="800" fill="#F2645A">声</tspan>も数秒の録音からまねできる</text>
+</svg>

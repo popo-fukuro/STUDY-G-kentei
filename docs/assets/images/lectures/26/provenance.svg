@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">データの来歴 ― 「どこから来たか」の記録</title>
+  <desc id="d">データの来歴を2つの場面で示した図。上のカード、学習データの来歴：集めた場所と日付、使ってよい条件（ライセンスや同意）、加工の記録（消した、足した、ラベルをつけた）、使ったモデル、の順に記録をつなぐ。問題が起きたとき、右から左へさかのぼって原因を探せる。下のカード、コンテンツの来歴：カメラで撮影、ソフトで編集、公開、見る人が確認、の順。それぞれの段階で、改ざんがわかる署名つきの記録を追加する。C2PAという規格がある。下の帯：来歴でわかるのは出どころと変更の履歴で、中身が真実かどうかは別に確かめる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">データの来歴 ― 「どこから来たか」の記録</text>
+  <g filter="url(#shadow)"><rect x="30" y="72" width="740" height="190" rx="16" fill="#FFFFFF"/></g><rect x="30" y="72" width="740" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="62" cy="105" r="15" fill="#2E9BEA"/>
+  <text x="62" y="111" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">学習データの来歴</text>
+  <g filter="url(#shadow)"><rect x="30" y="280" width="740" height="190" rx="16" fill="#FFFFFF"/></g><rect x="30" y="280" width="740" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="62" cy="313" r="15" fill="#2FA36B"/>
+  <text x="62" y="319" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="86" y="320" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">コンテンツ（写真・動画など）の来歴：C2PA</text>
+  <rect x="48" y="130" width="160" height="72" rx="12" fill="#E6F4FD"/>
+  <text x="128.0" y="159.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">集めた</text>
+  <text x="128.0" y="185.0" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">場所・日付</text>
+  <line x1="210" y1="166" x2="225" y2="166" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="228" y="130" width="160" height="72" rx="12" fill="#E6F4FD"/>
+  <text x="308.0" y="159.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">条件</text>
+  <text x="308.0" y="185.0" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">許可・同意</text>
+  <line x1="390" y1="166" x2="405" y2="166" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="408" y="130" width="160" height="72" rx="12" fill="#E6F4FD"/>
+  <text x="488.0" y="159.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">加工</text>
+  <text x="488.0" y="185.0" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">削除・ラベル</text>
+  <line x1="570" y1="166" x2="585" y2="166" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="588" y="130" width="160" height="72" rx="12" fill="#E6F4FD"/>
+  <text x="668.0" y="159.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">学習</text>
+  <text x="668.0" y="185.0" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">使ったモデル</text>
+  <rect x="48" y="338" width="160" height="72" rx="12" fill="#E5F6ED"/>
+  <text x="128.0" y="367.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">撮影</text>
+  <text x="128.0" y="393.0" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">カメラの署名</text>
+  <line x1="210" y1="374" x2="225" y2="374" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="228" y="338" width="160" height="72" rx="12" fill="#E5F6ED"/>
+  <text x="308.0" y="367.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">編集</text>
+  <text x="308.0" y="393.0" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">変更の記録</text>
+  <line x1="390" y1="374" x2="405" y2="374" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="408" y="338" width="160" height="72" rx="12" fill="#E5F6ED"/>
+  <text x="488.0" y="367.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">公開</text>
+  <text x="488.0" y="393.0" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">AI 生成の表示</text>
+  <line x1="570" y1="374" x2="585" y2="374" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="588" y="338" width="160" height="72" rx="12" fill="#E5F6ED"/>
+  <text x="668.0" y="367.0" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">確認</text>
+  <text x="668.0" y="393.0" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">履歴を見る</text>
+  <line x1="700" y1="226" x2="100" y2="226" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)" stroke-dasharray="7 5"/>
+  <rect x="262" y="214" width="276" height="26" fill="#FFFFFF"/>
+  <text x="400" y="232" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">問題が起きたら、さかのぼって調べる</text>
+  <text x="400" y="446" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">段階ごとに、改ざんするとわかる署名つきの記録を足していく</text>
+  <rect x="30" y="488" width="740" height="52" rx="16" fill="#E6F4FD"/><rect x="30" y="488" width="8" height="52" rx="4" fill="#2E9BEA"/>
+  <text x="56" y="521" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">わかるのは<tspan font-weight="800" fill="#2E9BEA">出どころと変更の履歴</tspan>。中身が真実かどうかは、別に確かめる</text>
+</svg>

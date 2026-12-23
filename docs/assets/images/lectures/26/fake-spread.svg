@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 530" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">うその情報は、本当の情報より速く広がる</title>
+  <desc id="d">偽のニュースと本当のニュースの広がる速さを比べた横棒グラフ。1,500人に届くまでの時間は、偽のニュースを1とすると、本当のニュースは約6倍かかる。2006年から2017年のTwitterの約12万6千件のニュースを調べた、ヴォソウギらの2018年の研究。下に3つの理由のカード。1 目新しい：驚きや嫌悪を感じて、人に話したくなる。2 人が広める：ボットではなく、人間の共有がおもな原因。3 作りやすい：生成AIで、文章も画像も安くすぐ作れる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="530" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">うその情報は、本当の情報より速く広がる</text>
+  <g filter="url(#shadow)"><rect x="30" y="72" width="740" height="214" rx="16" fill="#FFFFFF"/></g><rect x="30" y="72" width="740" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="48" y="112" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">1,500人に届くまでの時間（偽ニュース＝1）</text>
+  <text x="48" y="162" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">偽のニュース</text>
+  <rect x="196" y="140" width="84" height="34" rx="4" fill="#F2645A"/>
+  <text x="292" y="163" font-size="20" font-weight="800" fill="#F2645A" text-anchor="start">1</text>
+  <text x="48" y="216" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">本当のニュース</text>
+  <rect x="196" y="194" width="504" height="34" rx="4" fill="#2E9BEA"/>
+  <text x="684" y="217" font-size="20" font-weight="800" fill="#FFFFFF" text-anchor="end">約6</text>
+  <text x="48" y="266" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">Twitter の約12万6千件（2006〜2017年）を分析。Vosoughi ら（2018）</text>
+  <g filter="url(#shadow)"><rect x="30" y="306" width="236" height="130" rx="16" fill="#FFFFFF"/></g><rect x="30" y="306" width="236" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="62" cy="339" r="15" fill="#F2645A"/>
+  <text x="62" y="345" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="346" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">目新しい</text>
+  <text x="50" y="384" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">驚きや嫌悪を感じて</text>
+  <text x="50" y="412" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">人に話したくなる</text>
+  <g filter="url(#shadow)"><rect x="282" y="306" width="236" height="130" rx="16" fill="#FFFFFF"/></g><rect x="282" y="306" width="236" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="314" cy="339" r="15" fill="#F2645A"/>
+  <text x="314" y="345" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="338" y="346" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">人が広める</text>
+  <text x="302" y="384" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">ボットよりも、人の</text>
+  <text x="302" y="412" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">共有がおもな原因</text>
+  <g filter="url(#shadow)"><rect x="534" y="306" width="236" height="130" rx="16" fill="#FFFFFF"/></g><rect x="534" y="306" width="236" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="566" cy="339" r="15" fill="#F2645A"/>
+  <text x="566" y="345" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="590" y="346" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">作りやすい</text>
+  <text x="554" y="384" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">生成AIで、文も画像も</text>
+  <text x="554" y="412" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">安くすぐ作れる</text>
+  <rect x="30" y="456" width="740" height="52" rx="16" fill="#E5F6ED"/><rect x="30" y="456" width="8" height="52" rx="4" fill="#2FA36B"/>
+  <text x="56" y="489" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">広げないコツ：驚いたときほど、<tspan font-weight="800" fill="#2FA36B">出どころ</tspan>と<tspan font-weight="800" fill="#2FA36B">ほかの報道</tspan>を確かめてから</text>
+</svg>

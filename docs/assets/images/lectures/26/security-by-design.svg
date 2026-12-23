@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">セキュリティ・バイ・デザイン ― 全部の段階で守る</title>
+  <desc id="d">セキュリティ・バイ・デザインの図。5つの段階が矢印でつながり、すべてに守りが入っている。1 企画：何がねらわれ、どんな害が出るかを洗い出す。2 設計：AIに渡す権限を必要最小限にする。3 開発：データとモデルの出どころを確かめる。4 テスト：攻撃者の目線で試すレッドチーミング。5 運用：入力と出力を見張り、直し続ける。下の帯：公開の直前に付け足すのではなく、企画・設計の段階から組み込む。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">セキュリティ・バイ・デザイン ― 全部の段階で守る</text>
+  <g filter="url(#shadow)"><rect x="30" y="80" width="138" height="206" rx="16" fill="#FFFFFF"/></g><rect x="30" y="80" width="138" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="99" cy="118" r="15" fill="#2FA36B"/>
+  <text x="99" y="124" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="99" y="160" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="middle">企画</text>
+  <text x="99" y="196" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">何がねらわれ</text>
+  <text x="99" y="224" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">どんな害が出る</text>
+  <text x="99" y="252" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">かを洗い出す</text>
+  <line x1="169" y1="183" x2="179" y2="183" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="180" y="80" width="138" height="206" rx="16" fill="#FFFFFF"/></g><rect x="180" y="80" width="138" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="249" cy="118" r="15" fill="#2FA36B"/>
+  <text x="249" y="124" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="249" y="160" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="middle">設計</text>
+  <text x="249" y="196" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">AI に渡す権限</text>
+  <text x="249" y="224" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">を必要最小限に</text>
+  <text x="249" y="252" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">する</text>
+  <line x1="319" y1="183" x2="329" y2="183" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="330" y="80" width="138" height="206" rx="16" fill="#FFFFFF"/></g><rect x="330" y="80" width="138" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="399" cy="118" r="15" fill="#2FA36B"/>
+  <text x="399" y="124" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="399" y="160" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="middle">開発</text>
+  <text x="399" y="196" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">データとモデル</text>
+  <text x="399" y="224" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">の出どころを</text>
+  <text x="399" y="252" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">確かめる</text>
+  <line x1="469" y1="183" x2="479" y2="183" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="480" y="80" width="138" height="206" rx="16" fill="#FFFFFF"/></g><rect x="480" y="80" width="138" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="549" cy="118" r="15" fill="#2FA36B"/>
+  <text x="549" y="124" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="549" y="160" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="middle">テスト</text>
+  <text x="549" y="196" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">攻撃者の目線で</text>
+  <text x="549" y="224" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">試す（レッド</text>
+  <text x="549" y="252" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">チーミング）</text>
+  <line x1="619" y1="183" x2="629" y2="183" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="630" y="80" width="138" height="206" rx="16" fill="#FFFFFF"/></g><rect x="630" y="80" width="138" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="699" cy="118" r="15" fill="#2FA36B"/>
+  <text x="699" y="124" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="699" y="160" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="middle">運用</text>
+  <text x="699" y="196" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">入力と出力を</text>
+  <text x="699" y="224" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">見張り、直し</text>
+  <text x="699" y="252" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">続ける</text>
+  <rect x="30" y="314" width="740" height="52" rx="16" fill="#E5F6ED"/><rect x="30" y="314" width="8" height="52" rx="4" fill="#2FA36B"/>
+  <text x="56" y="347" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">公開の直前に付け足すのではなく、<tspan font-weight="800" fill="#2FA36B">企画・設計の段階から</tspan>組み込む</text>
+</svg>
