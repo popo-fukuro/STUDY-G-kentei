@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 650" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第26回の地図 ― AIをめぐる4つの心配ごと</title>
+  <desc id="d">第26回の14語を4枚のカードで整理した図。左上のカード A「安全性とセキュリティ（E11、6語）」：AIが攻撃される話。だます攻撃は敵対的攻撃、仕込む攻撃はデータ汚染とモデル汚染、盗む攻撃はデータ窃取とモデル窃取、守りはセキュリティ・バイ・デザイン。右上のカード B「悪用（E12、2語）」：AIが悪いことに使われる話。ディープフェイクとフェイクニュース。左下のカード C「透明性（E13、3語）」：AIの中が見えない話。ブラックボックスという問題に、説明可能性とデータの来歴で答える。右下のカード D「民主主義（E14、3語）」：みんなの話し合いがゆがむ話。フィルターバブル、エコーチェンバー、フェイクニュース。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="650" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第26回の地図 ― AIをめぐる4つの心配ごと</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="360" height="250" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="360" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="62" cy="109" r="15" fill="#F2645A"/>
+  <text x="62" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">A</text>
+  <text x="86" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">安全性とセキュリティ（E11）</text>
+  <text x="48" y="150" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">AI が攻撃される</text>
+  <text x="48" y="184" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">だます：<tspan font-weight="800" fill="#F2645A">敵対的攻撃</tspan></text>
+  <text x="48" y="215" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">仕込む：<tspan font-weight="800" fill="#F2645A">データ汚染</tspan>・<tspan font-weight="800" fill="#F2645A">モデル汚染</tspan></text>
+  <text x="48" y="246" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">盗む：<tspan font-weight="800" fill="#F2645A">データ窃取</tspan>・<tspan font-weight="800" fill="#F2645A">モデル窃取</tspan></text>
+  <text x="48" y="277" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">守る：<tspan font-weight="800" fill="#F2645A">セキュリティ・バイ・デザイン</tspan></text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="360" height="250" rx="16" fill="#FFFFFF"/></g><rect x="410" y="76" width="360" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="442" cy="109" r="15" fill="#F2645A"/>
+  <text x="442" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">B</text>
+  <text x="466" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">悪用（E12）</text>
+  <text x="428" y="150" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">AI が悪いことに使われる</text>
+  <text x="428" y="184" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">ディープフェイク</tspan></text>
+  <text x="428" y="215" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　本物そっくりの偽の映像・音声</text>
+  <text x="428" y="246" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">フェイクニュース</tspan></text>
+  <text x="428" y="277" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　ニュースのふりをした、うその情報</text>
+  <g filter="url(#shadow)"><rect x="30" y="342" width="360" height="250" rx="16" fill="#FFFFFF"/></g><rect x="30" y="342" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="62" cy="375" r="15" fill="#2E9BEA"/>
+  <text x="62" y="381" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">C</text>
+  <text x="86" y="382" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">透明性（E13）</text>
+  <text x="48" y="416" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">AI の中が見えない</text>
+  <text x="48" y="450" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">問題：<tspan font-weight="800" fill="#2E9BEA">ブラックボックス</tspan></text>
+  <text x="48" y="481" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　なぜその答えなのか、わからない</text>
+  <text x="48" y="512" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">対策：<tspan font-weight="800" fill="#2E9BEA">説明可能性</tspan>（理由を示す）</text>
+  <text x="48" y="543" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　　　<tspan font-weight="800" fill="#2E9BEA">データの来歴</tspan>（出どころを示す）</text>
+  <g filter="url(#shadow)"><rect x="410" y="342" width="360" height="250" rx="16" fill="#FFFFFF"/></g><rect x="410" y="342" width="360" height="8" rx="4" fill="#2FA36B"/>
+  <circle cx="442" cy="375" r="15" fill="#2FA36B"/>
+  <text x="442" y="381" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">D</text>
+  <text x="466" y="382" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">民主主義（E14）</text>
+  <text x="428" y="416" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">みんなの話し合いがゆがむ</text>
+  <text x="428" y="450" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">フィルターバブル</tspan></text>
+  <text x="428" y="481" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　おすすめ機能が、見る情報をしぼる</text>
+  <text x="428" y="512" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">エコーチェンバー</tspan></text>
+  <text x="428" y="543" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">　似た意見が集まり、強まり合う</text>
+  <text x="400" y="628" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">フェイクニュースは B と D の両方に出てくる（作る側の悪用と、社会への影響）</text>
+</svg>

@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">データ窃取とモデル窃取 ― 盗むものが違う</title>
+  <desc id="d">データ窃取とモデル窃取を比べた図。左のカード、データ窃取：盗むのは学習に使ったデータ。攻撃者がAIに質問を重ね、答えや自信の高さを手がかりに、個人の情報や秘密の文章を引き出す。例は、この人のデータが学習に使われたか当てる、顔写真を復元する、覚えていた文章をそのまま言わせる。右のカード、モデル窃取：盗むのはモデルの働き。攻撃者が大量の質問と答えの組を集め、それを教科書にして、同じように答えるコピーのモデルを作る。下の帯：どちらも、中に侵入しなくても、質問と答えのやりとりだけでできることがある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">データ窃取とモデル窃取 ― 盗むものが違う</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="360" height="370" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="360" height="8" rx="4" fill="#F2645A"/>
+  <circle cx="62" cy="109" r="15" fill="#F2645A"/>
+  <text x="62" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="86" y="116" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="start">データ窃取</text>
+  <rect x="90" y="140" width="240" height="44" rx="12" fill="#FEECEA"/>
+  <text x="210.0" y="168.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">質問を重ねる</text>
+  <line x1="210" y1="186" x2="210" y2="199" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="90" y="202" width="240" height="44" rx="12" fill="#FEECEA"/>
+  <text x="210.0" y="230.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">答えと自信の高さ</text>
+  <line x1="210" y1="248" x2="210" y2="261" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="90" y="264" width="240" height="44" rx="12" fill="#FEECEA"/>
+  <text x="210.0" y="292.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">学習データがわかる</text>
+  <text x="70" y="350" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・学習に使われた人か当てる</text>
+  <text x="70" y="382" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・顔写真を復元する</text>
+  <text x="70" y="414" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・覚えた文章を言わせる</text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="360" height="370" rx="16" fill="#FFFFFF"/></g><rect x="410" y="76" width="360" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="442" cy="109" r="15" fill="#4F5BD5"/>
+  <text x="442" y="115" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="466" y="116" font-size="20" font-weight="800" fill="#1F2A5C" text-anchor="start">モデル窃取</text>
+  <rect x="470" y="140" width="240" height="44" rx="12" fill="#EEF0FF"/>
+  <text x="590.0" y="168.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">大量に質問する</text>
+  <line x1="590" y1="186" x2="590" y2="199" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="470" y="202" width="240" height="44" rx="12" fill="#EEF0FF"/>
+  <text x="590.0" y="230.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">質問と答えの組</text>
+  <line x1="590" y1="248" x2="590" y2="261" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <rect x="470" y="264" width="240" height="44" rx="12" fill="#EEF0FF"/>
+  <text x="590.0" y="292.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">コピーのモデル</text>
+  <text x="450" y="350" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・開発費をかけずにまねる</text>
+  <text x="450" y="382" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・手元で弱点を調べられる</text>
+  <text x="450" y="414" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・ルール違反の「蒸留」</text>
+  <rect x="30" y="466" width="740" height="52" rx="16" fill="#FEECEA"/><rect x="30" y="466" width="8" height="52" rx="4" fill="#F2645A"/>
+  <text x="56" y="499" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">中に侵入しなくても、<tspan font-weight="800" fill="#F2645A">質問と答えのやりとり</tspan>だけでできることがある</text>
+</svg>

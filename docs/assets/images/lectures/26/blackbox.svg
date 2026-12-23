@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">ブラックボックス ― 答えは出る、理由が見えない</title>
+  <desc id="d">中が読めるモデルと、ブラックボックスのモデルを比べた図。左のカード、中が読めるモデル：決定木の例。年収400万円以上か、延滞の記録があるか、という質問をたどると、審査に落ちた理由が、延滞の記録があるから、と読み取れる。右のカード、ブラックボックス：ディープラーニングの例。入力から出力まで、たくさんのノードがつながり、数えきれないパラメータがある。数字は全部見えるのに、人には意味がわからない。答えは不合格、理由は不明。下の帯：秘密にしているからではなく、複雑すぎて人が理解できないことが、おもな原因。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">ブラックボックス ― 答えは出る、理由が見えない</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="360" height="340" rx="16" fill="#FFFFFF"/></g><rect x="30" y="76" width="360" height="8" rx="4" fill="#2E9BEA"/>
+  <text x="48" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">中が読めるモデル（決定木）</text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="360" height="340" rx="16" fill="#FFFFFF"/></g><rect x="410" y="76" width="360" height="8" rx="4" fill="#F2645A"/>
+  <text x="428" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">ブラックボックス（深層学習）</text>
+  <rect x="120" y="142" width="180" height="46" rx="12" fill="#E6F4FD"/>
+  <text x="210.0" y="171.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">年収400万円以上？</text>
+  <line x1="180" y1="190" x2="126" y2="228" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="240" y1="190" x2="292" y2="228" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <text x="112" y="212" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">いいえ</text>
+  <text x="296" y="212" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">はい</text>
+  <rect x="50" y="234" width="120" height="46" rx="12" fill="#E3E6EF"/>
+  <text x="110" y="263" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">不合格</text>
+  <rect x="210" y="234" width="164" height="46" rx="12" fill="#E6F4FD"/>
+  <text x="292.0" y="263.0" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">延滞の記録あり？</text>
+  <line x1="270" y1="282" x2="232" y2="314" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="320" y1="282" x2="340" y2="314" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <text x="228" y="300" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">はい</text>
+  <text x="362" y="300" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">いいえ</text>
+  <rect x="176" y="318" width="100" height="42" rx="12" fill="#F2645A"/>
+  <text x="226" y="345" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">不合格</text>
+  <rect x="292" y="318" width="84" height="42" rx="12" fill="#2FA36B"/>
+  <text x="334" y="345" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">合格</text>
+  <text x="210" y="394" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">理由：<tspan font-weight="800" fill="#2E9BEA">延滞の記録があるから</tspan></text>
+  <line x1="454" y1="189" x2="522" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="189" x2="522" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="189" x2="522" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="189" x2="522" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="189" x2="522" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="189" x2="522" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="219" x2="522" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="219" x2="522" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="219" x2="522" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="219" x2="522" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="219" x2="522" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="219" x2="522" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="249" x2="522" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="249" x2="522" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="249" x2="522" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="249" x2="522" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="249" x2="522" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="249" x2="522" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="279" x2="522" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="279" x2="522" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="279" x2="522" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="279" x2="522" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="279" x2="522" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="454" y1="279" x2="522" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="159" x2="590" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="159" x2="590" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="159" x2="590" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="159" x2="590" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="159" x2="590" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="159" x2="590" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="189" x2="590" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="189" x2="590" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="189" x2="590" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="189" x2="590" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="189" x2="590" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="189" x2="590" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="219" x2="590" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="219" x2="590" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="219" x2="590" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="219" x2="590" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="219" x2="590" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="219" x2="590" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="249" x2="590" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="249" x2="590" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="249" x2="590" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="249" x2="590" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="249" x2="590" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="249" x2="590" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="279" x2="590" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="279" x2="590" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="279" x2="590" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="279" x2="590" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="279" x2="590" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="279" x2="590" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="309" x2="590" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="309" x2="590" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="309" x2="590" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="309" x2="590" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="309" x2="590" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="522" y1="309" x2="590" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="159" x2="658" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="159" x2="658" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="159" x2="658" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="159" x2="658" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="159" x2="658" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="159" x2="658" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="189" x2="658" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="189" x2="658" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="189" x2="658" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="189" x2="658" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="189" x2="658" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="189" x2="658" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="219" x2="658" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="219" x2="658" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="219" x2="658" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="219" x2="658" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="219" x2="658" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="219" x2="658" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="249" x2="658" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="249" x2="658" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="249" x2="658" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="249" x2="658" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="249" x2="658" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="249" x2="658" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="279" x2="658" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="279" x2="658" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="279" x2="658" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="279" x2="658" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="279" x2="658" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="279" x2="658" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="309" x2="658" y2="159" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="309" x2="658" y2="189" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="309" x2="658" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="309" x2="658" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="309" x2="658" y2="279" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="590" y1="309" x2="658" y2="309" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="159" x2="726" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="159" x2="726" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="189" x2="726" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="189" x2="726" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="219" x2="726" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="219" x2="726" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="249" x2="726" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="249" x2="726" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="279" x2="726" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="279" x2="726" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="309" x2="726" y2="219" stroke="#C9CEE6" stroke-width="1"/>
+  <line x1="658" y1="309" x2="726" y2="249" stroke="#C9CEE6" stroke-width="1"/>
+  <circle cx="454" cy="189" r="9" fill="#2E9BEA"/>
+  <circle cx="454" cy="219" r="9" fill="#2E9BEA"/>
+  <circle cx="454" cy="249" r="9" fill="#2E9BEA"/>
+  <circle cx="454" cy="279" r="9" fill="#2E9BEA"/>
+  <circle cx="522" cy="159" r="9" fill="#1F2A5C"/>
+  <circle cx="522" cy="189" r="9" fill="#1F2A5C"/>
+  <circle cx="522" cy="219" r="9" fill="#1F2A5C"/>
+  <circle cx="522" cy="249" r="9" fill="#1F2A5C"/>
+  <circle cx="522" cy="279" r="9" fill="#1F2A5C"/>
+  <circle cx="522" cy="309" r="9" fill="#1F2A5C"/>
+  <circle cx="590" cy="159" r="9" fill="#1F2A5C"/>
+  <circle cx="590" cy="189" r="9" fill="#1F2A5C"/>
+  <circle cx="590" cy="219" r="9" fill="#1F2A5C"/>
+  <circle cx="590" cy="249" r="9" fill="#1F2A5C"/>
+  <circle cx="590" cy="279" r="9" fill="#1F2A5C"/>
+  <circle cx="590" cy="309" r="9" fill="#1F2A5C"/>
+  <circle cx="658" cy="159" r="9" fill="#1F2A5C"/>
+  <circle cx="658" cy="189" r="9" fill="#1F2A5C"/>
+  <circle cx="658" cy="219" r="9" fill="#1F2A5C"/>
+  <circle cx="658" cy="249" r="9" fill="#1F2A5C"/>
+  <circle cx="658" cy="279" r="9" fill="#1F2A5C"/>
+  <circle cx="658" cy="309" r="9" fill="#1F2A5C"/>
+  <circle cx="726" cy="219" r="9" fill="#F2645A"/>
+  <circle cx="726" cy="249" r="9" fill="#F2645A"/>
+  <text x="590" y="352" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">数字は全部見えるのに、意味が読めない</text>
+  <text x="590" y="394" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="middle">答え：不合格　理由：<tspan font-weight="800" fill="#F2645A">？</tspan></text>
+  <rect x="30" y="438" width="740" height="52" rx="16" fill="#FEECEA"/><rect x="30" y="438" width="8" height="52" rx="4" fill="#F2645A"/>
+  <text x="56" y="471" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">秘密だからではなく、<tspan font-weight="800" fill="#F2645A">複雑すぎて人が理解できない</tspan>のがおもな原因</text>
+</svg>

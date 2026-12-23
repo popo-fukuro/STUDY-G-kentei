@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 540" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">透明性の中身 ― 「理由」だけではない</title>
+  <desc id="d">透明性の中身を示した図。大きな枠が透明性で、AIについて必要な情報を、関係する人に伝えること。中に4枚のカード。1 使っていることを知らせる：例は、この返事はAIが作りました、という表示。2 理由を示す、説明可能性：例は、審査に落ちたのは延滞の記録のため。3 出どころを示す、データの来歴：例は、どこで集め、どう加工したデータか。4 記録を残す、検証可能性：例は、いつ、どんな入力に、何と答えたかのログ。下の帯：だれに伝えるかで、必要な説明は変わる。利用者にはやさしい言葉で、専門家や監査には技術の詳細を。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="540" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">透明性の中身 ― 「理由」だけではない</text>
+  <rect x="30" y="72" width="740" height="376" rx="20" fill="#E6F4FD" stroke="#2E9BEA" stroke-width="3"/>
+  <text x="54" y="108" font-size="17" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">透明性</tspan>：AI について必要な情報を、関係する人に伝えること</text>
+  <g filter="url(#shadow)"><rect x="50" y="126" width="342" height="146" rx="16" fill="#FFFFFF"/></g><rect x="50" y="126" width="342" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="82" cy="159" r="15" fill="#4F5BD5"/>
+  <text x="82" y="165" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="106" y="166" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">知らせる</text>
+  <text x="68" y="202" font-size="17" font-weight="800" fill="#4F5BD5" text-anchor="start">AI の利用の表示</text>
+  <text x="68" y="230" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例：「この返事は</text>
+  <text x="68" y="256" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">AI が作りました」</text>
+  <g filter="url(#shadow)"><rect x="408" y="126" width="342" height="146" rx="16" fill="#FFFFFF"/></g><rect x="408" y="126" width="342" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="440" cy="159" r="15" fill="#2E9BEA"/>
+  <text x="440" y="165" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="464" y="166" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">理由を示す</text>
+  <text x="426" y="202" font-size="17" font-weight="800" fill="#2E9BEA" text-anchor="start">説明可能性</text>
+  <text x="426" y="230" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例：審査に落ちたのは</text>
+  <text x="426" y="256" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">延滞の記録があったため</text>
+  <g filter="url(#shadow)"><rect x="50" y="286" width="342" height="146" rx="16" fill="#FFFFFF"/></g><rect x="50" y="286" width="342" height="8" rx="4" fill="#2E9BEA"/>
+  <circle cx="82" cy="319" r="15" fill="#2E9BEA"/>
+  <text x="82" y="325" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="106" y="326" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">出どころを示す</text>
+  <text x="68" y="362" font-size="17" font-weight="800" fill="#2E9BEA" text-anchor="start">データの来歴</text>
+  <text x="68" y="390" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例：どこで集め、どう</text>
+  <text x="68" y="416" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">加工したデータか</text>
+  <g filter="url(#shadow)"><rect x="408" y="286" width="342" height="146" rx="16" fill="#FFFFFF"/></g><rect x="408" y="286" width="342" height="8" rx="4" fill="#4F5BD5"/>
+  <circle cx="440" cy="319" r="15" fill="#4F5BD5"/>
+  <text x="440" y="325" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="464" y="326" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">記録を残す</text>
+  <text x="426" y="362" font-size="17" font-weight="800" fill="#4F5BD5" text-anchor="start">検証可能性（ログ）</text>
+  <text x="426" y="390" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例：いつ、どの入力に</text>
+  <text x="426" y="416" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">何と答えたか</text>
+  <rect x="30" y="466" width="740" height="52" rx="16" fill="#E6F4FD"/><rect x="30" y="466" width="8" height="52" rx="4" fill="#2E9BEA"/>
+  <text x="56" y="499" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">だれに伝えるか</tspan>で変わる：利用者にはやさしく、監査の人には技術の詳細を</text>
+</svg>

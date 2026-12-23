@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AIへの攻撃は、どこをねらう？</title>
+  <desc id="d">AIへの攻撃を、ねらわれる場所で整理した図。上段はAIの流れで、学習データ、学習済みモデル、入力、出力の順に矢印でつながる。左の2つは作る段階、右の2つは使う段階。学習データをねらうのがデータ汚染で、うそのデータを混ぜる。学習済みモデルをねらうのがモデル汚染で、モデルそのものに細工する。入力をねらうのが敵対的攻撃で、小さな細工でだます。出力をねらうのがデータ窃取とモデル窃取で、答えを集めて学習データやモデルの中身を盗む。下の帯：どの段階もねらわれるから、企画・設計から守るセキュリティ・バイ・デザインが必要。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AIへの攻撃は、どこをねらう？</text>
+  <rect x="30" y="72" width="364" height="34" rx="17" fill="#E3E6EF"/><rect x="406" y="72" width="364" height="34" rx="17" fill="#E3E6EF"/>
+  <text x="212" y="95" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">作る段階</text>
+  <text x="588" y="95" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">使う段階</text>
+  <rect x="30" y="122" width="176" height="84" rx="12" fill="#EEF0FF"/>
+  <text x="118.0" y="157.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">学習データ</text>
+  <text x="118.0" y="183.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">AI の教科書</text>
+  <rect x="218" y="122" width="176" height="84" rx="12" fill="#EEF0FF"/>
+  <text x="306.0" y="157.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">学習済みモデル</text>
+  <text x="306.0" y="183.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">AI の頭脳</text>
+  <rect x="406" y="122" width="176" height="84" rx="12" fill="#EEF0FF"/>
+  <text x="494.0" y="157.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">入力</text>
+  <text x="494.0" y="183.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">AI への質問</text>
+  <rect x="594" y="122" width="176" height="84" rx="12" fill="#EEF0FF"/>
+  <text x="682.0" y="157.0" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">出力</text>
+  <text x="682.0" y="183.0" font-size="14" font-weight="600" fill="#2B2F3A" text-anchor="middle">AI の答え</text>
+  <line x1="207" y1="164" x2="217" y2="164" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="395" y1="164" x2="405" y2="164" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="583" y1="164" x2="593" y2="164" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="118" y1="238" x2="118" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="30" y="244" width="176" height="216" rx="16" fill="#FFFFFF"/></g><rect x="30" y="244" width="176" height="8" rx="4" fill="#F2645A"/>
+  <text x="118" y="280" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">仕込む</text>
+  <text x="118" y="310" font-size="19" font-weight="800" fill="#F2645A" text-anchor="middle">データ汚染</text>
+  <text x="118" y="346" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">うそのデータを</text>
+  <text x="118" y="373" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">混ぜて、まちがった</text>
+  <text x="118" y="400" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">ことを覚えさせる</text>
+  <line x1="306" y1="238" x2="306" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="218" y="244" width="176" height="216" rx="16" fill="#FFFFFF"/></g><rect x="218" y="244" width="176" height="8" rx="4" fill="#F2645A"/>
+  <text x="306" y="280" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">仕込む</text>
+  <text x="306" y="310" font-size="19" font-weight="800" fill="#F2645A" text-anchor="middle">モデル汚染</text>
+  <text x="306" y="346" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">モデルそのものを</text>
+  <text x="306" y="373" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">書きかえて、裏口を</text>
+  <text x="306" y="400" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">作っておく</text>
+  <line x1="494" y1="238" x2="494" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="406" y="244" width="176" height="216" rx="16" fill="#FFFFFF"/></g><rect x="406" y="244" width="176" height="8" rx="4" fill="#F2645A"/>
+  <text x="494" y="280" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">だます</text>
+  <text x="494" y="310" font-size="19" font-weight="800" fill="#F2645A" text-anchor="middle">敵対的攻撃</text>
+  <text x="494" y="346" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">人には見えない</text>
+  <text x="494" y="373" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">小さな細工をして</text>
+  <text x="494" y="400" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">まちがえさせる</text>
+  <line x1="682" y1="238" x2="682" y2="214" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="594" y="244" width="176" height="216" rx="16" fill="#FFFFFF"/></g><rect x="594" y="244" width="176" height="8" rx="4" fill="#F2645A"/>
+  <text x="682" y="280" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">盗む</text>
+  <text x="682" y="310" font-size="19" font-weight="800" fill="#F2645A" text-anchor="middle">データ窃取</text>
+  <text x="682" y="346" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">答えを手がかりに</text>
+  <text x="682" y="373" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">学習データを知る</text>
+  <text x="682" y="412" font-size="19" font-weight="800" fill="#F2645A" text-anchor="middle">モデル窃取</text>
+  <text x="682" y="440" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">同じモデルを作る</text>
+  <rect x="30" y="482" width="740" height="52" rx="16" fill="#E5F6ED"/><rect x="30" y="482" width="8" height="52" rx="4" fill="#2FA36B"/>
+  <text x="56" y="515" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">どの段階もねらわれる → 企画・設計から守る <tspan font-weight="800" fill="#2FA36B">セキュリティ・バイ・デザイン</tspan> が必要</text>
+</svg>
