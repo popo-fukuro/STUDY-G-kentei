@@ -143,6 +143,8 @@ nav:
           - 第25回 AI倫理・ガイドライン・プライバシー・公平性: lectures/25-ai-ethics-guidelines-privacy-fairness.md
           - 第26回 安全性・悪用・透明性・民主主義: lectures/26-safety-misuse-transparency-democracy.md
           - 第27回 環境・労働・その他の価値とAIガバナンス: lectures/27-environment-labor-values-governance.md
+      - 総仕上げ:
+          - 第28回 模擬試験と弱点つぶし: lectures/28-final-review-mock-exam.md
       - デザイン見本: lectures/style-guide.md
   - Q&Aノート:
       - notes/index.md

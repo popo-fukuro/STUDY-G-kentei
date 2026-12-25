@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">混同行列は「縦が適合率、横が再現率」</title>
+  <desc id="d">混同行列と4つの指標の図。表の行は実際（陽性・陰性）、列は予測（陽性・陰性）。左上がTP 30、右上がFN 10、左下がFP 20、右下がTN 40。右側に、適合率は縦に見て30わる50で0.60、再現率は横に見て30わる40で0.75、正解率は当たりの合計70わる100で0.70、F値は適合率と再現率の調和平均で0.67とある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">混同行列は「縦が適合率、横が再現率」</text>
+  <g filter="url(#shadow)"><rect x="30" y="72" width="400" height="300" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="72" width="400" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="262" y="112" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">予測</text>
+  <text x="192" y="140" font-size="16" font-weight="700" fill="#6B7280" text-anchor="middle">陽性</text>
+  <text x="332" y="140" font-size="16" font-weight="700" fill="#6B7280" text-anchor="middle">陰性</text>
+  <text x="52" y="262" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">実際</text>
+  <text x="107" y="206" font-size="16" font-weight="700" fill="#6B7280" text-anchor="middle">陽性</text>
+  <text x="107" y="308" font-size="16" font-weight="700" fill="#6B7280" text-anchor="middle">陰性</text>
+  <rect x="136" y="156" width="130" height="92" rx="10" fill="#E3F7F4"/>
+  <text x="152" y="186" font-size="16" font-weight="800" fill="#6B7280" text-anchor="start">TP</text>
+  <text x="201" y="216" font-size="28" font-weight="800" fill="#1F2A5C" text-anchor="middle">30</text>
+  <rect x="276" y="156" width="130" height="92" rx="10" fill="#FFEDEB"/>
+  <text x="292" y="186" font-size="16" font-weight="800" fill="#6B7280" text-anchor="start">FN</text>
+  <text x="341" y="216" font-size="28" font-weight="800" fill="#1F2A5C" text-anchor="middle">10</text>
+  <rect x="136" y="258" width="130" height="92" rx="10" fill="#FFEDEB"/>
+  <text x="152" y="288" font-size="16" font-weight="800" fill="#6B7280" text-anchor="start">FP</text>
+  <text x="201" y="318" font-size="28" font-weight="800" fill="#1F2A5C" text-anchor="middle">20</text>
+  <rect x="276" y="258" width="130" height="92" rx="10" fill="#E3F7F4"/>
+  <text x="292" y="288" font-size="16" font-weight="800" fill="#6B7280" text-anchor="start">TN</text>
+  <text x="341" y="318" font-size="28" font-weight="800" fill="#1F2A5C" text-anchor="middle">40</text>
+  <g filter="url(#shadow)"><rect x="450" y="72" width="320" height="69" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="72" width="8" height="69" rx="4" fill="#E0457B"/>
+  <text x="474" y="100" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">適合率（縦）</text>
+  <text x="474" y="125" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">30 ÷ (30＋20)</text>
+  <text x="752" y="116" font-size="24" font-weight="800" fill="#E0457B" text-anchor="end">0.60</text>
+  <g filter="url(#shadow)"><rect x="450" y="149" width="320" height="69" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="149" width="8" height="69" rx="4" fill="#E0457B"/>
+  <text x="474" y="177" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">再現率（横）</text>
+  <text x="474" y="202" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">30 ÷ (30＋10)</text>
+  <text x="752" y="193" font-size="24" font-weight="800" fill="#E0457B" text-anchor="end">0.75</text>
+  <g filter="url(#shadow)"><rect x="450" y="226" width="320" height="69" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="226" width="8" height="69" rx="4" fill="#4F5BD5"/>
+  <text x="474" y="254" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">正解率</text>
+  <text x="474" y="279" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">(30＋40) ÷ 100</text>
+  <text x="752" y="270" font-size="24" font-weight="800" fill="#4F5BD5" text-anchor="end">0.70</text>
+  <g filter="url(#shadow)"><rect x="450" y="303" width="320" height="69" rx="16" fill="#FFFFFF"/></g>
+  <rect x="450" y="303" width="8" height="69" rx="4" fill="#4F5BD5"/>
+  <text x="474" y="331" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">F値（調和平均）</text>
+  <text x="474" y="356" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">2PR ÷ (P＋R)</text>
+  <text x="752" y="347" font-size="24" font-weight="800" fill="#4F5BD5" text-anchor="end">0.67</text>
+</svg>

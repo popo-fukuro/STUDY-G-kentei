@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 566" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">模擬試験145問の内わけ（問題数）</title>
+  <desc id="d">模擬試験145問の大項目ごとの問題数を示した横棒グラフ。人工知能とは 6問、人工知能をめぐる動向 11問、機械学習の概要 18問、ディープラーニングの概要 17問、ディープラーニングの要素技術 19問、ディープラーニングの応用例 33問、AIの社会実装に向けて 7問、AIに必要な数理・統計知識 8問、AIに関する法律と契約 13問、AI倫理・AIガバナンス 13問。55項目のすべてから1問以上出している。この配分は、シラバスのキーワードの数を参考にこのサイトで決めたもので、本番の配分は公表されていない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="566" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">模擬試験145問の内わけ（問題数）</text>
+  <g filter="url(#shadow)"><rect x="30" y="70" width="740" height="440" rx="16" fill="#FFFFFF"/></g>
+  <text x="330" y="105" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">人工知能とは</text>
+  <rect x="345" y="88" width="66" height="24" rx="6" fill="#4F5BD5"/>
+  <text x="421" y="106" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">6</text>
+  <text x="330" y="147" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">人工知能をめぐる動向</text>
+  <rect x="345" y="130" width="121" height="24" rx="6" fill="#4F5BD5"/>
+  <text x="476" y="148" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">11</text>
+  <text x="330" y="189" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">機械学習の概要</text>
+  <rect x="345" y="172" width="198" height="24" rx="6" fill="#4F5BD5"/>
+  <text x="553" y="190" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">18</text>
+  <text x="330" y="231" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">ディープラーニングの概要</text>
+  <rect x="345" y="214" width="187" height="24" rx="6" fill="#4F5BD5"/>
+  <text x="542" y="232" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">17</text>
+  <text x="330" y="273" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">ディープラーニングの要素技術</text>
+  <rect x="345" y="256" width="209" height="24" rx="6" fill="#4F5BD5"/>
+  <text x="564" y="274" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">19</text>
+  <text x="330" y="315" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">ディープラーニングの応用例</text>
+  <rect x="345" y="298" width="363" height="24" rx="6" fill="#4F5BD5"/>
+  <text x="718" y="316" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">33</text>
+  <text x="330" y="357" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">AIの社会実装に向けて</text>
+  <rect x="345" y="340" width="77" height="24" rx="6" fill="#4F5BD5"/>
+  <text x="432" y="358" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">7</text>
+  <text x="330" y="399" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">AIに必要な数理・統計知識</text>
+  <rect x="345" y="382" width="88" height="24" rx="6" fill="#4F5BD5"/>
+  <text x="443" y="400" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">8</text>
+  <text x="330" y="441" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">AIに関する法律と契約</text>
+  <rect x="345" y="424" width="143" height="24" rx="6" fill="#E0457B"/>
+  <text x="498" y="442" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">13</text>
+  <text x="330" y="483" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="end">AI倫理・AIガバナンス</text>
+  <rect x="345" y="466" width="143" height="24" rx="6" fill="#E0457B"/>
+  <text x="498" y="484" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">13</text>
+  <rect x="560" y="410" width="16" height="16" rx="4" fill="#4F5BD5"/>
+  <text x="584" y="424" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">技術分野</text>
+  <rect x="560" y="438" width="16" height="16" rx="4" fill="#E0457B"/>
+  <text x="584" y="452" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">法律・倫理分野</text>
+  <text x="400" y="544" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">55項目のすべてから1問以上。本番の配分は公表されていない</text>
+</svg>

@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">100分の使い方の例（オンライン試験・145問）</title>
+  <desc id="d">オンライン試験100分の使い方の例を1本の帯で示した図。0分から70分は1周目。1問30秒くらいで、わかる問題だけ答える。70分から90分は2周目。飛ばした計算問題や長い問題にもどる。90分から100分は仕上げ。空欄をなくし、「不適切なもの」を選ぶ問題を見直す。下に3枚のカードで、それぞれの段階のこつを書く。いちばん下に、100分わる145問はおよそ41秒、会場試験は120分なので1問およそ50秒とある。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">100分の使い方の例（オンライン試験・145問）</text>
+  <rect x="41.0" y="86" width="502.0" height="52" rx="8" fill="#4F5BD5"/>
+  <text x="292.0" y="119" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">1周目 70分</text>
+  <rect x="545.0" y="86" width="142.0" height="52" rx="8" fill="#8B5CF6"/>
+  <text x="616.0" y="119" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">2周目 20分</text>
+  <rect x="689.0" y="86" width="70.0" height="52" rx="8" fill="#E0457B"/>
+  <text x="724.0" y="119" font-size="18" font-weight="800" fill="#FFFFFF" text-anchor="middle">10分</text>
+  <text x="40.0" y="162" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">0分</text>
+  <text x="544.0" y="162" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">70分</text>
+  <text x="688.0" y="162" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">90分</text>
+  <text x="760.0" y="162" font-size="15" font-weight="700" fill="#6B7280" text-anchor="end">100分</text>
+  <g filter="url(#shadow)"><rect x="30" y="184" width="240" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="184" width="240" height="8" rx="4" fill="#4F5BD5"/>
+  <text x="52" y="222" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="start">1周目</text>
+  <text x="52" y="252" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">1問30秒くらい</text>
+  <text x="52" y="278" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">わかる問題だけ答える</text>
+  <text x="52" y="304" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">まよったら印をつけて</text>
+  <text x="52" y="330" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">すぐ次へ</text>
+  <g filter="url(#shadow)"><rect x="280" y="184" width="240" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="184" width="240" height="8" rx="4" fill="#8B5CF6"/>
+  <text x="302" y="222" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="start">2周目</text>
+  <text x="302" y="252" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">飛ばした問題にもどる</text>
+  <text x="302" y="278" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">計算問題</text>
+  <text x="302" y="304" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">長い文章の問題</text>
+  <text x="302" y="330" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">組み合わせの問題</text>
+  <g filter="url(#shadow)"><rect x="530" y="184" width="240" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="184" width="240" height="8" rx="4" fill="#E0457B"/>
+  <text x="552" y="222" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="start">仕上げ</text>
+  <text x="552" y="252" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">空欄をゼロにする</text>
+  <text x="552" y="278" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">「不適切」を選ぶ</text>
+  <text x="552" y="304" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">問題を見直す</text>
+  <text x="552" y="330" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start">理由なく直さない</text>
+  <rect x="30" y="372" width="740" height="38" rx="10" fill="#EEF0FF"/>
+  <text x="400" y="397" font-size="16" font-weight="700" fill="#1F2A5C" text-anchor="middle">100分 ÷ 145問 ≒ 41秒　／　会場試験は 120分 ÷ 145問 ≒ 50秒</text>
+</svg>

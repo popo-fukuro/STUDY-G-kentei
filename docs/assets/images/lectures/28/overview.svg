@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第28回の地図 ― 解いて、弱点を見つけて、直す</title>
+  <desc id="d">第28回の進め方を4つの段階で示した図。1 解く：模擬試験145問を、25分ずつ4セットに分けて解く。2 採点する：答え合わせ表で丸をつけ、10の大項目ごとに正解の数を数える。3 原因を分ける：知らなかった、混同した、計算ミス、読みまちがいの4つに分ける。4 直す：もどる講義の番号を見て、まとめ表と一問一答をやり直す。4から1へもどる矢印があり、1〜2週間あけて2回目を解く。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="480" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第28回の地図 ― 解いて、弱点を見つけて、直す</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="350" height="136" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="350" height="8" rx="4" fill="#E0457B"/>
+  <circle cx="64" cy="116" r="16" fill="#E0457B"/>
+  <text x="64" y="122" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="92" y="123" font-size="21" font-weight="800" fill="#1F2A5C" text-anchor="start">解く</text>
+  <text x="64" y="160" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">145問・100分</text>
+  <text x="64" y="188" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">25分 × 4セット</text>
+  <g filter="url(#shadow)"><rect x="420" y="76" width="350" height="136" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="76" width="350" height="8" rx="4" fill="#E0457B"/>
+  <circle cx="454" cy="116" r="16" fill="#E0457B"/>
+  <text x="454" y="122" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="482" y="123" font-size="21" font-weight="800" fill="#1F2A5C" text-anchor="start">採点する</text>
+  <text x="454" y="160" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">答え合わせ表で丸をつける</text>
+  <text x="454" y="188" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">10の大項目ごとに数える</text>
+  <g filter="url(#shadow)"><rect x="420" y="262" width="350" height="136" rx="16" fill="#FFFFFF"/></g>
+  <rect x="420" y="262" width="350" height="8" rx="4" fill="#8B5CF6"/>
+  <circle cx="454" cy="302" r="16" fill="#8B5CF6"/>
+  <text x="454" y="308" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="482" y="309" font-size="21" font-weight="800" fill="#1F2A5C" text-anchor="start">原因を分ける</text>
+  <text x="454" y="346" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">知らない・混同した</text>
+  <text x="454" y="374" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">計算ミス・読みまちがい</text>
+  <g filter="url(#shadow)"><rect x="30" y="262" width="350" height="136" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="262" width="350" height="8" rx="4" fill="#12A594"/>
+  <circle cx="64" cy="302" r="16" fill="#12A594"/>
+  <text x="64" y="308" font-size="17" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="92" y="309" font-size="21" font-weight="800" fill="#1F2A5C" text-anchor="start">直す</text>
+  <text x="64" y="346" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">もどる講義のまとめ表</text>
+  <text x="64" y="374" font-size="17" font-weight="700" fill="#2B2F3A" text-anchor="start">一問一答をくり返す</text>
+  <line x1="384" y1="144" x2="414" y2="144" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="595" y1="218" x2="595" y2="254" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="414" y1="330" x2="386" y2="330" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <line x1="205" y1="254" x2="205" y2="220" stroke="#9AA2CC" stroke-width="3" marker-end="url(#m)"/>
+  <text x="222" y="243" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">1〜2週間あけて2回目</text>
+  <rect x="30" y="424" width="740" height="36" rx="10" fill="#EEF0FF"/>
+  <text x="400" y="448" font-size="16" font-weight="700" fill="#1F2A5C" text-anchor="middle">点数を見るためではなく、「どこにもどるか」を決めるための試験</text>
+</svg>

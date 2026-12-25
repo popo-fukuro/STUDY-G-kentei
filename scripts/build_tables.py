@@ -224,8 +224,11 @@ def build_curriculum(a) -> str:
         f"{total_kw}キーワードを、全{len(lectures)}回に**重複なく**割り当てている。"
         f"1日30分なら約{days}日（講義を読む＋確認テスト）。公開済み：**{published}/{len(lectures)}回**。\n"
     )
+    first_step = (f'    - **全{len(lectures)}回の講義がそろった。** 第1回から順に読み、最後に第28回の模擬試験で弱点を見つける。\n'
+                  if published == len(lectures)
+                  else '    - 講義は「次の資料作って」と言われたときに1回ずつ作る。\n')
     out.append('!!! tip "進め方"\n'
-               '    - 講義は「次の資料作って」と言われたときに1回ずつ作る。\n'
+               + first_step +
                '    - 目安時間は「講義を読む＋確認テスト」。1日30分なら、60分の回は2日、120分の回は4日で進める。\n'
                '    - キーワードごとの担当回と進み具合は [網羅チェック表](../coverage/index.md) で確認できる。\n')
 
