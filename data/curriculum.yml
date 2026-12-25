@@ -248,5 +248,5 @@ lectures:
     review: true
     minutes: 120
     focus: 全範囲の模擬問題、取りこぼしキーワードの総点検、時間配分の練習
-    status: planned
-    page: null
+    status: published
+    page: lectures/28-final-review-mock-exam.md
