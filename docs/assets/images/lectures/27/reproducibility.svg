@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">再現性 ― 同じレシピなら、同じ料理になるか</title>
+  <desc id="d">再現性を料理のレシピにたとえた図。左に、そろえる5つのもの：データは材料、コードは作り方、設定の数値は火かげん、乱数の種はくじの引き方、動かす環境は台所。すべてそろえて記録すると、右上のとおり、もう一度やっても同じ結果になる。1つでも記録がないと、右下のとおり、違う結果になり原因がわからない。下の帯：結果だけでなく、作り方を丸ごと残す。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">再現性 ― 同じレシピなら、同じ料理になるか</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="400" height="266" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="400" height="8" rx="4" fill="#2E9BEA" />
+  <text x="50" y="116" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">そろえて、記録する5つ</text>
+  <circle cx="60" cy="149" r="13" fill="#2E9BEA"/>
+  <text x="60" y="155" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="84" y="155" font-size="16" font-weight="800" fill="#2E9BEA" text-anchor="start">データ</text>
+  <text x="270" y="155" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">＝ 材料</text>
+  <circle cx="60" cy="186" r="13" fill="#2E9BEA"/>
+  <text x="60" y="192" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="84" y="192" font-size="16" font-weight="800" fill="#2E9BEA" text-anchor="start">コード</text>
+  <text x="270" y="192" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">＝ 作り方</text>
+  <circle cx="60" cy="223" r="13" fill="#2E9BEA"/>
+  <text x="60" y="229" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="84" y="229" font-size="16" font-weight="800" fill="#2E9BEA" text-anchor="start">設定の数値</text>
+  <text x="270" y="229" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">＝ 火かげん</text>
+  <circle cx="60" cy="260" r="13" fill="#2E9BEA"/>
+  <text x="60" y="266" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="84" y="266" font-size="16" font-weight="800" fill="#2E9BEA" text-anchor="start">乱数の種（シード）</text>
+  <text x="270" y="266" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">＝ くじの引き方</text>
+  <circle cx="60" cy="297" r="13" fill="#2E9BEA"/>
+  <text x="60" y="303" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">5</text>
+  <text x="84" y="303" font-size="16" font-weight="800" fill="#2E9BEA" text-anchor="start">動かす環境</text>
+  <text x="270" y="303" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">＝ 台所</text>
+  <line x1="436" y1="150" x2="474" y2="140" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <line x1="436" y1="260" x2="474" y2="278" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="484" y="76" width="286" height="124" rx="16" fill="#FFFFFF"/></g>
+  <rect x="484" y="76" width="286" height="8" rx="4" fill="#2FA36B" />
+  <text x="504" y="118" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">全部そろう</text>
+  <text x="504" y="148" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">同じ結果</tspan>がもう一度出る</text>
+  <text x="504" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">→ ほかの人も確かめられる</text>
+  <g filter="url(#shadow)"><rect x="484" y="218" width="286" height="124" rx="16" fill="#FFFFFF"/></g>
+  <rect x="484" y="218" width="286" height="8" rx="4" fill="#F2645A" />
+  <text x="504" y="260" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">1つでも欠ける</text>
+  <text x="504" y="290" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#F2645A">違う結果</tspan>になる</text>
+  <text x="504" y="318" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">→ 原因がわからない</text>
+  <rect x="30" y="362" width="740" height="48" rx="16" fill="#E6F3FD" />
+  <rect x="30" y="362" width="8" height="48" rx="4" fill="#2E9BEA" />
+  <text x="56" y="392.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">結果だけでなく、<tspan font-weight="800" fill="#2E9BEA">作り方を丸ごと</tspan>残す</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AIポリシー ― 理念から現場の手引きまでつなぐ</title>
+  <desc id="d">AIポリシーを3段のピラミッドで示した図。いちばん上は「方針」：わが社はAIで人を差別しない、のような約束。社外にも公表することが多い。真ん中は「社内のルール」：だれが審査するか、使ってよいデータは何か。いちばん下は「現場の手引き」：お客様の名前を生成AIに入力しない、出力は人が確かめる、など具体的な行動。右側に、上は社会の原則や自社の考え、下は毎日の仕事とつながることを示す。下の帯：作って終わりにせず、教育し、守られているか確かめ、見直す。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AIポリシー ― 理念から現場の手引きまでつなぐ</text>
+  <path d="M200 76 L280 76 L320 156 L160 156 z" fill="#2FA36B" stroke="#2FA36B" stroke-width="8" stroke-linejoin="round" opacity="1"/>
+  <text x="240" y="124" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">方針</text>
+  <path d="M156 166 L324 166 L364 246 L116 246 z" fill="#2FA36B" stroke="#2FA36B" stroke-width="8" stroke-linejoin="round" opacity="0.85"/>
+  <text x="240" y="214" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">ルール</text>
+  <path d="M112 256 L368 256 L408 336 L72 336 z" fill="#2FA36B" stroke="#2FA36B" stroke-width="8" stroke-linejoin="round" opacity="0.7"/>
+  <text x="240" y="304" font-size="19" font-weight="800" fill="#FFFFFF" text-anchor="middle">手引き</text>
+  <rect x="424" y="76" width="346" height="82" rx="14" fill="#FFFFFF" />
+  <rect x="424" y="76" width="6" height="82" rx="3" fill="#2FA36B" />
+  <text x="444" y="109" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">会社の約束（社外にも公表する）</text>
+  <text x="444" y="137" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例「AIで人を<tspan font-weight="800" fill="#2FA36B">不当に差別しない</tspan>」</text>
+  <rect x="424" y="166" width="346" height="82" rx="14" fill="#FFFFFF" />
+  <rect x="424" y="166" width="6" height="82" rx="3" fill="#2FA36B" />
+  <text x="444" y="199" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">だれが、何を、どう決めるか</text>
+  <text x="444" y="227" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例「公開前に<tspan font-weight="800" fill="#2FA36B">倫理委員会</tspan>が審査する」</text>
+  <rect x="424" y="256" width="346" height="82" rx="14" fill="#FFFFFF" />
+  <rect x="424" y="256" width="6" height="82" rx="3" fill="#2FA36B" />
+  <text x="444" y="289" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="start">毎日の仕事での行動</text>
+  <text x="444" y="317" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">例「<tspan font-weight="800" fill="#2FA36B">お客様の名前</tspan>を入力しない」</text>
+  <rect x="30" y="356" width="740" height="50" rx="16" fill="#E5F6ED" />
+  <rect x="30" y="356" width="8" height="50" rx="4" fill="#2FA36B" />
+  <text x="56" y="387.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">作って終わりにしない。<tspan font-weight="800" fill="#2FA36B">教える → 守られているか確かめる → 見直す</tspan></text>
+</svg>

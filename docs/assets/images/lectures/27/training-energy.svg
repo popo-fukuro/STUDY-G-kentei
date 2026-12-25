@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">大規模言語モデルの学習に使った電気と、出た CO₂</title>
+  <desc id="d">4つの大規模言語モデルの学習に使った電力量とCO2の排出量を横棒で比べた図。GPT-3（1750億パラメータ）は電力1287メガワット時、CO2は552トン。Gopher（2800億）は1066メガワット時、380トン。BLOOM（1760億）は433メガワット時、30トン。OPT（1750億）は324メガワット時、76トン。BLOOMはOPTより多くの電気を使ったのに、CO2は半分以下。発電のときに出るCO2が少ない電気を使ったため。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="520" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">大規模言語モデルの学習に使った電気と、出た CO₂</text>
+  <text x="210" y="84" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">使った電気（MWh）</text>
+  <text x="560" y="84" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">出た CO₂（トン）</text>
+  <rect x="30" y="100" width="740" height="66" rx="12" fill="#FFFFFF" />
+  <text x="46" y="129" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">GPT-3</text>
+  <text x="46" y="151" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">1,750億</text>
+  <rect x="210" y="120" width="230" height="26" rx="5" fill="#2E9BEA" />
+  <text x="448.0" y="139" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">1,287</text>
+  <rect x="560" y="120" width="150" height="26" rx="5" fill="#F2645A" />
+  <text x="718.0" y="139" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">552</text>
+  <rect x="30" y="178" width="740" height="66" rx="12" fill="#FFFFFF" />
+  <text x="46" y="207" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">Gopher</text>
+  <text x="46" y="229" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">2,800億</text>
+  <rect x="210" y="198" width="191" height="26" rx="5" fill="#2E9BEA" />
+  <text x="408.5050505050505" y="217" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">1,066</text>
+  <rect x="560" y="198" width="103" height="26" rx="5" fill="#F2645A" />
+  <text x="671.2608695652174" y="217" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">380</text>
+  <rect x="30" y="256" width="740" height="66" rx="12" fill="#E5F6ED" />
+  <text x="46" y="285" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">BLOOM</text>
+  <text x="46" y="307" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">1,760億</text>
+  <rect x="210" y="276" width="77" height="26" rx="5" fill="#2E9BEA" />
+  <text x="295.3815073815074" y="295" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">433</text>
+  <rect x="560" y="276" width="8" height="26" rx="5" fill="#F2645A" />
+  <text x="576.1521739130435" y="295" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">30</text>
+  <rect x="30" y="334" width="740" height="66" rx="12" fill="#FFFFFF" />
+  <text x="46" y="363" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">OPT</text>
+  <text x="46" y="385" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">1,750億</text>
+  <rect x="210" y="354" width="58" height="26" rx="5" fill="#2E9BEA" />
+  <text x="275.9020979020979" y="373" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">324</text>
+  <rect x="560" y="354" width="21" height="26" rx="5" fill="#F2645A" />
+  <text x="588.6521739130435" y="373" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="start">76</text>
+  <rect x="30" y="428" width="740" height="48" rx="16" fill="#E5F6ED" />
+  <rect x="30" y="428" width="8" height="48" rx="4" fill="#2FA36B" />
+  <text x="56" y="458.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">BLOOM は OPT より電気を多く使ったが、CO₂ は半分以下。<tspan font-weight="800" fill="#2FA36B">電気の作り方</tspan>が効く</text>
+  <text x="400" y="502" font-size="14" font-weight="600" fill="#6B7280" text-anchor="middle">出典：ルッチョーニら（2022）の表の数字から作成。名前の下はパラメータ数</text>
+</svg>

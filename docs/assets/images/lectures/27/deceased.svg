@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">死者への敬意 ― 再現する前に、4つを確かめる</title>
+  <desc id="d">亡くなった人をAIで再現する前に確かめる4つのことを示した図。中央に、花をそなえた写真立ての絵。左上のカード1、本人の意思：生前に望んでいたか、断っていなかったか。右上のカード2、遺族や近い人の気持ち：同意があるか、つらい思いをさせないか。左下のカード3、言わせる中身：本人が言っていないことを、言ったように見せていないか。右下のカード4、使い道と表示：お金もうけの道具にしていないか、AIだと伝えているか。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">死者への敬意 ― 再現する前に、4つを確かめる</text>
+  <rect x="338" y="150" width="124" height="150" rx="10" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="6"/>
+  <g transform="translate(400 236) scale(1.7)"><circle cx="0" cy="-15" r="11" fill="#9AA2CC"/><path d="M-19 20 a19 19 0 0 1 38 0 z" fill="#9AA2CC"/></g>
+  <line x1="362" y1="318" x2="362" y2="352" stroke="#2FA36B" stroke-width="4"/>
+  <circle cx="371.0" cy="316.0" r="6" fill="#2E9BEA"/>
+  <circle cx="364.8" cy="324.6" r="6" fill="#2E9BEA"/>
+  <circle cx="354.7" cy="321.3" r="6" fill="#2E9BEA"/>
+  <circle cx="354.7" cy="310.7" r="6" fill="#2E9BEA"/>
+  <circle cx="364.8" cy="307.4" r="6" fill="#2E9BEA"/>
+  <circle cx="362" cy="316" r="5" fill="#FFFFFF"/>
+  <line x1="400" y1="318" x2="400" y2="352" stroke="#2FA36B" stroke-width="4"/>
+  <circle cx="409.0" cy="316.0" r="6" fill="#8B5CF6"/>
+  <circle cx="402.8" cy="324.6" r="6" fill="#8B5CF6"/>
+  <circle cx="392.7" cy="321.3" r="6" fill="#8B5CF6"/>
+  <circle cx="392.7" cy="310.7" r="6" fill="#8B5CF6"/>
+  <circle cx="402.8" cy="307.4" r="6" fill="#8B5CF6"/>
+  <circle cx="400" cy="316" r="5" fill="#FFFFFF"/>
+  <line x1="438" y1="318" x2="438" y2="352" stroke="#2FA36B" stroke-width="4"/>
+  <circle cx="447.0" cy="316.0" r="6" fill="#2E9BEA"/>
+  <circle cx="440.8" cy="324.6" r="6" fill="#2E9BEA"/>
+  <circle cx="430.7" cy="321.3" r="6" fill="#2E9BEA"/>
+  <circle cx="430.7" cy="310.7" r="6" fill="#2E9BEA"/>
+  <circle cx="440.8" cy="307.4" r="6" fill="#2E9BEA"/>
+  <circle cx="438" cy="316" r="5" fill="#FFFFFF"/>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="280" height="158" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="280" height="8" rx="4" fill="#8B5CF6" />
+  <circle cx="62" cy="114" r="15" fill="#8B5CF6"/>
+  <text x="62" y="120" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="121" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">本人の意思</text>
+  <text x="50" y="164" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">生前に<tspan font-weight="800" fill="#8B5CF6">望んでいた</tspan>か</text>
+  <text x="50" y="194" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#8B5CF6">断っていなかった</tspan>か</text>
+  <g filter="url(#shadow)"><rect x="490" y="76" width="280" height="158" rx="16" fill="#FFFFFF"/></g>
+  <rect x="490" y="76" width="280" height="8" rx="4" fill="#8B5CF6" />
+  <circle cx="522" cy="114" r="15" fill="#8B5CF6"/>
+  <text x="522" y="120" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="548" y="121" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">遺族の気持ち</text>
+  <text x="510" y="164" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#8B5CF6">同意</tspan>があるか</text>
+  <text x="510" y="194" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">つらい思いをさせないか</text>
+  <g filter="url(#shadow)"><rect x="30" y="250" width="280" height="158" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="250" width="280" height="8" rx="4" fill="#8B5CF6" />
+  <circle cx="62" cy="288" r="15" fill="#8B5CF6"/>
+  <text x="62" y="294" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="88" y="295" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">言わせる中身</text>
+  <text x="50" y="338" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">言っていないことを</text>
+  <text x="50" y="368" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#8B5CF6">言ったように見せて</tspan>いないか</text>
+  <g filter="url(#shadow)"><rect x="490" y="250" width="280" height="158" rx="16" fill="#FFFFFF"/></g>
+  <rect x="490" y="250" width="280" height="8" rx="4" fill="#8B5CF6" />
+  <circle cx="522" cy="288" r="15" fill="#8B5CF6"/>
+  <text x="522" y="294" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="548" y="295" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">使い道と表示</text>
+  <text x="510" y="338" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">お金もうけの<tspan font-weight="800" fill="#8B5CF6">道具</tspan>でないか</text>
+  <text x="510" y="368" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#8B5CF6">AIだと表示</tspan>しているか</text>
+</svg>

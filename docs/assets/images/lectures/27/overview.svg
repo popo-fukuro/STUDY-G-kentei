@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 660" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">第27回の地図 ― 3つの「大切なこと」と、守るしくみ</title>
+  <desc id="d">第27回の17語を4枚のカードで整理した図。上段に3枚。カード A「環境保護（E15、2語）」：気候変動、モデル学習の電力消費。カード B「労働政策（E16、3語）」：労働力不足、AIとの協働、スキルの喪失。カード C「その他の重要な価値（E17、4語）」：インクルージョン、軍事利用、死者への敬意、人間の自律性。3枚から下向きの矢印が、下段の大きなカード D「AIガバナンス（E18、8語）」につながる。D は、土台を作る：AIポリシー、ダイバーシティ。始める前：倫理アセスメント。使っている間：人間の関与、モニタリング。確かめる：AIに対する監査。支える記録：再現性、トレーサビリティ。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="660" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">第27回の地図 ― 3つの「大切なこと」と、守るしくみ</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="240" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="240" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="62" cy="110" r="15" fill="#2E9BEA"/>
+  <text x="62" y="116" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">A</text>
+  <text x="86" y="117" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">環境（E15）</text>
+  <text x="50" y="150" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">地球への負担</text>
+  <text x="50" y="182" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">気候変動</tspan></text>
+  <text x="50" y="211" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">モデル学習の</tspan></text>
+  <text x="50" y="240" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">電力消費</tspan></text>
+  <line x1="150" y1="302" x2="150" y2="330" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="280" y="76" width="240" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="76" width="240" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="312" cy="110" r="15" fill="#2E9BEA"/>
+  <text x="312" y="116" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">B</text>
+  <text x="336" y="117" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">労働（E16）</text>
+  <text x="300" y="150" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">働き方の変化</text>
+  <text x="300" y="182" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">労働力不足</tspan></text>
+  <text x="300" y="211" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">AIとの協働</tspan></text>
+  <text x="300" y="240" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">スキルの喪失</tspan></text>
+  <line x1="400" y1="302" x2="400" y2="330" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="530" y="76" width="240" height="220" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="76" width="240" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="562" cy="110" r="15" fill="#2E9BEA"/>
+  <text x="562" y="116" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">C</text>
+  <text x="586" y="117" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">価値（E17）</text>
+  <text x="550" y="150" font-size="15" font-weight="700" fill="#6B7280" text-anchor="start">人として守ること</text>
+  <text x="550" y="182" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">インクルージョン</tspan></text>
+  <text x="550" y="211" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">軍事利用</tspan></text>
+  <text x="550" y="240" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">死者への敬意</tspan></text>
+  <text x="550" y="269" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">人間の自律性</tspan></text>
+  <line x1="650" y1="302" x2="650" y2="330" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="30" y="340" width="740" height="250" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="340" width="740" height="8" rx="4" fill="#2FA36B" />
+  <circle cx="62" cy="374" r="15" fill="#2FA36B"/>
+  <text x="62" y="380" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">D</text>
+  <text x="86" y="381" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">AIガバナンス（E18）― 会社や役所の中で、やり方を決めて回す</text>
+  <rect x="50" y="404" width="130" height="28" rx="14" fill="#E5F6ED" />
+  <text x="115" y="424" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">土台を作る</text>
+  <text x="200" y="424" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">AIポリシー</tspan>・<tspan font-weight="800" fill="#2FA36B">ダイバーシティ</tspan></text>
+  <rect x="50" y="440" width="130" height="28" rx="14" fill="#E5F6ED" />
+  <text x="115" y="460" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">始める前</text>
+  <text x="200" y="460" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">倫理アセスメント</tspan></text>
+  <rect x="50" y="476" width="130" height="28" rx="14" fill="#E5F6ED" />
+  <text x="115" y="496" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">使っている間</text>
+  <text x="200" y="496" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">人間の関与</tspan>・<tspan font-weight="800" fill="#2FA36B">モニタリング</tspan></text>
+  <rect x="50" y="512" width="130" height="28" rx="14" fill="#E5F6ED" />
+  <text x="115" y="532" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">確かめる</text>
+  <text x="200" y="532" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">AIに対する監査</tspan></text>
+  <rect x="50" y="548" width="130" height="28" rx="14" fill="#E5F6ED" />
+  <text x="115" y="568" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="middle">支える記録</text>
+  <text x="200" y="568" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">再現性</tspan>・<tspan font-weight="800" fill="#2FA36B">トレーサビリティ</tspan></text>
+  <text x="400" y="628" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">上の3枚は「何を大切にするか」、下の1枚は「どうやって守るか」</text>
+</svg>

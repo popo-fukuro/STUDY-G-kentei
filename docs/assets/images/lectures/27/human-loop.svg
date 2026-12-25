@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">人間の関与 ― 人はどこに立つ？</title>
+  <desc id="d">人間の関与の3つの形を並べた図。1 ヒューマン・イン・ザ・ループ：輪の中。AIは案を出すだけで、1件ごとに人が決める。例は採用の合否、病気の診断。2 ヒューマン・オン・ザ・ループ：輪の上から見守る。AIが動き、人が見張って、必要なら止める。例は工場の自動運転、不正利用の検知。3 ヒューマン・アウト・オブ・ザ・ループ：輪の外。AIだけで判断し実行する。例は迷惑メールの振り分け。下の帯：害が大きい判断ほど、人を輪の中に近づける。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="450" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">人間の関与 ― 人はどこに立つ？</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="240" height="280" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="240" height="8" rx="4" fill="#2FA36B" />
+  <text x="150" y="112" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">human-in-the-loop</text>
+  <text x="150" y="138" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">輪の中</text>
+  <circle cx="150" cy="206" r="40" fill="none" stroke="#9AA2CC" stroke-width="4" stroke-dasharray="10 6"/>
+  <g transform="translate(110 210) scale(0.9)"><line x1="0" y1="-26" x2="0" y2="-18" stroke="#2FA36B" stroke-width="3"/><circle cx="0" cy="-28" r="4" fill="#2FA36B"/><rect x="-20" y="-18" width="40" height="32" rx="8" fill="#2FA36B"/><circle cx="-8" cy="-4" r="4" fill="#FFFFFF"/><circle cx="8" cy="-4" r="4" fill="#FFFFFF"/><rect x="-8" y="5" width="16" height="3" rx="1.5" fill="#FFFFFF"/></g>
+  <g transform="translate(190 208) scale(0.9)"><circle cx="0" cy="-15" r="11" fill="#1F2A5C"/><path d="M-19 20 a19 19 0 0 1 38 0 z" fill="#1F2A5C"/></g>
+  <text x="150" y="280" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle"><tspan font-weight="800" fill="#2FA36B">1件ごとに</tspan></text>
+  <text x="150" y="305" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle">人が決める</text>
+  <text x="150" y="338" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">例：採用、診断</text>
+  <g filter="url(#shadow)"><rect x="280" y="76" width="240" height="280" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="76" width="240" height="8" rx="4" fill="#2E9BEA" />
+  <text x="400" y="112" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">human-on-the-loop</text>
+  <text x="400" y="138" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">輪の上から見守る</text>
+  <circle cx="400" cy="206" r="40" fill="none" stroke="#9AA2CC" stroke-width="4" stroke-dasharray="10 6"/>
+  <g transform="translate(400 214) scale(0.95)"><line x1="0" y1="-26" x2="0" y2="-18" stroke="#2E9BEA" stroke-width="3"/><circle cx="0" cy="-28" r="4" fill="#2E9BEA"/><rect x="-20" y="-18" width="40" height="32" rx="8" fill="#2E9BEA"/><circle cx="-8" cy="-4" r="4" fill="#FFFFFF"/><circle cx="8" cy="-4" r="4" fill="#FFFFFF"/><rect x="-8" y="5" width="16" height="3" rx="1.5" fill="#FFFFFF"/></g>
+  <g transform="translate(476 176) scale(0.9)"><circle cx="0" cy="-15" r="11" fill="#1F2A5C"/><path d="M-19 20 a19 19 0 0 1 38 0 z" fill="#1F2A5C"/></g>
+  <path d="M458 184 L434 200" fill="none" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <text x="400" y="280" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle">人が見張り</text>
+  <text x="400" y="305" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle">必要なら<tspan font-weight="800" fill="#2E9BEA">止める</tspan></text>
+  <text x="400" y="338" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">例：工場の自動運転</text>
+  <g filter="url(#shadow)"><rect x="530" y="76" width="240" height="280" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="76" width="240" height="8" rx="4" fill="#F5A524" />
+  <text x="650" y="112" font-size="15" font-weight="800" fill="#6B7280" text-anchor="middle">human-out-of-the-loop</text>
+  <text x="650" y="138" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="middle">輪の外</text>
+  <circle cx="650" cy="206" r="40" fill="none" stroke="#9AA2CC" stroke-width="4" stroke-dasharray="10 6"/>
+  <g transform="translate(650 214) scale(0.95)"><line x1="0" y1="-26" x2="0" y2="-18" stroke="#F5A524" stroke-width="3"/><circle cx="0" cy="-28" r="4" fill="#F5A524"/><rect x="-20" y="-18" width="40" height="32" rx="8" fill="#F5A524"/><circle cx="-8" cy="-4" r="4" fill="#FFFFFF"/><circle cx="8" cy="-4" r="4" fill="#FFFFFF"/><rect x="-8" y="5" width="16" height="3" rx="1.5" fill="#FFFFFF"/></g>
+  <g transform="translate(742 232) scale(0.8)"><circle cx="0" cy="-15" r="11" fill="#C9CEE0"/><path d="M-19 20 a19 19 0 0 1 38 0 z" fill="#C9CEE0"/></g>
+  <text x="650" y="280" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle"><tspan font-weight="800" fill="#B26A00">AIだけで</tspan></text>
+  <text x="650" y="305" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle">判断し、実行する</text>
+  <text x="650" y="338" font-size="14" font-weight="700" fill="#6B7280" text-anchor="middle">例：迷惑メール</text>
+  <rect x="30" y="376" width="740" height="52" rx="16" fill="#E5F6ED" />
+  <rect x="30" y="376" width="8" height="52" rx="4" fill="#2FA36B" />
+  <text x="56" y="408.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">害が大きい判断ほど</tspan>、人を輪の中に近づける（リスクに応じて選ぶ）</text>
+</svg>

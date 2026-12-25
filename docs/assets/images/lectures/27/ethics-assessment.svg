@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">倫理アセスメント ― 始める前に、害を予想する</title>
+  <desc id="d">倫理アセスメントの流れを示した図。上段に4つの手順が矢印でつながる。1 使い方を書き出す：だれに、何のために使うか。2 影響を受ける人：使う人だけでなく、判定される人も挙げる。3 害を予想する：差別、プライバシー、けがなど。4 大きさを評価：害の重さと起こりやすさ。下段は結果の3つの道。小さい場合はそのまま進める。対策できる場合は、対策してから進める。大きすぎる場合は、やめる・作り直す。下の帯：やめるという答えも出せるのが、本物のアセスメント。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">倫理アセスメント ― 始める前に、害を予想する</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="176" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="118.0" cy="114" r="15" fill="#2E9BEA"/>
+  <text x="118.0" y="120" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="118.0" y="156" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">使い方を書く</text>
+  <text x="118.0" y="190" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">だれに</text>
+  <text x="118.0" y="217" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">何のために</text>
+  <line x1="207" y1="156" x2="217" y2="156" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="218" y="76" width="176" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="218" y="76" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="306.0" cy="114" r="15" fill="#2E9BEA"/>
+  <text x="306.0" y="120" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="306.0" y="156" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">受ける人を挙げる</text>
+  <text x="306.0" y="190" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle"><tspan font-weight="800" fill="#2E9BEA">判定される人</tspan></text>
+  <text x="306.0" y="217" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">も忘れない</text>
+  <line x1="395" y1="156" x2="405" y2="156" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="406" y="76" width="176" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="406" y="76" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="494.0" cy="114" r="15" fill="#2E9BEA"/>
+  <text x="494.0" y="120" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="494.0" y="156" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">害を予想する</text>
+  <text x="494.0" y="190" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">差別・けが</text>
+  <text x="494.0" y="217" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">プライバシー</text>
+  <line x1="583" y1="156" x2="593" y2="156" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="594" y="76" width="176" height="160" rx="16" fill="#FFFFFF"/></g>
+  <rect x="594" y="76" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="682.0" cy="114" r="15" fill="#2E9BEA"/>
+  <text x="682.0" y="120" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="682.0" y="156" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">大きさを評価</text>
+  <text x="682.0" y="190" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle"><tspan font-weight="800" fill="#2E9BEA">害の重さ</tspan>と</text>
+  <text x="682.0" y="217" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">起こりやすさ</text>
+  <path d="M682 240 L682 262 L400 262 L400 272" fill="none" stroke="#9AA2CC" stroke-width="3"  />
+  <path d="M150 296 L150 274 L650 274 L650 294" fill="none" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <path d="M150 274 L150 294" fill="none" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <path d="M400 262 L400 294" fill="none" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="30" y="300" width="240" height="100" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="300" width="240" height="8" rx="4" fill="#2FA36B" />
+  <text x="150" y="340" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">小さい</text>
+  <text x="150" y="374" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle">そのまま<tspan font-weight="800" fill="#2FA36B">進める</tspan></text>
+  <g filter="url(#shadow)"><rect x="280" y="300" width="240" height="100" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="300" width="240" height="8" rx="4" fill="#F5A524" />
+  <text x="400" y="340" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">対策できる</text>
+  <text x="400" y="374" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle"><tspan font-weight="800" fill="#B26A00">対策して</tspan>から進める</text>
+  <g filter="url(#shadow)"><rect x="530" y="300" width="240" height="100" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="300" width="240" height="8" rx="4" fill="#F2645A" />
+  <text x="650" y="340" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">大きすぎる</text>
+  <text x="650" y="374" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle"><tspan font-weight="800" fill="#F2645A">やめる</tspan>・作り直す</text>
+  <rect x="30" y="424" width="740" height="52" rx="16" fill="#E6F3FD" />
+  <rect x="30" y="424" width="8" height="52" rx="4" fill="#2E9BEA" />
+  <text x="56" y="456.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">「やめる」という答え</tspan>も出せるようにしておく。形だけの書類にしない</text>
+</svg>
