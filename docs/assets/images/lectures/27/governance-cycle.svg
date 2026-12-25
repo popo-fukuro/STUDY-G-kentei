@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">8つの語は、いつ・何のために出てくる？</title>
+  <desc id="d">AIガバナンスの8語を、AIを使う流れの上に置いた図。いちばん上の帯は土台で、AIポリシー（会社の約束）とダイバーシティ（いろいろな目で見る）。中央に4つの段階が左から右へ並ぶ。1 始める前：倫理アセスメントで害を予想する。2 使う：人間の関与で大事な所は人が決める。3 見守る：モニタリングで変化に気づく。4 確かめる：監査で独立した目で点検する。4から1へ、見直してくり返す矢印が戻る。いちばん下の帯は支える記録で、トレーサビリティ（あとからたどれる）と再現性（同じ結果を出せる）。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="560" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">8つの語は、いつ・何のために出てくる？</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="740" height="84" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="740" height="8" rx="4" fill="#2FA36B" />
+  <rect x="50" y="102" width="86" height="36" rx="18" fill="#E5F6ED" />
+  <text x="93" y="126" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">土台</text>
+  <text x="156" y="118" font-size="17" font-weight="800" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">AIポリシー</tspan></text>
+  <text x="156" y="143" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">会社の約束を決める</text>
+  <text x="450" y="118" font-size="17" font-weight="800" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">ダイバーシティ</tspan></text>
+  <text x="450" y="143" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">いろいろな立場の目で見る</text>
+  <g filter="url(#shadow)"><rect x="30" y="184" width="176" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="184" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="118" cy="218" r="15" fill="#2E9BEA"/>
+  <text x="118" y="224" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="118" y="254" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">始める前</text>
+  <text x="118" y="284" font-size="18" font-weight="800" fill="#2E9BEA" text-anchor="middle">倫理</text>
+  <text x="118" y="308" font-size="18" font-weight="800" fill="#2E9BEA" text-anchor="middle">アセスメント</text>
+  <text x="118" y="344" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">害を予想する</text>
+  <line x1="207" y1="275" x2="217" y2="275" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="218" y="184" width="176" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="218" y="184" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="306" cy="218" r="15" fill="#2E9BEA"/>
+  <text x="306" y="224" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="306" y="254" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">使う</text>
+  <text x="306" y="284" font-size="18" font-weight="800" fill="#2E9BEA" text-anchor="middle">人間の</text>
+  <text x="306" y="308" font-size="18" font-weight="800" fill="#2E9BEA" text-anchor="middle">関与</text>
+  <text x="306" y="344" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">大事な所は人が決める</text>
+  <line x1="395" y1="275" x2="405" y2="275" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="406" y="184" width="176" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="406" y="184" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="494" cy="218" r="15" fill="#2E9BEA"/>
+  <text x="494" y="224" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="494" y="254" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">見守る</text>
+  <text x="494" y="284" font-size="18" font-weight="800" fill="#2E9BEA" text-anchor="middle">モニタ</text>
+  <text x="494" y="308" font-size="18" font-weight="800" fill="#2E9BEA" text-anchor="middle">リング</text>
+  <text x="494" y="344" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">変化に気づく</text>
+  <line x1="583" y1="275" x2="593" y2="275" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="594" y="184" width="176" height="182" rx="16" fill="#FFFFFF"/></g>
+  <rect x="594" y="184" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="682" cy="218" r="15" fill="#2E9BEA"/>
+  <text x="682" y="224" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="682" y="254" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">確かめる</text>
+  <text x="682" y="284" font-size="18" font-weight="800" fill="#2E9BEA" text-anchor="middle">AIに対する</text>
+  <text x="682" y="308" font-size="18" font-weight="800" fill="#2E9BEA" text-anchor="middle">監査</text>
+  <text x="682" y="344" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">別の目で点検する</text>
+  <path d="M682 370 C682 412 118 412 118 374" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#m)"/>
+  <text x="400" y="422" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">見直して、くり返す</text>
+  <g filter="url(#shadow)"><rect x="30" y="440" width="740" height="92" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="440" width="740" height="8" rx="4" fill="#F5A524" />
+  <rect x="50" y="470" width="86" height="36" rx="18" fill="#FEF4E0" />
+  <text x="93" y="494" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">記録</text>
+  <text x="156" y="484" font-size="17" font-weight="800" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">トレーサビリティ</tspan></text>
+  <text x="156" y="510" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">あとから、たどれる</text>
+  <text x="450" y="484" font-size="17" font-weight="800" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">再現性</tspan></text>
+  <text x="450" y="510" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">同じ条件で、同じ結果を出せる</text>
+</svg>

@@ -239,8 +239,8 @@ lectures:
     items: [E15, E16, E17, E18]
     minutes: 60
     focus: 電力消費、AIとの協働、人間の関与と監査、トレーサビリティ
-    status: planned
-    page: null
+    status: published
+    page: lectures/27-environment-labor-values-governance.md
   - number: 28
     part: P9
     title: 総仕上げ：模擬試験と弱点つぶし

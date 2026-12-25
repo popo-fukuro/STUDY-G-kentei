@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">人間の自律性 ― 「支えるAI」と「操るAI」</title>
+  <desc id="d">人間の自律性を守るAIとおびやかすAIを比べた図。左のカード「支えるAI」：選択肢と理由を見せる、AIだとわかる、断ったりやり直したりできる、最後は自分で決められる。右のカード「操るAI」：不安をあおって急がせる、気づかれないように誘導する、断りにくい、いつの間にかAIの言うとおりになる。下の帯：便利なおすすめが悪いのではない。本人が知って、選び、断れるかが分かれ目。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">人間の自律性 ― 「支えるAI」と「操るAI」</text>
+  <g filter="url(#shadow)"><rect x="30" y="80" width="360" height="212" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="80" width="360" height="8" rx="4" fill="#2FA36B" />
+  <circle cx="70" cy="118" r="17" fill="#2FA36B"/>
+  <text x="70" y="124" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">○</text>
+  <text x="100" y="125" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="start">自律を支える AI</text>
+  <text x="58" y="166" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・<tspan font-weight="800" fill="#2FA36B">選択肢と理由</tspan>を見せる</text>
+  <text x="58" y="199" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・相手が <tspan font-weight="800" fill="#2FA36B">AI だとわかる</tspan></text>
+  <text x="58" y="232" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・<tspan font-weight="800" fill="#2FA36B">断る・やり直す</tspan>ことができる</text>
+  <text x="58" y="265" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・最後は<tspan font-weight="800" fill="#2FA36B">自分で決められる</tspan></text>
+  <g filter="url(#shadow)"><rect x="410" y="80" width="360" height="212" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="80" width="360" height="8" rx="4" fill="#F2645A" />
+  <circle cx="450" cy="118" r="17" fill="#F2645A"/>
+  <text x="450" y="124" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">×</text>
+  <text x="480" y="125" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="start">自律をうばう AI</text>
+  <text x="438" y="166" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・不安を<tspan font-weight="800" fill="#F2645A">あおって</tspan>急がせる</text>
+  <text x="438" y="199" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・<tspan font-weight="800" fill="#F2645A">気づかれない</tspan>ように誘導する</text>
+  <text x="438" y="232" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・断る方法が<tspan font-weight="800" fill="#F2645A">わかりにくい</tspan></text>
+  <text x="438" y="265" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・いつの間にか<tspan font-weight="800" fill="#F2645A">言うとおり</tspan>になる</text>
+  <rect x="30" y="316" width="740" height="52" rx="16" fill="#E5F6ED" />
+  <rect x="30" y="316" width="8" height="52" rx="4" fill="#2FA36B" />
+  <text x="56" y="348.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">おすすめ機能が悪いのではない。本人が<tspan font-weight="800" fill="#2FA36B">知って・選べて・断れる</tspan>かが分かれ目</text>
+</svg>

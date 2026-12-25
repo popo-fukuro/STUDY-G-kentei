@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">スキルの喪失 ― 便利さの裏で起こる悪循環</title>
+  <desc id="d">スキルの喪失が起こる流れと、研究の数字を示した図。上段は4つの段階の悪循環。1 AIにまかせる：楽で速い。2 自分でやらない：練習の機会が減る。3 腕が落ちる：AIなしでできない。4 まちがいに気づけない：AIの誤りを見逃す。4から1へ、ますますAIに頼るという矢印が戻る。下段は大腸の内視鏡検査の研究。AIを使わない検査で、腺腫という病変を見つけた割合は、AIを取り入れる前が28.4パーセント、取り入れたあとが22.4パーセント。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="500" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">スキルの喪失 ― 便利さの裏で起こる悪循環</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="176" height="144" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="176" height="8" rx="4" fill="#F2645A" />
+  <circle cx="118" cy="110" r="15" fill="#F2645A"/>
+  <text x="118" y="116" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="118" y="148" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">AIにまかせる</text>
+  <text x="118" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">楽で速い</text>
+  <line x1="207" y1="148" x2="217" y2="148" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="218" y="76" width="176" height="144" rx="16" fill="#FFFFFF"/></g>
+  <rect x="218" y="76" width="176" height="8" rx="4" fill="#F2645A" />
+  <circle cx="306" cy="110" r="15" fill="#F2645A"/>
+  <text x="306" y="116" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="306" y="148" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">自分でやらない</text>
+  <text x="306" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle"><tspan font-weight="800" fill="#F2645A">練習の機会</tspan></text>
+  <text x="306" y="200" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">が減る</text>
+  <line x1="395" y1="148" x2="405" y2="148" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="406" y="76" width="176" height="144" rx="16" fill="#FFFFFF"/></g>
+  <rect x="406" y="76" width="176" height="8" rx="4" fill="#F2645A" />
+  <circle cx="494" cy="110" r="15" fill="#F2645A"/>
+  <text x="494" y="116" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="494" y="148" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">腕が落ちる</text>
+  <text x="494" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle"><tspan font-weight="800" fill="#F2645A">AIなしでは</tspan></text>
+  <text x="494" y="200" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">できない</text>
+  <line x1="583" y1="148" x2="593" y2="148" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="594" y="76" width="176" height="144" rx="16" fill="#FFFFFF"/></g>
+  <rect x="594" y="76" width="176" height="8" rx="4" fill="#F2645A" />
+  <circle cx="682" cy="110" r="15" fill="#F2645A"/>
+  <text x="682" y="116" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="682" y="148" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">気づけない</text>
+  <text x="682" y="176" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">AIの<tspan font-weight="800" fill="#F2645A">誤り</tspan>を</text>
+  <text x="682" y="200" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">見逃す</text>
+  <path d="M682 224 C682 262 118 262 118 226" fill="none" stroke="#9AA2CC" stroke-width="3" stroke-dasharray="7 6" marker-end="url(#m)"/>
+  <text x="400" y="272" font-size="15" font-weight="800" fill="#F2645A" text-anchor="middle">ますます AI に頼る</text>
+  <g filter="url(#shadow)"><rect x="30" y="292" width="740" height="180" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="292" width="740" height="8" rx="4" fill="#2E9BEA" />
+  <text x="50" y="330" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">研究の例：大腸の内視鏡検査で、病変（腺腫）を見つけた割合</text>
+  <text x="50" y="354" font-size="14" font-weight="600" fill="#6B7280" text-anchor="start">どちらも「AIを使わずに」行った検査の数字</text>
+  <text x="50" y="394" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">AI 導入の前</text>
+  <rect x="170" y="372" width="400" height="32" rx="6" fill="#2E9BEA" />
+  <text x="582.0" y="395" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">28.4%</text>
+  <text x="50" y="438" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">AI 導入の後</text>
+  <rect x="170" y="416" width="315" height="32" rx="6" fill="#F2645A" />
+  <text x="497.49295774647885" y="439" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">22.4%</text>
+</svg>

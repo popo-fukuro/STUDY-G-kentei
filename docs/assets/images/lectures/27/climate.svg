@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AIと気候変動 ― 負担と助け、両方の顔がある</title>
+  <desc id="d">AIと気候変動の関係を2枚のカードで示した図。左のカード「負担になる面」：学習と利用に電気を使う、発電のときにCO2が出る、機械を冷やす水を使う、半導体や機器を作るときにも資源を使う。右のカード「助けになる面」：電気の使われ方を予測してむだを減らす、天気や災害を予測して備える、農業や輸送のむだを減らす、建物やデータセンターの冷房を上手に動かす。下の帯：AIを使うこと自体が目的にならないよう、負担と効果を両方はかって比べる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AIと気候変動 ― 負担と助け、両方の顔がある</text>
+  <g filter="url(#shadow)"><rect x="30" y="80" width="360" height="212" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="80" width="360" height="8" rx="4" fill="#F2645A" />
+  <text x="210" y="122" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="middle">負担になる面</text>
+  <circle cx="54" cy="157" r="5" fill="#F2645A"/>
+  <text x="70" y="162" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">学習と利用に、<tspan font-weight="800" fill="#F2645A">電気</tspan>を使う</text>
+  <circle cx="54" cy="191" r="5" fill="#F2645A"/>
+  <text x="70" y="196" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">発電のときに <tspan font-weight="800" fill="#F2645A">CO₂</tspan> が出る</text>
+  <circle cx="54" cy="225" r="5" fill="#F2645A"/>
+  <text x="70" y="230" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">機械を冷やすのに<tspan font-weight="800" fill="#F2645A">水</tspan>を使う</text>
+  <circle cx="54" cy="259" r="5" fill="#F2645A"/>
+  <text x="70" y="264" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">半導体や機器の<tspan font-weight="800" fill="#F2645A">製造</tspan>にも資源がいる</text>
+  <g filter="url(#shadow)"><rect x="410" y="80" width="360" height="212" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="80" width="360" height="8" rx="4" fill="#2FA36B" />
+  <text x="590" y="122" font-size="19" font-weight="800" fill="#1F2A5C" text-anchor="middle">助けになる面</text>
+  <circle cx="434" cy="157" r="5" fill="#2FA36B"/>
+  <text x="450" y="162" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">電気の需要を<tspan font-weight="800" fill="#2FA36B">予測</tspan>し、むだを減らす</text>
+  <circle cx="434" cy="191" r="5" fill="#2FA36B"/>
+  <text x="450" y="196" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">天気や<tspan font-weight="800" fill="#2FA36B">災害を予測</tspan>して備える</text>
+  <circle cx="434" cy="225" r="5" fill="#2FA36B"/>
+  <text x="450" y="230" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">農業や<tspan font-weight="800" fill="#2FA36B">輸送のむだ</tspan>を減らす</text>
+  <circle cx="434" cy="259" r="5" fill="#2FA36B"/>
+  <text x="450" y="264" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">建物の<tspan font-weight="800" fill="#2FA36B">冷房を上手に</tspan>動かす</text>
+  <rect x="30" y="316" width="740" height="52" rx="16" fill="#E5F6ED" />
+  <rect x="30" y="316" width="8" height="52" rx="4" fill="#2FA36B" />
+  <text x="56" y="348.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">AIを使えば自動的にエコになるわけではない。<tspan font-weight="800" fill="#2FA36B">負担と効果の両方をはかる</tspan></text>
+</svg>

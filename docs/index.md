@@ -25,10 +25,10 @@ hide:
 <!-- progress:start -->
 <!-- この部分は scripts/build_tables.py が自動生成する。手で編集しない。 -->
 <div class="g-progress-card" markdown>
-<div class="g-progress-card__row"><span>講義</span><strong>26 / 28 回</strong></div>
-<div class="g-progress" style="--p:93%"><span></span></div>
-<div class="g-progress-card__row"><span>キーワード網羅</span><strong>478 / 495 語（97%）</strong></div>
-<div class="g-progress" style="--p:97%"><span></span></div>
+<div class="g-progress-card__row"><span>講義</span><strong>27 / 28 回</strong></div>
+<div class="g-progress" style="--p:96%"><span></span></div>
+<div class="g-progress-card__row"><span>キーワード網羅</span><strong>495 / 495 語（100%）</strong></div>
+<div class="g-progress" style="--p:100%"><span></span></div>
 <div class="g-progress-card__row"><span>Q&Aノート</span><strong>0 ページ</strong></div>
 </div>
 <!-- progress:end -->
@@ -82,6 +82,7 @@ hide:
 ## 最近の更新
 
 <!-- 新しいものを一番上に追加する -->
+- 2026-12-25　講義 [第27回 環境・労働・その他の価値とAIガバナンス](lectures/27-environment-labor-values-governance.md)を公開（E15〜E18の17語）
 - 2026-12-23　講義 [第26回 安全性・悪用・透明性・民主主義](lectures/26-safety-misuse-transparency-democracy.md)を公開（E11〜E14の14語）
 - 2026-12-22　講義 [第25回 AI倫理の原則・国内外のガイドライン・プライバシー・公平性](lectures/25-ai-ethics-guidelines-privacy-fairness.md)を公開（E08・E09・E10の14語）
 - 2026-12-21　講義 [第24回 AI開発委託契約とAIサービス提供契約](lectures/24-ai-contracts.md)を公開（E06・E07の11語）

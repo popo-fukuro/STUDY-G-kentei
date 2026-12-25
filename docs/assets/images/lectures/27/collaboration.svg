@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AIとの協働 ― 得意なことを持ち寄る</title>
+  <desc id="d">AIと人の協働を示す図。左のカード、AIが得意なこと：大量のデータを速く調べる、同じ作業を疲れずにくり返す、候補や下書きをたくさん出す。右のカード、人が得意なこと：目的を決める、相手の事情や気持ちをくむ、例外に気づき、責任を持って決める。2つのカードから矢印が中央下のカードに集まる。協働の例は、AIが画像からあやしい所に印をつけ、医師が確かめて診断を決める。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="420" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AIとの協働 ― 得意なことを持ち寄る</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="360" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="360" height="8" rx="4" fill="#2E9BEA" />
+  <g transform="translate(74 124) scale(1)"><line x1="0" y1="-26" x2="0" y2="-18" stroke="#2E9BEA" stroke-width="3"/><circle cx="0" cy="-28" r="4" fill="#2E9BEA"/><rect x="-20" y="-18" width="40" height="32" rx="8" fill="#2E9BEA"/><circle cx="-8" cy="-4" r="4" fill="#FFFFFF"/><circle cx="8" cy="-4" r="4" fill="#FFFFFF"/><rect x="-8" y="5" width="16" height="3" rx="1.5" fill="#FFFFFF"/></g>
+  <text x="110" y="126" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">AI が得意なこと</text>
+  <text x="56" y="166" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・大量のデータを<tspan font-weight="800" fill="#2E9BEA">速く</tspan>調べる</text>
+  <text x="56" y="194" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・同じ作業を<tspan font-weight="800" fill="#2E9BEA">疲れずに</tspan>くり返す</text>
+  <text x="56" y="222" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・候補や下書きを<tspan font-weight="800" fill="#2E9BEA">たくさん</tspan>出す</text>
+  <g filter="url(#shadow)"><rect x="410" y="76" width="360" height="170" rx="16" fill="#FFFFFF"/></g>
+  <rect x="410" y="76" width="360" height="8" rx="4" fill="#2FA36B" />
+  <g transform="translate(454 124) scale(1)"><circle cx="0" cy="-15" r="11" fill="#2FA36B"/><path d="M-19 20 a19 19 0 0 1 38 0 z" fill="#2FA36B"/></g>
+  <text x="490" y="126" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">人が得意なこと</text>
+  <text x="436" y="166" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・<tspan font-weight="800" fill="#2FA36B">目的</tspan>を決める</text>
+  <text x="436" y="194" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・相手の事情や<tspan font-weight="800" fill="#2FA36B">気持ち</tspan>をくむ</text>
+  <text x="436" y="222" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・例外に気づき、<tspan font-weight="800" fill="#2FA36B">責任</tspan>を持って決める</text>
+  <line x1="210" y1="252" x2="300" y2="288" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <line x1="590" y1="252" x2="500" y2="288" stroke="#9AA2CC" stroke-width="3"  marker-end="url(#m)"/>
+  <g filter="url(#shadow)"><rect x="120" y="296" width="560" height="96" rx="16" fill="#FFFFFF"/></g>
+  <rect x="120" y="296" width="560" height="8" rx="4" fill="#2FA36B" />
+  <text x="400" y="334" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">協働の例：画像診断</text>
+  <text x="400" y="366" font-size="16" font-weight="600" fill="#2B2F3A" text-anchor="middle">AI があやしい所に印 → <tspan font-weight="800" fill="#2FA36B">医師が確かめて、診断を決める</tspan></text>
+</svg>

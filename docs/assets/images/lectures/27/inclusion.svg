@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">インクルージョン ― だれも取り残さない</title>
+  <desc id="d">AIのインクルージョンを3枚のカードで示した図。1 体の壁：見えにくい、聞こえにくい、話しにくい人。AIが助ける例は、写真や文字を声で読み上げる、話し声を字幕にする。2 言葉の壁：日本語が苦手な人、使う人の少ない言語の人。例は、窓口の会話を翻訳する、やさしい日本語に直す。3 機器と知識の壁：スマホを持たない人、使い方がわからない人。例は、電話や窓口も残す、使い方の講習を開く。下の帯：AIは壁を低くできる。でも設計をまちがえると、新しい壁にもなる。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="400" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">インクルージョン ― だれも取り残さない</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="240" height="218" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="240" height="8" rx="4" fill="#2FA36B" />
+  <circle cx="62" cy="112" r="15" fill="#2FA36B"/>
+  <text x="62" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="119" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">体の壁</text>
+  <text x="50" y="152" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">見えにくい人</text>
+  <text x="50" y="177" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">聞こえにくい人</text>
+  <rect x="44" y="194" width="212" height="84" rx="12" fill="#E5F6ED" />
+  <text x="56" y="217" font-size="14" font-weight="800" fill="#6B7280" text-anchor="start">助ける例</text>
+  <text x="56" y="242" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">文字を<tspan font-weight="800" fill="#2FA36B">読み上げる</tspan></text>
+  <text x="56" y="266" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">声を<tspan font-weight="800" fill="#2FA36B">字幕</tspan>にする</text>
+  <g filter="url(#shadow)"><rect x="280" y="76" width="240" height="218" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="76" width="240" height="8" rx="4" fill="#2FA36B" />
+  <circle cx="312" cy="112" r="15" fill="#2FA36B"/>
+  <text x="312" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="338" y="119" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">言葉の壁</text>
+  <text x="300" y="152" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">日本語が苦手な人</text>
+  <text x="300" y="177" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">少数の言語の人</text>
+  <rect x="294" y="194" width="212" height="84" rx="12" fill="#E5F6ED" />
+  <text x="306" y="217" font-size="14" font-weight="800" fill="#6B7280" text-anchor="start">助ける例</text>
+  <text x="306" y="242" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">窓口の会話を<tspan font-weight="800" fill="#2FA36B">翻訳</tspan></text>
+  <text x="306" y="266" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">やさしい日本語</tspan>に</text>
+  <g filter="url(#shadow)"><rect x="530" y="76" width="240" height="218" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="76" width="240" height="8" rx="4" fill="#2FA36B" />
+  <circle cx="562" cy="112" r="15" fill="#2FA36B"/>
+  <text x="562" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="588" y="119" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">機器・知識の壁</text>
+  <text x="550" y="152" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">スマホがない人</text>
+  <text x="550" y="177" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">使い方に不安な人</text>
+  <rect x="544" y="194" width="212" height="84" rx="12" fill="#E5F6ED" />
+  <text x="556" y="217" font-size="14" font-weight="800" fill="#6B7280" text-anchor="start">助ける例</text>
+  <text x="556" y="242" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">電話や窓口</tspan>も残す</text>
+  <text x="556" y="266" font-size="15" font-weight="700" fill="#2B2F3A" text-anchor="start">使い方の<tspan font-weight="800" fill="#2FA36B">講習</tspan>を開く</text>
+  <rect x="30" y="318" width="740" height="52" rx="16" fill="#E5F6ED" />
+  <rect x="30" y="318" width="8" height="52" rx="4" fill="#2FA36B" />
+  <text x="56" y="350.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">AIは壁を低くできる。でも作り方をまちがえると、<tspan font-weight="800" fill="#2FA36B">新しい壁</tspan>にもなる</text>
+</svg>

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 440" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">働き手はどれだけ足りなくなる？（日本の予測）</title>
+  <desc id="d">日本で足りなくなる働き手の数の予測を縦棒で示した図。2030年は約341万人、2040年は約1100万人の不足。右のカードに理由と、AIに期待される役割。理由は、少子高齢化で働く世代が減ること、介護や運送などの必要は減らないこと。AIへの期待は、くり返しの作業を引き受ける、1人でできる仕事をふやす、熟練者のこつを残す。下の帯：これは対策をしなかった場合の予測で、決まった未来ではない。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="440" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">働き手はどれだけ足りなくなる？（日本の予測）</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="350" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="350" height="8" rx="4" fill="#2E9BEA" />
+  <line x1="60" y1="310" x2="350" y2="310" stroke="#E3E6EF" stroke-width="2"/>
+  <rect x="95" y="257" width="80" height="53" rx="6" fill="#2E9BEA" />
+  <text x="135" y="247" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">約341万人</text>
+  <text x="135" y="333" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">2030年</text>
+  <rect x="230" y="140" width="80" height="170" rx="6" fill="#2E9BEA" />
+  <text x="270" y="130" font-size="16" font-weight="800" fill="#1F2A5C" text-anchor="middle">約1,100万人</text>
+  <text x="270" y="333" font-size="15" font-weight="700" fill="#6B7280" text-anchor="middle">2040年</text>
+  <g filter="url(#shadow)"><rect x="400" y="76" width="370" height="270" rx="16" fill="#FFFFFF"/></g>
+  <rect x="400" y="76" width="370" height="8" rx="4" fill="#2FA36B" />
+  <text x="420" y="118" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">なぜ足りない？</text>
+  <text x="420" y="146" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・<tspan font-weight="800" fill="#2FA36B">少子高齢化</tspan>で、働く世代が減る</text>
+  <text x="420" y="172" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・介護や運送などの仕事は減らない</text>
+  <text x="420" y="216" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="start">AIに期待されること</text>
+  <text x="420" y="244" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・<tspan font-weight="800" fill="#2FA36B">くり返しの作業</tspan>を引き受ける</text>
+  <text x="420" y="272" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・1人でできる仕事をふやす</text>
+  <text x="420" y="300" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">・熟練者の<tspan font-weight="800" fill="#2FA36B">こつ</tspan>を残し、伝える</text>
+  <rect x="30" y="366" width="740" height="52" rx="16" fill="#E6F3FD" />
+  <rect x="30" y="366" width="8" height="52" rx="4" fill="#2E9BEA" />
+  <text x="56" y="398.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">対策をしなかった場合</tspan>の予測（リクルートワークス研究所、2023年）。決まった未来ではない</text>
+</svg>

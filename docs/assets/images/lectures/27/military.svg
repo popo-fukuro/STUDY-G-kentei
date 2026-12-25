@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">軍事利用の幅 ― どこまで AI にまかせてよいか</title>
+  <desc id="d">軍事でのAIの使い道を、人の命への近さの順に4段階で並べた図。1 後方の支援：荷物の輸送、機械の整備、翻訳。2 情報の分析：映像や通信を整理する。3 攻撃の助言：目標の候補を示し、人が決める。4 攻撃の判断：AIだけで目標を選び攻撃する。4番目が自律型致死兵器システム、LAWS。右へ行くほど赤くなり、より慎重さがいる。下の帯：いちばんの争点は、人の生死にかかわる判断をAIだけにまかせてよいか。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">軍事利用の幅 ― どこまで AI にまかせてよいか</text>
+  <path d="M40 92 L752 92" fill="none" stroke="#9AA2CC" stroke-width="4"  marker-end="url(#m)"/>
+  <text x="40" y="80" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">人の命から遠い</text>
+  <text x="752" y="80" font-size="14" font-weight="700" fill="#F2645A" text-anchor="end">人の命に近い</text>
+  <g filter="url(#shadow)"><rect x="30" y="112" width="176" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="112" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="118.0" cy="150" r="15" fill="#2E9BEA"/>
+  <text x="118.0" y="156" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="118.0" y="192" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">後方の支援</text>
+  <text x="118.0" y="226" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">荷物の輸送</text>
+  <text x="118.0" y="253" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">機械の整備</text>
+  <text x="118.0" y="280" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">翻訳</text>
+  <g filter="url(#shadow)"><rect x="218" y="112" width="176" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="218" y="112" width="176" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="306.0" cy="150" r="15" fill="#2E9BEA"/>
+  <text x="306.0" y="156" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="306.0" y="192" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">情報の分析</text>
+  <text x="306.0" y="226" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">映像や通信を</text>
+  <text x="306.0" y="253" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">整理する</text>
+  <g filter="url(#shadow)"><rect x="406" y="112" width="176" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="406" y="112" width="176" height="8" rx="4" fill="#F5A524" />
+  <circle cx="494.0" cy="150" r="15" fill="#F5A524"/>
+  <text x="494.0" y="156" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="494.0" y="192" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">攻撃の助言</text>
+  <text x="494.0" y="226" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">目標の候補を</text>
+  <text x="494.0" y="253" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">示し、<tspan font-weight="800" fill="#F5A524">人が</tspan></text>
+  <text x="494.0" y="280" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">決める</text>
+  <g filter="url(#shadow)"><rect x="594" y="112" width="176" height="190" rx="16" fill="#FFFFFF"/></g>
+  <rect x="594" y="112" width="176" height="8" rx="4" fill="#F2645A" />
+  <circle cx="682.0" cy="150" r="15" fill="#F2645A"/>
+  <text x="682.0" y="156" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">4</text>
+  <text x="682.0" y="192" font-size="17" font-weight="800" fill="#1F2A5C" text-anchor="middle">攻撃の判断</text>
+  <text x="682.0" y="226" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle"><tspan font-weight="800" fill="#F2645A">AIだけで</tspan></text>
+  <text x="682.0" y="253" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">目標を選び</text>
+  <text x="682.0" y="280" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="middle">攻撃する</text>
+  <rect x="608" y="310" width="150" height="30" rx="15" fill="#F2645A" />
+  <text x="683" y="331" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">LAWS</text>
+  <rect x="30" y="356" width="740" height="52" rx="16" fill="#FEECEA" />
+  <rect x="30" y="356" width="8" height="52" rx="4" fill="#F2645A" />
+  <text x="56" y="388.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">争点：人の<tspan font-weight="800" fill="#F2645A">生死にかかわる判断</tspan>を、AIだけにまかせてよいか</text>
+</svg>

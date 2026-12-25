@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">AIに対する監査 ― だれが点検する？</title>
+  <desc id="d">AIの監査を3種類に分けた図。1 内部監査：会社の中の、開発から独立した部門が点検する。強みは中の事情にくわしいこと、弱みは身内に甘くなりやすいこと。2 外部監査：会社の外の専門家が点検する。強みは客観的で信用されやすいこと、弱みは会社の事情にくわしくないこと。3 認証：国際規格 ISO/IEC 42001 に合っているかを、認証機関が審査する。強みは同じものさしで示せること、弱みはAIの答えの正しさまでは保証しないこと。下の帯：共通のカギは独立性。作った本人だけの点検は監査と呼びにくい。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">AIに対する監査 ― だれが点検する？</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="240" height="246" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="240" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="62" cy="112" r="15" fill="#2E9BEA"/>
+  <text x="62" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">1</text>
+  <text x="88" y="119" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">内部監査</text>
+  <text x="50" y="154" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">社内の、開発から</text>
+  <text x="50" y="180" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">独立した部門</tspan></text>
+  <rect x="44" y="200" width="212" height="38" rx="10" fill="#E5F6ED" />
+  <text x="54" y="225" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">○ 中の事情にくわしい</text>
+  <rect x="44" y="246" width="212" height="64" rx="10" fill="#FEECEA" />
+  <text x="54" y="272" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">△ 身内に甘く</text>
+  <text x="74" y="296" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">なりやすい</text>
+  <g filter="url(#shadow)"><rect x="280" y="76" width="240" height="246" rx="16" fill="#FFFFFF"/></g>
+  <rect x="280" y="76" width="240" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="312" cy="112" r="15" fill="#2E9BEA"/>
+  <text x="312" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">2</text>
+  <text x="338" y="119" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">外部監査</text>
+  <text x="300" y="154" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">社外の<tspan font-weight="800" fill="#2E9BEA">専門家</tspan></text>
+  <rect x="294" y="200" width="212" height="38" rx="10" fill="#E5F6ED" />
+  <text x="304" y="225" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">○ 客観的で信用される</text>
+  <rect x="294" y="246" width="212" height="64" rx="10" fill="#FEECEA" />
+  <text x="304" y="272" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">△ 会社の事情に</text>
+  <text x="324" y="296" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">くわしくない</text>
+  <g filter="url(#shadow)"><rect x="530" y="76" width="240" height="246" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="76" width="240" height="8" rx="4" fill="#2E9BEA" />
+  <circle cx="562" cy="112" r="15" fill="#2E9BEA"/>
+  <text x="562" y="118" font-size="16" font-weight="800" fill="#FFFFFF" text-anchor="middle">3</text>
+  <text x="588" y="119" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">認証</text>
+  <text x="550" y="154" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">認証機関が</text>
+  <text x="550" y="180" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2E9BEA">ISO/IEC 42001</tspan> で</text>
+  <rect x="544" y="200" width="212" height="38" rx="10" fill="#E5F6ED" />
+  <text x="554" y="225" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">○ 同じものさしで示せる</text>
+  <rect x="544" y="246" width="212" height="64" rx="10" fill="#FEECEA" />
+  <text x="554" y="272" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">△ AIの答えの正しさ</text>
+  <text x="574" y="296" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">は保証しない</text>
+  <rect x="30" y="346" width="740" height="52" rx="16" fill="#E6F3FD" />
+  <rect x="30" y="346" width="8" height="52" rx="4" fill="#2E9BEA" />
+  <text x="56" y="378.0" font-size="15" font-weight="700" fill="#1F2A5C" text-anchor="start">カギは<tspan font-weight="800" fill="#2E9BEA">独立性</tspan>。作った本人だけの見直しでは、監査とは言いにくい</text>
+</svg>

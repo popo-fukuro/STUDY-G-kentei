@@ -13,13 +13,13 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 <div class="g-stats" markdown>
 
 <div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">キーワード</span></div>
-<div class="g-stat"><span class="g-stat__num">478</span><span class="g-stat__label">講義で学習済み</span></div>
-<div class="g-stat"><span class="g-stat__num">97%</span><span class="g-stat__label">網羅率</span></div>
+<div class="g-stat"><span class="g-stat__num">495</span><span class="g-stat__label">講義で学習済み</span></div>
+<div class="g-stat"><span class="g-stat__num">100%</span><span class="g-stat__label">網羅率</span></div>
 <div class="g-stat"><span class="g-stat__num">0</span><span class="g-stat__label">ノートあり</span></div>
 
 </div>
 
-<div class="g-progress" style="--p:97%"><span></span></div>
+<div class="g-progress" style="--p:100%"><span></span></div>
 
 !!! info "見かた"
     - **担当**：その語を扱う予定の講義回。講義が公開されるとリンクになる。
@@ -41,7 +41,7 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | AIの社会実装に向けて（技術分野） | 2 | 23 | 23 | 100% |
 | AIに必要な数理・統計知識（技術分野） | 1 | 29 | 29 | 100% |
 | AIに関する法律と契約（法律・倫理分野） | 7 | 39 | 39 | 100% |
-| AI倫理・AIガバナンス（法律・倫理分野） | 11 | 45 | 28 | 62% |
+| AI倫理・AIガバナンス（法律・倫理分野） | 11 | 45 | 45 | 100% |
 
 
 ## 技術分野
@@ -577,20 +577,20 @@ JDLA「G検定 試験出題範囲（シラバス2024）」**第1.4版（2026-05-
 | `E14` 民主主義 | エコーチェンバー | [第26回](../lectures/26-safety-misuse-transparency-democracy.md) | ✅ |  |
 |  | フィルターバブル | [第26回](../lectures/26-safety-misuse-transparency-democracy.md) | ✅ |  |
 |  | フェイクニュース | [第26回](../lectures/26-safety-misuse-transparency-democracy.md) | ✅ |  |
-| `E15` 環境保護 | 気候変動 | 第27回 | ⬜ |  |
-|  | モデル学習の電力消費 | 第27回 | ⬜ |  |
-| `E16` 労働政策 | AIとの協働 | 第27回 | ⬜ |  |
-|  | スキルの喪失 | 第27回 | ⬜ |  |
-|  | 労働力不足 | 第27回 | ⬜ |  |
-| `E17` その他の重要な価値 | インクルージョン | 第27回 | ⬜ |  |
-|  | 軍事利用 | 第27回 | ⬜ |  |
-|  | 死者への敬意 | 第27回 | ⬜ |  |
-|  | 人間の自律性 | 第27回 | ⬜ |  |
-| `E18` AIガバナンス | AIポリシー | 第27回 | ⬜ |  |
-|  | ダイバーシティ | 第27回 | ⬜ |  |
-|  | AIに対する監査 | 第27回 | ⬜ |  |
-|  | 倫理アセスメント | 第27回 | ⬜ |  |
-|  | 人間の関与 | 第27回 | ⬜ |  |
-|  | モニタリング | 第27回 | ⬜ |  |
-|  | 再現性 | 第27回 | ⬜ |  |
-|  | トレーサビリティ | 第27回 | ⬜ |  |
+| `E15` 環境保護 | 気候変動 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | モデル学習の電力消費 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+| `E16` 労働政策 | AIとの協働 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | スキルの喪失 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | 労働力不足 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+| `E17` その他の重要な価値 | インクルージョン | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | 軍事利用 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | 死者への敬意 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | 人間の自律性 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+| `E18` AIガバナンス | AIポリシー | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | ダイバーシティ | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | AIに対する監査 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | 倫理アセスメント | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | 人間の関与 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | モニタリング | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | 再現性 | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |
+|  | トレーサビリティ | [第27回](../lectures/27-environment-labor-values-governance.md) | ✅ |  |

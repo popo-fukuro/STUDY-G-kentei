@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 430" role="img" aria-labelledby="t d" font-family="'M PLUS Rounded 1c','Hiragino Sans','Noto Sans JP','Yu Gothic',sans-serif">
+  <title id="t">モニタリング ― 公開した日が、いちばん賢い日？</title>
+  <desc id="d">公開後のAIの正解率が時間とともに下がり、モニタリングで気づいて直す様子を示した折れ線グラフ。横軸は公開からの時間、縦軸は正解率。公開した直後は高いが、世の中の変化で少しずつ下がる。破線の警告ラインを下回ると警報が出て、原因を調べて学習し直すと、正解率が元に戻る。右の説明：見るものは、正解率、グループごとの差、入力データの変化、苦情や事故。数値は説明のための例。</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F8FC"/><stop offset="1" stop-color="#EEF0FF"/></linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="130%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F2A5C" flood-opacity="0.10"/></filter>
+    <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#9AA2CC"/></marker>
+  </defs>
+  <rect x="0" y="0" width="800" height="430" rx="24" fill="url(#bg)"/>
+  <text x="40" y="48" font-size="22" font-weight="800" fill="#1F2A5C" text-anchor="start">モニタリング ― 公開した日が、いちばん賢い日？</text>
+  <g filter="url(#shadow)"><rect x="30" y="76" width="480" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="30" y="76" width="480" height="8" rx="4" fill="#2E9BEA" />
+  <line x1="76" y1="110" x2="76" y2="360" stroke="#9AA2CC" stroke-width="2"/><line x1="76" y1="360" x2="490" y2="360" stroke="#9AA2CC" stroke-width="2"/>
+  <text x="84" y="112" font-size="14" font-weight="700" fill="#6B7280" text-anchor="start">正解率</text>
+  <text x="488" y="384" font-size="14" font-weight="700" fill="#6B7280" text-anchor="end">公開からの時間</text>
+  <line x1="76" y1="270" x2="490" y2="270" stroke="#F2645A" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="84" y="290" font-size="14" font-weight="800" fill="#F2645A" text-anchor="start">警告ライン</text>
+  <path d="M84 150 C150 152 190 170 230 208 C260 236 285 262 316 288" fill="none" stroke="#2E9BEA" stroke-width="5"  />
+  <path d="M316 288 L346 152" fill="none" stroke="#2FA36B" stroke-width="4" stroke-dasharray="7 6" />
+  <path d="M346 152 C390 152 440 158 484 170" fill="none" stroke="#2E9BEA" stroke-width="5"  />
+  <circle cx="316" cy="288" r="9" fill="#F2645A"/><circle cx="346" cy="152" r="9" fill="#2FA36B"/>
+  <text x="316" y="320" font-size="16" font-weight="800" fill="#F2645A" text-anchor="middle">警報！</text>
+  <text x="356" y="134" font-size="15" font-weight="800" fill="#2FA36B" text-anchor="start">学習し直して回復</text>
+  <text x="150" y="144" font-size="15" font-weight="800" fill="#1F2A5C" text-anchor="middle">公開</text>
+  <g filter="url(#shadow)"><rect x="530" y="76" width="240" height="330" rx="16" fill="#FFFFFF"/></g>
+  <rect x="530" y="76" width="240" height="8" rx="4" fill="#2FA36B" />
+  <text x="550" y="118" font-size="18" font-weight="800" fill="#1F2A5C" text-anchor="start">何を見る？</text>
+  <text x="550" y="154" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">正解率</tspan></text>
+  <text x="550" y="178" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">落ちていないか</text>
+  <text x="550" y="214" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">グループの差</tspan></text>
+  <text x="550" y="238" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">だれかに不利でないか</text>
+  <text x="550" y="274" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">入力データ</tspan></text>
+  <text x="550" y="298" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">学習時と変わったか</text>
+  <text x="550" y="334" font-size="16" font-weight="700" fill="#2B2F3A" text-anchor="start"><tspan font-weight="800" fill="#2FA36B">苦情・事故</tspan></text>
+  <text x="550" y="358" font-size="15" font-weight="600" fill="#2B2F3A" text-anchor="start">ふえていないか</text>
+</svg>
